@@ -48,3 +48,11 @@ The numbers are NEVER canon and never appear in the show.
   so when she arrives (~ep 5) she is a MORE PREVALENT character:
   present, loud, in scenes, with deep material to build on because
   she publishes her life. Tammy is followed; Janae is THERE.
+
+## HIERARCHY (owner correction, 2026-11-10 09:42 CT)
+Presence is NOT centrality. **TAMMY IS THE MAIN CHARACTER**: the
+mystery, the theme, the INSPIRATION — and **the INTRO is centered
+around her**. She is the center even while rarely appearing. Janae
+(ep 5+) is more PRESENT in episodes; that does not make her the
+center. Layers beyond these two poles are still coming (owner is
+unfolding the vision piece by piece — log each as it lands).
