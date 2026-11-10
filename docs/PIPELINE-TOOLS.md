@@ -50,3 +50,6 @@ Owner order 2026-11-10: 10–15 top industry-standard tools and methods to help 
 6. Output to designs/generated-art/janae-v2-likeness/.
 
 All tools above can be installed/wired on the production machine. Existing stacks (cape-jones, Mochiichao pipeline, Grok-Animation-Project) should be reused where possible.
+
+## Real Animation Standards (added 2026-11-10)
+See docs/ANIME-PRODUCTION-STANDARDS.md for full research on timing (on ones/twos/threes), multiplane cameras, moving backgrounds, proper camera angles, and anti-slideshow rules. This is required for all animation output.
