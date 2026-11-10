@@ -269,3 +269,33 @@ that structure — pieces cut from the LOCKED settei (head, eye set,
 mouth chart, hair clumps, limbs), rigged on bones with swap
 controls, Gumball XFL puppet as the structural reference. Rig work
 starts after a character's settei locks (pipeline order).
+
+### QUEZADA FACE + MARKINGS SPEC (parent study of his real photos,
+2026-11-10 11:12 CT — owner ruled this "real important")
+Checked against every drawing of him before it ships. Sources:
+quezada-christopher-1.jpg (close-up), -2.jpg, -3.jpg, fullbodies.
+- FACE: light skin (locked), slim face, light stubble, dark eyes
+  usually half-covered by hair. HAIR: thick dark dreadlocks,
+  shoulder length, several locks ALWAYS hang in front of the face
+  over the eyes — his silhouette signature.
+- PIERCING: septum ring (worn at all times).
+- **BRANCH MARK: a thin black branch/twig-like tattoo under one
+  eye** (under his right eye in the primary close-up ref; selfie
+  mirroring possible — placement verified per drawing against the
+  ref set, the mark itself is non-negotiable).
+- **NECK: FULL neck tattoo, heavy dark coverage wrapping the whole
+  neck, with an eye-like symbol at the throat and geometric
+  elements.** Never draw him with a bare neck.
+- HANDS: letters and symbols tattooed across the fingers and backs
+  of both hands (bold black lettering; one small triangle on an
+  index finger). Exact letters partly unreadable in refs — logged
+  UNREADABLE, never invented; hands drawn with lettered fingers as
+  a class, specific glyphs only where a ref proves them.
+- ARMS: forearm tattoos both sides (incl. a music-clef-like symbol
+  and geometric pieces).
+- WARDROBE ANCHORS: black gothic graphic tees, stacked strapped
+  black pants with chains, huge platform boots, crossbody pouch.
+CONSISTENCY METHOD (same as Tammy's): (1) this spec is the
+checklist; (2) his portraits come from photo-driven img2img so the
+marks originate in his photos; (3) parent checks every drawing
+against this spec before the owner sees it.

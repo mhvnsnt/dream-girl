@@ -637,3 +637,11 @@ assigned to the photo-driven likeness pipeline (the production
 method the owner ordered for final likeness work) with the rest of
 the cast's final passes. His APPROVED v1 character sheet stands;
 his design remains locked.
+
+## QUEZADA LIKENESS LOCK — OWNER EMPHASIS (2026-11-10 11:12 CT)
+Owner: keeping his likeness — face, tattoos, markings — identical
+is "real important." Full QUEZADA FACE + MARKINGS SPEC written into
+the Bible from a parent study of his actual photos today (branch
+mark under eye, septum, FULL neck piece with throat eye-symbol,
+lettered fingers, dreads-over-face silhouette). Every future
+drawing of him is checked against it before shipping.
