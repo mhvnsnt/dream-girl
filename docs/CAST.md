@@ -508,3 +508,12 @@ defined bridge, rounded highlighted tip, septum hoop now visible on
 main figure + head study. Eyes (v1), lips (v2), body (v3 official),
 skin and layout held. Variant A (v2 nose + v3 lips) also on file if
 he prefers those lips with this nose. Owner verdict pending.
+
+## NEW LEADS FROM REACTIONS (owner screenshot, 2026-11-10 10:23 CT)
+Two men LIKED the casting post — owner order: pull their pages +
+reference photos like the other leads.
+- **Nick Morton** — 22 mutual friends.
+- **Waco Jones** — 13 mutual friends.
+Status: LEADS (reacted, not yet commented/volunteered — contact and
+consent stay the owner's lane, same as everyone). Page research +
+ref pull launched 2026-11-10.
