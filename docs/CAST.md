@@ -483,3 +483,12 @@ her locked sheet and the component lock is complete. Verdict pending.
 Next research step when owner calls it: read the fresh-start repo's
 pipeline + the local study, then write the fps/drawings-per-second
 standard into this Bible from the inspiration shows' practice.
+
+## TAMMY A/B — OWNER DECISION PENDING (2026-11-10 10:19 CT)
+Two variants presented side by side; BOTH share v1 eyes + v3
+official body:
+- **A = v2 nose + v3 lips** (media-generation-tammy-character-
+  sheet-v4b-v2no-...webp)
+- **B = v2 nose + v2 lips** (the v4 sheet)
+Owner picks; the loser's combo is discarded, winner completes the
+component lock.
