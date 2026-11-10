@@ -532,3 +532,47 @@ proportions, EYES UNCHANGED (very big, round, glossy — owner: "don't
 change the eyes"), nose kept from v5, body/layout held. Parent
 check: lips visibly plumper on main + head study; everything else
 held. v4 remains sheet of record UNTIL owner rules on v6.
+
+## NICK MORTON — LEAD FILE (researched 2026-11-10, browser-verified)
+facebook.com/nick.morton.77312 — verified via the reactions list:
+22 mutual friends, matches exactly. Born Oct 12 1990. Bio: "Gostic
+Buddhist Monk." BARBER at the Heights (Wed–Sat 10–7), just left
+restaurant work; also makes BEATS (offers them nearly free, wants 1%
+credit); posts philosophy (Plato). LOOK: light skin, dark shaggy hair
+with fringe, full dark beard; oversized black/brown tees, khaki
+cargos, olive sneakers. Refs filed: nick-morton-face-1.webp (current
+profile pic), nick-morton-fullbody-1.jpg (beside an R2-D2),
+nick-morton-fullbody-2.jpg (barber-chair mirror selfie).
+
+## WACO JONES — LEAD FILE (researched 2026-11-10, browser-verified)
+facebook.com/waco.jones.902 — only match; 13 mutual friends, matches.
+1.2K followers, Digital creator. Lives Okmulgee OK, from Okemah OK.
+Born Dec 9 1989. IG @wacojonestheindigenousrapper. INDIGENOUS
+RAPPER ("Snowhouse" / #freesnowy), YouTube push pending; day job:
+Mazzio's server. DBZ fan (Goku cover). LOOK: light-brown skin, long
+dark centre-parted hair past shoulders, goatee, gold dangling
+earrings, small hand/forearm tattoos; black tees/hoodies. Refs filed:
+waco-jones-face-1.jpg (car profile pic), waco-jones-face-2.jpg
+(front smiling, mint hoodie), waco-jones-fullbody-1.jpg (Creek
+Odyssey brick-wall shot).
+
+## TAMMY — 6 NEW PHOTOS FROM OWNER (2026-11-10 10:34 CT)
+Filed: pink-catears-2022 (pink hair, cat ears, pink heart choker,
+yellow nails), black-goth-2022 (BLACK LIPSTICK look, fishnet gloves,
+extreme winged liner — a real alternate makeup), pink-bunny-2023
+(bunny hood + peace sign + pink nails), blonde-2023 (BLONDE is a real
+hair color for her — add to hair studies), pink-bunny-2024 (bunny
+hood again = signature item; heart marks drawn under eyes),
+black-closeup-2024 (BEST face source: soft round face, huge lashes,
+glossy full lips, small heart tattoo under eye).
+
+## METHOD CHANGE — OWNER RULING (2026-11-10 10:37 CT)
+Prompt-only generation of Tammy's face is REJECTED as a method:
+"you're doing too much... not capturing her likeness... she already
+looks like an anime girl." Owner orders the INDUSTRY-STANDARD
+approach, rotoscoping-level: build her face FROM her photos (photo-
+driven likeness lock), then stylize — she reads as already Junji
+Ito / Naruto-style. Accessories/outfits from sheets = APPROVED
+(real items from her profile are the standard). Deep research on
+the methods launched 2026-11-10; photo-driven pipeline (img2img /
+identity adapters) to be wired per findings.
