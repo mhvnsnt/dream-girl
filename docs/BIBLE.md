@@ -379,3 +379,14 @@ CIRCLE — no @ tail, no side stem (owner rejected B's side
 business explicitly). Final form: designs/logo/mark-a-ring.png —
 ring outer 55 / stroke 13 (both Fibonacci), bunny + heart cheek
 inside. This is THE MARK beside the wordmark unless he reopens it.
+
+## COVER LAYOUT SYSTEM (owner directive, 2026-11-10 11:48 CT)
+Old-school manga magazine covers (the Jump / BomBom school) are
+the model: huge masthead overlapping full-bleed art, dense cover
+lines down both sides, starburst badge, volume/date band, barcode
+box. designs/build_cover.py is the reusable template — art is a
+SLOT; every cover re-renders around whatever art drops in.
+v1 (designs/cover-layout-v1.png) uses a crop of Tammy's sheet of
+record as STAND-IN art. Owner's workflow ruling (11:49 CT): the
+generation lanes keep making art their own way; the cover system
+is the frame it lands in (and doubles as poster/promo design).

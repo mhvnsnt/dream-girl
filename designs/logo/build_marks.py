@@ -179,7 +179,7 @@ def mark_a_ring():
     d = ImageDraw.Draw(img)
     d.ellipse([(60 - 55) * U, (60 - 55) * U, (60 + 55) * U, (60 + 55) * U], outline=BLACK, width=int(13 * U))
     bunny = mark_a()
-    img.alpha_composite(bunny, (0, int(-5 * U)))
+    img.alpha_composite(bunny, (0, int(-8 * U)))
     return img
 
 def sheet_v4():
