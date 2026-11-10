@@ -523,3 +523,12 @@ ref pull launched 2026-11-10.
 official) is the locked sheet of record. v5 (crop-nose rebuild) and
 variant A are PARKED on file, not adopted. Component lock stands as
 v4 embodies it.
+
+## TAMMY SHEET v6 (2026-11-10, owner-ordered v5 refinement)
+Built by studying her actual FB photos (blue mirror + pink Sukuna-
+tee shots read by parent): lips ~50% fatter/bigger per owner's
+calibration, face softened toward her real oval/full-cheek
+proportions, EYES UNCHANGED (very big, round, glossy — owner: "don't
+change the eyes"), nose kept from v5, body/layout held. Parent
+check: lips visibly plumper on main + head study; everything else
+held. v4 remains sheet of record UNTIL owner rules on v6.
