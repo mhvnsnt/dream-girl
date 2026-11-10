@@ -277,3 +277,12 @@ manga version of him. FLAG: the generator INVENTED sheet stats
 ("Age 24, Height 182cm") — NOT canon, not from the owner or Quezada.
 OWNER VERDICT 2026-11-10 ~09:43 CT: reacted ❤ to the sheet — v1
 APPROVED as the direction. (Stats flag stands until ruled.)
+
+## DION DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
+All THREE forms on one sheet, B&W manga on pink: BASE (durag, piercings,
+Cuban chain, black-liquid drip, wild grin) / WIGGED (rainbow wig, cowboy
+hat, Scream tee, layered chains) / DEADBEAU (grey-green decaying skin,
+matted rainbow hair, blood, tattered fishnet, ruins). Parent-checked:
+forms read true to his posts; Ito horror detail lands on the zombie.
+FLAG: generator invented "Height 6'1, Age 28" again — NOT canon.
+Owner verdict pending.
