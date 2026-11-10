@@ -428,3 +428,10 @@ guys' stylization level, lighter than Tammy v2's detail pass — if
 owner wants the detail treatment here too, it's a v2 call.
 **CAST SHEETS COMPLETE (v1 line): Quezada ✓ Dion ✓ Montray ✓
 Terico v2 ✓ Boochie ✓ Tammy v2 ✓ Janae ✓** (superseded v1s kept).
+
+## TAMMY v2 VERDICT (owner, 2026-11-10 10:10 CT)
+Closer, better — but two standing defects: (1) likeness still short
+of her real face (see Face Spec in the Bible — v3 works from it);
+(2) the pastel-pink and RED hair studies WHITEWASHED her skin tone —
+named, logged as a defect under the new SKIN-TONE LOCK law. v3
+ordered with both laws applied.

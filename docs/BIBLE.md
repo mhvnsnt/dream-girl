@@ -97,3 +97,35 @@ Dion: height 6'1" adopted as estimate (owner: "sounds realistic for
 him — he may be taller"). Dion age 28 / Quezada age 24 / Quezada
 182 cm: adopted estimates pending research. Terico's DOB (Feb 4
 1992) is RESEARCHED from his page, not an estimate.
+
+## SKIN-TONE LOCK (owner law, 2026-11-10 10:10 CT — "don't whitewash
+her bro, never do that")
+A character's skin tone is part of their IDENTITY. It stays THE SAME
+in every figure, study, hair color, costume and form — styling never
+lightens it. Named from Tammy sheet v2, whose pastel-pink and red
+hair studies lightened her skin: a defect, never to repeat, for any
+character.
+
+## LIKENESS LOCKDOWN (owner law, 2026-11-10 10:10 CT)
+Before any character is drawn into scenes/storyboards, their face
+gets a written FACE SPEC researched from multiple real refs — eyes,
+makeup system, marks, piercings, signature items — filed in the
+roster, and every drawing is checked against it. Likeness is locked
+at creation, not approximated per drawing.
+
+### TAMMY FACE SPEC (researched from her close-up refs, 2026-11-10)
+She reads as a real-life Black anime woman BECAUSE of her makeup
+system — draw the system, not a generic face:
+- EYES: very large, wide-set, dark; heavy black WINGED liner flicking
+  out at the corners; long full lashes top and bottom — the makeup is
+  engineered to make her eyes anime-big.
+- BROWS: thin, high-arched, drawn on.
+- BLUSH: heavy pink blush draped across cheeks AND over the nose
+  bridge (doll/igari style); dewy highlight on nose + cheekbones.
+- LIPS: full, glossy, nude-brown, soft pout.
+- MARKS: small black CROSS tattoo under one eye on the cheekbone;
+  nose piercing; occasional face gems.
+- SKIN: warm brown — LOCKED (see Skin-Tone Lock) in every hair color.
+- KIT: bat-wing heart choker (black bat wing + heart ring), spiked
+  choker, long coffin nails (often pink/blue), off-shoulder knits,
+  drawing tablet.
