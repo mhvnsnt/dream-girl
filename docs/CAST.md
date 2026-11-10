@@ -443,8 +443,10 @@ From her mirror-selfie ref: THICK curvaceous build held in ALL three
 figures (zip-top main look = the mirror photo's outfit, pink-bob
 performer singing, apron artist holding a glossy buckle). Winged
 liner, hoops, nose piercing, star-buckle belt throughout; buckle
-product row kept; skin tone consistent; no stats. Owner verdict
-pending.
+product row kept; skin tone consistent; no stats.
+OWNER VERDICT 2026-11-10 10:17 CT: "way better" — and the MAIN
+(all-black) figure's face is her best likeness yet = LOCKED face
+reference for Janae.
 
 ## TAMMY SHEET v3 (2026-11-10, per eye ruling + body + skin laws)
 Built from her close-up photo + the v1 sheet as eye reference:

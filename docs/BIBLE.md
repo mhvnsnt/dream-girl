@@ -156,3 +156,28 @@ that one at all"), and Tammy's sheets, which under-drew her build.
   black dress with ornate white filigree, layered chokers. OUTFIT B
   (v2) black knit off-shoulder sweater + spiked/bat-wing chokers —
   taken from her real blue-hair close-up photo.
+
+## JANAE v2 VERDICT (owner, 2026-11-10 10:17 CT)
+"Way better." The MAIN LOOK face (left figure, all black) is her
+best likeness so far — treat that face as her LOCKED face reference.
+Next sheet work: FACE CLOSE-UPS, then BODY + OUTFIT sheets, per
+character — likeness gets locked in close-up before scenes.
+
+## ANIME PRODUCTION STANDARD (owner law, laid down 2026-11-10 10:17
+CT — BEFORE any clip production, "no excuses and no reverting")
+- Episodes/clips are REAL ANIME: actual drawings per second and
+  frames per second matching the inspiration shows' production
+  practice, researched and written down (anime study of the named
+  inspiration shows + the owner's own animation repos) BEFORE
+  production starts.
+- **BANNED as episode content: still-image panning/zooming (Ken
+  Burns / "Microsoft Word" motion on one image for seconds), slides
+  with no drawings, anything with no real movement.** Handing him a
+  still-pan and calling it an episode is the named failure mode —
+  never do it.
+- Storyboards/manga are drawings on paper by design; the standard
+  binds ANIMATION output.
+- NOT FROM SCRATCH: build on the owner's existing show/animation
+  stacks — Cape Jones, Trippedd, and the Mochiichao anime pipeline
+  (whichever of fresh-start / Diamond / Crystal / M1 is most
+  current) — pull in and wire up the full-stack tools already there.
