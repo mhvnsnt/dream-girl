@@ -1,0 +1,15 @@
+{
+  "id": "marsfmmg/dreamgirl-tammy-phase2",
+  "title": "Dream Girl Tammy Phase2 ComfyUI Bootstrap",
+  "code_file": "tammy_phase2_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["marsfmmg/tammy-phase2-refs"],
+  "competition_sources": [],
+  "kernel_sources": []
+}
