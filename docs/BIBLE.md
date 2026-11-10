@@ -189,5 +189,5 @@ Her locked build is a composite, part by part:
 - **BODY: v3 = THE OFFICIAL BODY** — locked.
 - **OUTFITS: ALL SAVED** — A (v1 black filigree dress), B (v2
   off-shoulder knit), C (v3 ribbed off-shoulder sweater-dress).
-v4 = v3 with ONLY the nose and lips swapped to v2's; nothing else
-changes.
+RESOLVED 2026-11-10 10:24 CT: **sheet of record = V4** (this
+composite). v5/variant A parked unadopted.

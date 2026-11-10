@@ -517,3 +517,9 @@ reference photos like the other leads.
 Status: LEADS (reacted, not yet commented/volunteered — contact and
 consent stay the owner's lane, same as everyone). Page research +
 ref pull launched 2026-11-10.
+
+## TAMMY SHEET OF RECORD = V4 (owner ruling, 2026-11-10 10:24 CT)
+"Just stick with V4 for now." v4 (eyes v1 / nose+lips v2 / body v3
+official) is the locked sheet of record. v5 (crop-nose rebuild) and
+variant A are PARKED on file, not adopted. Component lock stands as
+v4 embodies it.
