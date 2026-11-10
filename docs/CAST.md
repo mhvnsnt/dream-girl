@@ -437,3 +437,11 @@ of her real face (see Face Spec in the Bible — v3 works from it);
 (2) the pastel-pink and RED hair studies WHITEWASHED her skin tone —
 named, logged as a defect under the new SKIN-TONE LOCK law. v3
 ordered with both laws applied.
+
+## JANAE SHEET v2 (2026-11-10, Body Fidelity redo)
+From her mirror-selfie ref: THICK curvaceous build held in ALL three
+figures (zip-top main look = the mirror photo's outfit, pink-bob
+performer singing, apron artist holding a glossy buckle). Winged
+liner, hoops, nose piercing, star-buckle belt throughout; buckle
+product row kept; skin tone consistent; no stats. Owner verdict
+pending.

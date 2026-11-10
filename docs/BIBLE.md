@@ -146,3 +146,13 @@ that one at all"), and Tammy's sheets, which under-drew her build.
 - TAMMY: thick and curvaceous — full bust, soft waist, thick thighs.
   (Skin target = her natural warm brown from the unfiltered
   close-ups, per Skin-Tone Lock.)
+
+### TAMMY EYE RULING + WARDROBE (owner, 2026-11-10 10:12 CT)
+- **EYES: the v1 sheet's eyes were CLOSER** — very large, round,
+  glossy anime eyes. Rule: **v1 eyes + v2's detailed face** is her
+  locked combination going forward (matches her real makeup, which
+  engineers her eyes anime-big).
+- **WARDROBE SAVED (both sheets' outfits are hers):** OUTFIT A (v1)
+  black dress with ornate white filigree, layered chokers. OUTFIT B
+  (v2) black knit off-shoulder sweater + spiked/bat-wing chokers —
+  taken from her real blue-hair close-up photo.
