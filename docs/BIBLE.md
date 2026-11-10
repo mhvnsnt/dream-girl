@@ -87,6 +87,14 @@ in some shots — but ALWAYS still looking like HIM (this sheet's face).
 - **DION BLOOD LAW: blood from Dion is BLACK at all times, in every
   form including zombie.** The only RED blood is when he BITES
   someone — the bite's blood. His own blood = the black liquid.
+- **OZZIE CANON (owner, 2026-11-10 16:25 CT):** his on-show name
+  is **OZZIE BLACKHEART**; "Dion" stays the production/reference
+  name. **#BEAUWAY** (wigged) and **#DEADBEAU** (zombie) are his
+  forms / alter egos. **Height is 5'6" — canon, Dion's own
+  statement** — superseding the adopted 6'1" estimate. PERCEPTION
+  LANGUAGE: he may READ tall in some scenes (framing/presence —
+  "sometimes he seems really tall"); that is the universe's
+  perception language, never a canon height change.
 
 ## STATS LAW — AMENDMENT (owner, 2026-11-10 09:51 CT, supersedes the
 hard version above)
@@ -94,7 +102,8 @@ Research first, always. If the real value cannot be found, the
 sheet's generated figure MAY be adopted as the working number —
 labeled ESTIMATE everywhere it appears, never stated as fact.
 Dion: height 6'1" adopted as estimate (owner: "sounds realistic for
-him — he may be taller"). Dion age 28 / Quezada age 24 / Quezada
+him — he may be taller") — SUPERSEDED 2026-11-10 16:25 CT: his real
+height is **5'6"** (his own word; see OZZIE CANON). Dion age 28 / Quezada age 24 / Quezada
 182 cm: adopted estimates pending research. Terico's DOB (Feb 4
 1992) is RESEARCHED from his page, not an estimate.
 
@@ -404,3 +413,22 @@ cleanup + parent eye-check) — a rectangle crop carrying the
 sheet's words, boxes or paper onto another piece is unacceptable
 work, full stop, in every repo. designs/cover-layout-v2.png +
 designs/tammy-figure-cutout-v1.png are the corrected pair.
+
+## COVER v3 (2026-11-10 ~16:12-16:30 CT, owner-directed)
+Owner on v2: "way better" — two orders: (1) the figure's arm was
+NOT cropped in the original sheet; she holds a DRAWING TABLET —
+extract the figure FULLY (arm + tablet whole) and refit. (2) Then
+decorate COLLAGE-style with more pieces cut from the sheet.
+**Answer of record: the original is not cropped — the v1/v2
+extraction cut the tablet; u2net drops the bright tablet three
+runs running, so the shipped cutout (designs/tammy-figure-cutout-
+v2-tablet.png, 682x1007) = wide-crop body mask + the tablet/hand/
+forearm restored from measured source geometry, paper wedges
+cleaned, parent eye-checked.** Cover v3 (designs/cover-layout-
+v3.png, builder designs/build_cover_v3.py): tablet figure fitted
+bottom-flush with the tablet inside the right edge; collage =
+her hair-study stickers (blue/pink/red, centers MEASURED off
+zoomed crops after the first guess landed wrong) + her Hello
+Kitty flip-phone sticker, both cut from her own v4 sheet; diary
+sparkles/hearts; side text updated to the Ozzie canon (オジー).
+OWNER VERDICT PENDING.

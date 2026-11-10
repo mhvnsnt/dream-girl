@@ -286,6 +286,10 @@ matted rainbow hair, blood, tattered fishnet, ruins). Parent-checked:
 forms read true to his posts; Ito horror detail lands on the zombie.
 STATS (per amended Stats Law): Height 6'1" + Age 28 = ADOPTED
 ESTIMATES (owner: height "sounds realistic, he may be taller").
+HEIGHT SUPERSEDED 2026-11-10 16:25 CT: Dion's real height is
+**5'6"** (his own word, via owner — "he said he's not that tall").
+The 6'1" printed on this sheet and the body/outfit sheet is WRONG,
+queued for the fix pass. Age 28 remains an adopted estimate.
 Owner verdict 09:50 CT: sheet APPROVED as his lock-in look; scene
 variant + zombie-face fix + black-blood law in the Bible.
 
@@ -682,7 +686,11 @@ drawing of him is checked against it before shipping.
   BLACK always; red only = a bite victim's); needs a fix pass.
   (2) Zombie face leans heavily decayed again vs the standing
   "more like base" correction. Wardrobe/body reference is solid
-  otherwise. OWNER VERDICT PENDING.
+  otherwise. OWNER VERDICT 2026-11-10 16:13 CT: APPROVED —
+  "those are perfect... same character, different vibes, likeness
+  still there in all three styles." The two flags stand corrected
+  by the DEADBEAU corrected study below (approved same day). The
+  printed 6'1" estimate is superseded — real height 5'6".
 - MONTRAY BODY + OUTFIT SHEET v1 (2026-11-10 ~13:29 CT): front/
   back/side of the white patched jumpsuit + Champions cap, trick
   pose with his board, gear details row, Quickie Mart /
@@ -698,4 +706,21 @@ drawing of him is checked against it before shipping.
   grey-green skin, dark-ringed eyes, one small stitched scar -
   NOT decayed. This is the corrected DEADBEAU reference; the
   zombie cells on the body/outfit sheet and his close-up sheet
-  are superseded on these two points. OWNER VERDICT PENDING.
+  are superseded on these two points. OWNER VERDICT 2026-11-10
+  16:12 CT: APPROVED — "Yeah, that's good. I like that one."
+  LOCKED as the corrected DEADBEAU reference. Owner also affirmed
+  the method: likeness held, core characteristics/identity
+  anchors showing through anime-style drift.
+
+## DION CANON CORRECTION — NAME + HEIGHT (owner, 2026-11-10 16:25 CT)
+- On-show name: **OZZIE BLACKHEART**. "Dion" remains the
+  production/reference name (owner: "we can still refer to him
+  as Dion for reference").
+- **#BEAUWAY** and **#DEADBEAU** are his FORMS / alter egos.
+- **Height: 5'6" — canon, from Dion himself.** Supersedes the
+  adopted 6'1" estimate everywhere (sheets' printed figure is
+  wrong, fix pass queued).
+- PERCEPTION LANGUAGE (owner): he is made to LOOK as tall as
+  before at times — "sometimes he seems really tall" is a
+  universe language of perception. In-scene height reads may
+  shift with framing/presence; canon height stays 5'6".
