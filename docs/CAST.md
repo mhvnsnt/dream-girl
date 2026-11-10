@@ -688,3 +688,14 @@ drawing of him is checked against it before shipping.
   pose with his board, gear details row, Quickie Mart /
   #universityofskate role notes. Face holds from the accepted
   design. OWNER VERDICT PENDING.
+
+- DION DEADBEAU CORRECTED STUDY v1 (2026-11-10 ~13:34 CT):
+  standalone zombie-form sheet fixing both flags on the body/
+  outfit sheet. Parent eye-check: ALL liquid is glossy BLACK
+  (mouth drip, back drips) - zero red/brown anywhere, blood law
+  satisfied; face is Dion's living face (all piercings intact:
+  brow x2, nose bridge x2, nose x2, cheek x2, hoop) with pale
+  grey-green skin, dark-ringed eyes, one small stitched scar -
+  NOT decayed. This is the corrected DEADBEAU reference; the
+  zombie cells on the body/outfit sheet and his close-up sheet
+  are superseded on these two points. OWNER VERDICT PENDING.
