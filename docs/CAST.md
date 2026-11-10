@@ -654,3 +654,13 @@ drawing of him is checked against it before shipping.
   scheming energy intact (grin / laugh / side-eye / caught).
   File: designs/media-generation-boochie-face-closeup-sheet-v1-0-*.webp
   in dream-girl. OWNER VERDICT PENDING.
+
+- TERICO FACE CLOSE-UP v1 (2026-11-10 ~13:19 CT): built off the
+  LOCKED v3 sheet + his real face photo. Parent eye-check: it IS
+  Terico (no pipeline chaining this time) - heavyset, round full
+  face, full thick beard, short fade, warm brown skin, consistent
+  across front / 3-4 / side / grin / laughing / warm / thoughtful.
+  HONEST FLAG: rendering leans inked-realistic, same known v3 gap
+  the owner already named ("almost too realistic"); the more-anime
+  push stays with the img2img v4 lane. This sheet locks LIKENESS.
+  OWNER VERDICT PENDING.
