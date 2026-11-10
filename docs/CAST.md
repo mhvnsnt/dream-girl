@@ -576,3 +576,26 @@ Ito / Naruto-style. Accessories/outfits from sheets = APPROVED
 (real items from her profile are the standard). Deep research on
 the methods launched 2026-11-10; photo-driven pipeline (img2img /
 identity adapters) to be wired per findings.
+
+## TERICO SHEET v3 — THE OWED REPLACEMENT (2026-11-10 11:00 CT)
+Owner called out that a better Terico was owed. v3 built from his
+real photos: heavyset build HELD, full beard + short fade, plaid
+main figure, hoodie/cap study, leather jacket + bow tie + vinyl
+host study, silver ingot motif. AGE PRINTED CORRECTLY this time:
+"Born Feb 4, 1992 - Age 34". Height blank. No drag. Minor flaw:
+ingot top also reads MOTIVATION (generator extra). v2 superseded.
+
+## FACE CLOSE-UP SHEETS v1 (2026-11-10, owner-ordered queue start)
+- **DION close-up v1**: base front + 3/4 (durag, piercings, Cuban
+  chain), wigged form (face stays his), zombie form with BLACK
+  blood per the Dion Blood Law; expressions calm/grin/menacing/
+  laughing. OPEN NOTE: zombie cells lean heavily decayed again —
+  the standing owner correction (zombie = more like base, less
+  zombified) still applies at scene stage.
+- **MONTRAY close-up v1**: front / 3/4 mid-motion / profile, all in
+  his Quickie Mart cap; expressions big grin / focused / laughing /
+  teacher explaining; pink skateboard gear callout. Face consistent
+  across every cell.
+- **QUEZADA close-up v1**: NOT generated — the generation was
+  refused by the pipeline this pass (no image produced). Stays at
+  the front of the close-up queue; his approved v1 sheet stands.
