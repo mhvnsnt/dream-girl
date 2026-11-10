@@ -266,3 +266,13 @@ Page facts (from her profile, owner screenshots 2026-11-10):
   all cast — he secures his people himself).
 Refs: janae-vanenburg-face-1 / -ginger / -blue / -mirror / -gir +
 janae-buckle-pinkflowers / janae-buckle-pinkcrown in cast-refs.
+
+## QUEZADA DESIGN SHEET v1 (generated 2026-11-10, in dream-girl repo)
+designs/media-generation-quezada-character-sheet-v1-*.webp — B&W manga
+on pink (intro look): full-body pointing pose + BLUE spectral guardian
+(calm/protection) + RED-PINK spectral guardian (intense/rage) + front
+and profile head studies. Parent-checked: dreads/tattoos/septum/tee/
+strapped pants/platform boots all read right; face is a stylized
+manga version of him. FLAG: the generator INVENTED sheet stats
+("Age 24, Height 182cm") — NOT canon, not from the owner or Quezada.
+Owner verdict pending.

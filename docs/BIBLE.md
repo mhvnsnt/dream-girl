@@ -34,3 +34,17 @@ The numbers are NEVER canon and never appear in the show.
 - #1 Tammy Fudo — the inspiration; mystery lead, rare appearances.
 - #2 Janae Vanenburg II — enters around EPISODE 5; her buckle art is
   the SECONDARY LANGUAGE (above).
+
+## PRESENCE RULES — the two poles (owner, 2026-11-10 09:40-09:41 CT)
+- **TAMMY (#1) appears PARASOCIALLY.** Her appearances feel like her
+  reels and her page: the other characters — and the audience — feel
+  like they know her the way you know someone through Facebook, or
+  through reading their diary: from afar, without really interacting
+  with her. Glimpses, diary-pages, posts-within-the-show. She does
+  not hang out in scenes; she is KNOWN ABOUT. That distance IS the
+  mystery. Her style/theme on screen = her art, her vibe, her page.
+- **JANAE (#2) is the OPPOSITE POLE.** She is more known and bigger
+  socially, an outgoing social personality who puts a lot out there —
+  so when she arrives (~ep 5) she is a MORE PREVALENT character:
+  present, loud, in scenes, with deep material to build on because
+  she publishes her life. Tammy is followed; Janae is THERE.
