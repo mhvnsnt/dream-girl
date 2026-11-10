@@ -492,3 +492,12 @@ official body:
 - **B = v2 nose + v2 lips** (the v4 sheet)
 Owner picks; the loser's combo is discarded, winner completes the
 component lock.
+
+## TAMMY NOSE RULING (owner, 2026-11-10 10:20 CT)
+Owner sent a zoom crop of the V2 sheet's main figure and ruled:
+**"the nose should look more like this"** — v2's nose as rendered
+there (defined bridge, rounded highlighted tip, septum hoop). Crop
+filed as cast-refs/tammy-nose-ref-v2crop.png = the nose reference
+of record. v4 judged "almost acceptable." **v5 = v4 with ONLY the
+nose rebuilt to match the crop.** (Lips A/B stays open until he
+rules; v5 keeps v2 lips as in v4.)
