@@ -1,0 +1,183 @@
+# CARTOON CAST LEADS — volunteers from the "get animated" offer posts
+
+Started 2026-11-10. People who publicly raised their hands to be turned
+into cartoon / anime / video game characters. References collected from
+owner screenshots + Facebook reads. Consent and contact are the OWNER'S
+to handle (his standing pattern — he secures permission himself).
+
+## Source posts
+1. **Mars Fmmg — Nov 2, 2026** — "Who wanna be in a cartoon?"
+   612 views, 7 likes, 10 comments. The proof post: the offer works.
+2. **Mars Fmmg — Nov 10, 2026** — the long version (cartoon/anime/game
+   character, TV shows and video games). Posted by owner.
+3. **Real M. Heavensent — Nov 10, 2026** — same words, posted via Muse
+   at owner's order. https://facebook.com/100049899510309/posts/pfbid035X6bJ8dSu1F2Yq3LefznJ7JpWLhb9EJ82Z5dethLxxfw2usAqqQnWNWhjKp7ipdQl/
+   (0 comments/reactions at first check, minutes old.)
+
+## Known volunteers (commented on post #1)
+| Name | What they said (gist) | Notes |
+|---|---|---|
+| Quezada Christopher | Volunteered ("me") | Ref: cast-refs/quezada-christopher.png — GROUP selfie, no single clear face. Weak ref. |
+| Dion Blackhart | In — pitched himself as a ZOMBIE character | Ref: cast-refs/dion-blackhart.png — rainbow hair, horror-styled look; on-brand for the zombie pitch. Usable starter ref. |
+| Montray Brooks | Volunteered ("me") | Ref: cast-refs/montray-brooks.png — group/costume photo. Weak ref. |
+| Boochie Boo | "Just let me know" | Ref: cast-refs/boochie-boo.png — single person, indoor shot, clearest of the five. ALSO posted on Mars's wall (Nov 9): locked out of Messenger, asked for an alternate way to reach the owner, said it would be an honor to be in a cartoon. **ACTION OPEN: reply to him with an alt contact route before he cools off.** |
+| Terico Vega | Volunteered ("me") | Ref: cast-refs/terico-vega.png — bearded portrait. Usable starter ref. |
+
+## Not yet identified (honest gaps)
+- The **7 likers** on post #1: names not accessible through Facebook's
+  tools (reactions API returns counts only). Visible only inside the
+  Mars account in-app (tap the reaction count / notifications).
+- ~5 more comments/replies on post #1 below the screenshot fold.
+- Wall post by Boochie Boo shows 1 like + 1 comment — identities not read.
+
+## How this list grows
+- Every new offer post (his words, either profile) gets its comments read
+  and appended here.
+- On Heavensent posts, Muse can read commenters directly. On Mars,
+  owner screenshots are the source (accounts aren't friends; Mars data
+  isn't reachable from the Heavensent connection).
+
+## Photo references — REAL profile photos (collected 2026-11-10, browser pass)
+
+The browser signed in as Mars Fmmg, opened each profile from its comment
+link on the source post (Nov 2, 9:51 AM —
+https://www.facebook.com/permalink.php?story_fbid=pfbid02FGhNsjfJWk1tZZ4QLWTmAbk9LWYPM58WXH7vkZPkQwNGG3xgkDryE6aWB8NfxkQ2l&id=100065271377115),
+reviewed each person's Profile pictures album, and downloaded the best
+shots with Facebook's own Download option. **All five profiles are
+public; nothing was locked and no privacy control was worked around.**
+13 files in `docs/cast-refs/` (naming: <person>-N.jpg, -1 = best shot).
+The avatar bubble crops from the first pass are deleted — superseded.
+
+| Person | Profile | Photos | Best reference |
+|---|---|---|---|
+| Quezada Christopher | facebook.com/quezada.christopher — Kansas City, 6.2K followers, album 75 items | 3 | -1: Aug 24 face-forward close-up, dreadlocks, septum piercing, neck tattoos (flame effect over hair, tattooed hand in frame). His pictures are mostly edited collages/mirror selfies — no perfectly clean portrait exists. |
+| Dion Blackhart ("Ozzie") | facebook.com/The555Vampyre — Montclair NJ, 1.7K followers, album 142 items (mixed with anime/AI art of himself) | 3 | -1: Oct 19 B&W real close-up (durag, piercings, chain) = his actual face. -2: the Nov 2 ZOMBIE look he pitched (heavily made-up/rendered — concept shot, not a face ref). -3: Sep 14 rainbow-hair portrait with cowboy hat. |
+| Montray Brooks | facebook.com/montray.brooks — Tulsa OK, 3.7K followers, album 37 items | 3 | -1: Jan 2022 large sharp close-up, brown cap, dreadlocks, beard, gold chains. Best-quality ref of the five. (-2 has a blue lens flare across one side of the face.) |
+| Boochie Boo | facebook.com/posersixsixsicks — Topeka KS, 3.6K followers | **1** | -1 is the ONLY photo on his profile (albums + tagged all empty otherwise): couch shot, black hoodie, pink pants, drumsticks, glasses, spiky hair. Usable, modest resolution. He is the one who most needs to send a clear photo. |
+| Terico Vega | facebook.com/terico.xxi — digital creator, 3.2K followers, album 63 items | 3 | -1: Jan 2022 close-up, tan sweater, big smile, full dark beard, buzz cut, freckles — very clear. -2 (hat, purple plaid) nearly as good. |
+
+Contact sheet of the five best shots: `docs/cast-refs/contact-sheet-best.jpg`
+(verified by parent with own eyes 2026-11-10: real, clear faces, all five).
+
+## QUEZADA — CHARACTER DIRECTION (owner, 2026-11-10 08:52 CT)
+Owner sent Quezada's own full-body pictures from his page and directed:
+**his character has powers like the pic** — Quezada's whole page aesthetic
+is JoJo-style: he poses with a glowing SPECTRAL ENTITY (a "Stand") looming
+beside/behind him; his own comment section calls him a stand user
+("The enemy stand user could be anywhere!" — Juan Chavira).
+- LOOK (from refs): dreads falling over the face, face/neck/hand tattoos,
+  septum piercing; black gothic-graphic tee; black stacked skinny pants
+  with straps/chains; oversized black platform boots; signature pointing
+  pose.
+- POWER: a translucent glowing guardian entity that manifests beside him
+  and mirrors/extends his poses — his Stand. Character is built AROUND
+  this: the entity is part of the character, not an effect added later.
+- Full-body refs filed from the owner's screenshots:
+  cast-refs/quezada-christopher-fullbody-1.jpg (indoor pose with Stand)
+  and -fullbody-2.jpg (street two-panel with Stand + crew). Browser pass
+  may still bring original-resolution downloads of the same shots.
+
+## DION — CHARACTER FORMS (owner, 2026-11-10 08:53 CT, from his own posts)
+Dion has a transformation chain, all from his own page:
+1. **BASE (no wig)** — durag, facial piercings (brow/cheek/nose), hoop
+   earring, Cuban chain. Ref: dion-blackhart-1.jpg (Oct 19 B&W close-up,
+   black-liquid/fang mouth effect in his post of it).
+2. **WIGGED FORM** — long rainbow wig (yellow/green/purple), black cowboy
+   hat, Scream graphic tee, stacked chains + bracelets, cosmic neon
+   backdrop in his Sep 14 post ("#BEAUWAY", "#Skittlezz").
+   Ref: dion-blackhart-form-wigged.jpg.
+3. **ZOMBIE FORM — "#DEADBEAU"** — the wigged form undead: grey-green dead
+   skin, wounds, blood at the mouth, rainbow hair, tattered black +
+   fishnet, leaf pendant, ruined-street setting (his Nov 2 post — the
+   same day he commented asking to be in "on some Zombie shit").
+   Ref: dion-blackhart-form-zombie.jpg (+ dion-blackhart-2.jpg).
+Build note: base -> wigged -> zombie is ONE character with forms, not
+three characters.
+
+## QUEZADA — POWER SOURCE MAPPING (owner note 2026-11-10 08:53 CT)
+Owner: the blue and red light-bodies come OUT of Quezada like powers,
+and the cape-jones repo holds the tech to build the effects/animations.
+Verified in mhvnsnt/cape-jones (main tree, 2026-11-10):
+- `cape-jones-rig/afterglow-20261031/` + `afterglow-preset-20261031/` —
+  the AFTERGLOW system: glowing spectral body-duplicates (build scripts
+  build_afterglow.py, build_running_flying_afterglow.py, motion proofs,
+  teleportation afterglow). This IS the light-body-out-of-him effect.
+- `cape-jones-rig/COLOR-KEY-VFX-STACK-10.md`, `EFFECTS-DESIGN-V2-20261031.md`,
+  `INDUSTRY-VFX-PIPELINE.md` — the VFX design/pipeline docs.
+- `3d-assets/blaster-vfx/` — palette-driven energy FX (blaster_palette.json,
+  build_blasterfx.py, charge/bolt/impact/pulse proofs) — the blue/red
+  color-keyed energy language for the twin light-bodies.
+Power design refined: TWO spectral light-bodies, BLUE and RED/PINK,
+emanate from Quezada (both visible in his indoor full-body pic).
+
+## MONTRAY — CHARACTER DIRECTION (owner, 2026-11-10 08:54 CT)
+Owner: "he's a skateboarder." Verified from his own posts: Montray gives
+SKATE LESSONS at Quickie Mart — "#universityofskate" (Nov 3 post, in a
+white patched jumpsuit + Champions cap, arms-raised pose, teaching kids).
+Character is built around the board: skater movement/identity is the core,
+not a costume.
+Refs added from owner's screenshots:
+- montray-brooks-fullbody-1.jpg — full body, white jumpsuit + cap, pose.
+- montray-brooks-style-yellowwrap.jpg — yellow headwrap, long dreads,
+  Velenex tee (Sep 7, 2025).
+- montray-brooks-style-glasses.jpg — glasses + dread topknot variant
+  (Apr 3, 2025).
+
+## THE SHOW — "DREAM GIRL" (owner, 2026-11-10 08:56 CT)
+Owner is turning these volunteers into an ANIME SHOW. Working title:
+**DREAM GIRL**. The five men are the cast; the MAIN CHARACTER is a woman
+he still has to find/cast — that seat is OPEN and he said explicitly:
+don't develop the main character yet. When he finds her, she leads.
+
+## BOOCHIE — CHARACTER DIRECTION (owner, 2026-11-10 08:56 CT)
+Recipe, in the owner's words/substance:
+- **Afro Samurai type** — afro + swordsman energy/silhouette.
+- **Pimp type, slick-back smooth** — flashy, smooth-talking player.
+- Reference vibe he was reaching for: a real pimp personality from
+  Adam22/No Jumper — "not Scar... named like Slick or Scar" — Muse's
+  best match: **SHARP** (ex-pimp, No Jumper regular / Sharp Tank).
+  OWNER TO CONFIRM the name.
+- **Comedic, Eddy-style** (Eddy from Ed, Edd n Eddy — the schemer with
+  a hustle every episode) crossed with **Yakuza-style anime pimp**
+  presentation.
+So: Afro Samurai silhouette x Sharp-style slick pimp x Eddy schemer
+comedy x yakuza-anime flash. Filed against his only photo
+(boochie-boo-1.jpg) — he still owes a clear photo (and a Messenger
+alt-contact reply from the owner).
+
+## BOOCHIE — REFINED (owner, 2026-11-10 08:58 CT)
+Sharp CONFIRMED as the real-world reference ("he reminds me of Sharp").
+Final recipe: Sharp's slick pimp talk/persona, mixed with Afro Samurai
++ Eddy schemer + yakuza-anime flash, played as a **TEAM ROCKET-style
+comedic relief villain** — BUT he is an **anti-hero**: kind of a good guy
+underneath, and he **hangs with heroes or villains depending on
+opportunity**. Loyalty = whoever the angle favors; heart = good.
+Role in Dream Girl: the comic-relief opportunist who can show up on
+either side of any episode and steal the scene.
+
+## CENSUS FINAL (browser-verified 2026-11-10, sort = All comments)
+The Nov 2 post has EXACTLY 10 comments: the 5 volunteers + 5 replies,
+and every reply is Mars Fmmg himself saying "hmu" (Nov 8). NO woman
+commented or volunteered on that post, and today's repost has 0 comments.
+Three women REACTED but never commented: **Anith Senpai** (Care),
+**Quantera Lawson** (Love), **Dessy Sxmmxrs** (Love) — logged as the
+closest leads if the owner was thinking of someone from that post.
+Full-body pass also landed (8 photos in cast-refs): Quezada x2 REAL
+(2019 pink tee/scarf head-to-feet; 2018 denim/strapped pants), Dion x2
+(best: Feb 2023 night tree-stump, head-to-feet), Montray x2 ACTION
+(shirtless mid-trick on a pink board at a bowl lip 2018; ledge grind
+2014), Terico x2 (leather jacket + bow tie, below-knee crop; 2015
+back-view full body). **Boochie: NO full-body photo exists anywhere on
+his profile — confirmed by re-check.**
+
+## WHO IS TERICO VEGA (from his own page, browser-read 2026-11-10)
+- Name: "Terico Vega" (terico.xxi), pronounced "tuh-REE-koh VE-guh".
+- Bio: "Silver has no worth, until it's refined." Digital creator,
+  3.2K followers. Born Feb 4, 1992. In a relationship. No location/work/
+  education listed.
+- IG: terico__ ; Linktree: linktree.com/terico29. Hobby: records & vinyl.
+- He has HIS OWN show: "Unfortunately Human" (Season 4, co-host Brandy
+  Johnson). Posts = comedy/memes + DC/superhero talk. Cover photo and
+  reels show him performing IN DRAG (blonde wig, heavy eye makeup).
+Character material: the polished one — refined silver, comedy + drag
+performer energy inside the clean-cut smile.
