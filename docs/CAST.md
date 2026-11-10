@@ -334,3 +334,15 @@ facebook.com/kiyanna.vanenburg.5, read-only)
   durag.jpg, janae-buckle-tiacorine.jpg, janae-vanenburg-puffcon.jpg
   (pink wig + mic + her own star buckle on a "FREAKY" studded belt),
   janae-vanenburg-profile.jpg (silver-green hair, current pfp).
+
+## TERICO DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
+B&W manga on pink, three looks, same face throughout (freckles, beard,
+left-ear stud): MAIN tan knit sweater (from his close-up ref) /
+DRESSED-UP leather jacket + bow tie holding a "DREAM GIRL EP 004"
+vinyl / DRAG PERFORMER blonde wig + lace glam (his real persona).
+Motto printed verbatim: "silver has no worth until it's refined."
+Silver ingot stamped REFINED as his motif study. PROFILE box uses
+the RESEARCHED birthdate (Feb 4 1992) and leaves HEIGHT blank.
+**ERROR FLAGGED: sheet prints "Age: 32" — wrong arithmetic; from his
+researched DOB he is 34 (turned 34 Feb 2026). v2 fix: age 34 or
+birthdate-only.** Owner verdict pending.
