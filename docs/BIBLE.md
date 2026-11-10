@@ -334,3 +334,13 @@ ANCHOR LISTS (from the face/body specs already on file):
 - BOOCHIE (provisional — one portrait on file): tall afro,
   glasses, chains + cross pendant; full anchors set when his
   full-body ref lands.
+
+## FAN SERVICE / PINUP LINE (owner directive, 2026-11-10 11:25 CT)
+Owner ordered anime/manga PINUP-style extras for Tammy: the
+little heart top look, the red-hair version, bikini-style pinup
+outfits — classic anime fan service, run as its own line beside
+the sheets. BODY FIDELITY applies double: her likeness and her
+real thick build stay as close as possible — owner: "she's got
+an anime body" already; the pinups sell THAT, not a generic body.
+Pinups are show extras (posters / transitions / bonus art), made
+through the photo-driven routes so the body comes from her refs.

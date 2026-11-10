@@ -49,8 +49,18 @@ def clean_scene():
     sc.render.resolution_x = 800
     sc.render.resolution_y = 800
     sc.render.image_settings.file_format = 'PNG'
-    sc.world = bpy.data.worlds.new("World")
-    sc.world.color = (0.93, 0.93, 0.95)
+    # world with an explicit Background node (a bare worlds.new() renders black)
+    w = bpy.data.worlds.new("World")
+    w.use_nodes = True
+    bg = w.node_tree.nodes.get("Background")
+    bg.inputs[0].default_value = (0.93, 0.93, 0.95, 1.0)
+    bg.inputs[1].default_value = 1.0
+    sc.world = w
+    # flat 2D look insurance: a sun so any lit GP layer still reads
+    sun = bpy.data.objects.new("SUN", bpy.data.lights.new("SUN", 'SUN'))
+    sun.data.energy = 3.0
+    sc.collection.objects.link(sun)
+    sun.rotation_euler = (0.6, 0.2, 0.0)
     return sc
 
 def gp_material(name, stroke=None, fill=None):
@@ -217,6 +227,7 @@ def new_gp(name, mats):
 
 def add_layer(ob, name):
     lay = ob.data.layers.new(name)
+    lay.use_lights = False   # flat 2D cutout look — fills render at face value
     return lay
 
 def draw_strokes(ob, layer, frame_no, strokes, group):
