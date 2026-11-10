@@ -247,3 +247,25 @@ Phase 2 bootstrap portraits (ComfyUI img2img ~0.5 denoise + control
 Phase 4 full settei generated FROM the frozen LoRA + hand finish ->
 Phase 5 per-shot LoRA @0.8 + control, adapters only as close-up
 boosters, Ito detail pass last.
+
+## ANIMATION RIG METHOD — 2D CUTOUT PUPPETS (owner ask, 2026-11-10)
+What he described seeing (2D character you can grab and spin like
+3D, click eyes, swap mouths, colored elongated cones over the
+controls) = a **2D cutout puppet rig in Blender**: flat drawn pieces
+(Grease Pencil drawings or textured planes) mounted on a 3D
+armature. The "cones" are the BONES — Blender draws bones as
+elongated tapered shapes, colored by bone group (red/green/blue).
+Eye/mouth swaps = the puppet's part library switched by bone-driven
+controls (drivers/pose libraries). The spin is real 3D rotation of
+flat art, so angles come free within the puppet's drawn views.
+ORIGINAL GUMBALL TECH (on his disk, verified 2026-11-10): the leak's
+puppets are Adobe Animate/Flash .fla/XFL symbol puppets —
+~/workspace/agent-ops/fla-puppets-program-2026-10-30/gumball/
+GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008.fla: nested symbols
+(HEADCOMP containing separate eye symbols, BODY, L/R ARM, LEG,
+TAIL), with FRONT / FLOPPED / BACK drawn view sets — the classic
+cutout structure. PLAN: Dream Girl puppets = Blender rebuild of
+that structure — pieces cut from the LOCKED settei (head, eye set,
+mouth chart, hair clumps, limbs), rigged on bones with swap
+controls, Gumball XFL puppet as the structural reference. Rig work
+starts after a character's settei locks (pipeline order).
