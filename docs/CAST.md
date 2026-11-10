@@ -501,3 +501,10 @@ filed as cast-refs/tammy-nose-ref-v2crop.png = the nose reference
 of record. v4 judged "almost acceptable." **v5 = v4 with ONLY the
 nose rebuilt to match the crop.** (Lips A/B stays open until he
 rules; v5 keeps v2 lips as in v4.)
+
+## TAMMY SHEET v5 (2026-11-10, nose rebuilt to the crop)
+v4 edited with ONLY the nose rebuilt from tammy-nose-ref-v2crop.png:
+defined bridge, rounded highlighted tip, septum hoop now visible on
+main figure + head study. Eyes (v1), lips (v2), body (v3 official),
+skin and layout held. Variant A (v2 nose + v3 lips) also on file if
+he prefers those lips with this nose. Owner verdict pending.
