@@ -181,3 +181,13 @@ CT — BEFORE any clip production, "no excuses and no reverting")
   stacks — Cape Jones, Trippedd, and the Mochiichao anime pipeline
   (whichever of fresh-start / Diamond / Crystal / M1 is most
   current) — pull in and wire up the full-stack tools already there.
+
+### TAMMY COMPONENT LOCK (owner, 2026-11-10 10:18 CT)
+Her locked build is a composite, part by part:
+- **EYES: v1** (very large, round, glossy) — locked.
+- **NOSE + LIPS: v2** — v3's nose/lips are replaced by v2's.
+- **BODY: v3 = THE OFFICIAL BODY** — locked.
+- **OUTFITS: ALL SAVED** — A (v1 black filigree dress), B (v2
+  off-shoulder knit), C (v3 ribbed off-shoulder sweater-dress).
+v4 = v3 with ONLY the nose and lips swapped to v2's; nothing else
+changes.
