@@ -371,3 +371,11 @@ actual Playboy logo). Construction must come from ACTUAL DESIGN
 RESEARCH: golden-ratio geometry, single-glyph animal marks,
 minimal symbol design. Concepts get researched first, then drawn,
 then shown to the owner for the pick.
+
+### MARK DECISION (owner, 2026-11-10 11:42 CT)
+ALL THREE concepts saved (designs/logo/). Owner's pick: **A —
+BUNNY + HEART**, with B's thick ring put around it as a CLEAN
+CIRCLE — no @ tail, no side stem (owner rejected B's side
+business explicitly). Final form: designs/logo/mark-a-ring.png —
+ring outer 55 / stroke 13 (both Fibonacci), bunny + heart cheek
+inside. This is THE MARK beside the wordmark unless he reopens it.

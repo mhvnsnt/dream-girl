@@ -169,3 +169,45 @@ for name, m in marks:
     m.save(f"/home/hatch/workspace/dream-girl/designs/logo/mark-{name[0].lower()}.png")
 construction_a().save("/home/hatch/workspace/dream-girl/designs/logo/mark-a-construction.png")
 print("sheet + marks saved")
+
+def mark_a_ring():
+    """OWNER'S PICK (2026-11-10 11:42 CT): Mark A inside a CLEAN thick ring.
+    Ring: outer d=110 (r55, Fibonacci), stroke 13 (Fibonacci) -> inner r42.
+    No @ tail, no side stem — plain circle. Bunny shifted up 5 units to
+    center inside the ring."""
+    img = Image.new("RGBA", (BOX, BOX), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.ellipse([(60 - 55) * U, (60 - 55) * U, (60 + 55) * U, (60 + 55) * U], outline=BLACK, width=int(13 * U))
+    bunny = mark_a()
+    img.alpha_composite(bunny, (0, int(-5 * U)))
+    return img
+
+def sheet_v4():
+    ring = mark_a_ring()
+    plain = mark_a()
+    W2, H2 = 1500, 1180
+    s2 = Image.new("RGB", (W2, H2), (255, 240, 246))
+    d2 = ImageDraw.Draw(s2)
+    d2.text((60, 36), "DREAM GIRL — THE MARK: A IN THE RING", font=Ft, fill=(20, 20, 25))
+    d2.text((60, 108), "Owner's pick: bunny + heart, clean thick circle (ring 55 / stroke 13), no tail", font=Fs, fill=(90, 60, 80))
+    big = ring.resize((620, 620), Image.LANCZOS)
+    s2.paste(big, (60, 180), big)
+    d2.text((60, 816), "THE MARK — circled A", font=F, fill=(20, 20, 25))
+    small = plain.resize((300, 300), Image.LANCZOS)
+    s2.paste(small, (820, 180), small)
+    d2.text((820, 496), "A without ring (saved)", font=Fs, fill=(90, 60, 80))
+    wv = white_ver(ring).resize((240, 240), Image.LANCZOS)
+    chip = Image.new("RGB", (260, 260), (12, 12, 14))
+    chip.paste(wv, (10, 10), wv)
+    s2.paste(chip, (820, 560))
+    d2.text((820, 836), "reversed", font=Fs, fill=(90, 60, 80))
+    d2.text((60, 900), "SIZE TESTS", font=F, fill=(20, 20, 25))
+    for j, s in enumerate((64, 32, 16)):
+        t = ring.resize((s, s), Image.LANCZOS).resize((128, 128), Image.NEAREST)
+        s2.paste(t, (60 + j * 170, 960), t)
+        d2.text((68 + j * 170, 1096), f"{s}px", font=Fs, fill=(90, 60, 80))
+    s2.save("/home/hatch/workspace/dream-girl/designs/logo/mark-a-ring-sheet.png")
+    ring.save("/home/hatch/workspace/dream-girl/designs/logo/mark-a-ring.png")
+    print("v4 sheet saved")
+
+sheet_v4()
