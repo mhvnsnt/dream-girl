@@ -599,3 +599,11 @@ ingot top also reads MOTIVATION (generator extra). v2 superseded.
 - **QUEZADA close-up v1**: NOT generated — the generation was
   refused by the pipeline this pass (no image produced). Stays at
   the front of the close-up queue; his approved v1 sheet stands.
+
+## TERICO v3 LOCKED IN (owner ruling, 2026-11-10 11:03 CT)
+"you can lock that one in for him" — v3 is his locked design base.
+REFINEMENT DIRECTION (same ruling): push the rendering MORE ANIME —
+Yu Yu Hakusho + Junji Ito flavor. v3 reads "almost too realistic"
+in the face/features; v4 = same design, same man, stylized up a
+notch (cleaner anime face construction, Ito line density kept in
+beard/hair/texture). Likeness must hold through the stylization.
