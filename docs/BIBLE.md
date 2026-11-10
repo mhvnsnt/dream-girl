@@ -299,3 +299,38 @@ CONSISTENCY METHOD (same as Tammy's): (1) this spec is the
 checklist; (2) his portraits come from photo-driven img2img so the
 marks originate in his photos; (3) parent checks every drawing
 against this spec before the owner sees it.
+
+## ANIME DRIFT vs ANCHORS (owner law, 2026-11-10 11:22 CT)
+Owner's words in substance: in anime, characters DO look a little
+different sometimes — that drift is normal and acceptable. But
+there are KEY PARTS that must ALWAYS stay the same. Likeness
+discipline is drilled in NOW so he doesn't have to keep correcting
+it. Rule: every character has (1) ANCHORS — identity features that
+NEVER change, in any episode, style push, or form; (2) DRIFT ZONE
+— rendering, detail density, minor proportion wobble between
+drawings, which is fine and needs no correction. A drawing that
+breaks an anchor does not ship; a drawing inside the drift zone
+does.
+
+ANCHOR LISTS (from the face/body specs already on file):
+- TAMMY: warm brown skin (never lightened); the makeup SYSTEM
+  (huge wide-set eyes, heavy winged liner, high thin arched brows
+  with big lid space, draped pink blush over nose bridge, full
+  glossy nude-brown lips); soft OVAL face, full cheeks; cross
+  tattoo under one eye; nose piercing; thick curvaceous build.
+- QUEZADA: branch mark under eye; FULL neck tattoo w/ throat
+  eye-symbol; septum ring; dreads hanging in front of face; slim
+  build; lettered tattooed hands.
+- DION: base face is the standard in all 3 forms (zombie form
+  looks like HIM first); piercings + Cuban chain; blood BLACK
+  always (red only from his bites).
+- JANAE: locked face = v2 sheet's main figure (winged liner, full
+  glossy lips, hoop earrings, nose piercing); thick curvaceous
+  build; long straight black hair past chest (default).
+- TERICO: heavyset build; full thick beard; short fade; warm
+  open expression.
+- MONTRAY: dreads + short beard; Quickie Mart cap; lean skater
+  build; big grin energy.
+- BOOCHIE (provisional — one portrait on file): tall afro,
+  glasses, chains + cross pendant; full anchors set when his
+  full-body ref lands.
