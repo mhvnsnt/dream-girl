@@ -181,3 +181,68 @@ his profile — confirmed by re-check.**
   reels show him performing IN DRAG (blonde wig, heavy eye makeup).
 Character material: the polished one — refined silver, comedy + drag
 performer energy inside the clean-cut smile.
+
+## REPO STATUS (2026-11-10 09:09 CT, owner order)
+Dream Girl now has its OWN repo: **mhvnsnt/dream-girl** (private) —
+README + docs/VISION.md + docs/CAST.md (copy of this roster) +
+docs/WORK-LOG.md + all cast-refs photos. Work is logged in BOTH repos
+as it continues: mguide (where casting runs) and dream-girl (the show's
+home). Push verified on main 2026-11-10 (commit 03e0942).
+
+## THE DREAM GIRLS — CREW STRUCTURE (owner, 2026-11-10 09:14 CT)
+The show has a crew of female characters: MAIN chick characters and
+SIDE chick characters, but ALL of them are written to feel like main
+characters. In production we refer to the mains as #1, #2, #3 — that
+numbering is WORKING SHORTHAND ONLY, never canon, never in the show
+(not Powerpuff-style).
+
+## DREAM GIRL #1 — TAMMY FUDO (owner reveal, 2026-11-10 09:14 CT)
+**She is the one the whole story was inspired by.** The FIRST main
+Dream Girl. Role: the MAIN MYSTERY GIRL — barely appears, rarely gets
+dialogue. Shy, cute, irresistible to most, "bad as all can be in the
+body department" (owner's words). **Consent: she already agreed in the
+owner's DMs on Mars Fmmg — handled by the owner (his standing pattern).**
+Page facts (from her profile, owner screenshots 2026-11-10):
+- Tammy Fudo — 7.4K followers, 851 posts, Digital creator.
+- Bio: "death sonata" — linktr.ee/wormugly.
+- Wesley Chapel, FL; from Bouake, Odienne, Cote d'Ivoire. Born Nov 4.
+- Listed interests: Mario Kart, Duel Academy (Yu-Gi-Oh!). Profile
+  picture: Pain (Naruto) in black-and-white manga style.
+- Her room/posts: Sanrio walls (Hello Kitty, My Melody, Kuromi),
+  Jujutsu Kaisen + K-pop posters, plush, wigs — red (signature),
+  blue, black looks; spiked chokers, long nails, stacked rings.
+  One post at 1K likes / 28 comments — she has real pull.
+- DESIGN NOTE: her real room IS the show's packaging (pink Sanrio diary
+  world) and her profile pic is literally the B&W-manga-over-color
+  intro idea. Refs filed: tammy-fudo-lead-1/2 (red signature look),
+  tammy-fudo-blue-1/2, tammy-fudo-black-1/2 in cast-refs.
+
+## TAMMY FUDO — FULL PAGE RESEARCH (browser, 2026-11-10)
+- Identity: Tammy Fudo aka **Worm Ugly** — facebook.com/wormugly,
+  X/IG @wormuglyy, linktr.ee/wormugly. Turned **31 on Nov 4, 2026**.
+  Wharton High School class of 2014. Languages: Mandarin + English.
+  4,901 friends (109 mutual with Mars).
+- Self-mythology (her own page jokes, perfect character canon):
+  job = "1st Place at Mario Kart"; studies "Becoming the Queen of
+  Games at Duel Academy"; pinned post calls her "the swaggiest worm
+  girl you will ever see."
+- SHE IS AN ARTIST: reels of her coloring Naruto fanart on a tablet
+  (a Pain coloring video, Itachi piece, B&W manga line art) — she
+  literally works in the show's B&W-manga intro style. Also posts
+  fighting-game K.O. clips (Mortal Kombat/Tekken-style).
+- Fandom core: Jujutsu Kaisen (Gojo/Sukuna) + Naruto + Sanrio
+  (My Melody/Kuromi) + KPop Demon Hunters + MHA/Death Note/Tokyo
+  Revengers.
+- HAIR RANGE (design): royal blue, sky blue, black, pastel pink,
+  silver/white, blonde, purple. **RED IS RARE** — it appears only in
+  her pinned Jan 2022 post (the shots the owner sent). Signature in
+  most eras: blue/black/pink. Spiked + bat-wing heart chokers, face
+  gems, cross tattoo under the eye, nose piercing, long coffin nails,
+  stacked rings, fishnet sleeves.
+- Her ROOM is the diary packaging made real: poster walls floor to
+  ceiling, plush mobiles hanging from the ceiling, galaxy projector,
+  string lights, flower/strawberry garlands, Hello Kitty flip phone.
+- New refs (browser downloads): tammy-fudo-ref-blue-birthday.jpg
+  (sky blue, Nov 4 2026), tammy-fudo-ref-black.jpg (Oct 2025),
+  tammy-fudo-ref-pink.jpg (pastel pink + Sukuna tee, Mar 2025),
+  tammy-fudo-ref-blue-closeup.jpg (royal blue, Dec 2024).
