@@ -673,3 +673,18 @@ drawing of him is checked against it before shipping.
   glossy lips, gold hoops, nose piercing; outgoing/loud energy
   reads. Close-up set now complete except Quezada (photo-driven
   pipeline only). OWNER VERDICT PENDING.
+
+- DION BODY + OUTFIT SHEET v1 (2026-11-10 ~13:26 CT): all three
+  forms front + back, gear details row (durag/wig/hat/chains/
+  piercings/boots), adopted ESTIMATEs printed (6'1", 28). PARENT
+  FLAGS for owner: (1) zombie form shows RED-BROWN drips at the
+  mouth/hands - reads against the DION BLOOD LAW (his blood is
+  BLACK always; red only = a bite victim's); needs a fix pass.
+  (2) Zombie face leans heavily decayed again vs the standing
+  "more like base" correction. Wardrobe/body reference is solid
+  otherwise. OWNER VERDICT PENDING.
+- MONTRAY BODY + OUTFIT SHEET v1 (2026-11-10 ~13:29 CT): front/
+  back/side of the white patched jumpsuit + Champions cap, trick
+  pose with his board, gear details row, Quickie Mart /
+  #universityofskate role notes. Face holds from the accepted
+  design. OWNER VERDICT PENDING.
