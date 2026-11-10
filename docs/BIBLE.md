@@ -344,3 +344,20 @@ real thick build stay as close as possible — owner: "she's got
 an anime body" already; the pinups sell THAT, not a generic body.
 Pinups are show extras (posters / transitions / bonus art), made
 through the photo-driven routes so the body comes from her refs.
+
+## THE LOGO (owner, 2026-11-10 11:25 CT — "that's it, that's the logo")
+- "DREAM GIRL" in English, in the hand-lettered diary font style
+  used across the design sheets.
+- TWO DOTS over the i in GIRL (ï-style) — a permanent part of the
+  wordmark.
+- Underneath it, BIG Japanese text: ドリームガール
+- This wordmark is the show's logo: manga covers, anime title
+  card, transitions. Do not restyle it without the owner.
+
+## FULL-PHOTO ANIME CONVERSIONS (owner directive, 2026-11-10 11:25 CT)
+ALL of Tammy's reference pictures — backgrounds included — get
+converted to full anime scenes ("even the one where she's holding
+the little stuffed animal"): the whole photograph becomes anime,
+not just her. Conversions are shown to the owner as they land.
+From the converted set, build the MANGA COVER: Shonen Jump-style
+cover art with THE LOGO as masthead.
