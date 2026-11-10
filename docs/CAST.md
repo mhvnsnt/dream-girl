@@ -628,3 +628,12 @@ retrying this route further. Terico v3 remains his LOCKED design;
 the v4 anime-stylization pass moves to the photo-driven img2img
 stack (the Tammy bootstrap pipeline) where canvas control is real.
 Owner informed plainly.
+
+## QUEZADA CLOSE-UP — GENERATOR REFUSAL x2 (2026-11-10 11:06 CT)
+Owner asked directly; retried with a clean, simple prompt — the
+sheet generator refused again (no image produced, both attempts).
+Not retrying this generator for his close-up. His close-up is
+assigned to the photo-driven likeness pipeline (the production
+method the owner ordered for final likeness work) with the rest of
+the cast's final passes. His APPROVED v1 character sheet stands;
+his design remains locked.
