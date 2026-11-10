@@ -191,3 +191,15 @@ Her locked build is a composite, part by part:
   off-shoulder knit), C (v3 ribbed off-shoulder sweater-dress).
 RESOLVED 2026-11-10 10:24 CT: **sheet of record = V4** (this
 composite). v5/variant A parked unadopted.
+
+### TAMMY FACE SPEC — PROPORTION ADDENDUM (parent study of her
+photos, 2026-11-10 10:25 CT, owner-ordered)
+- FACE SHAPE: oval and SOFT — full cheeks, soft jaw. NOT a sharp
+  anime V-face. The sheets keep sharpening her; her real face is
+  rounder.
+- LIPS: genuinely full — both lips plump, natural pout, prominent
+  against her face. Owner's calibration vs v5: **~50% fatter/bigger**.
+- LID SPACE: brows sit HIGH with lots of lid — part of her look.
+- WARDROBE CONFIRMED REAL: Outfit A (black dress, white filigree)
+  is a real dress she owns (blue-hair mirror photo). Also real: the
+  bell choker (bells + big gem) with anime tee + fishnet sleeves.
