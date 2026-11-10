@@ -286,6 +286,10 @@ matted rainbow hair, blood, tattered fishnet, ruins). Parent-checked:
 forms read true to his posts; Ito horror detail lands on the zombie.
 STATS (per amended Stats Law): Height 6'1" + Age 28 = ADOPTED
 ESTIMATES (owner: height "sounds realistic, he may be taller").
+HEIGHT SUPERSEDED 2026-11-10 16:25 CT: Dion's real height is
+**5'6"** (his own word, via owner — "he said he's not that tall").
+The 6'1" printed on this sheet and the body/outfit sheet is WRONG,
+queued for the fix pass. Age 28 remains an adopted estimate.
 Owner verdict 09:50 CT: sheet APPROVED as his lock-in look; scene
 variant + zombie-face fix + black-blood law in the Bible.
 
@@ -576,3 +580,147 @@ Ito / Naruto-style. Accessories/outfits from sheets = APPROVED
 (real items from her profile are the standard). Deep research on
 the methods launched 2026-11-10; photo-driven pipeline (img2img /
 identity adapters) to be wired per findings.
+
+## TERICO SHEET v3 — THE OWED REPLACEMENT (2026-11-10 11:00 CT)
+Owner called out that a better Terico was owed. v3 built from his
+real photos: heavyset build HELD, full beard + short fade, plaid
+main figure, hoodie/cap study, leather jacket + bow tie + vinyl
+host study, silver ingot motif. AGE PRINTED CORRECTLY this time:
+"Born Feb 4, 1992 - Age 34". Height blank. No drag. Minor flaw:
+ingot top also reads MOTIVATION (generator extra). v2 superseded.
+
+## FACE CLOSE-UP SHEETS v1 (2026-11-10, owner-ordered queue start)
+- **DION close-up v1**: base front + 3/4 (durag, piercings, Cuban
+  chain), wigged form (face stays his), zombie form with BLACK
+  blood per the Dion Blood Law; expressions calm/grin/menacing/
+  laughing. OPEN NOTE: zombie cells lean heavily decayed again —
+  the standing owner correction (zombie = more like base, less
+  zombified) still applies at scene stage.
+- **MONTRAY close-up v1**: front / 3/4 mid-motion / profile, all in
+  his Quickie Mart cap; expressions big grin / focused / laughing /
+  teacher explaining; pink skateboard gear callout. Face consistent
+  across every cell.
+- **QUEZADA close-up v1**: NOT generated — the generation was
+  refused by the pipeline this pass (no image produced). Stays at
+  the front of the close-up queue; his approved v1 sheet stands.
+
+## TERICO v3 LOCKED IN (owner ruling, 2026-11-10 11:03 CT)
+"you can lock that one in for him" — v3 is his locked design base.
+REFINEMENT DIRECTION (same ruling): push the rendering MORE ANIME —
+Yu Yu Hakusho + Junji Ito flavor. v3 reads "almost too realistic"
+in the face/features; v4 = same design, same man, stylized up a
+notch (cleaner anime face construction, Ito line density kept in
+beard/hair/texture). Likeness must hold through the stylization.
+
+## VERDICTS (owner, 2026-11-10 11:03 CT)
+- **DION face close-up v1: GOOD / ACCEPTABLE** — locked as his
+  close-up reference.
+- **MONTRAY face close-up v1: GOOD / ACCEPTABLE** — locked as his
+  close-up reference.
+- PIPELINE INCIDENT (same hour): the first Terico v4 attempt came
+  back as a restyle of MONTRAY's sheet with Terico's birth line
+  bled into its header — wrong subject entirely. File quarantined
+  as QUARANTINE-mislabeled-montray-anime-restyle.webp in designs/
+  (kept only as a style sample: the anime push itself worked).
+  Terico v4 regenerated from the v3 canvas directly.
+
+## TERICO v4 — PIPELINE STATE FAULT (2026-11-10 11:07 CT)
+Second v4 attempt returned the SAME wrong subject (Montray restyle)
+again — the image pipeline is chained to the Montray snapshot state
+regardless of the canvas passed. Both outputs quarantined. NOT
+retrying this route further. Terico v3 remains his LOCKED design;
+the v4 anime-stylization pass moves to the photo-driven img2img
+stack (the Tammy bootstrap pipeline) where canvas control is real.
+Owner informed plainly.
+
+## QUEZADA CLOSE-UP — GENERATOR REFUSAL x2 (2026-11-10 11:06 CT)
+Owner asked directly; retried with a clean, simple prompt — the
+sheet generator refused again (no image produced, both attempts).
+Not retrying this generator for his close-up. His close-up is
+assigned to the photo-driven likeness pipeline (the production
+method the owner ordered for final likeness work) with the rest of
+the cast's final passes. His APPROVED v1 character sheet stands;
+his design remains locked.
+
+## QUEZADA LIKENESS LOCK — OWNER EMPHASIS (2026-11-10 11:12 CT)
+Owner: keeping his likeness — face, tattoos, markings — identical
+is "real important." Full QUEZADA FACE + MARKINGS SPEC written into
+the Bible from a parent study of his actual photos today (branch
+mark under eye, septum, FULL neck piece with throat eye-symbol,
+lettered fingers, dreads-over-face silhouette). Every future
+drawing of him is checked against it before shipping.
+
+- BOOCHIE FACE CLOSE-UP v1 (2026-11-10 ~13:15 CT): built via the
+  built-in pipeline off his v1 sheet + his real portrait. Parent
+  eye-check: design holds across all 7 faces - tall curly mohawk
+  w/ shaved sides, clear-frame glasses, light mustache + chin
+  scruff, light-brown skin consistent, slim face, cross earrings,
+  scheming energy intact (grin / laugh / side-eye / caught).
+  File: designs/media-generation-boochie-face-closeup-sheet-v1-0-*.webp
+  in dream-girl. OWNER VERDICT PENDING.
+
+- TERICO FACE CLOSE-UP v1 (2026-11-10 ~13:19 CT): built off the
+  LOCKED v3 sheet + his real face photo. Parent eye-check: it IS
+  Terico (no pipeline chaining this time) - heavyset, round full
+  face, full thick beard, short fade, warm brown skin, consistent
+  across front / 3-4 / side / grin / laughing / warm / thoughtful.
+  HONEST FLAG: rendering leans inked-realistic, same known v3 gap
+  the owner already named ("almost too realistic"); the more-anime
+  push stays with the img2img v4 lane. This sheet locks LIKENESS.
+  OWNER VERDICT PENDING.
+
+- JANAE FACE CLOSE-UP v1 (2026-11-10 ~13:22 CT): built off her
+  LOCKED v2 sheet (main figure's face = her locked reference) +
+  her real face photo. Parent eye-check: anchors hold across all
+  7 faces - warm brown skin consistent (no lightening), long
+  straight black hair, dramatic winged liner + long lashes, full
+  glossy lips, gold hoops, nose piercing; outgoing/loud energy
+  reads. Close-up set now complete except Quezada (photo-driven
+  pipeline only). OWNER VERDICT PENDING.
+
+- DION BODY + OUTFIT SHEET v1 (2026-11-10 ~13:26 CT): all three
+  forms front + back, gear details row (durag/wig/hat/chains/
+  piercings/boots), adopted ESTIMATEs printed (6'1", 28). PARENT
+  FLAGS for owner: (1) zombie form shows RED-BROWN drips at the
+  mouth/hands - reads against the DION BLOOD LAW (his blood is
+  BLACK always; red only = a bite victim's); needs a fix pass.
+  (2) Zombie face leans heavily decayed again vs the standing
+  "more like base" correction. Wardrobe/body reference is solid
+  otherwise. OWNER VERDICT 2026-11-10 16:13 CT: APPROVED —
+  "those are perfect... same character, different vibes, likeness
+  still there in all three styles." The two flags stand corrected
+  by the DEADBEAU corrected study below (approved same day). The
+  printed 6'1" estimate is superseded — real height 5'6".
+- MONTRAY BODY + OUTFIT SHEET v1 (2026-11-10 ~13:29 CT): front/
+  back/side of the white patched jumpsuit + Champions cap, trick
+  pose with his board, gear details row, Quickie Mart /
+  #universityofskate role notes. Face holds from the accepted
+  design. OWNER VERDICT PENDING.
+
+- DION DEADBEAU CORRECTED STUDY v1 (2026-11-10 ~13:34 CT):
+  standalone zombie-form sheet fixing both flags on the body/
+  outfit sheet. Parent eye-check: ALL liquid is glossy BLACK
+  (mouth drip, back drips) - zero red/brown anywhere, blood law
+  satisfied; face is Dion's living face (all piercings intact:
+  brow x2, nose bridge x2, nose x2, cheek x2, hoop) with pale
+  grey-green skin, dark-ringed eyes, one small stitched scar -
+  NOT decayed. This is the corrected DEADBEAU reference; the
+  zombie cells on the body/outfit sheet and his close-up sheet
+  are superseded on these two points. OWNER VERDICT 2026-11-10
+  16:12 CT: APPROVED — "Yeah, that's good. I like that one."
+  LOCKED as the corrected DEADBEAU reference. Owner also affirmed
+  the method: likeness held, core characteristics/identity
+  anchors showing through anime-style drift.
+
+## DION CANON CORRECTION — NAME + HEIGHT (owner, 2026-11-10 16:25 CT)
+- On-show name: **OZZIE BLACKHEART**. "Dion" remains the
+  production/reference name (owner: "we can still refer to him
+  as Dion for reference").
+- **#BEAUWAY** and **#DEADBEAU** are his FORMS / alter egos.
+- **Height: 5'6" — canon, from Dion himself.** Supersedes the
+  adopted 6'1" estimate everywhere (sheets' printed figure is
+  wrong, fix pass queued).
+- PERCEPTION LANGUAGE (owner): he is made to LOOK as tall as
+  before at times — "sometimes he seems really tall" is a
+  universe language of perception. In-scene height reads may
+  shift with framing/presence; canon height stays 5'6".

@@ -87,6 +87,14 @@ in some shots — but ALWAYS still looking like HIM (this sheet's face).
 - **DION BLOOD LAW: blood from Dion is BLACK at all times, in every
   form including zombie.** The only RED blood is when he BITES
   someone — the bite's blood. His own blood = the black liquid.
+- **OZZIE CANON (owner, 2026-11-10 16:25 CT):** his on-show name
+  is **OZZIE BLACKHEART**; "Dion" stays the production/reference
+  name. **#BEAUWAY** (wigged) and **#DEADBEAU** (zombie) are his
+  forms / alter egos. **Height is 5'6" — canon, Dion's own
+  statement** — superseding the adopted 6'1" estimate. PERCEPTION
+  LANGUAGE: he may READ tall in some scenes (framing/presence —
+  "sometimes he seems really tall"); that is the universe's
+  perception language, never a canon height change.
 
 ## STATS LAW — AMENDMENT (owner, 2026-11-10 09:51 CT, supersedes the
 hard version above)
@@ -94,7 +102,8 @@ Research first, always. If the real value cannot be found, the
 sheet's generated figure MAY be adopted as the working number —
 labeled ESTIMATE everywhere it appears, never stated as fact.
 Dion: height 6'1" adopted as estimate (owner: "sounds realistic for
-him — he may be taller"). Dion age 28 / Quezada age 24 / Quezada
+him — he may be taller") — SUPERSEDED 2026-11-10 16:25 CT: his real
+height is **5'6"** (his own word; see OZZIE CANON). Dion age 28 / Quezada age 24 / Quezada
 182 cm: adopted estimates pending research. Terico's DOB (Feb 4
 1992) is RESEARCHED from his page, not an estimate.
 
@@ -269,3 +278,157 @@ that structure — pieces cut from the LOCKED settei (head, eye set,
 mouth chart, hair clumps, limbs), rigged on bones with swap
 controls, Gumball XFL puppet as the structural reference. Rig work
 starts after a character's settei locks (pipeline order).
+
+### QUEZADA FACE + MARKINGS SPEC (parent study of his real photos,
+2026-11-10 11:12 CT — owner ruled this "real important")
+Checked against every drawing of him before it ships. Sources:
+quezada-christopher-1.jpg (close-up), -2.jpg, -3.jpg, fullbodies.
+- FACE: light skin (locked), slim face, light stubble, dark eyes
+  usually half-covered by hair. HAIR: thick dark dreadlocks,
+  shoulder length, several locks ALWAYS hang in front of the face
+  over the eyes — his silhouette signature.
+- PIERCING: septum ring (worn at all times).
+- **BRANCH MARK: a thin black branch/twig-like tattoo under one
+  eye** (under his right eye in the primary close-up ref; selfie
+  mirroring possible — placement verified per drawing against the
+  ref set, the mark itself is non-negotiable).
+- **NECK: FULL neck tattoo, heavy dark coverage wrapping the whole
+  neck, with an eye-like symbol at the throat and geometric
+  elements.** Never draw him with a bare neck.
+- HANDS: letters and symbols tattooed across the fingers and backs
+  of both hands (bold black lettering; one small triangle on an
+  index finger). Exact letters partly unreadable in refs — logged
+  UNREADABLE, never invented; hands drawn with lettered fingers as
+  a class, specific glyphs only where a ref proves them.
+- ARMS: forearm tattoos both sides (incl. a music-clef-like symbol
+  and geometric pieces).
+- WARDROBE ANCHORS: black gothic graphic tees, stacked strapped
+  black pants with chains, huge platform boots, crossbody pouch.
+CONSISTENCY METHOD (same as Tammy's): (1) this spec is the
+checklist; (2) his portraits come from photo-driven img2img so the
+marks originate in his photos; (3) parent checks every drawing
+against this spec before the owner sees it.
+
+## ANIME DRIFT vs ANCHORS (owner law, 2026-11-10 11:22 CT)
+Owner's words in substance: in anime, characters DO look a little
+different sometimes — that drift is normal and acceptable. But
+there are KEY PARTS that must ALWAYS stay the same. Likeness
+discipline is drilled in NOW so he doesn't have to keep correcting
+it. Rule: every character has (1) ANCHORS — identity features that
+NEVER change, in any episode, style push, or form; (2) DRIFT ZONE
+— rendering, detail density, minor proportion wobble between
+drawings, which is fine and needs no correction. A drawing that
+breaks an anchor does not ship; a drawing inside the drift zone
+does.
+
+ANCHOR LISTS (from the face/body specs already on file):
+- TAMMY: warm brown skin (never lightened); the makeup SYSTEM
+  (huge wide-set eyes, heavy winged liner, high thin arched brows
+  with big lid space, draped pink blush over nose bridge, full
+  glossy nude-brown lips); soft OVAL face, full cheeks; cross
+  tattoo under one eye; nose piercing; thick curvaceous build.
+- QUEZADA: branch mark under eye; FULL neck tattoo w/ throat
+  eye-symbol; septum ring; dreads hanging in front of face; slim
+  build; lettered tattooed hands.
+- DION: base face is the standard in all 3 forms (zombie form
+  looks like HIM first); piercings + Cuban chain; blood BLACK
+  always (red only from his bites).
+- JANAE: locked face = v2 sheet's main figure (winged liner, full
+  glossy lips, hoop earrings, nose piercing); thick curvaceous
+  build; long straight black hair past chest (default).
+- TERICO: heavyset build; full thick beard; short fade; warm
+  open expression.
+- MONTRAY: dreads + short beard; Quickie Mart cap; lean skater
+  build; big grin energy.
+- BOOCHIE (provisional — one portrait on file): tall afro,
+  glasses, chains + cross pendant; full anchors set when his
+  full-body ref lands.
+
+## FAN SERVICE / PINUP LINE (owner directive, 2026-11-10 11:25 CT)
+Owner ordered anime/manga PINUP-style extras for Tammy: the
+little heart top look, the red-hair version, bikini-style pinup
+outfits — classic anime fan service, run as its own line beside
+the sheets. BODY FIDELITY applies double: her likeness and her
+real thick build stay as close as possible — owner: "she's got
+an anime body" already; the pinups sell THAT, not a generic body.
+Pinups are show extras (posters / transitions / bonus art), made
+through the photo-driven routes so the body comes from her refs.
+
+## THE LOGO (owner, 2026-11-10 11:25 CT — "that's it, that's the logo")
+- "DREAM GIRL" in English, in the hand-lettered diary font style
+  used across the design sheets.
+- TWO DOTS over the i in GIRL (ï-style) — a permanent part of the
+  wordmark.
+- Underneath it, BIG Japanese text: ドリームガール
+- This wordmark is the show's logo: manga covers, anime title
+  card, transitions. Do not restyle it without the owner.
+
+## FULL-PHOTO ANIME CONVERSIONS (owner directive, 2026-11-10 11:25 CT)
+ALL of Tammy's reference pictures — backgrounds included — get
+converted to full anime scenes ("even the one where she's holding
+the little stuffed animal"): the whole photograph becomes anime,
+not just her. Conversions are shown to the owner as they land.
+From the converted set, build the MANGA COVER: Shonen Jump-style
+cover art with THE LOGO as masthead.
+
+### LOGO MARK (owner, 2026-11-10 11:26 CT)
+Beside the wordmark sits a small SYMBOL MARK: dead-simple, black,
+iconic. Owner's directions to explore: an @ symbol with a bunny
+inside / the @ built from a bunny; a little cat; a bunny-head
+glyph in the Playboy-bunny spirit (ORIGINAL mark — never the
+actual Playboy logo). Construction must come from ACTUAL DESIGN
+RESEARCH: golden-ratio geometry, single-glyph animal marks,
+minimal symbol design. Concepts get researched first, then drawn,
+then shown to the owner for the pick.
+
+### MARK DECISION (owner, 2026-11-10 11:42 CT)
+ALL THREE concepts saved (designs/logo/). Owner's pick: **A —
+BUNNY + HEART**, with B's thick ring put around it as a CLEAN
+CIRCLE — no @ tail, no side stem (owner rejected B's side
+business explicitly). Final form: designs/logo/mark-a-ring.png —
+ring outer 55 / stroke 13 (both Fibonacci), bunny + heart cheek
+inside. This is THE MARK beside the wordmark unless he reopens it.
+
+## COVER LAYOUT SYSTEM (owner directive, 2026-11-10 11:48 CT)
+Old-school manga magazine covers (the Jump / BomBom school) are
+the model: huge masthead overlapping full-bleed art, dense cover
+lines down both sides, starburst badge, volume/date band, barcode
+box. designs/build_cover.py is the reusable template — art is a
+SLOT; every cover re-renders around whatever art drops in.
+v1 (designs/cover-layout-v1.png) uses a crop of Tammy's sheet of
+record as STAND-IN art. Owner's workflow ruling (11:49 CT): the
+generation lanes keep making art their own way; the cover system
+is the frame it lands in (and doubles as poster/promo design).
+
+## COVER SPEC v2 + CLEAN-EXTRACTION STANDARD (owner corrections, 2026-11-10 11:54-11:58 CT)
+Owner rejected cover v1 on two counts and both are standing law
+now: (1) NO black strips (top tag strip, bottom volume band,
+barcode) on the working cover — strips belong ONLY to a literal
+manga cover when he asks for one literally; v1 layout stays saved
+for that ask. Masthead + Japanese subtitle KEPT, EP.1 starburst
+KEPT, side cover text in JAPANESE (not English). (2) CLEAN
+EXTRACTION STANDARD: a figure pulled from a design sheet is
+properly cut out (segmentation, e.g. rembg/u2net + component
+cleanup + parent eye-check) — a rectangle crop carrying the
+sheet's words, boxes or paper onto another piece is unacceptable
+work, full stop, in every repo. designs/cover-layout-v2.png +
+designs/tammy-figure-cutout-v1.png are the corrected pair.
+
+## COVER v3 (2026-11-10 ~16:12-16:30 CT, owner-directed)
+Owner on v2: "way better" — two orders: (1) the figure's arm was
+NOT cropped in the original sheet; she holds a DRAWING TABLET —
+extract the figure FULLY (arm + tablet whole) and refit. (2) Then
+decorate COLLAGE-style with more pieces cut from the sheet.
+**Answer of record: the original is not cropped — the v1/v2
+extraction cut the tablet; u2net drops the bright tablet three
+runs running, so the shipped cutout (designs/tammy-figure-cutout-
+v2-tablet.png, 682x1007) = wide-crop body mask + the tablet/hand/
+forearm restored from measured source geometry, paper wedges
+cleaned, parent eye-checked.** Cover v3 (designs/cover-layout-
+v3.png, builder designs/build_cover_v3.py): tablet figure fitted
+bottom-flush with the tablet inside the right edge; collage =
+her hair-study stickers (blue/pink/red, centers MEASURED off
+zoomed crops after the first guess landed wrong) + her Hello
+Kitty flip-phone sticker, both cut from her own v4 sheet; diary
+sparkles/hearts; side text updated to the Ozzie canon (オジー).
+OWNER VERDICT PENDING.
