@@ -246,3 +246,23 @@ Page facts (from her profile, owner screenshots 2026-11-10):
   (sky blue, Nov 4 2026), tammy-fudo-ref-black.jpg (Oct 2025),
   tammy-fudo-ref-pink.jpg (pastel pink + Sukuna tee, Mar 2025),
   tammy-fudo-ref-blue-closeup.jpg (royal blue, Dec 2024).
+
+## DREAM GIRL #2 — JANAE VANENBURG II (owner cast, 2026-11-10 09:27 CT)
+- **Enters around EPISODE 5.** Page: Janae Vanenburg II — 7.2K
+  followers, 9.7K posts, Digital creator, Brooklyn NY. Bio: "I get
+  it, I'm annoying." Cover: "This Timeline is protected by Young Thug."
+- She is an ARTIST who hand-sculpts **belt buckles** — glossy resin
+  cartoon faces (big lips, lashes, grillz/braces, stars, crowns,
+  piercings) sold through her shop ("Stargirl" branding seen on her
+  page). Also performs (pink-wig mic shot in her photos).
+- Looks: long black waves, ginger/orange waves + leopard print
+  (Sep 2025 post: 139 likes), royal blue straight hair, alt/cartoon
+  fashion (GIR/Invader Zim hat, fishnet, green-black stripes), claw
+  nails, nose piercings, Hello Kitty pendant.
+- **HER ART = THE SECONDARY LANGUAGE** (see DREAM-GIRL-BIBLE.md):
+  buckle style dresses logos/transitions/items in the world and
+  promotes her real products; characters never look like buckles.
+- Owner consent note: cast by owner; his DMs are his lane (as with
+  all cast — he secures his people himself).
+Refs: janae-vanenburg-face-1 / -ginger / -blue / -mirror / -gir +
+janae-buckle-pinkflowers / janae-buckle-pinkcrown in cast-refs.
