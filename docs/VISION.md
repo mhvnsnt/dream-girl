@@ -21,7 +21,7 @@ Anime show built around the volunteer cast (see CARTOON-CAST-LEADS.md).
   the mains as #1/#2/#3 — shorthand only, never canon. Around her:
   a crew of main + side female characters who ALL feel like mains.
 - Energy/cadence influences (owner-completed 2026-11-10 09:07 CT):
-  **Dragon Ball Z x Naruto x Sailor Moon x Yu Yu Hakusho** — the vibe
+  **Dragon Ball Z x Naruto x Sailor Moon x Yu Yu Hakusho x JoJo's Bizarre Adventure** — the vibe
   and flow of those shows, mixed, inside the pink diary packaging.
   INSPIRATION for cadence, not a style copy. Sailor Moon does double
   duty: packaging reference AND one of the four flow influences.

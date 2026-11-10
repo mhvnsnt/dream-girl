@@ -56,3 +56,23 @@ around her**. She is the center even while rarely appearing. Janae
 (ep 5+) is more PRESENT in episodes; that does not make her the
 center. Layers beyond these two poles are still coming (owner is
 unfolding the vision piece by piece — log each as it lands).
+
+## PRODUCTION ORDER (owner, 2026-11-10 09:45 CT)
+The design-sheet look is CONFIRMED as the theme ("that's perfect,
+that's the look"). Pipeline:
+1. **Character design sheets** (B&W manga over pink — the intro look).
+2. **The STORYBOARD is a MANGA** — we are pretty much making a manga
+   first: storyboards look and feel like manga pages.
+3. **Then the ANIME** — which must feel like an actual anime
+   (Yu Yu Hakusho / Naruto / **JoJo's Bizarre Adventure** [added
+   09:45] / Sailor Moon etc.). The MANGA theme carries into the anime
+   only through the INTRO and TRANSITIONS; the episodes themselves
+   are full anime.
+
+## STATS LAW (owner, 2026-11-10 09:45 CT)
+**No made-up stats on any sheet or doc.** Height: use it if the
+person publishes it, research it if findable, otherwise an ESTIMATE
+is allowed but must be LABELED as an estimate. Age: NEVER guessed —
+researched if findable, otherwise left blank/unknown. The invented
+ages/heights the generator put on the Quezada + Dion v1 sheets are
+void under this law.
