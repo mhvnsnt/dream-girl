@@ -461,3 +461,25 @@ Built from her close-up photo + the v1 sheet as eye reference:
   drifts lighter than the blue/black studies — less severe than v2,
   not zero. Skin-Tone Lock not yet fully obeyed in that one cell.
 Owner verdict pending.
+
+## TAMMY SHEET v4 (2026-11-10, component-lock build)
+v3 edited with ONLY nose + lips swapped to v2's (fuller, glossier
+lips; v2 nose). Everything else held: v1 eyes, v3 OFFICIAL body,
+Outfit C, diary layout, warm-brown skin in main + head study.
+Parent check: swap landed; the small pastel-pink hair cell still
+renders palest of the four (standing flag). If owner approves, v4 =
+her locked sheet and the component lock is complete. Verdict pending.
+
+## ANIME STACK INVENTORY (checked 2026-11-10, GitHub updatedAt)
+- **Mochiichao-Diamond-Version-2d-fresh-start — updated 2026-11-09**
+  = the freshest of the Mochiichao line (Crystal-Version-2d last
+  touched 2026-11-02; the Diamond public fork points at the private
+  Diamond repo). Fresh-start is the current Mochi base to mine.
+- cape-jones — updated 2026-11-10 (active today).
+- TRIPPEDD-Production-studios- — 2026-11-09; TRIPPEDD-Animation-
+  Studio (3D pipeline SSOT) — 2026-10-27.
+- Local: ~/workspace/_mochi-show-research/ already holds SEQUENCE-
+  PLAN.md + WORKING-METHOD.md — prior anime study exists on disk.
+Next research step when owner calls it: read the fresh-start repo's
+pipeline + the local study, then write the fps/drawings-per-second
+standard into this Bible from the inspiration shows' practice.
