@@ -414,3 +414,17 @@ screentone-blush head study, hair studies more distinct (RED *RARE*
 reads fierce). Diary-page presentation kept; age 31 researched;
 height blank; alias-origin line still sheet flavor, not canon.
 Owner verdict pending.
+
+## JANAE DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
+Standard sheet on pink: header "BIG FAT SHAWTY • BROOKLYN SINGER &
+RESIN ARTIST • ARRIVING LIKE A STAR." MAIN (long dark waves, winged
+liner, piercings, stiletto nails, wide studded belt + star buckle) /
+PERFORMER (pink bob wig, turquoise sleeveless, mic, star buckle —
+from her PuffCon photo) / ARTIST (apron, holding her buckles up).
+Bottom row = her BUCKLE DESIGNS as PRODUCT STUDIES (cartoon-face
+stars, candy crown, hearts) — objects only, per the Bible's
+two-language rule. NO stats printed. Parent note: likeness is at the
+guys' stylization level, lighter than Tammy v2's detail pass — if
+owner wants the detail treatment here too, it's a v2 call.
+**CAST SHEETS COMPLETE (v1 line): Quezada ✓ Dion ✓ Montray ✓
+Terico v2 ✓ Boochie ✓ Tammy v2 ✓ Janae ✓** (superseded v1s kept).
