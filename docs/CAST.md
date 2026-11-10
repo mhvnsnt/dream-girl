@@ -359,3 +359,18 @@ comedic-relief villain / anti-hero, plays both sides for the right
 price. Stats BLANK. CAVEAT (standing): built from his ONE portrait
 photo — the full body is extrapolation until he sends a real
 full-body shot. Owner verdict pending.
+
+## TAMMY DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
+PRESENTED DIFFERENTLY from the guys' sheets — a torn DIARY PAGE
+(washi tape, ribbons, stickers): ① MAIN full body, royal-blue hair,
+spiked + bat-wing heart chokers, face gems, cross tattoo under eye,
+coffin nails, holding her fanart tablet; ② "RARE GLIMPSE" — from
+behind at her desk, poster/plushie room, galaxy-projector window,
+Hello Kitty flip phone; ③ black-hair head study, blushing over her
+drawing ("don't look..." / "just one more color..."); ④ hair studies:
+BLUE main / BLACK calm / PASTEL PINK soft / RED *RARE*. Age 31 =
+RESEARCHED (turned 31 Nov 4 2026); height blank. Color blooms around
+her where the guys render B&W — fitting: she is the center.
+FLAG: one personality note invents an origin for the "Worm Ugly"
+alias ("early self-deprecating sketch handle") — sheet flavor, NOT
+canon, unless owner adopts it. Owner verdict pending.
