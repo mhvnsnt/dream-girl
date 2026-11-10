@@ -426,8 +426,10 @@ stars, candy crown, hearts) — objects only, per the Bible's
 two-language rule. NO stats printed. Parent note: likeness is at the
 guys' stylization level, lighter than Tammy v2's detail pass — if
 owner wants the detail treatment here too, it's a v2 call.
-**CAST SHEETS COMPLETE (v1 line): Quezada ✓ Dion ✓ Montray ✓
-Terico v2 ✓ Boochie ✓ Tammy v2 ✓ Janae ✓** (superseded v1s kept).
+**CAST SHEETS (v1 line): Quezada ✓ Dion ✓ Montray ✓ Terico v2 ✓
+Boochie ✓ Tammy v2 (draft) — JANAE v1 REJECTED by owner 10:11 CT
+(slim body, looks nothing like her); Janae v2 + Tammy v3 ordered
+under the Body Fidelity law.**
 
 ## TAMMY v2 VERDICT (owner, 2026-11-10 10:10 CT)
 Closer, better — but two standing defects: (1) likeness still short

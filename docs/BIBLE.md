@@ -129,3 +129,20 @@ system — draw the system, not a generic face:
 - KIT: bat-wing heart choker (black bat wing + heart ring), spiked
   choker, long coffin nails (often pink/blue), off-shoulder knits,
   drawing tablet.
+
+## BODY FIDELITY (owner law, 2026-11-10 10:11 CT — "even anime makes
+really thick chicks; you're playing it safe on their bodies")
+The BODY SPEC is part of Likeness Lockdown. Draw the person's REAL
+build — never default to a slim generic anime body. Verify against
+full-body refs with your own eyes before generating; do not work
+from words alone. Named from Janae sheet v1, which drew a slim girl
+who looks NOTHING like her and was REJECTED outright ("I don't like
+that one at all"), and Tammy's sheets, which under-drew her build.
+
+### BODY SPECS (parent-read from refs, 2026-11-10)
+- JANAE: thick and curvaceous — large bust, defined waist, wide
+  hips, thick thighs. Long straight black hair past the chest,
+  dramatic winged liner, full glossy lips, hoops, nose piercing.
+- TAMMY: thick and curvaceous — full bust, soft waist, thick thighs.
+  (Skin target = her natural warm brown from the unfiltered
+  close-ups, per Skin-Tone Lock.)
