@@ -361,3 +361,13 @@ the little stuffed animal"): the whole photograph becomes anime,
 not just her. Conversions are shown to the owner as they land.
 From the converted set, build the MANGA COVER: Shonen Jump-style
 cover art with THE LOGO as masthead.
+
+### LOGO MARK (owner, 2026-11-10 11:26 CT)
+Beside the wordmark sits a small SYMBOL MARK: dead-simple, black,
+iconic. Owner's directions to explore: an @ symbol with a bunny
+inside / the @ built from a bunny; a little cat; a bunny-head
+glyph in the Playboy-bunny spirit (ORIGINAL mark — never the
+actual Playboy logo). Construction must come from ACTUAL DESIGN
+RESEARCH: golden-ratio geometry, single-glyph animal marks,
+minimal symbol design. Concepts get researched first, then drawn,
+then shown to the owner for the pick.
