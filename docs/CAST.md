@@ -645,3 +645,12 @@ the Bible from a parent study of his actual photos today (branch
 mark under eye, septum, FULL neck piece with throat eye-symbol,
 lettered fingers, dreads-over-face silhouette). Every future
 drawing of him is checked against it before shipping.
+
+- BOOCHIE FACE CLOSE-UP v1 (2026-11-10 ~13:15 CT): built via the
+  built-in pipeline off his v1 sheet + his real portrait. Parent
+  eye-check: design holds across all 7 faces - tall curly mohawk
+  w/ shaved sides, clear-frame glasses, light mustache + chin
+  scruff, light-brown skin consistent, slim face, cross earrings,
+  scheming energy intact (grin / laugh / side-eye / caught).
+  File: designs/media-generation-boochie-face-closeup-sheet-v1-0-*.webp
+  in dream-girl. OWNER VERDICT PENDING.
