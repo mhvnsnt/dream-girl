@@ -1,0 +1,6396 @@
+{
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_BODY": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_BODY.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_HEADCOMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_HEADCOMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Front_Ear",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "Whiskers",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "Gb_backview_head",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "Back_Ear",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_ARM": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_ARM.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 2",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_ARM": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_ARM.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_TAIL": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_TAIL.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GUMBALL_ORIGINAL_PUPPET_BACKVIEW_v001": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GUMBALL_ORIGINAL_PUPPET_BACKVIEW_v001.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "HIDE_NECK",
+    "color": "#FF4F4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_headcomp",
+    "color": "#4FFFFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_r_arm",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Backview_tail",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_body",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_R_Leg",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_L_leg",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_backview_l_arm",
+    "color": "#808080",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_HEADCOMP",
+    "matrix": {
+     "a": "0.999053955078125",
+     "b": "0.0390167236328125",
+     "c": "-0.0390167236328125",
+     "d": "0.999053955078125",
+     "tx": "392.85",
+     "ty": "-129.6"
+    },
+    "pivot": {
+     "x": "72.85",
+     "y": "194.1"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_ARM",
+    "matrix": {
+     "a": "0.9970703125",
+     "b": "0.0654144287109375",
+     "c": "-0.0654144287109375",
+     "d": "0.9970703125",
+     "tx": "476.45",
+     "ty": "100.75"
+    },
+    "pivot": {
+     "x": "20.75",
+     "y": "-17.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_TAIL",
+    "matrix": {
+     "a": "0.997573852539063",
+     "b": "-0.066314697265625",
+     "c": "0.066314697265625",
+     "d": "0.997573852539063",
+     "tx": "408.1",
+     "ty": "177.15"
+    },
+    "pivot": {
+     "x": "48.2",
+     "y": "0.8"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_BODY",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "438.4",
+     "ty": "61.2"
+    },
+    "pivot": {
+     "x": "36.8",
+     "y": "61.5"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "471.1",
+     "ty": "181.4"
+    },
+    "pivot": {
+     "x": "17.95",
+     "y": "36.6"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "436.3",
+     "ty": "180.65"
+    },
+    "pivot": {
+     "x": "19.05",
+     "y": "36.55"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_BACKVIEW_v001/GB200_GB_BACKVIEW_L_ARM",
+    "matrix": {
+     "a": "0.99896240234375",
+     "b": "0.000152587890625",
+     "c": "-0.000152587890625",
+     "d": "0.99896240234375",
+     "tx": "442.05",
+     "ty": "92.25"
+    },
+    "pivot": {
+     "x": "8.5",
+     "y": "-6.5"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Body": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Body.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "flopped_body",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_Floped_head": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_Floped_head.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_HEAD_COMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_HEAD_COMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "GB_Flopped_Mouth",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_Eyes",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_Head",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_Ears",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_Mouth",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "124.05",
+     "ty": "134.05"
+    },
+    "pivot": {
+     "x": "40.15",
+     "y": "38.2"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/Gb200_GB_Flopped_eyes",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "38.95",
+     "ty": "12.1"
+    },
+    "pivot": {
+     "x": "89.75",
+     "y": "69.9"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_Floped_head",
+    "matrix": null,
+    "pivot": {
+     "x": "146.35",
+     "y": "114.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_L_EAR",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "80.75",
+     "ty": "-21"
+    },
+    "pivot": {
+     "x": "35.6",
+     "y": "24.45"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_R_EAR",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-30.95",
+     "ty": "37.45"
+    },
+    "pivot": {
+     "x": "36.75",
+     "y": "47.9"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_L_EAR": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_L_EAR.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_Mouth": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_Mouth.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_R_EAR": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_R_EAR.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/Gb200_GB_Flopped_eyes": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/Gb200_GB_Flopped_eyes.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm_FRONT_PART": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm_FRONT_PART.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Leg": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Leg.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Arm": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Arm.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Leg": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Leg.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Tail": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Tail.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GUMBALL_FLOPPED_ORIGINAL_PUPPET_v001": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GUMBALL_FLOPPED_ORIGINAL_PUPPET_v001.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "HIDE_NECK",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_L_Arm_FRONT",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_R_arm",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_head",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_body",
+    "color": "#4FFFFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_L_arm",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_R_Leg",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_flopped_L_Leg",
+    "color": "#808080",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Flopped_Tail",
+    "color": "#FF4F4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm_FRONT_PART",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "170.35",
+     "ty": "251.3"
+    },
+    "pivot": {
+     "x": "45.9",
+     "y": "29.35"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Arm",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "158.45",
+     "ty": "253.65"
+    },
+    "pivot": {
+     "x": "41.85",
+     "y": "38.55"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_HEAD_COMP/GB200_GB_Flopped_HEAD_COMP",
+    "matrix": {
+     "a": "0.992095947265625",
+     "b": "0.121780395507813",
+     "c": "-0.121780395507813",
+     "d": "0.992095947265625",
+     "tx": "59.65",
+     "ty": "3.3"
+    },
+    "pivot": {
+     "x": "144",
+     "y": "224.35"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Body",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "173.75",
+     "ty": "235.8"
+    },
+    "pivot": {
+     "x": "36.8",
+     "y": "62.65"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Arm",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "170.15",
+     "ty": "251.5"
+    },
+    "pivot": {
+     "x": "45.9",
+     "y": "29.35"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_R_Leg",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "169.15",
+     "ty": "358.3"
+    },
+    "pivot": {
+     "x": "20.45",
+     "y": "36.1"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_L_Leg",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "205.65",
+     "ty": "356.65"
+    },
+    "pivot": {
+     "x": "17.95",
+     "y": "36.8"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FLOPPED_v001/GB200_GB_Flopped_Tail",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "142.4",
+     "ty": "355.3"
+    },
+    "pivot": {
+     "x": "21.2",
+     "y": "21.6"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_BODY": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_BODY.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_body",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARM": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARM.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "FrontView_r_arm",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARMFRONT": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARMFRONT.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_Arm": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_Arm.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Frontview_L_arm",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_ArmFRONT": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_ArmFRONT.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONT_VIEW_Tail": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONT_VIEW_Tail.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "front_view_tail",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EARS": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EARS.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_earsvvv",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EYES": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EYES.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_eyes",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEAD": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEAD.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_whiskers",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "frontview_head",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEADCOMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEADCOMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "GB_Frontview_Eyes",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Frontview_mouth",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Frontview_Head",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Frontview_ears",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EYES",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "154",
+     "ty": "211.65"
+    },
+    "pivot": {
+     "x": "92.9",
+     "y": "71.2"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "174.05",
+     "ty": "337.35"
+    },
+    "pivot": {
+     "x": "35.85",
+     "y": "37.15"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEAD",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "80.45",
+     "ty": "198.8"
+    },
+    "pivot": {
+     "x": "143.45",
+     "y": "114.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_EARS",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "221",
+     "ty": "182.55"
+    },
+    "pivot": {
+     "x": "87.85",
+     "y": "77.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_MOUTH": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_MOUTH.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_mouth",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_Gb_FRONTVIEW_L_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_Gb_FRONTVIEW_L_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "frontview_l_leg",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_ORIGINAL_PUPPET_FRONTVIEW_v001": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_ORIGINAL_PUPPET_FRONTVIEW_v001.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "HIDE_NECK",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_frontview_Head_comp",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_L_ARM_FRONT",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_R_ARM_FRONT",
+    "color": "#FF4F4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Frontview_body",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_Frontview_L_ARM",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_frontview_R_arm",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_frontview_R_Leg",
+    "color": "#4FFFFF",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_frontview_L_leg",
+    "color": "#808080",
+    "type": null,
+    "frames": 1
+   },
+   {
+    "name": "GB_frontview_Tail",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GUMBALL_FRONTVIEW_HEADCOMP/GB200_GB_FRONTVIEW_HEADCOMP",
+    "matrix": {
+     "a": "0.988983154296875",
+     "b": "-0.144134521484375",
+     "c": "0.144134521484375",
+     "d": "0.988983154296875",
+     "tx": "-404.25",
+     "ty": "-478.75"
+    },
+    "pivot": {
+     "x": "212.2",
+     "y": "426.55"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARMFRONT",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-126.9",
+     "ty": "-83"
+    },
+    "pivot": {
+     "x": "30.05",
+     "y": "47.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_ArmFRONT",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-220.05",
+     "ty": "-85.95"
+    },
+    "pivot": {
+     "x": "29.95",
+     "y": "47"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_BODY",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-183.85",
+     "ty": "-98.5"
+    },
+    "pivot": {
+     "x": "36.8",
+     "y": "61.7"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-126.8",
+     "ty": "-82.8"
+    },
+    "pivot": {
+     "x": "30.05",
+     "y": "47.75"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONTVIEW_R_Arm",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-220",
+     "ty": "-85.85"
+    },
+    "pivot": {
+     "x": "29.95",
+     "y": "47"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_Gb_FRONTVIEW_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-147.9",
+     "ty": "20.6"
+    },
+    "pivot": {
+     "x": "20.45",
+     "y": "36.1"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB_200_GB_FRONTVIEW_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-180.6",
+     "ty": "19.1"
+    },
+    "pivot": {
+     "x": "17.95",
+     "y": "36.8"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB200_GB_FRONT_VIEW_Tail",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-125.7",
+     "ty": "18.05"
+    },
+    "pivot": {
+     "x": "23.35",
+     "y": "14.4"
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB_200_GB_FRONTVIEW_R_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_FRONTVIEW_v001/GB_200_GB_FRONTVIEW_R_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "front_view_r_leg",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "BODY",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 11
+   },
+   {
+    "name": "NOTES",
+    "color": "#4FFFFF",
+    "type": "guide",
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABELS",
+    "color": "#9933CC",
+    "type": "guide",
+    "frames": 2
+   },
+   {
+    "name": "EAR_01",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 2
+   }
+  ],
+  "instances": [],
+  "labels": [
+   {
+    "index": "0",
+    "name": "UP",
+    "duration": null
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 2
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABEL_01",
+    "color": "#FFFF4F",
+    "type": "guide",
+    "frames": 10
+   },
+   {
+    "name": "LABEL_02",
+    "color": "#FF4F4F",
+    "type": "guide",
+    "frames": 35
+   },
+   {
+    "name": "WHITE_MASK_02",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 47
+   }
+  ],
+  "instances": [],
+  "labels": [
+   {
+    "index": "0",
+    "name": "STD_EYES",
+    "duration": "9"
+   },
+   {
+    "index": "9",
+    "name": "CLOSED_EYES",
+    "duration": "17"
+   },
+   {
+    "index": "26",
+    "name": "STD_SPECIAL_EXPRESSIONS",
+    "duration": "60"
+   },
+   {
+    "index": "86",
+    "name": "EXT_SPECIAL_EXPRESSION",
+    "duration": "19"
+   },
+   {
+    "index": "105",
+    "name": "BIG_CHEEK_STD_EYES_001",
+    "duration": "20"
+   },
+   {
+    "index": "125",
+    "name": "SPECIAL_POSE_WHISTELING",
+    "duration": "35"
+   },
+   {
+    "index": "160",
+    "name": "SPECIAL_POSE_EATING_CYCLE",
+    "duration": "70"
+   },
+   {
+    "index": "230",
+    "name": "STD_HEAD_ANIMATED_BLINK_EXAMPLE_001",
+    "duration": "35"
+   },
+   {
+    "index": "265",
+    "name": "STD_HEAD_BIG_CHEEKANIMATED_STD_BLINK_EXAMPLE_002",
+    "duration": "35"
+   },
+   {
+    "index": "300",
+    "name": "EXT_HEAD_ANIMATED_BLINK_SUPRISED/SCARED",
+    "duration": "144"
+   },
+   {
+    "index": "0",
+    "name": "STANDARD_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "1",
+    "name": "STAD_EYES_02",
+    "duration": null
+   },
+   {
+    "index": "2",
+    "name": "STS_EYES_03",
+    "duration": null
+   },
+   {
+    "index": "3",
+    "name": "STD_EYES_04",
+    "duration": "6"
+   },
+   {
+    "index": "9",
+    "name": "eyes_Closed_HAPPY_01",
+    "duration": null
+   },
+   {
+    "index": "10",
+    "name": "Eyes_CLOSED_02",
+    "duration": null
+   },
+   {
+    "index": "11",
+    "name": "CLOSED_EYES_DESPERATE_03",
+    "duration": null
+   },
+   {
+    "index": "12",
+    "name": "CLOSED_EYES_ANGRY_HOLD_01",
+    "duration": null
+   },
+   {
+    "index": "13",
+    "name": "EYES_CLOSED_SQUASH_01",
+    "duration": null
+   },
+   {
+    "index": "14",
+    "name": "EYES_CLOSED_SERIOUS_06",
+    "duration": "2"
+   },
+   {
+    "index": "16",
+    "name": "BLINK_01",
+    "duration": "4"
+   },
+   {
+    "index": "20",
+    "name": "BLINK_02",
+    "duration": "6"
+   },
+   {
+    "index": "26",
+    "name": "STD_SNEEKY_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "27",
+    "name": "STD_SNEEKY_EYES_02",
+    "duration": null
+   },
+   {
+    "index": "28",
+    "name": "STD_SCARED_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "29",
+    "name": "CRYING_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "30",
+    "name": "ANGRY_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "31",
+    "name": "CUTE_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "32",
+    "name": "SNEEKY_EYES_03",
+    "duration": "54"
+   },
+   {
+    "index": "87",
+    "name": "EXT_EYES_ANGRY_01",
+    "duration": null
+   },
+   {
+    "index": "90",
+    "name": "EXT_EYES_HAPPY_01",
+    "duration": null
+   },
+   {
+    "index": "91",
+    "name": "CLOSED_EYES_ANGRY_HOLD_01",
+    "duration": null
+   },
+   {
+    "index": "92",
+    "name": "CLOSED_EYES_FOR_EATING_HEAD",
+    "duration": null
+   },
+   {
+    "index": "93",
+    "name": "GB200_CUTE_zEYES_BIG_CHEEK_HEAD_V001",
+    "duration": null
+   },
+   {
+    "index": "94",
+    "name": "GB200_SCARED_EYES_BIG_CHEEK_V001",
+    "duration": null
+   },
+   {
+    "index": "95",
+    "name": "BIG_CHEEK_ANGRY_EYES_V002",
+    "duration": null
+   },
+   {
+    "index": "96",
+    "name": "EXT_BEAN_SHAPE_EYES",
+    "duration": "9"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABEL_01",
+    "color": "#FFFF4F",
+    "type": "guide",
+    "frames": 10
+   },
+   {
+    "name": "LABEL_02",
+    "color": "#FF4F4F",
+    "type": "guide",
+    "frames": 35
+   },
+   {
+    "name": "EYEBROWNS",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 61
+   },
+   {
+    "name": "CLEAN_EYES_LINES",
+    "color": "#FF0000",
+    "type": null,
+    "frames": 55
+   },
+   {
+    "name": "WHITE_MASK_01",
+    "color": "#808080",
+    "type": "mask",
+    "frames": 54
+   },
+   {
+    "name": "CLEAN_PUPILS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 56
+   },
+   {
+    "name": "WHITE_MASK_02",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 54
+   }
+  ],
+  "instances": [
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "109.35",
+     "ty": "-2.75"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "109",
+     "ty": "0.35"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 2",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "108.6",
+     "ty": "3.4"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   }
+  ],
+  "labels": [
+   {
+    "index": "0",
+    "name": "STD_EYES",
+    "duration": "9"
+   },
+   {
+    "index": "9",
+    "name": "CLOSED_EYES",
+    "duration": "17"
+   },
+   {
+    "index": "26",
+    "name": "STD_SPECIAL_EXPRESSIONS",
+    "duration": "60"
+   },
+   {
+    "index": "86",
+    "name": "EXT_SPECIAL_EXPRESSION",
+    "duration": "19"
+   },
+   {
+    "index": "105",
+    "name": "BIG_CHEEK_STD_EYES_001",
+    "duration": "45"
+   },
+   {
+    "index": "150",
+    "name": "BIG_CHEEK_EXT_EYES",
+    "duration": "25"
+   },
+   {
+    "index": "175",
+    "name": "SPECIAL_POSE_EATING_CYCLE",
+    "duration": "55"
+   },
+   {
+    "index": "230",
+    "name": "STD_HEAD_ANIMATED_BLINK_EXAMPLE_001",
+    "duration": "35"
+   },
+   {
+    "index": "265",
+    "name": "STD_HEAD_BIG_CHEEKANIMATED_STD_BLINK_EXAMPLE_002",
+    "duration": "25"
+   },
+   {
+    "index": "290",
+    "name": "EXT_HEAD_ANIMATED_BLINK_SUPRISED/SCARED",
+    "duration": "154"
+   },
+   {
+    "index": "0",
+    "name": "STANDARD_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "1",
+    "name": "STAD_EYES_02",
+    "duration": null
+   },
+   {
+    "index": "2",
+    "name": "STS_EYES_03",
+    "duration": null
+   },
+   {
+    "index": "3",
+    "name": "STD_EYES_04",
+    "duration": "6"
+   },
+   {
+    "index": "9",
+    "name": "eyes_Closed_HAPPY_01",
+    "duration": null
+   },
+   {
+    "index": "10",
+    "name": "Eyes_CLOSED_02",
+    "duration": "2"
+   },
+   {
+    "index": "12",
+    "name": "CLOSED_EYES_ANGRY_HOLD_01",
+    "duration": null
+   },
+   {
+    "index": "13",
+    "name": "EYES_CLOSED_SQUASH_01",
+    "duration": null
+   },
+   {
+    "index": "14",
+    "name": "EYES_CLOSED_SERIOUS_06",
+    "duration": "2"
+   },
+   {
+    "index": "16",
+    "name": "BLINK_01",
+    "duration": "4"
+   },
+   {
+    "index": "20",
+    "name": "BLINK_02",
+    "duration": "6"
+   },
+   {
+    "index": "26",
+    "name": "STD_SNEEKY_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "27",
+    "name": "STD_SNEEKY_EYES_02",
+    "duration": null
+   },
+   {
+    "index": "28",
+    "name": "STD_SCARED_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "29",
+    "name": "CRYING_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "30",
+    "name": "ANGRY_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "31",
+    "name": "CUTE_EYES_01",
+    "duration": null
+   },
+   {
+    "index": "32",
+    "name": "SNEEKY_EYES_03",
+    "duration": null
+   },
+   {
+    "index": "33",
+    "name": "'blase'",
+    "duration": null
+   },
+   {
+    "index": "34",
+    "name": "Sneeky_04",
+    "duration": "52"
+   },
+   {
+    "index": "87",
+    "name": "EXT_EYES_ANGRY_01",
+    "duration": null
+   },
+   {
+    "index": "90",
+    "name": "EXT_EYES_HAPPY_01",
+    "duration": null
+   },
+   {
+    "index": "91",
+    "name": "CLOSED_EYES_ANGRY_HOLD_01",
+    "duration": null
+   },
+   {
+    "index": "92",
+    "name": "CLOSED_EYES_FOR_EATING_HEAD",
+    "duration": null
+   },
+   {
+    "index": "93",
+    "name": "GB200_CUTE_zEYES_BIG_CHEEK_HEAD_V001",
+    "duration": null
+   },
+   {
+    "index": "94",
+    "name": "GB200_SCARED_EYES_BIG_CHEEK_V001",
+    "duration": null
+   },
+   {
+    "index": "95",
+    "name": "BIG_CHEEK_ANGRY_EYES_V002",
+    "duration": null
+   },
+   {
+    "index": "96",
+    "name": "EXT_BEAN_SHAPE_EYES",
+    "duration": "9"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABEL_01",
+    "color": "#FFFF4F",
+    "type": "guide",
+    "frames": 5
+   },
+   {
+    "name": "WHISKERS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 5
+   },
+   {
+    "name": "HEAD_LINE",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 5
+   }
+  ],
+  "instances": [],
+  "labels": [
+   {
+    "index": "0",
+    "name": "STANDARD_HEAD",
+    "duration": null
+   },
+   {
+    "index": "1",
+    "name": "BIG_CHEEK_HEAD",
+    "duration": null
+   },
+   {
+    "index": "2",
+    "name": "BIG_CHEEK_HEAD_02",
+    "duration": null
+   },
+   {
+    "index": "3",
+    "name": "SQUASH_HEAD",
+    "duration": null
+   },
+   {
+    "index": "4",
+    "name": "Eating_head_01",
+    "duration": null
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABELS_HEAD",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 15
+   },
+   {
+    "name": "NOTES_FOR_SOI_GUMBALL_PEOPLE",
+    "color": "#9933CC",
+    "type": "guide",
+    "frames": 12
+   },
+   {
+    "name": "GB200_GB_STD_MOUTH",
+    "color": "#4FFFFF",
+    "type": null,
+    "frames": 26
+   },
+   {
+    "name": "EYES_COMP_SEPARATED",
+    "color": "#808080",
+    "type": "folder",
+    "frames": 0
+   },
+   {
+    "name": "EYEBROWNS",
+    "color": "#FF4F4F",
+    "type": "guide",
+    "frames": 54
+   },
+   {
+    "name": "CLEAN_EYES_LINES",
+    "color": "#4FFF4F",
+    "type": "guide",
+    "frames": 48
+   },
+   {
+    "name": "WHITE_MASK_01",
+    "color": "#9933CC",
+    "type": "guide",
+    "frames": 48
+   },
+   {
+    "name": "CLEAN_PUPILS",
+    "color": "#FF800A",
+    "type": "guide",
+    "frames": 50
+   },
+   {
+    "name": "WHITE_MASK_02",
+    "color": "#FF4FFF",
+    "type": "guide",
+    "frames": 48
+   },
+   {
+    "name": "GB200_GB_STD_EYESCOMP",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 19
+   },
+   {
+    "name": "GB200_GB_STD_HEAD",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 20
+   },
+   {
+    "name": "GB200_GB_STD_EAR2",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 20
+   },
+   {
+    "name": "GB200_GB_STD_EAR1",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 18
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "91.5",
+     "ty": "131.25"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "92.2",
+     "ty": "125.65"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "17",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "92.1",
+     "ty": "128.25"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "17",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89",
+     "ty": "133.05"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "18",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89",
+     "ty": "133.05"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "42",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89.75",
+     "ty": "122"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "178",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89.75",
+     "ty": "122"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "167",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89",
+     "ty": "133.05"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "44",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "96.4",
+     "ty": "127.55"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "230",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "96.4",
+     "ty": "127.55"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "46",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "96.4",
+     "ty": "127.55"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "47",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "97.1",
+     "ty": "122.55"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "178",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "96.7",
+     "ty": "125.75"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "52",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "96.7",
+     "ty": "125.75"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "51",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": "-0.972579956054688",
+     "b": "-0.232528686523438",
+     "c": "-0.232528686523438",
+     "d": "0.972579956054688",
+     "tx": "202.3",
+     "ty": "132.4"
+    },
+    "pivot": {
+     "x": "41.1",
+     "y": "-1.35"
+    },
+    "firstFrame": "105",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": "0.99578857421875",
+     "b": "0.0915374755859375",
+     "c": "-0.0915374755859375",
+     "d": "0.99578857421875",
+     "tx": "96.35",
+     "ty": "104.35"
+    },
+    "pivot": {
+     "x": "41.1",
+     "y": "-1.3"
+    },
+    "firstFrame": "105",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": "0.99578857421875",
+     "b": "0.0915374755859375",
+     "c": "-0.0915374755859375",
+     "d": "0.99578857421875",
+     "tx": "96.35",
+     "ty": "104.35"
+    },
+    "pivot": {
+     "x": "41.1",
+     "y": "-1.3"
+    },
+    "firstFrame": "53",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": "0.999771118164063",
+     "b": "0.021392822265625",
+     "c": "-0.021392822265625",
+     "d": "0.999771118164063",
+     "tx": "98.2",
+     "ty": "131.35"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": "150",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": "0.99578857421875",
+     "b": "0.0915374755859375",
+     "c": "-0.0915374755859375",
+     "d": "0.99578857421875",
+     "tx": "88.05",
+     "ty": "113.6"
+    },
+    "pivot": {
+     "x": "41.1",
+     "y": "-1.3"
+    },
+    "firstFrame": "105",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "89",
+     "ty": "133.05"
+    },
+    "pivot": {
+     "x": "40.2",
+     "y": "9"
+    },
+    "firstFrame": "43",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1",
+    "matrix": {
+     "a": "0.999969482421875",
+     "b": "-0.0077972412109375",
+     "c": "0.0077972412109375",
+     "d": "0.999969482421875",
+     "tx": "184.7",
+     "ty": "23.95"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1",
+    "matrix": {
+     "a": "0.999969482421875",
+     "b": "-0.0077972412109375",
+     "c": "0.0077972412109375",
+     "d": "0.999969482421875",
+     "tx": "184.35",
+     "ty": "27.05"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 2",
+    "matrix": {
+     "a": "0.999969482421875",
+     "b": "-0.0077972412109375",
+     "c": "0.0077972412109375",
+     "d": "0.999969482421875",
+     "tx": "184",
+     "ty": "30.1"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "loop",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": null,
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "86",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "87",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "88",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "89",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "90",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "91",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "92",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "93",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "94",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.5",
+     "ty": "31.25"
+    },
+    "pivot": {
+     "x": "88.75",
+     "y": "-5.05"
+    },
+    "firstFrame": "95",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.5",
+     "ty": "31.25"
+    },
+    "pivot": {
+     "x": "88.75",
+     "y": "-5.05"
+    },
+    "firstFrame": "96",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.5",
+     "ty": "31.25"
+    },
+    "pivot": {
+     "x": "88.75",
+     "y": "-5.05"
+    },
+    "firstFrame": "152",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "-0.939254760742188",
+     "b": "-0.341461181640625",
+     "c": "-0.341461181640625",
+     "d": "0.939254760742188",
+     "tx": "243.75",
+     "ty": "62.9"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.1"
+    },
+    "firstFrame": "105",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "152",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "175",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.999954223632813",
+     "b": "-0.01007080078125",
+     "c": "0.01007080078125",
+     "d": "0.999954223632813",
+     "tx": "74.95",
+     "ty": "27.55"
+    },
+    "pivot": {
+     "x": "89.85",
+     "y": "65.65"
+    },
+    "firstFrame": "230",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "266",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EYESCOMP_SYMBOL",
+    "matrix": {
+     "a": "0.9991455078125",
+     "b": "-0.0223388671875",
+     "c": "0.0223388671875",
+     "d": "0.9991455078125",
+     "tx": "71.05",
+     "ty": "34.45"
+    },
+    "pivot": {
+     "x": "88.8",
+     "y": "-5.05"
+    },
+    "firstFrame": "290",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": null,
+    "pivot": {
+     "x": "146.25",
+     "y": "114.05"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": null,
+    "pivot": {
+     "x": "146.25",
+     "y": "114.05"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": null,
+    "pivot": {
+     "x": "146.25",
+     "y": "114.05"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": null,
+    "pivot": {
+     "x": "146.25",
+     "y": "114.05"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": null,
+    "pivot": {
+     "x": "146.25",
+     "y": "114.05"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEAD",
+    "matrix": {
+     "a": "-0.947219848632813",
+     "b": "-0.320571899414063",
+     "c": "-0.320571899414063",
+     "d": "0.947219848632813",
+     "tx": "322.1",
+     "ty": "53.05"
+    },
+    "pivot": {
+     "x": "146.2",
+     "y": "114.05"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "137.45",
+     "ty": "-22.15"
+    },
+    "pivot": {
+     "x": "37.3",
+     "y": "38"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "137.45",
+     "ty": "-22.15"
+    },
+    "pivot": {
+     "x": "37.3",
+     "y": "38"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2",
+    "matrix": {
+     "a": "0.994918823242188",
+     "b": "0.0791473388671875",
+     "c": "-0.0791473388671875",
+     "d": "0.994918823242188",
+     "tx": "156.45",
+     "ty": "-10.15"
+    },
+    "pivot": {
+     "x": "37.3",
+     "y": "38.1"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2",
+    "matrix": {
+     "a": "0.994918823242188",
+     "b": "0.0791473388671875",
+     "c": "-0.0791473388671875",
+     "d": "0.994918823242188",
+     "tx": "156.45",
+     "ty": "-10.15"
+    },
+    "pivot": {
+     "x": "37.3",
+     "y": "38.1"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR2",
+    "matrix": {
+     "a": "-0.967788696289063",
+     "b": "-0.243972778320313",
+     "c": "-0.243972778320313",
+     "d": "0.967788696289063",
+     "tx": "177.15",
+     "ty": "-6.7"
+    },
+    "pivot": {
+     "x": "37.3",
+     "y": "38.1"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "246.8",
+     "ty": "35.55"
+    },
+    "pivot": {
+     "x": "20.05",
+     "y": "47.95"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "0.949249267578125",
+     "b": "0.309661865234375",
+     "c": "-0.309661865234375",
+     "d": "0.949249267578125",
+     "tx": "273.4",
+     "ty": "49.55"
+    },
+    "pivot": {
+     "x": "-19.55",
+     "y": "141.2"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "0.9681396484375",
+     "b": "0.247085571289063",
+     "c": "-0.247085571289063",
+     "d": "0.9681396484375",
+     "tx": "268.95",
+     "ty": "43.4"
+    },
+    "pivot": {
+     "x": "-28.95",
+     "y": "134.3"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "0.9576416015625",
+     "b": "0.284820556640625",
+     "c": "-0.284820556640625",
+     "d": "0.9576416015625",
+     "tx": "261.7",
+     "ty": "54.05"
+    },
+    "pivot": {
+     "x": "-17.45",
+     "y": "141"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "0.979934692382813",
+     "b": "0.19610595703125",
+     "c": "-0.19610595703125",
+     "d": "0.979934692382813",
+     "tx": "259.55",
+     "ty": "48.4"
+    },
+    "pivot": {
+     "x": "20.45",
+     "y": "62.8"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "0.938995361328125",
+     "b": "0.342056274414063",
+     "c": "-0.342056274414063",
+     "d": "0.938995361328125",
+     "tx": "280.55",
+     "ty": "49.7"
+    },
+    "pivot": {
+     "x": "-18.6",
+     "y": "127.15"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_EAR1",
+    "matrix": {
+     "a": "-0.99908447265625",
+     "b": "0.0229949951171875",
+     "c": "0.0229949951171875",
+     "d": "0.99908447265625",
+     "tx": "40.4",
+     "ty": "10.2"
+    },
+    "pivot": {
+     "x": "-18.65",
+     "y": "127.15"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   }
+  ],
+  "labels": [
+   {
+    "index": "0",
+    "name": "STD_HEAD",
+    "duration": "86"
+   },
+   {
+    "index": "86",
+    "name": "EXAMPLE_EXP_SAD_001",
+    "duration": null
+   },
+   {
+    "index": "87",
+    "name": "EXTREME_ANGRY_001",
+    "duration": null
+   },
+   {
+    "index": "88",
+    "name": "EXTREME_ANGRY_LIPSYNCH_002",
+    "duration": "2"
+   },
+   {
+    "index": "90",
+    "name": "EXAMPLE_EXP_EXTREME_HAPPY",
+    "duration": null
+   },
+   {
+    "index": "91",
+    "name": "SQUASH_HEAD",
+    "duration": null
+   },
+   {
+    "index": "92",
+    "name": "GB200_EATING_HEAD_V001",
+    "duration": null
+   },
+   {
+    "index": "93",
+    "name": "GB200_CUTE_HEAD_V001",
+    "duration": null
+   },
+   {
+    "index": "94",
+    "name": "GB200_SCARED_FACE_V001",
+    "duration": null
+   },
+   {
+    "index": "95",
+    "name": "EXTREME_ANGRY_002",
+    "duration": null
+   },
+   {
+    "index": "96",
+    "name": "FORCE_SMILE_01",
+    "duration": null
+   },
+   {
+    "index": "97",
+    "name": "FORCE_SMILE_02",
+    "duration": "8"
+   },
+   {
+    "index": "105",
+    "name": "HEAD_STD_EYES_BIG_CHEEK",
+    "duration": "45"
+   },
+   {
+    "index": "150",
+    "name": "HEAD_BIG_CHEEK",
+    "duration": "25"
+   },
+   {
+    "index": "175",
+    "name": "GB200_EATING_CYCLE_WIP",
+    "duration": "134"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_MOUTH.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABEL_01",
+    "color": "#FF4FFF",
+    "type": "guide",
+    "frames": 12
+   },
+   {
+    "name": "LABEL_02",
+    "color": "#4FFF4F",
+    "type": "guide",
+    "frames": 124
+   },
+   {
+    "name": "GB200_OL_CHEEK",
+    "color": "#FF800A",
+    "type": null,
+    "frames": 33
+   },
+   {
+    "name": "GB200_MUZZEL",
+    "color": "#00CC00",
+    "type": null,
+    "frames": 149
+   },
+   {
+    "name": "GB200_MOUTH",
+    "color": "#006600",
+    "type": null,
+    "frames": 124
+   },
+   {
+    "name": "Layer 3",
+    "color": "#FF800A",
+    "type": null,
+    "frames": 2
+   }
+  ],
+  "instances": [],
+  "labels": [
+   {
+    "index": "0",
+    "name": "HAPPY_LIPSYNCH",
+    "duration": "17"
+   },
+   {
+    "index": "17",
+    "name": "SAD_LIPSYNCH",
+    "duration": "20"
+   },
+   {
+    "index": "37",
+    "name": "MOUTH_HOLD_POSE",
+    "duration": "42"
+   },
+   {
+    "index": "79",
+    "name": "STD_EXTRA_MOUTH_FOR_LIPSYNCH",
+    "duration": "26"
+   },
+   {
+    "index": "105",
+    "name": "STD_LIPSYNCH_BIG_MOUTH_HAPPY",
+    "duration": "17"
+   },
+   {
+    "index": "124",
+    "name": "STD_LIPSYNCH_BIG_MOUTH_SAD",
+    "duration": "17"
+   },
+   {
+    "index": "141",
+    "name": "STD_LIPSYNCH_BIG_MOUTH_SAD",
+    "duration": "9"
+   },
+   {
+    "index": "150",
+    "name": "BIG_CHEEK_LIPSYNCH_HAPPY",
+    "duration": "17"
+   },
+   {
+    "index": "167",
+    "name": "BIG_CHEEK_LIPSYNCH_SAD_ANGRY",
+    "duration": "63"
+   },
+   {
+    "index": "230",
+    "name": "CHEWING_CYCLE_(to use with eating head shape)",
+    "duration": "50"
+   },
+   {
+    "index": "0",
+    "name": "HAPPY_REST",
+    "duration": null
+   },
+   {
+    "index": "1",
+    "name": "HAPPY_B",
+    "duration": null
+   },
+   {
+    "index": "2",
+    "name": "HAPPY_ P,M",
+    "duration": null
+   },
+   {
+    "index": "3",
+    "name": "HAPPY_N,S",
+    "duration": null
+   },
+   {
+    "index": "4",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "5",
+    "name": "O_01",
+    "duration": null
+   },
+   {
+    "index": "6",
+    "name": "O_02",
+    "duration": null
+   },
+   {
+    "index": "7",
+    "name": "O_03",
+    "duration": null
+   },
+   {
+    "index": "8",
+    "name": "O,U,W",
+    "duration": null
+   },
+   {
+    "index": "9",
+    "name": "HAPPY_L_01",
+    "duration": null
+   },
+   {
+    "index": "10",
+    "name": "HAPPY_L_02",
+    "duration": null
+   },
+   {
+    "index": "11",
+    "name": "HAPPY_A_01",
+    "duration": null
+   },
+   {
+    "index": "12",
+    "name": "HAPPY_A_02",
+    "duration": null
+   },
+   {
+    "index": "13",
+    "name": "HAPPY_A_03",
+    "duration": null
+   },
+   {
+    "index": "14",
+    "name": "HAPPY_A_05",
+    "duration": null
+   },
+   {
+    "index": "15",
+    "name": "HAPPY_A,I",
+    "duration": null
+   },
+   {
+    "index": "16",
+    "name": "HAPPY_CH,S",
+    "duration": null
+   },
+   {
+    "index": "17",
+    "name": "SAD_REST",
+    "duration": null
+   },
+   {
+    "index": "18",
+    "name": "SAD_B",
+    "duration": null
+   },
+   {
+    "index": "19",
+    "name": "SAD_P,M",
+    "duration": null
+   },
+   {
+    "index": "20",
+    "name": "SAD_N",
+    "duration": null
+   },
+   {
+    "index": "21",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "22",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "23",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "24",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "25",
+    "name": "O,U",
+    "duration": null
+   },
+   {
+    "index": "26",
+    "name": "SAD_L_01",
+    "duration": null
+   },
+   {
+    "index": "27",
+    "name": "SAD_L_02",
+    "duration": null
+   },
+   {
+    "index": "28",
+    "name": "SAD_A_01",
+    "duration": null
+   },
+   {
+    "index": "29",
+    "name": "SAD_A_02",
+    "duration": null
+   },
+   {
+    "index": "30",
+    "name": "SAD_A_03",
+    "duration": null
+   },
+   {
+    "index": "31",
+    "name": "SAD_A_04",
+    "duration": null
+   },
+   {
+    "index": "32",
+    "name": "SAD_a,I",
+    "duration": null
+   },
+   {
+    "index": "33",
+    "name": "SAD_CH,S",
+    "duration": "4"
+   },
+   {
+    "index": "37",
+    "name": "TEETH_SMILE_01",
+    "duration": null
+   },
+   {
+    "index": "38",
+    "name": "OPEN_SMILE_02",
+    "duration": null
+   },
+   {
+    "index": "39",
+    "name": "TEETH_SAD_01",
+    "duration": null
+   },
+   {
+    "index": "40",
+    "name": "TEETH_SAD_02",
+    "duration": null
+   },
+   {
+    "index": "41",
+    "name": "OPEN_SAD_01",
+    "duration": null
+   },
+   {
+    "index": "42",
+    "name": "Pose_Extreme_Angry_01",
+    "duration": null
+   },
+   {
+    "index": "43",
+    "name": "Pose_extreme_angry_02",
+    "duration": null
+   },
+   {
+    "index": "44",
+    "name": "POse_extreme_happy_01",
+    "duration": null
+   },
+   {
+    "index": "45",
+    "name": "eating_mouth_01",
+    "duration": null
+   },
+   {
+    "index": "46",
+    "name": "GB200_CUTE_MOUTH_V001",
+    "duration": null
+   },
+   {
+    "index": "47",
+    "name": "GB200_SCARED_MOUTH_BIG_CHEEK_V001",
+    "duration": null
+   },
+   {
+    "index": "48",
+    "name": "GB200_WHISTELING__COLOSSUS_POSE_001",
+    "duration": "3"
+   },
+   {
+    "index": "51",
+    "name": "EXT_TEETH_SMILE_003",
+    "duration": null
+   },
+   {
+    "index": "52",
+    "name": "EXT_TEETH_SMILE_004_(better with bean eyes shape)",
+    "duration": null
+   },
+   {
+    "index": "53",
+    "name": "WHISTLING_MOUTH",
+    "duration": "26"
+   },
+   {
+    "index": "79",
+    "name": "HAPPY_TH_01",
+    "duration": null
+   },
+   {
+    "index": "80",
+    "name": "SAD_TH_01",
+    "duration": "25"
+   },
+   {
+    "index": "105",
+    "name": "HAPPY_REST",
+    "duration": null
+   },
+   {
+    "index": "106",
+    "name": "HAPPY_B",
+    "duration": null
+   },
+   {
+    "index": "107",
+    "name": "HAPPY_ P,M",
+    "duration": null
+   },
+   {
+    "index": "108",
+    "name": " ",
+    "duration": null
+   },
+   {
+    "index": "109",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "110",
+    "name": "O_01",
+    "duration": null
+   },
+   {
+    "index": "111",
+    "name": "O_02",
+    "duration": null
+   },
+   {
+    "index": "112",
+    "name": "O_03",
+    "duration": null
+   },
+   {
+    "index": "113",
+    "name": "O,U,W",
+    "duration": null
+   },
+   {
+    "index": "114",
+    "name": "HAPPY_L_01",
+    "duration": null
+   },
+   {
+    "index": "115",
+    "name": "HAPPY_L_02",
+    "duration": null
+   },
+   {
+    "index": "116",
+    "name": "HAPPY_A_01",
+    "duration": null
+   },
+   {
+    "index": "117",
+    "name": "HAPPY_A_02",
+    "duration": null
+   },
+   {
+    "index": "118",
+    "name": "HAPPY_A_03",
+    "duration": null
+   },
+   {
+    "index": "119",
+    "name": "HAPPY_A_05",
+    "duration": null
+   },
+   {
+    "index": "120",
+    "name": "HAPPY_A,I",
+    "duration": null
+   },
+   {
+    "index": "121",
+    "name": "HAPPY_CH,S",
+    "duration": null
+   },
+   {
+    "index": "122",
+    "name": "HAPPY_TH",
+    "duration": null
+   },
+   {
+    "index": "123",
+    "name": "HAPPY_S_02",
+    "duration": null
+   },
+   {
+    "index": "124",
+    "name": "SAD_REST",
+    "duration": null
+   },
+   {
+    "index": "125",
+    "name": "SAD_B",
+    "duration": null
+   },
+   {
+    "index": "126",
+    "name": "SAD_P,M",
+    "duration": null
+   },
+   {
+    "index": "127",
+    "name": "SAD_N.D",
+    "duration": null
+   },
+   {
+    "index": "128",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "129",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "130",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "131",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "132",
+    "name": "O,U",
+    "duration": null
+   },
+   {
+    "index": "133",
+    "name": "SAD_L_01",
+    "duration": null
+   },
+   {
+    "index": "134",
+    "name": "SAD_L_02",
+    "duration": null
+   },
+   {
+    "index": "135",
+    "name": "SAD_A_01",
+    "duration": null
+   },
+   {
+    "index": "136",
+    "name": "SAD_A_02",
+    "duration": null
+   },
+   {
+    "index": "137",
+    "name": "SAD_A_03",
+    "duration": null
+   },
+   {
+    "index": "138",
+    "name": "SAD_A_04",
+    "duration": null
+   },
+   {
+    "index": "139",
+    "name": "SAD_a,I",
+    "duration": null
+   },
+   {
+    "index": "140",
+    "name": "SAD_Th",
+    "duration": null
+   },
+   {
+    "index": "141",
+    "name": "SAD_CH,S",
+    "duration": "9"
+   },
+   {
+    "index": "150",
+    "name": "HAPPY_REST",
+    "duration": null
+   },
+   {
+    "index": "151",
+    "name": "HAPPY_B",
+    "duration": null
+   },
+   {
+    "index": "152",
+    "name": "HAPPY_ P,M",
+    "duration": null
+   },
+   {
+    "index": "153",
+    "name": "HAPPY_N,S",
+    "duration": null
+   },
+   {
+    "index": "154",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "155",
+    "name": "O_01",
+    "duration": null
+   },
+   {
+    "index": "156",
+    "name": "O_02",
+    "duration": null
+   },
+   {
+    "index": "157",
+    "name": "O_03",
+    "duration": null
+   },
+   {
+    "index": "158",
+    "name": "O,U,W",
+    "duration": null
+   },
+   {
+    "index": "159",
+    "name": "HAPPY_L_01",
+    "duration": null
+   },
+   {
+    "index": "160",
+    "name": "HAPPY_L_02",
+    "duration": null
+   },
+   {
+    "index": "161",
+    "name": "HAPPY_A_01",
+    "duration": null
+   },
+   {
+    "index": "162",
+    "name": "HAPPY_A_02",
+    "duration": null
+   },
+   {
+    "index": "163",
+    "name": "HAPPY_A_03",
+    "duration": null
+   },
+   {
+    "index": "164",
+    "name": "HAPPY_S",
+    "duration": null
+   },
+   {
+    "index": "165",
+    "name": "HAPPY_S_02",
+    "duration": null
+   },
+   {
+    "index": "166",
+    "name": "HAPPY_TH",
+    "duration": null
+   },
+   {
+    "index": "167",
+    "name": "SAD_REST",
+    "duration": null
+   },
+   {
+    "index": "168",
+    "name": "SAD_B",
+    "duration": null
+   },
+   {
+    "index": "169",
+    "name": "SAD_P,M",
+    "duration": null
+   },
+   {
+    "index": "170",
+    "name": "SAD_N",
+    "duration": null
+   },
+   {
+    "index": "171",
+    "name": "F",
+    "duration": null
+   },
+   {
+    "index": "172",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "173",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "174",
+    "name": "O",
+    "duration": null
+   },
+   {
+    "index": "175",
+    "name": "O,U",
+    "duration": null
+   },
+   {
+    "index": "176",
+    "name": "SAD_L_01",
+    "duration": null
+   },
+   {
+    "index": "177",
+    "name": "SAD_L_02",
+    "duration": null
+   },
+   {
+    "index": "178",
+    "name": "SAD_A_01",
+    "duration": null
+   },
+   {
+    "index": "179",
+    "name": "SAD_A_02",
+    "duration": null
+   },
+   {
+    "index": "180",
+    "name": "SAD_A_03",
+    "duration": null
+   },
+   {
+    "index": "181",
+    "name": "SAD_CH,S",
+    "duration": null
+   },
+   {
+    "index": "182",
+    "name": "SAD_CH,S_CUSHION",
+    "duration": null
+   },
+   {
+    "index": "183",
+    "name": "BIG_CHEEK_TH",
+    "duration": null
+   },
+   {
+    "index": "184",
+    "name": "S_02",
+    "duration": "46"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABELS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 14
+   },
+   {
+    "name": "ARM",
+    "color": "#FF0000",
+    "type": null,
+    "frames": 24
+   },
+   {
+    "name": "PROPS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 11
+   },
+   {
+    "name": "NOTES",
+    "color": "#FFFF4F",
+    "type": "guide",
+    "frames": 1
+   }
+  ],
+  "instances": [
+   {
+    "lib": "PROPS/SANDWICH",
+    "matrix": {
+     "a": "0.257125854492188",
+     "b": "-0.080596923828125",
+     "c": "0.080596923828125",
+     "d": "0.257125854492188",
+     "tx": "-70.5",
+     "ty": "30.45"
+    },
+    "pivot": {
+     "x": null,
+     "y": null
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   }
+  ],
+  "labels": [
+   {
+    "index": "25",
+    "name": "GB200_STD_HAND_EXPLAINING_V001",
+    "duration": null
+   },
+   {
+    "index": "26",
+    "name": "GB200_STD_SHRUG_SHOULDER_V001",
+    "duration": null
+   },
+   {
+    "index": "27",
+    "name": "GB200_POINTING_FINGER_V001",
+    "duration": null
+   },
+   {
+    "index": "28",
+    "name": "GB200_EATING_ARM_V001",
+    "duration": null
+   },
+   {
+    "index": "29",
+    "name": "GB200_ARMS_ON_TABLE_V001",
+    "duration": null
+   },
+   {
+    "index": "30",
+    "name": "GB200_EXT_FORCING_EXPLAINING_HANDS_V001",
+    "duration": null
+   },
+   {
+    "index": "31",
+    "name": "GB200_SHOUTING_ARM_V001",
+    "duration": null
+   },
+   {
+    "index": "32",
+    "name": "GB200_HAND_ON_TABLE_CHEEK_V001",
+    "duration": null
+   },
+   {
+    "index": "33",
+    "name": "GB200_POINTING_HAND_V002",
+    "duration": null
+   },
+   {
+    "index": "34",
+    "name": "GB200_SCARED_HAND_V001",
+    "duration": "20"
+   },
+   {
+    "index": "54",
+    "name": "GB200_GB_FIST_CLOSED_EXTREME_POSE_V001",
+    "duration": null
+   },
+   {
+    "index": "55",
+    "name": "GB200_GB_HAPPY_FIST_V001",
+    "duration": "35"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "L_LEGS",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 10
+   },
+   {
+    "name": "NOTES",
+    "color": "#4FFFFF",
+    "type": "guide",
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "LABELS_ARMS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 15
+   },
+   {
+    "name": "PROPS",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 5
+   },
+   {
+    "name": "ARM",
+    "color": "#FF0000",
+    "type": null,
+    "frames": 26
+   },
+   {
+    "name": "NOTES",
+    "color": "#4FFFFF",
+    "type": "guide",
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": [
+   {
+    "index": "24",
+    "name": "GB200_GB_FIST_CLOSED_PERS_V001",
+    "duration": null
+   },
+   {
+    "index": "25",
+    "name": "v",
+    "duration": null
+   },
+   {
+    "index": "26",
+    "name": "GB200_STD_SHRUG_SHOULDER_V001",
+    "duration": null
+   },
+   {
+    "index": "27",
+    "name": "GB200_POINTING_FINGER_V001",
+    "duration": null
+   },
+   {
+    "index": "28",
+    "name": "GB200_EATING_ARM_BEHIND_V001",
+    "duration": null
+   },
+   {
+    "index": "29",
+    "name": "GB200_ARMS_ON_TABLE_V001",
+    "duration": null
+   },
+   {
+    "index": "30",
+    "name": "GB200_EXT_FORCING_EXPLAINING_HANDS_V001",
+    "duration": null
+   },
+   {
+    "index": "31",
+    "name": "GB200_SHOUTING_HAND_BEHIND_V001",
+    "duration": null
+   },
+   {
+    "index": "32",
+    "name": "GB200_THINKING_HAND_V001",
+    "duration": null
+   },
+   {
+    "index": "33",
+    "name": "GB200_POINTING_HAND_V002",
+    "duration": null
+   },
+   {
+    "index": "34",
+    "name": "GB200_SCARED_HAND_V002",
+    "duration": "19"
+   },
+   {
+    "index": "53",
+    "name": "GB200_HAND_ON_FOREHEAD_V001",
+    "duration": null
+   },
+   {
+    "index": "54",
+    "name": "GB200_GB_FIST_CLOSED_EXTREME_POSE_V001",
+    "duration": null
+   },
+   {
+    "index": "55",
+    "name": "GB200_GB_HAPPY_FIST_V001",
+    "duration": "34"
+   }
+  ]
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "R_LEG",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 10
+   },
+   {
+    "name": "NOTES",
+    "color": "#FF4FFF",
+    "type": "guide",
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 7
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GUMBALL_PUPPET_001": {
+  "file": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GUMBALL_PUPPET_001.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "POSES_LABELS",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 13
+   },
+   {
+    "name": "GB200_GB_R_ARM_OL",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 19
+   },
+   {
+    "name": "ROUGH_POSES",
+    "color": "#FF4F4F",
+    "type": "guide",
+    "frames": 18
+   },
+   {
+    "name": "GB200_GB_R_LEG_FRONT",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_L_LEG_FRONT",
+    "color": "#FF800A",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_L_ARM_FRONT",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 27
+   },
+   {
+    "name": "HIDE_NECK",
+    "color": "#FF0000",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_HEADCOMP_",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 22
+   },
+   {
+    "name": "GB200_GB_BODYCOMP",
+    "color": "#FFFF4F",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_L_ARM_BEHIND",
+    "color": "#FF4F4F",
+    "type": null,
+    "frames": 17
+   },
+   {
+    "name": "GB200_GB_L_LEG",
+    "color": "#9933CC",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_L_LEG",
+    "color": "#4FFFFF",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_R_LEG",
+    "color": "#808080",
+    "type": null,
+    "frames": 16
+   },
+   {
+    "name": "GB200_GB_R_ARM",
+    "color": "#4F80FF",
+    "type": null,
+    "frames": 29
+   },
+   {
+    "name": "GB200_GB_TAIL",
+    "color": "#FF4FFF",
+    "type": null,
+    "frames": 15
+   }
+  ],
+  "instances": [
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.15",
+     "ty": "61.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.55",
+     "ty": "-37.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.55",
+     "ty": "-37.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "10",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-102.55",
+     "ty": "-40.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "24",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.55",
+     "ty": "-37.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "25",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.55",
+     "ty": "-37.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "26",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-101.75",
+     "ty": "-34.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "29",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-101.75",
+     "ty": "-34.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "32",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.15",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.15",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "28",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-97.35",
+     "ty": "-25.9"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": "0.999923706054688",
+     "b": "0.0087432861328125",
+     "c": "-0.0087432861328125",
+     "d": "0.999923706054688",
+     "tx": "-109.35",
+     "ty": "-34.8"
+    },
+    "pivot": {
+     "x": "2.6",
+     "y": "21.05"
+    },
+    "firstFrame": "54",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-97.9",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-97.9",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "30",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-98.3",
+     "ty": "-38"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "31",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-98.3",
+     "ty": "-38"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-107.9",
+     "ty": "-53.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "55",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.98443603515625",
+     "b": "0.166122436523438",
+     "c": "-0.166122436523438",
+     "d": "0.98443603515625",
+     "tx": "-168.7",
+     "ty": "-168.2"
+    },
+    "pivot": {
+     "x": "91.3",
+     "y": "152.7"
+    },
+    "firstFrame": "11",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-97.9",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "34",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-271.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": null,
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-271.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "17",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-284.95",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-284.95",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "92",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.91278076171875",
+     "b": "-0.396347045898438",
+     "c": "0.396347045898438",
+     "d": "0.91278076171875",
+     "tx": "-387.65",
+     "ty": "-153.6"
+    },
+    "pivot": {
+     "x": "156.05",
+     "y": "225.4"
+    },
+    "firstFrame": "86",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.9796142578125",
+     "b": "-0.186508178710938",
+     "c": "0.186508178710938",
+     "d": "0.9796142578125",
+     "tx": "-322.15",
+     "ty": "-194.05"
+    },
+    "pivot": {
+     "x": "140.9",
+     "y": "227.4"
+    },
+    "firstFrame": "85",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.997482299804688",
+     "b": "0.044921875",
+     "c": "-0.044921875",
+     "d": "0.997482299804688",
+     "tx": "-224.75",
+     "ty": "-245.05"
+    },
+    "pivot": {
+     "x": "125.75",
+     "y": "226.65"
+    },
+    "firstFrame": "90",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-327.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "87",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-327.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "88",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-327.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "95",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.987228393554688",
+     "b": "-0.155548095703125",
+     "c": "0.155548095703125",
+     "d": "0.987228393554688",
+     "tx": "-327.35",
+     "ty": "-247.15"
+    },
+    "pivot": {
+     "x": "127.7",
+     "y": "224.45"
+    },
+    "firstFrame": "93",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.9691162109375",
+     "b": "-0.241836547851563",
+     "c": "0.241836547851563",
+     "d": "0.9691162109375",
+     "tx": "-348.1",
+     "ty": "-159.2"
+    },
+    "pivot": {
+     "x": "144.95",
+     "y": "224.45"
+    },
+    "firstFrame": "91",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.985809326171875",
+     "b": "-0.158950805664063",
+     "c": "0.158950805664063",
+     "d": "0.985809326171875",
+     "tx": "-354.55",
+     "ty": "-299.55"
+    },
+    "pivot": {
+     "x": "151.75",
+     "y": "231.5"
+    },
+    "firstFrame": "33",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.970718383789063",
+     "b": "0.224212646484375",
+     "c": "-0.224212646484375",
+     "d": "0.970718383789063",
+     "tx": "-168.75",
+     "ty": "-360.3"
+    },
+    "pivot": {
+     "x": "149.25",
+     "y": "226.55"
+    },
+    "firstFrame": "90",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.993820190429688",
+     "b": "-0.103607177734375",
+     "c": "0.103607177734375",
+     "d": "0.993820190429688",
+     "tx": "-247.55",
+     "ty": "-247.2"
+    },
+    "pivot": {
+     "x": "141.6",
+     "y": "228.35"
+    },
+    "firstFrame": "32",
+    "loop": "play once",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_HEADCOMP/GB200_GB_HEADCOMP",
+    "matrix": {
+     "a": "0.997482299804688",
+     "b": "0.044921875",
+     "c": "-0.044921875",
+     "d": "0.997482299804688",
+     "tx": "-224.75",
+     "ty": "-245.05"
+    },
+    "pivot": {
+     "x": "125.75",
+     "y": "226.65"
+    },
+    "firstFrame": "94",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-55.6"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-55.6"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-55.6"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": "0.992294311523438",
+     "b": "-0.117782592773438",
+     "c": "0.117782592773438",
+     "d": "0.992294311523438",
+     "tx": "-179.9",
+     "ty": "-34.25"
+    },
+    "pivot": {
+     "x": "37.55",
+     "y": "125.2"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-18.8"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-18.8"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-144.95",
+     "ty": "-53.6"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": "0.99761962890625",
+     "b": "-0.06561279296875",
+     "c": "0.06561279296875",
+     "d": "0.99761962890625",
+     "tx": "-166.65",
+     "ty": "-15"
+    },
+    "pivot": {
+     "x": "34.65",
+     "y": "121.85"
+    },
+    "firstFrame": "7",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": "0.99761962890625",
+     "b": "-0.06561279296875",
+     "c": "0.06561279296875",
+     "d": "0.99761962890625",
+     "tx": "-179.3",
+     "ty": "-125.3"
+    },
+    "pivot": {
+     "x": "34.65",
+     "y": "121.85"
+    },
+    "firstFrame": "8",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": "0.99761962890625",
+     "b": "-0.06561279296875",
+     "c": "0.06561279296875",
+     "d": "0.99761962890625",
+     "tx": "-179.3",
+     "ty": "-125.3"
+    },
+    "pivot": {
+     "x": "34.65",
+     "y": "121.85"
+    },
+    "firstFrame": "9",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_BODYCOMP",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-162.2",
+     "ty": "-50.8"
+    },
+    "pivot": {
+     "x": "37.5",
+     "y": "125.15"
+    },
+    "firstFrame": "10",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-101.55",
+     "ty": "-35.6"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.15",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-107.15",
+     "ty": "-29.2"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": "0.999923706054688",
+     "b": "0.0087432861328125",
+     "c": "-0.0087432861328125",
+     "d": "0.999923706054688",
+     "tx": "-109.35",
+     "ty": "-34.8"
+    },
+    "pivot": {
+     "x": "2.6",
+     "y": "21.05"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-103.15",
+     "ty": "-36.4"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "7",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-126.25",
+     "ty": "-155.45"
+    },
+    "pivot": {
+     "x": "13",
+     "y": "8.25"
+    },
+    "firstFrame": "8",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": "0.984161376953125",
+     "b": "0.171707153320313",
+     "c": "-0.171707153320313",
+     "d": "0.984161376953125",
+     "tx": "-122.1",
+     "ty": "-170.55"
+    },
+    "pivot": {
+     "x": "13.05",
+     "y": "8.15"
+    },
+    "firstFrame": "9",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_ARM",
+    "matrix": {
+     "a": "0.984161376953125",
+     "b": "0.171707153320313",
+     "c": "-0.171707153320313",
+     "d": "0.984161376953125",
+     "tx": "-122.1",
+     "ty": "-170.55"
+    },
+    "pivot": {
+     "x": "13.05",
+     "y": "8.15"
+    },
+    "firstFrame": "34",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-125.3",
+     "ty": "69.6"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "69.6"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "7",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "-33.15"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "8",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_L_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-124.5",
+     "ty": "66.4"
+    },
+    "pivot": {
+     "x": "10.55",
+     "y": "3.35"
+    },
+    "firstFrame": "9",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.95",
+     "ty": "65.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.15",
+     "ty": "64.4"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.15",
+     "ty": "61.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-138.75",
+     "ty": "61.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-155.55",
+     "ty": "64.4"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.95",
+     "ty": "65.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.95",
+     "ty": "65.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "7",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.95",
+     "ty": "-50.85"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "8",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_LEG",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-157.95",
+     "ty": "65.2"
+    },
+    "pivot": {
+     "x": "25.5",
+     "y": "4.25"
+    },
+    "firstFrame": "9",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-147.4",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-147.4",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "24",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-141.8",
+     "ty": "-32.75"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "25",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-141.8",
+     "ty": "-32.75"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "26",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-147.4",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "27",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-147.4",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "32",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-148.2",
+     "ty": "-31.15"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-148.2",
+     "ty": "-31.15"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "29",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-148.2",
+     "ty": "-31.55"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-148.2",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "28",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-148.2",
+     "ty": "-31.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.989486694335938",
+     "b": "0.140625",
+     "c": "-0.140625",
+     "d": "0.989486694335938",
+     "tx": "-137.15",
+     "ty": "-23.85"
+    },
+    "pivot": {
+     "x": "-58.6",
+     "y": "-2.6"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.989486694335938",
+     "b": "0.140625",
+     "c": "-0.140625",
+     "d": "0.989486694335938",
+     "tx": "-137.15",
+     "ty": "-23.85"
+    },
+    "pivot": {
+     "x": "-58.6",
+     "y": "-2.6"
+    },
+    "firstFrame": "53",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-151.4",
+     "ty": "-23.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.997802734375",
+     "b": "0.0531005859375",
+     "c": "-0.0531005859375",
+     "d": "0.997802734375",
+     "tx": "-126.7",
+     "ty": "-36.75"
+    },
+    "pivot": {
+     "x": "14.9",
+     "y": "23.3"
+    },
+    "firstFrame": "54",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.997802734375",
+     "b": "0.0531005859375",
+     "c": "-0.0531005859375",
+     "d": "0.997802734375",
+     "tx": "-126.7",
+     "ty": "-36.75"
+    },
+    "pivot": {
+     "x": "14.9",
+     "y": "23.3"
+    },
+    "firstFrame": "7",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-138.15",
+     "ty": "-21.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-137.65",
+     "ty": "-19.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "30",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-132.85",
+     "ty": "-21.55"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "31",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-132.85",
+     "ty": "-21.55"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "33",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "1.03898620605469",
+     "b": "0.124359130859375",
+     "c": "-0.124359130859375",
+     "d": "1.03898620605469",
+     "tx": "-154.45",
+     "ty": "-39.55"
+    },
+    "pivot": {
+     "x": "-13",
+     "y": "44.65"
+    },
+    "firstFrame": "55",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-143.4",
+     "ty": "-21.95"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "8",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-166.5",
+     "ty": "-153.8"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "9",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.956405639648438",
+     "b": "0.287368774414063",
+     "c": "-0.287368774414063",
+     "d": "0.956405639648438",
+     "tx": "-162.15",
+     "ty": "-181.65"
+    },
+    "pivot": {
+     "x": "9.55",
+     "y": "0.6"
+    },
+    "firstFrame": "10",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_R_ARM",
+    "matrix": {
+     "a": "0.992507934570313",
+     "b": "0.118789672851563",
+     "c": "-0.118789672851563",
+     "d": "0.992507934570313",
+     "tx": "-132.85",
+     "ty": "-21.55"
+    },
+    "pivot": {
+     "x": "9.5",
+     "y": "0.55"
+    },
+    "firstFrame": "34",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-96.65",
+     "ty": "63.6"
+    },
+    "pivot": {
+     "x": "-15.3",
+     "y": "-16.1"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-96.65",
+     "ty": "63.6"
+    },
+    "pivot": {
+     "x": "-1.25",
+     "y": "-0.05"
+    },
+    "firstFrame": "1",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-96.65",
+     "ty": "63.6"
+    },
+    "pivot": {
+     "x": "-1.25",
+     "y": "-0.05"
+    },
+    "firstFrame": "2",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-96.65",
+     "ty": "63.6"
+    },
+    "pivot": {
+     "x": "-1.25",
+     "y": "-0.05"
+    },
+    "firstFrame": "3",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": "0.995346069335938",
+     "b": "0.016632080078125",
+     "c": "-0.016632080078125",
+     "d": "0.995346069335938",
+     "tx": "-96.6",
+     "ty": "66.95"
+    },
+    "pivot": {
+     "x": "-3.6",
+     "y": "7.15"
+    },
+    "firstFrame": "4",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-96.65",
+     "ty": "65.75"
+    },
+    "pivot": {
+     "x": "1.95",
+     "y": "27.15"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": "0.946563720703125",
+     "b": "-0.317459106445313",
+     "c": "0.317459106445313",
+     "d": "0.946563720703125",
+     "tx": "-98.45",
+     "ty": "55.65"
+    },
+    "pivot": {
+     "x": "0.3",
+     "y": "22.35"
+    },
+    "firstFrame": "5",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": null,
+     "b": null,
+     "c": null,
+     "d": null,
+     "tx": "-94.6",
+     "ty": "69.2"
+    },
+    "pivot": {
+     "x": "1.95",
+     "y": "27.15"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": "0.747955322265625",
+     "b": "0.660232543945313",
+     "c": "-0.660232543945313",
+     "d": "0.747955322265625",
+     "tx": "-117.25",
+     "ty": "92.4"
+    },
+    "pivot": {
+     "x": "28.15",
+     "y": "-15.45"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": "0.989776611328125",
+     "b": "0.11016845703125",
+     "c": "-0.11016845703125",
+     "d": "0.989776611328125",
+     "tx": "-126.7",
+     "ty": "6.55"
+    },
+    "pivot": {
+     "x": "22.75",
+     "y": "-19.7"
+    },
+    "firstFrame": "6",
+    "loop": "single frame",
+    "name": null
+   },
+   {
+    "lib": "GB200_GB_ORIGINAL_PUPPET_V001/GB200_GB_TAIL",
+    "matrix": {
+     "a": "0.486419677734375",
+     "b": "-0.865325927734375",
+     "c": "0.865325927734375",
+     "d": "0.486419677734375",
+     "tx": "-93.85",
+     "ty": "62.95"
+    },
+    "pivot": {
+     "x": "-4.4",
+     "y": "-1.25"
+    },
+    "firstFrame": null,
+    "loop": "single frame",
+    "name": null
+   }
+  ],
+  "labels": [
+   {
+    "index": "0",
+    "name": "GB002_STD_STAND_UP",
+    "duration": "29"
+   },
+   {
+    "index": "29",
+    "name": "GB200_STD_SOFA_SITING_001",
+    "duration": "9"
+   },
+   {
+    "index": "38",
+    "name": "GB200_STD_CHAIR_SITTING_001",
+    "duration": "6"
+   },
+   {
+    "index": "44",
+    "name": "GB200_STD_SOFA_SITTING_002",
+    "duration": "3"
+   },
+   {
+    "index": "47",
+    "name": "GB200_STD_SAD_001",
+    "duration": "6"
+   },
+   {
+    "index": "53",
+    "name": "GB200_STD_BEND_LEGS_001",
+    "duration": "3"
+   },
+   {
+    "index": "56",
+    "name": "GB200_EXT_HAPPY",
+    "duration": "6"
+   },
+   {
+    "index": "62",
+    "name": "GB200_EXT_ANGRY",
+    "duration": "15"
+   },
+   {
+    "index": "77",
+    "name": "GB200_EXT_SUPER_CUTE",
+    "duration": "3"
+   },
+   {
+    "index": "80",
+    "name": "GB200__SQUASH",
+    "duration": "3"
+   },
+   {
+    "index": "83",
+    "name": "GB200_RUN",
+    "duration": "6"
+   },
+   {
+    "index": "89",
+    "name": "GB200_WALK",
+    "duration": "3"
+   },
+   {
+    "index": "92",
+    "name": "GB200_SCARED_POSE_V001",
+    "duration": "3"
+   }
+  ]
+ },
+ "PROPS/SANDWICH": {
+  "file": "PROPS/SANDWICH.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 2",
+    "color": "#9933CC",
+    "type": "mask",
+    "frames": 2
+   },
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 2
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 1.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 2": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 2.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 3": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 3.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 4": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 4.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 5": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 5.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 6": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 6.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 7": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 7.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 8": {
+  "file": "REF/EXTRAS/TWEEN_FOR_BLINK_and_eating_cycle/Tween 8.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/TEMPLATE/GB200_ASSETT_CONTAINER": {
+  "file": "REF/TEMPLATE/GB200_ASSETT_CONTAINER.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ },
+ "REF/TEMPLATE/LINES": {
+  "file": "REF/TEMPLATE/LINES.xml",
+  "type": "graphic",
+  "layers": [
+   {
+    "name": "Layer 1",
+    "color": "#4FFF4F",
+    "type": null,
+    "frames": 1
+   }
+  ],
+  "instances": [],
+  "labels": []
+ }
+}
