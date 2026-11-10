@@ -297,3 +297,40 @@ design detail (wave/star graphic). Parent-checked: reads true.
 **Stats Law in force — AGE/HEIGHT printed BLANK on the sheet** (no
 published values found; estimates only if owner wants them labeled).
 Owner verdict pending.
+
+## JANAE PAGE RESEARCH (browser-verified 2026-11-10, her profile
+facebook.com/kiyanna.vanenburg.5, read-only)
+- Full name on profile: "Janae Vanenburg II (Big Fat Shawty)" —
+  alias **Big Fat Shawty**. Birthday **July 27** (year not public).
+  Born and lives in Brooklyn. Single. Digital creator.
+- **BRAND CORRECTION:** the "Stargirl / cherrykitten" names in the
+  owner's screenshots are NOT her brand — page search finds no
+  Stargirl; the one storefront link on her page (thesquarecomics
+  .shop) is a shared post, not hers. **Her actual label: BIG FAT
+  NAILZ** (her press-on nail sets; her cartoon avatar wears it on a
+  belt). The BUCKLES have no brand name and no shop — commission-only,
+  price by private quote, never published.
+- BUCKLE CLOUT (her posts): started posting buckles Feb 2026-era
+  ("getting back into art"); first sale Feb 26; **TiaCorine asked
+  for one (Apr 11, 859 reactions) and wore it at PuffCon (Oct 5, 1K
+  reactions)**; **custom buckles made for RIHANNA (May 28, 606
+  reactions)**. Jun 8: "so bored with making these belt buckles" —
+  the run may be winding down. Resin artist since 2020 (ashtrays,
+  dolls before buckles).
+- ALSO: a SINGER/performer (PuffCon stage, pink bob wig, mic;
+  "i'm a singer" keyboard post; 2 a.m. comedy club). Baking content,
+  sticker sheets, perfume posts, body-positivity ("I don't wanna be
+  skinny"). 2019, in her own words: "Everybody keeps calling me an
+  anime character at work, even the customers."
+- BUCKLE STYLE (for the secondary language): palm-sized oval resin
+  faces on silver oval frames, wide studded belts; grotesque-cute
+  doll faces — huge puffy 3D cheeks, oversized glossy lips, wide-set
+  eyes, long lashes, button noses; spiky mohawk/puff hair, small
+  crowns, a graffiti-tag durag; big 3D yellow stars, candy balls,
+  pink swirl lollipops, hearts, smiley cheek decals, scribble cheek
+  graffiti; candy palette (hot pink, coral, mint, yellow); HIGH-GLOSS
+  wet-look finish is her default.
+- New refs filed: janae-buckle-rihanna.jpg, janae-buckle-graffiti-
+  durag.jpg, janae-buckle-tiacorine.jpg, janae-vanenburg-puffcon.jpg
+  (pink wig + mic + her own star buckle on a "FREAKY" studded belt),
+  janae-vanenburg-profile.jpg (silver-green hair, current pfp).
