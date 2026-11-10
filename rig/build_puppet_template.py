@@ -246,6 +246,15 @@ def draw_strokes(ob, layer, frame_no, strokes, group):
         st = dr.strokes[si]
         st.material_index = s.get("mat", 0)
         st.cyclic = s.get("cyclic", False)
+        # GPv3 (Blender >= 5.1): fill is geometry, not material. A curve only
+        # fills when its fill_id != 0 (Blender developer docs, GP release
+        # notes). Unique id per stroke so overlapping shapes in one drawing
+        # don't punch even-odd holes in each other.
+        matname = [k for k, v in MI.items() if v == s.get("mat", 0)][0]
+        if matname != "INK":
+            st.fill_id = si + 1
+        if matname in ("PUPIL", "BLUSH"):
+            st.hide_stroke = True
         for p in s["pts"]:
             pos.data[idx].vector = p
             try: st.points[idx - sum(len(x["pts"]) for x in strokes[:si])].radius = s.get("radius", 0.008)
