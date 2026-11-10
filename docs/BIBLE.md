@@ -203,3 +203,47 @@ photos, 2026-11-10 10:25 CT, owner-ordered)
 - WARDROBE CONFIRMED REAL: Outfit A (black dress, white filigree)
   is a real dress she owns (blue-hair mirror photo). Also real: the
   bell choker (bells + big gem) with anime tee + fishnet sleeves.
+
+## LIKENESS METHOD — RESEARCHED STANDARD (2026-11-10, deep research
+filed; full report in workspace research_notes +
+anime-likeness-industry-methods page)
+VERDICT: every professional route locks likeness ONCE into a
+reusable asset; all later work answers to it.
+- Rotoscoping is NOT the sheet method (motion only; Disney rejected
+  it as stiff; Flowers of Evil's full rotoscope drew uncanny
+  reviews). Character building = PHOTO REFERENCE drawing.
+- TRADITIONAL LOCK = SETTEI package: proportion/height chart, 5-view
+  turnaround, face construction rules (her eyeliner-wing geometry
+  legislated as a RULE), 8-10 expressions + mouth chart, hair as
+  fixed named clumps, costume/props breakdown, color codes
+  (lit+shadow, day/night), line-weight + do/don't notes. A chief
+  animation director (sosakkan role = parent review here) corrects
+  all work back on-model.
+- ITO FORMULA: strikingly SIMPLE beauty design + ONE identity
+  anchor (Tomie's mole) + detail density added AROUND it as a
+  separate pass, close-ups only. Her anchor class: the wing +
+  under-eye marks. STOP over-designing her base face.
+- AI STANDARD: adapters are bootstrap, not the lock. PuLID scored
+  best (0.733 face-sim) > InstantID 0.725 > IP-Adapter 0.619.
+  img2img photo-to-anime denoise 0.45-0.6 + Lineart/Canny ControlNet.
+- PRODUCTION LOCK = PERSONAL LoRA v2: v1 from photos (optional)
+  -> generate/curate/hand-fix 15-25 APPROVED anime portraits ->
+  v2 trained on those on an anime base (Illustrious/NoobAI),
+  kohya-ss, rank 24-32, LR 1e-4, ~1,200-1,600 steps, test at
+  0.6/0.8/1.0. 15-20 images is the sweet spot; variety > quantity.
+  CRITICAL FOR TAMMY: hair color varies across her photos, so hair
+  MUST be captioned per-image or it bakes into identity mush.
+- COMPUTE: SDXL inference 8-12GB VRAM; LoRA training ~16GB workable
+  (Kaggle T4 = the lane), 24GB comfortable. Free Horde/Spaces =
+  inference/testing only; training has no good fully-free route.
+- LICENCE FLAG (honest, re-verify before release): InsightFace-based
+  adapters (FaceID/InstantID/PuLID-FLUX/PhotoMaker V2) carry
+  non-commercial terms — matters for a monetized series; PhotoMaker
+  V1 is the reported exception.
+PIPELINE ADOPTED: Phase 0 curate photos + hero ref (DONE: 17 refs)
+-> Phase 1 canon face decisions on paper (face spec = done) ->
+Phase 2 bootstrap portraits (ComfyUI img2img ~0.5 denoise + control
++ PuLID ~0.7; 40-80 generated, curate 15-25) -> Phase 3 LoRA v2 ->
+Phase 4 full settei generated FROM the frozen LoRA + hand finish ->
+Phase 5 per-shot LoRA @0.8 + control, adapters only as close-up
+boosters, Ito detail pass last.
