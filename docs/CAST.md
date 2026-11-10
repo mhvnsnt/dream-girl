@@ -286,3 +286,12 @@ matted rainbow hair, blood, tattered fishnet, ruins). Parent-checked:
 forms read true to his posts; Ito horror detail lands on the zombie.
 FLAG: generator invented "Height 6'1, Age 28" again — NOT canon.
 Owner verdict pending.
+
+## MONTRAY DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
+B&W manga on pink: mid-trick at the bowl lip, shirtless, dreads flying
+(from his 2018 bowl photo) + teacher look (white patched jumpsuit,
+Champions cap, arms open) + yellow-headwrap head study + skateboard
+design detail (wave/star graphic). Parent-checked: reads true.
+**Stats Law in force — AGE/HEIGHT printed BLANK on the sheet** (no
+published values found; estimates only if owner wants them labeled).
+Owner verdict pending.
