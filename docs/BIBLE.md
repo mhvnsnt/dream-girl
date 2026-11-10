@@ -69,6 +69,21 @@ that's the look"). Pipeline:
    only through the INTRO and TRANSITIONS; the episodes themselves
    are full anime.
 
+## DARKNESS & LIGHTING LANGUAGE (owner, 2026-11-10 16:30 CT)
+An UNDERLYING THEME / universal visual language for the show's
+dark pole — the **Junji Ito** side of the stack (owner correction
+2026-11-10 16:31 CT: "Junji Ito, not Jujutsu"): **Tokyo Ghoul +
+Psycho-Pass-style darkness and lighting, done the 2D anime way**
+— deep drowned-out darks,
+colors swallowed by shadow, hard dramatic light. It sits UNDER
+and AGAINST the show's other pole: bright, washed-out, old-school
+pastel Sanrio color. The two poles are the show's light grammar:
+diary-bright pastel by default; when a scene goes dark, the
+Ghoul/Psycho-Pass darkness takes the colors down with it.
+STYLE ONLY — this is NOT a setting change: no cyberpunk, no
+futurism; the world stays the diary world. (Owner named it
+"Cyber Pass" — Psycho-Pass is the reference he means.)
+
 ## STATS LAW (owner, 2026-11-10 09:45 CT)
 **No made-up stats on any sheet or doc.** Height: use it if the
 person publishes it, research it if findable, otherwise an ESTIMATE
