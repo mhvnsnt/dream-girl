@@ -445,3 +445,17 @@ performer singing, apron artist holding a glossy buckle). Winged
 liner, hoops, nose piercing, star-buckle belt throughout; buckle
 product row kept; skin tone consistent; no stats. Owner verdict
 pending.
+
+## TAMMY SHEET v3 (2026-11-10, per eye ruling + body + skin laws)
+Built from her close-up photo + the v1 sheet as eye reference:
+- EYES: v1 style restored — very large, round, glossy, sparkle
+  highlights, thick lashes, on the more detailed face. ✓
+- MAKEUP SYSTEM: heavy blush across cheeks + nose bridge, arched
+  brows, cross tattoo, gems, nose piercing. ✓
+- BODY: main figure now thick — full bust, thick thighs, off-
+  shoulder knit (Outfit B). ✓
+- SKIN: main figure + head study hold her warm brown. PARTIAL
+  DEFECT (parent-flagged): the small pastel-pink hair study still
+  drifts lighter than the blue/black studies — less severe than v2,
+  not zero. Skin-Tone Lock not yet fully obeyed in that one cell.
+Owner verdict pending.
