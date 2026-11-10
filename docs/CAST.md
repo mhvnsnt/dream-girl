@@ -284,8 +284,10 @@ Cuban chain, black-liquid drip, wild grin) / WIGGED (rainbow wig, cowboy
 hat, Scream tee, layered chains) / DEADBEAU (grey-green decaying skin,
 matted rainbow hair, blood, tattered fishnet, ruins). Parent-checked:
 forms read true to his posts; Ito horror detail lands on the zombie.
-FLAG: generator invented "Height 6'1, Age 28" again — NOT canon.
-Owner verdict pending.
+STATS (per amended Stats Law): Height 6'1" + Age 28 = ADOPTED
+ESTIMATES (owner: height "sounds realistic, he may be taller").
+Owner verdict 09:50 CT: sheet APPROVED as his lock-in look; scene
+variant + zombie-face fix + black-blood law in the Bible.
 
 ## MONTRAY DESIGN SHEET v1 (generated 2026-11-10, dream-girl repo designs/)
 B&W manga on pink: mid-trick at the bowl lip, shirtless, dreads flying

@@ -76,3 +76,24 @@ is allowed but must be LABELED as an estimate. Age: NEVER guessed —
 researched if findable, otherwise left blank/unknown. The invented
 ages/heights the generator put on the Quezada + Dion v1 sheets are
 void under this law.
+
+## DION STYLE VARIANT (owner, 2026-11-10 09:50 CT)
+Sheet v1 is APPROVED as his lock-in look — the DURAG/BASE form is the
+reference standard ("that one's real good"). Scenes may push him
+further: **Junji Ito detail + Orochimaru's androgynous stylization**
+in some shots — but ALWAYS still looking like HIM (this sheet's face).
+- ZOMBIE FORM CORRECTION: DEADBEAU's face must look MORE like the
+  base form's face and LESS zombified — he stays recognizably Dion.
+- **DION BLOOD LAW: blood from Dion is BLACK at all times, in every
+  form including zombie.** The only RED blood is when he BITES
+  someone — the bite's blood. His own blood = the black liquid.
+
+## STATS LAW — AMENDMENT (owner, 2026-11-10 09:51 CT, supersedes the
+hard version above)
+Research first, always. If the real value cannot be found, the
+sheet's generated figure MAY be adopted as the working number —
+labeled ESTIMATE everywhere it appears, never stated as fact.
+Dion: height 6'1" adopted as estimate (owner: "sounds realistic for
+him — he may be taller"). Dion age 28 / Quezada age 24 / Quezada
+182 cm: adopted estimates pending research. Terico's DOB (Feb 4
+1992) is RESEARCHED from his page, not an estimate.
