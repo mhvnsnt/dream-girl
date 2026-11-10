@@ -394,3 +394,23 @@ comedy gold; sheet received with delight.
 went WAY too generic-anime vs the guys' sheets. Her real face is
 already anime enough — v2 must hold her actual likeness with the
 detailed Ito-grade linework, not a generic cute anime face.
+
+## TERICO SHEET v2 (2026-11-10, from OWNER-SENT real photos)
+Diary-style sheet: MAIN = his plaid flannel on the wooden bridge
+(the actual photo, pose included), heavyset build, full beard, short
+fade / CASUAL = grey hoodie + black cap mirror selfie / DRESSED-UP =
+leather jacket + bow tie + vinyl under stage lights / silver ingot
+REFINED + motto verbatim. NO DRAG anywhere. Birthdate researched,
+height blank. FLAW: profile box prints "Age: 31" — wrong again (he
+is 34; generator age arithmetic is unreliable — birthdate on the
+sheet is correct; strike/fix the age line in any v3). Owner verdict
+pending.
+
+## TAMMY SHEET v2 (2026-11-10, likeness redo per owner order)
+Rebuilt from her blue close-up ref with detailed Ito-grade linework:
+face is more individual (brows, lashes, nose hoop, gems, cross
+tattoo), detailed hands/rings/coffin nails, richer room glimpse,
+screentone-blush head study, hair studies more distinct (RED *RARE*
+reads fierce). Diary-page presentation kept; age 31 researched;
+height blank; alias-origin line still sheet flavor, not canon.
+Owner verdict pending.
