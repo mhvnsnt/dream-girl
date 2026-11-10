@@ -374,3 +374,23 @@ her where the guys render B&W — fitting: she is the center.
 FLAG: one personality note invents an origin for the "Worm Ugly"
 alias ("early self-deprecating sketch handle") — sheet flavor, NOT
 canon, unless owner adopts it. Owner verdict pending.
+
+## CORRECTIONS — OWNER, 2026-11-10 ~10:01-10:03 CT
+**TERICO RESEARCH ERROR (owner-corrected):** the "drag performer"
+material in his file was WRONG — those images on his page are MEME
+pictures / other people he posts, NOT him in drag. **Terico does NOT
+do drag; drag is REMOVED from his character.** Real Terico (owner-
+sent photos, filed as terico-vega-real-*): heavier build than the v1
+sheet drew him, full thick beard, short fade. His public photos show
+him with a male partner (owner's read: he seems gay) — consistent
+with "in a relationship" on his profile. Sheet v1 is SUPERSEDED —
+kept on file per owner ("save the image for maybe later") but it is
+NOT his look. v2 ordered from the real photos.
+**BOOCHIE:** owner laughed hard at the bottom-left scheming
+expression study — "that facial expression is funny as hell, and his
+name is funny as hell all together." Expression + name land as
+comedy gold; sheet received with delight.
+**TAMMY SHEET v1 = START DRAFT ONLY (owner):** likeness dumbed down,
+went WAY too generic-anime vs the guys' sheets. Her real face is
+already anime enough — v2 must hold her actual likeness with the
+detailed Ito-grade linework, not a generic cute anime face.
