@@ -254,7 +254,7 @@ def draw_strokes(ob, layer, frame_no, strokes, group):
         matname = [k for k, v in MI.items() if v == s.get("mat", 0)][0]
         if matname != "INK":
             st.fill_id = si + 1
-            st.fill_color = MATS[matname]["fill"]
+            st.fill_color = FILLS[matname]
         if matname in ("PUPIL", "BLUSH"):
             st.hide_stroke = True
         for p in s["pts"]:
@@ -301,6 +301,7 @@ def quad(pts, z):
 # ----------------------------------------------------------------------------
 MATS = None
 MI = {}
+FILLS = {}
 
 def build_materials():
     global MATS, MI
@@ -319,6 +320,7 @@ def build_materials():
     MATS = []
     for i, (n, kw) in enumerate(defs):
         MATS.append(gp_material("MAT_" + n, **kw)); MI[n] = i
+        FILLS[n] = kw.get("fill")
     return MATS
 
 def S(pts, mat, cyclic=True, radius=0.0075):
@@ -444,7 +446,9 @@ def build_view(view, rig, mats, art):
     # BODY
     ob = new_gp(f"GP_{view}_BODY", mats)
     layers = body_layers(view) if art == 'test' else {}
-    for lname in BODY_ORDER:
+    # Blender renders the FIRST-added GP layer at the BOTTOM of the stack,
+    # so append back-to-front: BODY_ORDER is declared front-to-back.
+    for lname in reversed(BODY_ORDER):
         if lname not in layers and art != 'test':
             add_layer(ob, lname); continue
         if lname not in layers:
@@ -456,7 +460,7 @@ def build_view(view, rig, mats, art):
     objs['BODY'] = ob
     # EYES
     ob = new_gp(f"GP_{view}_EYES", mats)
-    for lname in EYE_ORDER:
+    for lname in reversed(EYE_ORDER):  # back-to-front append, see BODY note
         add_layer(ob, lname)
     if art == 'test' and view != 'BK':
         for state in range(4):

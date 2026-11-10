@@ -151,7 +151,29 @@ weight 1.0, deformed by a Grease Pencil Armature modifier.
 timeline system in Blender terms. New poses are added as labeled frame
 ranges of this action (or as Pose Library assets from it in the UI).
 
-## 6. Production flow (per character)
+## 6. GPv3 gotchas (learned building this template — read before scripting GP)
+
+Blender 5.x Grease Pencil v3 differs from every pre-4.3 tutorial:
+
+1. **Fill is geometry, not material.** A curve renders a fill ONLY when its
+   curve-domain `fill_id` attribute is != 0 (default 0 = never filled,
+   no matter what the material says). The fill colour comes from the
+   STROKE's own `fill_color`, not the material's. Give every filled stroke
+   a unique `fill_id` (strokes sharing an id merge into one fill group
+   with even-odd holes). Fill-only shapes (pupils, blush) also set
+   `hide_stroke = True`. (Source: Blender developer release notes for
+   5.1, Grease Pencil "New Fill Workflow".)
+2. **Layer order is append order, bottom first.** The first layer added to
+   a GP object renders at the BOTTOM of the stack. Append pieces
+   back-to-front.
+3. **Camera views are mirrored, correctly.** A camera at -Z looking at a
+   character shows the character's right on screen-left — same as facing
+   a person. VIEW codes refer to which drawing set is shown, not to
+   screen geometry.
+4. Run background Blender with `--factory-startup` (user addons can crash
+   headless mode), under `xvfb-run -a env -u PYTHONPATH`.
+
+## 7. Production flow (per character)
 
 1. Settei locks (likeness pipeline) → 2. pieces drawn per §1 checklist in
 all three views → 3. pieces loaded into a copy of the template (layers
@@ -160,7 +182,7 @@ frame) → 4. mouth frames 11+ and expression head-shapes added in settei
 order → 5. poses added to the action → 6. spot-check renders
 (turntable + mouth strip + blink) before the puppet ships to a shot.
 
-## 7. Sources
+## 8. Sources
 
 - Owner's production files: `GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008.fla`
   + XFL tree — full extraction in

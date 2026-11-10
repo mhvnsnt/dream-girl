@@ -390,3 +390,17 @@ v1 (designs/cover-layout-v1.png) uses a crop of Tammy's sheet of
 record as STAND-IN art. Owner's workflow ruling (11:49 CT): the
 generation lanes keep making art their own way; the cover system
 is the frame it lands in (and doubles as poster/promo design).
+
+## COVER SPEC v2 + CLEAN-EXTRACTION STANDARD (owner corrections, 2026-11-10 11:54-11:58 CT)
+Owner rejected cover v1 on two counts and both are standing law
+now: (1) NO black strips (top tag strip, bottom volume band,
+barcode) on the working cover — strips belong ONLY to a literal
+manga cover when he asks for one literally; v1 layout stays saved
+for that ask. Masthead + Japanese subtitle KEPT, EP.1 starburst
+KEPT, side cover text in JAPANESE (not English). (2) CLEAN
+EXTRACTION STANDARD: a figure pulled from a design sheet is
+properly cut out (segmentation, e.g. rembg/u2net + component
+cleanup + parent eye-check) — a rectangle crop carrying the
+sheet's words, boxes or paper onto another piece is unacceptable
+work, full stop, in every repo. designs/cover-layout-v2.png +
+designs/tammy-figure-cutout-v1.png are the corrected pair.
