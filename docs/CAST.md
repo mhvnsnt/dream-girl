@@ -664,3 +664,12 @@ drawing of him is checked against it before shipping.
   the owner already named ("almost too realistic"); the more-anime
   push stays with the img2img v4 lane. This sheet locks LIKENESS.
   OWNER VERDICT PENDING.
+
+- JANAE FACE CLOSE-UP v1 (2026-11-10 ~13:22 CT): built off her
+  LOCKED v2 sheet (main figure's face = her locked reference) +
+  her real face photo. Parent eye-check: anchors hold across all
+  7 faces - warm brown skin consistent (no lightening), long
+  straight black hair, dramatic winged liner + long lashes, full
+  glossy lips, gold hoops, nose piercing; outgoing/loud energy
+  reads. Close-up set now complete except Quezada (photo-driven
+  pipeline only). OWNER VERDICT PENDING.
