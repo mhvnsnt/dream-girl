@@ -619,3 +619,12 @@ beard/hair/texture). Likeness must hold through the stylization.
   as QUARANTINE-mislabeled-montray-anime-restyle.webp in designs/
   (kept only as a style sample: the anime push itself worked).
   Terico v4 regenerated from the v3 canvas directly.
+
+## TERICO v4 — PIPELINE STATE FAULT (2026-11-10 11:07 CT)
+Second v4 attempt returned the SAME wrong subject (Montray restyle)
+again — the image pipeline is chained to the Montray snapshot state
+regardless of the canvas passed. Both outputs quarantined. NOT
+retrying this route further. Terico v3 remains his LOCKED design;
+the v4 anime-stylization pass moves to the photo-driven img2img
+stack (the Tammy bootstrap pipeline) where canvas control is real.
+Owner informed plainly.
