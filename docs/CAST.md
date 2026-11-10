@@ -607,3 +607,15 @@ Yu Yu Hakusho + Junji Ito flavor. v3 reads "almost too realistic"
 in the face/features; v4 = same design, same man, stylized up a
 notch (cleaner anime face construction, Ito line density kept in
 beard/hair/texture). Likeness must hold through the stylization.
+
+## VERDICTS (owner, 2026-11-10 11:03 CT)
+- **DION face close-up v1: GOOD / ACCEPTABLE** — locked as his
+  close-up reference.
+- **MONTRAY face close-up v1: GOOD / ACCEPTABLE** — locked as his
+  close-up reference.
+- PIPELINE INCIDENT (same hour): the first Terico v4 attempt came
+  back as a restyle of MONTRAY's sheet with Terico's birth line
+  bled into its header — wrong subject entirely. File quarantined
+  as QUARANTINE-mislabeled-montray-anime-restyle.webp in designs/
+  (kept only as a style sample: the anime push itself worked).
+  Terico v4 regenerated from the v3 canvas directly.
