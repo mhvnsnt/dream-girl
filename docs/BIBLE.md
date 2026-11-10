@@ -324,6 +324,36 @@ checklist; (2) his portraits come from photo-driven img2img so the
 marks originate in his photos; (3) parent checks every drawing
 against this spec before the owner sees it.
 
+## LIKENESS TIERS — "MODEL VARIANTS" (owner, 2026-11-10 16:44-16:46 CT)
+Producer language for the mechanic (owner asked what it's
+called): these are **MODEL VARIANTS under one locked character
+model** — anime production keeps one master model sheet (settei)
+plus approved variations; games call the detail axis LOD (level
+of detail). Our name for it in this show: **LIKENESS TIERS**.
+How the characters get different LOOKS without ever changing who
+they are. Every character carries TWO likeness tiers:
+- **DEFAULT likeness** — the locked starter likeness; the base
+  all everyday art is made and generated from. The original
+  always stays on file as the reference of record.
+- **UPGRADED likeness** — a secondary likeness that moves toward
+  that character's ideal show read (direction set per character
+  at lock time), more features/detail showing, still fully
+  anime. Same anchors, same identity — a second-version read of
+  the same character. Third/further variants may be added the
+  same way as production goes.
+Art may move between tiers (and drift slightly inside a tier)
+freely; identity and anchors NEVER move.
+LOCKS SO FAR:
+- JANAE — face close-up v1 = DEFAULT (approved 16:44 CT);
+  upgrade direction: a little CLOSER to the real her.
+- TERICO — face close-up v1 = DEFAULT (accepted 16:46 CT,
+  "make it work for now"); upgrade direction: **10-20% MORE
+  ANIME** in the eyes + detail at Junji Ito detail level — he
+  reads hyper-realistic next to the cast, the gap closes in
+  his upgraded tier.
+- BOOCHIE — face close-up v1 = DEFAULT (approved 16:46 CT;
+  the comedy/scheming read is part of his identity anchors).
+
 ## ANIME DRIFT vs ANCHORS (owner law, 2026-11-10 11:22 CT)
 Owner's words in substance: in anime, characters DO look a little
 different sometimes — that drift is normal and acceptable. But
@@ -446,4 +476,12 @@ her hair-study stickers (blue/pink/red, centers MEASURED off
 zoomed crops after the first guess landed wrong) + her Hello
 Kitty flip-phone sticker, both cut from her own v4 sheet; diary
 sparkles/hearts; side text updated to the Ozzie canon (オジー).
-OWNER VERDICT PENDING.
+**OWNER VERDICT 2026-11-10 16:43 CT: APPROVED — saved as the
+EPISODE 1 COVER and the DEFAULT cover for the manga/anime.**
+Owner: "that's exactly that pinup style thing that I was saying
+that I wanted to go for" — cover v3's style IS the pinup-line
+style; more poster/pinup pieces in that feel (from her spicy/
+bikini-style pictures) remain queued on the photo-driven routes
+(logged 11:25 CT, not yet produced). Saved layered, not just
+flat: designs/cover-ep1-default.ora + designs/layers-ep1-cover/
++ the rerunnable builder, so any layer can be changed later.

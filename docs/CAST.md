@@ -657,7 +657,10 @@ drawing of him is checked against it before shipping.
   scruff, light-brown skin consistent, slim face, cross earrings,
   scheming energy intact (grin / laugh / side-eye / caught).
   File: designs/media-generation-boochie-face-closeup-sheet-v1-0-*.webp
-  in dream-girl. OWNER VERDICT PENDING.
+  in dream-girl. OWNER VERDICT 2026-11-10 16:46 CT: APPROVED —
+  "really good and funny... this motherfucker is a funny one."
+  LOCKED as his DEFAULT likeness. (Owner noted he'll spot-check
+  likenesses himself — the anchor discipline stands.)
 
 - TERICO FACE CLOSE-UP v1 (2026-11-10 ~13:19 CT): built off the
   LOCKED v3 sheet + his real face photo. Parent eye-check: it IS
@@ -667,7 +670,12 @@ drawing of him is checked against it before shipping.
   HONEST FLAG: rendering leans inked-realistic, same known v3 gap
   the owner already named ("almost too realistic"); the more-anime
   push stays with the img2img v4 lane. This sheet locks LIKENESS.
-  OWNER VERDICT PENDING.
+  OWNER VERDICT 2026-11-10 16:46 CT: ACCEPTED as his DEFAULT
+  likeness ("we can make it work for now") — with a build order
+  for his UPGRADED likeness: **10-20% MORE ANIME** (eyes +
+  detail), Junji Ito level of high detail kept, same identity.
+  He reads hyper-realistic next to the rest of the cast; the
+  upgraded tier is where that gap closes.
 
 - JANAE FACE CLOSE-UP v1 (2026-11-10 ~13:22 CT): built off her
   LOCKED v2 sheet (main figure's face = her locked reference) +
@@ -676,7 +684,12 @@ drawing of him is checked against it before shipping.
   straight black hair, dramatic winged liner + long lashes, full
   glossy lips, gold hoops, nose piercing; outgoing/loud energy
   reads. Close-up set now complete except Quezada (photo-driven
-  pipeline only). OWNER VERDICT PENDING.
+  pipeline only). OWNER VERDICT 2026-11-10 16:44 CT: APPROVED —
+  saved as her **DEFAULT (starter) likeness**: the base likeness
+  all her everyday art is made/generated from. An UPGRADED
+  secondary likeness (closer read, more features/detail, still
+  anime, same identity) is to be developed per the LIKENESS
+  TIERS law in the Bible.
 
 - DION BODY + OUTFIT SHEET v1 (2026-11-10 ~13:26 CT): all three
   forms front + back, gear details row (durag/wig/hat/chains/
