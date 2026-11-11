@@ -1003,3 +1003,6 @@ Owner on the mirror pair: 'I like the first one better but I like this one too j
 
 ## JANAE GINGER SET REJECTED + PRODUCTION ORDER (owner, 2026-11-11 11:44 CT)
 janae-vanenburg-ginger__d45__wai.webp: REJECTED — 'doing a weird thing to her face,' likeness drift. Owner ordered ALL ginger hair/outfit pieces REDONE (the pair, d45 + d52 — d52 stands condemned with the set unless he says otherwise at its send). NEW PRODUCTION ORDER for Janae: full portraits of her FUR + GREEN outfit, her HATS looks, and other unportraited outfits from her photos; then CHARACTER SHEETS of each outfit, face kept to her accepted likeness (profile d45 forefront + v6 face) and body to her approved base-body physique. Janae production lane launched on this scope. (Blue pair #7/#8 verdicts not yet given — unrecorded, not assumed.)
+
+## PORTRAIT VERDICT — JANAE BLUE d45 ACCEPTED WITH NOTE (owner, 2026-11-11 11:45 CT)
+janae-vanenburg-blue__d45__wai.webp: ACCEPTED by the owner — 'even tho it could be closer to likeness.' Valid likeness language, mid-tier (same class as face-1 d52).
