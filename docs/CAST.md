@@ -1302,3 +1302,6 @@ crop-pink-bunny-2024__d45__wai.webp: REJECTED — 'too far from her likeness.' D
 
 ## PORTRAIT VERDICT — TAMMY SKULLBIKINI-FULL d45 = BEST OF THE OUTFIT (owner, 2026-11-11 12:12 CT)
 scene-black-skullbikini-full__d45__wai.webp: 'This one is the best of this outfit.' Lead rendering of the skull-bikini-full look.
+
+## PORTRAIT VERDICT — TAMMY RED-HEARTTOP SCENE d52 NOT A LIKENESS (owner, 2026-11-11 12:12 CT)
+scene-red-hearttop-full__d52__wai.webp: 'ok but too far from her face likeness.' Not accepted as a likeness reference; the d45 remains the pair's (and the look's) lead.
