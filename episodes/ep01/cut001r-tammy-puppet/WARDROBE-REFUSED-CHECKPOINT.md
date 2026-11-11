@@ -26,3 +26,10 @@ Likeness of record: settei pair (tammy-outfit2-*-settei-OWNER-20261111) + rig ki
 - "You were supposed to make one of the new pictures I sent you, not a redo of the old outfit." ORDER REVERSED: SHEET 9 (red hair heart top) FIRST and delivered before the others; then witch/mesh, fishnet+cap, Velma in any order.
 - Route-test note: a Kontext probe was run on wardrobe2->Velma purely to prove the chain end-to-end (it worked: likeness held in panel 01, outfit swapped cleanly; known Kontext behaviors: turnaround/panel-03 follow the source sheet's content, titles copy the source). Probe is NOT a deliverable.
 - Earring precision: owner ACCEPTED the gothic pieces sheet WITH its drawn hoops as a kept artifact — nothing retro-fixed or deleted. The no-ADDED-earrings rule governs only new generation. All new sheets: bare ears.
+
+## SHEET 9 (red hair heart top) — BUILT, landing now
+- Route: Gemini 403 (dead key). Kontext (FLUX.1-Kontext-dev HF Space) WORKED; Qwen-Image-Edit refused anonymous runs ("requested GPU duration 240s larger than maximum allowed", both 40 and 20 steps); ZeroGPU anonymous quota also hit mid-run once.
+- Build: Kontext turnaround from wardrobe2 (v3 — skin held on face/torso; honest note: its 3/4 + side legs render lighter like the filter-lightened refs — flagged, not hidden) + Kontext panel fixes (rig-kit bald heads panel, hair-layers panel, garment pieces panel) assembled in PIL per the wardrobe format. Earring artifacts Kontext copied from the rig kit were cleaned (component fill); panel-01 back heads retain ~2px dots where hoops merged into the ear outline — disclosed in final report.
+- Verification: own-eyes full-sheet check; measured skin tone panel-01 vs wardrobe2 face = delta R 8.2 (match). No screenshot chrome/stickers/censors. Title/labels drawn in PIL (model text is garbled on every route — replaced, not shipped).
+- File: designs/tammy-wardrobe9-redhair-hearttop-v1.png
+- NEXT: sheet 6 witch, then 7 fishnet, then 8 Velma (3 refs incl. quad Variant 3).
