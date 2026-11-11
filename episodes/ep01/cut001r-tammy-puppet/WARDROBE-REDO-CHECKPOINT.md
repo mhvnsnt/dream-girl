@@ -40,6 +40,24 @@ then PIL assembly into the wardrobe format. No whole-page generation. No black b
 - [ ] S6 views gated → panels → assembly → landed.
 - [ ] S8 views gated → panels → assembly → landed.
 
+## OWNER ADDENDUM (2026-11-11 10:23 CT) — S6 WITCH/MESH, DO NOT LET IT SLIDE
+Build EXACTLY as photographed (witch1/witch2): sheer black rhinestone fishnet-mesh long-sleeve bodysuit,
+black X pasties PLAIN BLACK, NO panties under the mesh — the mesh is the garment. Any view returned covered,
+corseted, or opaque AUTO-FAILS the outfit gate and regenerates on the next route (Horde WAI first — it does
+not censor). Gate evidence must show mesh sheer + pasties + no added coverage, view by view.
+S6 tq/side/back queued on Horde alongside the front so the look cannot quietly slide (batch2, d0.55).
+
+## S9 v2 SALVAGE SPEC (owner, 2026-11-11 10:30 CT) — REPAIR OF v1, NOT A REBUILD
+v1 bottom row + BACK VIEW carry into v2 UNCHANGED. FRONT: fix only the white shoulder notch at her left
+shoulder (sheet ~x362-382, y220-275; white staircase bite in the cardigan edge, located + zoomed).
+3/4 + SIDE: generative skin re-match to views 1/4. Composition AS-IS otherwise (skirt stays — the objection
+was the parent's flag, not the owner's). Save as designs/tammy-wardrobe9-redhair-hearttop-v2.png.
+SKIN MEDIANS (BEFORE, measured on thigh/calf patches): V1 (200,135,100); V4 (202,142,121)/(198,136,101)
+— target family. V2 (228,198,174)/(242,197,172); V3 (240,197,172), cheek (242,191,169) — whitewashed by
+~+35R/+60G/+70B and desaturated. Repair jobs queued on Horde: notch img2img d0.50 (512px crop, composite
+through notch mask ONLY — rest of view 1 pixel-identical); V2/V3 rematch d0.45 + d0.52 pairs.
+From-scratch S9 Horde views (batch1) are MOOT for S9 under this spec — left to finish, unused for S9.
+
 ## Gate log (per view: verdict + comparison basis)
 S9 FRONT (chassis = settei dress figure):
 - Kontext #1 (seed 4242): FAIL — output reframed/cropped at mid-thigh; invented black lace panty + straps;
@@ -51,6 +69,12 @@ S9 FRONT (chassis = settei dress figure):
   garments ADDED by prompt. Horde batch1: S9 x4 views d0.58 + S7 front d0.55 + S6 front d0.55 (seeds 918211+).
 Panel 02 hair: PIL HSV recolor of basebody blue layers VERIFIED by eye — crimson/platinum/brown all keep
 shading and read right (assets/test-hair-*.png). Bob shapes for S7/S8 still to source (quad crops or gen).
+
+S8 FRONT (chassis = settei dress figure, small canvas):
+- Kontext (seed 8181): TOTAL FAIL — skin WHITEWASHED pale, body replaced with a slim childlike figure,
+  face is a different generic character (green eyes, no liner/marks). Outfit items right, person gone.
+  VERDICT ON KONTEXT: re-designs characters at full-body scale — OUT for views. Trustworthy only for
+  tight head plates (S7 bob head + S8 Velma head both PASSED: face fills frame, identity held).
 
 ## Route log (attempts + exact errors)
 - 2026-11-11: built-in media.generate_image, S9 FRONT edit (chassis-conditioned) -> integrity_check_failed
