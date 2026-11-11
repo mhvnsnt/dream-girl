@@ -249,3 +249,25 @@ on landing it goes to props-redo/prop-red-cap.webp.
 NEXT: eye-gate the 10 staged views (parent gates before delivery), then in-memory
 extraction (extract.py border-flood logic) + PIL assembly per cfg-s7/cfg-s6 into
 designs/tammy-wardrobe7-fishnet-cap-v2.png + designs/tammy-wardrobe6-witch-mesh-v2.png.
+
+## RUN B2 + AUTOMATED PRE-GATE — 11/11 STAGED, READY FOR PARENT EYE-GATE (2026-11-11 ~20:12 CT)
+prop-red-cap re-submit LANDED: props-redo/prop-red-cap.webp 44,536 B, sha ab8a6207
+(worker echo-dream, censored False). ALL 11 staged views now on main, every one
+read back size-identical via the Contents API.
+AUTOMATED PRE-GATE (in-memory, via Contents API base64 — NOTE: raw.githubusercontent
+fetches fail from this VM, both browser.open 404 and curl returning unidentifiable
+bytes; the Contents/blobs API is the reliable read path here):
+All 8 figure views 832x1152; bg medians within 2.4-9.9 of series bg RGB(221,210,208);
+figures span 953-973 of 1152 px height (FULL BODY — no mid-thigh crop failure);
+fg_frac front/tq/back ~0.22, side ~0.14 (profile-narrow, as expected).
+s7-front bg(222,207,205) fig 961h | s7-tq (218,202,203) 965h | s7-side (222,206,205) 962h | s7-back (218,202,207) 973h
+s6-front bg(225,207,206) fig 953h | s6-tq (219,207,207) 962h | s6-side (225,210,208) 957h | s6-back (223,209,209) 955h
+STILL NEEDS EYES (parent gates before delivery): face likeness vs settei, skin tone
+family (S7 bob plate note carries: measure + Lab/Reinhard match at assembly), body
+never slimmed, outfit exactness — S7: no platform STAR censors in output (stars =
+FAIL); S6: sheer mesh + plain black X pasties + NO added coverage (covered/corseted =
+GATE FAILURE).
+NEXT (after parent gate): in-memory extraction (extract.py border-flood logic, PIL +
+numpy/scipy on system python) + PIL assembly per cfg-s7/cfg-s6 into
+designs/tammy-wardrobe7-fishnet-cap-v2.png + designs/tammy-wardrobe6-witch-mesh-v2.png,
+uploaded from memory. No local writes at any point while the wall is up.
