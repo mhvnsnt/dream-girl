@@ -1420,3 +1420,13 @@ designs/tammy-sheet15-sukunafishnet-rigsheet-v1.jpg: APPROVED (heart).
 
 ## TAMMY SHEET 14 v1 HEARTED (owner, 2026-11-11 13:04 CT, heart reaction)
 Sheet 14 v1 also hearted by the owner — kept/liked as the censored version; the REVEALING V2 order above stands unchanged and is in build.
+
+## AGENT STUDIO WIRED INTO THE REPO (2026-11-11, owner order 12:55 CT)
+Owner: 'Wire up all this to help us make our show and get it all in the repo' (his agentic-IDE / framework / anime-agent / Android research paste). Landed on main under production/agent-studio/ (+ opencode.json at repo root; doc: docs/production/AGENT-STUDIO.md):
+- CHARACTER SPECS (ElizaOS-style): characters/{tammy,janae,freakyt,quezada,ozzie,montray,boochie,terico}.json built ONLY from CAST.md + BIBLE.md — anchors, skin/body locks, forefront likeness paths, canon rules — with schema/character.schema.json + validate_characters.py. Validator at wiring: 8/8 PASS, 0 errors.
+- PIPELINE (LangGraph): pipeline/graph.py — intake -> script -> MANGA storyboard -> art routing (real routes named) -> QA (skin lock / anchors / likeness gate / clean extraction) -> OWNER GATE (interrupt; nothing ships without his verdict) -> CAST log. Smoke test run: stops at the owner gate; logs only after resume-approve. PASS.
+- CREW ROLES (CrewAI-style YAML): roles/{scriptwriter, visual_director, qa_validator, continuity_keeper}.yaml + crew.yaml wiring them to the graph stages.
+- OPENCODE CONFIG: opencode.json at repo root (read BIBLE+CAST first, checkpoint law, landing protocol, owner gate) + production/agent-studio/SKILLS.md (the repo's invocable skills/routes).
+- DOCUMENTED-ONLY (phone-side, installs on his phone not the repo): Mobile-Harness, AndroidHarness, Termux+OpenCode, OpenCode Mobile/Orca, Claude Code tab, Replit mobile, GitHub Mobile.
+- NOT WIRED + why (in the doc): Superset/Emdash + Kiro (redundant IDE shells vs the wired config), n8n (future automation add), z-waif (future live/promo stack), Manus/OpenDroid (general phone agents, not production tooling).
+This is infrastructure — no creative content, no owner approval claimed or needed.
