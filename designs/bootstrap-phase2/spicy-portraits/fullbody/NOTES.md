@@ -88,3 +88,21 @@ passed 21:56 UTC (curl 3/3 byte-whole); 12/12 Horde jobs harvested via curl.
   Disclosed residuals: small dark dash on the left thigh; labfix face ~1-2
   shades lighter than the body.
 - Delivered count: 8/12 full-bodies.
+
+## Round 11e (2026-11-11 ~23:35 UTC, successor lane)
+- 1/1 submitted (nsfw:true), 1/1 harvested via curl, uncensored. Queue was
+  deep (pos 288, ~8 min to the front).
+- redhair-hearttop1__d52 SKETCH2B-RETRY (same 2b sketch, new seed 951123,
+  prompt adds "standing"): STANDING this time (the 2b was seated). Legs
+  thick, warm brown, black boots with buckles. The refine's upper is a
+  REAR view (buttocks + rose-vine tattoo) — fully above the seam and
+  covered by the composite; the legs below the seam read front.
+- LANDED: redhair-hearttop1__d52__fullbody.webp (93,964 B, sha
+  5e2a5a00...) — hard seam (feather 8), clean join, dark-brown background
+  matches. Disclosed residuals: subtle thigh dash marks; labfix face ~1-2
+  shades lighter than the body.
+- Delivered count: 9/12 full-bodies.
+- REMAINING (3): witch1__d45 (blocked — 3 strikes: rear, rear, front-but-
+  pink/thin); fishnet-cap__d45 + fishnet-cap__d52 (blocked on the star fix
+  — 5 attempts, see the 11d notes; cap-d45 legs usable from 2b, cap-d52
+  legs still owed and its sketch must be built from a star-free portrait).
