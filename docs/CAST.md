@@ -1224,3 +1224,30 @@ On crop-blonde-2023__d52__wai.webp: 'The other one is way better.' Comparative v
 
 ## PORTRAIT VERDICT — TAMMY PINK-BUNNY-2023 d45 ACCEPTED (owner, 2026-11-11 11:59 CT)
 crop-pink-bunny-2023__d45__wai.webp: ACCEPTED by the owner.
+
+## PORTRAIT VERDICT — TAMMY BLUE-1 d52 ACCEPTED (owner, 2026-11-11 11:56 CT)
+crop-blue-1__d52__wai.webp: ACCEPTED — 'acceptable but the other is better' (ranked below the d45, the batch #1).
+
+## PORTRAIT VERDICT — TAMMY BODY-BLACK d45 ACCEPTED (owner, 2026-11-11 11:56 CT)
+body-black-2__d45__wai.webp: ACCEPTED — 'this one is good I accept it.'
+
+## PORTRAIT VERDICT — TAMMY BODY-BLACK d52 KEPT BUT UNUSED (owner, 2026-11-11 11:56 CT)
+body-black-2__d52__wai.webp: ACCEPTED but KEPT-UNUSED — 'the other one is the one marked as better; this is kept but unused.' The d45 is the used likeness; d52 stays on file, NOT a production reference.
+
+## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d45 ACCEPTED (owner, 2026-11-11 11:57 CT)
+body-ref-blue-birthday__d45__wai.webp: ACCEPTED by the owner.
+
+## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:57 CT)
+body-ref-blue-birthday__d52__wai.webp: ACCEPTED by the owner, with his note that the face 'could be closer in the face to her.'
+
+## PORTRAIT VERDICT — TAMMY GOTH-2022 d52 APPROVED (owner, 2026-11-11 11:57 CT, heart reaction)
+crop-black-goth-2022__d52__wai.webp: APPROVED (heart). Its d45 sibling (send #23) had no verdict at this point — left open, not assumed.
+
+## PORTRAIT VERDICT — TAMMY BLONDE-2023 d45 APPROVED (owner, 2026-11-11 11:58 CT, heart reaction)
+crop-blonde-2023__d45__wai.webp: APPROVED (heart).
+
+## PORTRAIT VERDICT — TAMMY GOTH-2022 d45 ACCEPTED AS EXPRESSION PIECE (owner, 2026-11-11 11:58 CT)
+crop-black-goth-2022__d45__wai.webp: ACCEPTED — 'as a face expression of her from this look and angle.' Filed as an EXPRESSION asset for the goth look (the d52 sibling is the approved portrait of the pair).
+
+## PORTRAIT VERDICT REFINEMENT — GOTH-2022 d52 IS THE PAIR'S LIKENESS LEAD (owner, 2026-11-11 11:58 CT)
+On crop-black-goth-2022__d52__wai.webp: 'this one is better tho and looks more like her.' Confirms the d52 as the goth pair's lead portrait; the d45 stands as its expression piece.
