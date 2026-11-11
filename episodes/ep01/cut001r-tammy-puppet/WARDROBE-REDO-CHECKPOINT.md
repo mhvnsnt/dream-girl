@@ -145,3 +145,46 @@ Owner verdict on v2 (11:05 CT): the FRONT view's left shoulder (character's left
 - METHOD: the generation was composited ONLY through a per-column silhouette strip (run-based edges, >=4 consecutive garment rows so specks/dashes cannot pose as silhouettes; 1D vertical feather, no cross-column blur; skin and hair pixel classes hard-locked out of the mask; at x>=425 the silhouette hands back to v2's own already-smooth sleeve slope). Disclosed micro-cleanups, garment interior only, tones sampled from the garment itself (same class as v2's nick micro-fix): the old wall shading-line remnant (20 px), the old fill's bright slot seam (20 px, x392-398/y293-297), a mid-gray stub (12 px).
 - GATES (lane's own eyes at 3x zoom + pixel evidence): silhouette profile across x392-432 now steps 5-6 px per 4 columns — v2 had a +33 px cliff at x400 and a 25 px flat shelf at y298; no step and no flat remains in the curve; cardigan black continuous (generation tone 28-30 = sheet flat tone 29); interior scans: 0 enclosed bright islands, 0 mid-gray remnants; changed pixels vs v2 = 1,259, ALL inside bbox x378-454 / y235-338 — outside the repair zone v3 is pixel-identical to v2; face, hair and skin untouched by construction and confirmed by the diff bbox. Rejected candidates on the way (kept in the lane workdir): cand2 (generation interior artifacts pasted), cand3 (mask blur smeared the old cliff shape + tone guard preserved the old wall line), cand4 (a stray dark speck in the generation pasted into open background — caught by cluster audit), cand5/cand6 (bright slot + gray stub survivors, cleaned in v3).
 - DELIVERABLES: designs/tammy-wardrobe9-redhair-hearttop-v3.png (887,894 B) and designs/tammy-wardrobe9-v3-shoulder-zoom.png (3x zoom crop of the repaired shoulder for the owner's gate, 299,185 B). NO owner approval claimed — he gates in the main chat.
+
+## ROUTE-SWITCH LANE — S7 + S6 (2026-11-11 ~11:10-19:55 CT; owner: "Try another")
+Horde 429 closed the redo attempt; routes switched per the route-switching law. NO SHEET COMPLETED.
+Staged assets reused: bbchassis-{front,tq,side,back}-canvas.png 832x1152, panels/head-s7-bob.png (PASSED),
+assets/head-s6-platinum.png (recolor verified). Workdir ~/workspace/_dreamgirl-wardrobe-redo-20261111/
+(ROUTE-SWITCH-LOG.md, jobs-local-s7s6.json, cfg-s7.json, cfg-s6.json, local_batch.py, dl_parallel.py).
+
+### Route log (one real attempt each, exact errors)
+- R1 Qwen-Image-Edit Space (Qwen/Qwen-Image-Edit), S7 front test: gradio_client AppError: "The requested GPU
+  duration (240s) is larger than the maximum allowed" (ZeroGPU anonymous-tier cap). No HF token on file. CLOSED.
+- R2 alternate Kontext deployments: akhaliq/FLUX.1-Kontext-dev -> PAUSED; Nymbo/FLUX.1-Kontext-Dev -> PAUSED;
+  ChenDY/NAG_FLUX.1-Kontext-Dev /sample -> attempt1 httpx.ReadTimeout, attempt2 AppError: RuntimeError (server).
+  No generation. CLOSED.
+- R3 Kaggle kernel marsfmmg/dreamgirl-tammy-phase2: `kaggle kernels push -p .` -> "409 Client Error: Conflict
+  for url: https://api.kaggle.com/v1/kernels.KernelsApiService/SaveKernel"; status -> "Cannot access kernel
+  (Permission 'kernels.get' was denied)". Push did not land. CLOSED (auth itself works: OAuth + access token).
+- R4 LOCAL CPU (Illustrious SDXL on this VM): SETUP LANDED — torch 2.15.0+cpu, diffusers 0.42.1, transformers
+  5.22.2, accelerate 1.15.0 installed; checkpoint models/waiNSFWIllustrious_v150.safetensors 6,938,040,682 B
+  (IbarakiDouji/WAI-NSFW-illustrious-SDXL v150, parallel-chunk download). Pipeline LOADS in 68s (fp16).
+  BLOCKED AT INFERENCE: fp16 step 1 never completed in ~72 min (CPU ~0.48 core avg under lane contention);
+  bf16 probe OOM-killed at ~186s. Prompt bug found + fixed: 181-token prompts truncated at CLIP 77 — job prompts
+  shortened to ~68 words (jobs-local-s7s6.json, steps 20, denoise 0.55). OpenVINO path died in setup:
+  optimum-intel install failed twice (hash mismatch, then OSError Operation not permitted on transformers
+  rollback); pip churn broke the venv's imports (huggingface_hub 1.21.0 vs diffusers resolve_revision).
+  FINAL BLOCKER (2026-11-11 ~19:53 CT): per-user DISK QUOTA WALL — writes of >=10KB fail with EPERM on ALL
+  paths (/home, /tmp, repo clone); only ~1KB writes still land. The venv cannot be repaired and generation
+  outputs (300KB+ each) cannot be saved in this session. Environment events: two background jobs SIGTERM'd at
+  ~33 min (runtime restarts); pip/diffusers installs survived via resume design.
+- HORDE CHECK-IN (one, read-only, 2026-11-11 ~19:55 CT): status of all 8 pre-429 job IDs -> HTTP 404 NOT FOUND
+  for every one (S7-front 22bf4641; S6 front/tq/side/back b25934bf, 569ef76b, 3a5719d6, c5966945; props
+  180dd01d, f7fc8fba, 16104d78). The queued jobs EXPIRED server-side and are unretrievable — they must be
+  RE-SUBMITTED when Horde access resets. No new submission was made in this check-in.
+
+### Resume point (next lane)
+1. Disk quota must clear first (stage/clear per the owner's standing storage order — another lane's job).
+2. Rebuild the venv cleanly (manual venv construction works; `python3 -m venv` is blocked EPERM in this
+   session; pip churn must be avoided — install the full stack in ONE resolver pass).
+3. Fastest known-good inference for this box is still UNPROVEN: OpenVINO (optimum-intel) untested end-to-end;
+   fp16 diffusers too slow at 832x1152 (try 640x896 + 20 steps + bf16-if-RAM-allows, or OpenVINO fp16 IR).
+4. OR re-submit the Horde batches (jobs-batch1/2/3, jobs-props) once the 429 clears — the proven route.
+5. Head plates pre-gated: S7 bob plate skin reads lighter than basebody family (measure + Lab/Reinhard match at
+   assembly); S6 platinum plate is recolor-only (no bangs/lipstick) — prefer a head crop from the gated S6 front
+   view when it exists. Both plates carry a 'NEUTRAL' text sliver at the bottom edge — crop before assembly.
