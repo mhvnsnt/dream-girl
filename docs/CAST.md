@@ -1009,3 +1009,7 @@ janae-vanenburg-blue__d45__wai.webp: ACCEPTED by the owner — 'even tho it coul
 
 ## PORTRAIT VERDICT — JANAE BLUE d52 ACCEPTED AS EXPRESSION PIECE (owner, 2026-11-11 11:46 CT)
 janae-vanenburg-blue__d52__wai.webp: ACCEPTED by the owner with notes: likeness could be closer and it is LESS accurate than the d45, but kept for its FACE — 'seductive and sexy like involuntary or ahegao.' => Filed as an EXPRESSION asset for Janae (seductive/ahegao-class expression reference), likeness ranked below blue d45.
+
+## PORTRAIT VERDICTS — GINGER d52 + GIR d45 (owner, 2026-11-11 11:48 CT)
+- janae-vanenburg-ginger__d52__wai.webp: ACCEPTED — 'better than the first' (the rejected d45), with his note it could be closer to her face/skin reading. This SUPERSEDES the redo order for d52: d52 stands accepted; the ginger redo now targets replacing the rejected d45 only, judged against d52 + the profile d45 anchor.
+- janae-vanenburg-gir__d45__wai.webp: ACCEPTED with note — 'could be closer to her face tho.' Valid likeness language, mid-tier.
