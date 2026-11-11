@@ -1026,3 +1026,6 @@ The character's name is spelled TISAKOREAN. The 'TusaKorean' spelling in the ent
 
 ## PORTRAIT VERDICT — TAMMY LEAD-1 d45 ACCEPTED WITH NOTE (owner, 2026-11-11 11:54 CT)
 crop-lead-1__d45__wai.webp: ACCEPTED by the owner — 'acceptable... a little whitewashed but I think she had on light makeup in that one.' The lightness is attributed to the source photo's light makeup (owner's read, matching the parent's filter-lit flag); accepted as-is.
+
+## PORTRAIT VERDICT — TAMMY LEAD-1 d52 ACCEPTED, PREFERRED (owner, 2026-11-11 11:55 CT)
+crop-lead-1__d52__wai.webp: ACCEPTED — 'this is better, it's more like her.' Preferred over its d45 sibling (accepted with the light-makeup note).
