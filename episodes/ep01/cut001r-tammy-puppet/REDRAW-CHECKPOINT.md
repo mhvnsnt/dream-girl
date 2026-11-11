@@ -44,6 +44,46 @@ pieces extend UNDER neighbors (real overlap), so joints never gap. NO geometric 
        showing through any joint
 Proofs land in pieces-v2/proofs/. No owner approval claimed for anything — he gates in main chat.
 
+## GUMBALL STRUCTURE MAPPING (addendum 2026-11-11 — measured from GB200_ORIGINAL_PUPPET_GUMBALL_VERSION_008)
+Their file: view sets FRONTVIEW/BACKVIEW/FLOPPED + master; HEADCOMP = EYES / MOUTH / HEAD BASE /
+EARS-sides; EYESCOMP 92 labeled frames; GB_MOUTH 444 labeled frames (per-emotion families);
+arms split L_ARM + L_ARM_FRONT_PART at the joint; stage 2730x1625 @25fps (DG stays 24fps — noted,
+not changed). FRONT set complete for CUT 001R; TQ view set is the NEXT set after this one.
+Piece naming: DG_TAMMY_FRONT_<PART>.
+- DG_TAMMY_FRONT_HAIRBACK        <- hair_back sheet B left (complete fall, pale underside strands)
+- DG_TAMMY_FRONT_HAIRFRONT       <- hair_front sheet B right (bangs + front locks, inverted-U);
+                                    doubles as HEADCOMP bottom layer w/ ears (their EARS-sides slot)
+- DG_TAMMY_FRONT_HEADBASE        <- sheet A face: skin/ears/piercings/blush; features removed.
+                                    DEVIATION (honest): ears are drawn ON the face base (their file
+                                    keeps ears as the separate bottom HEADCOMP layer); side locks come
+                                    from HAIRFRONT. Cross tattoo: Bible + addendum put the small cross
+                                    UNDER HER EYE on the face base; sheet A's base lacks it, so her
+                                    ACTUAL cross is transplanted from the source face onto the base at
+                                    the registered cheek position in post (her own art, not a redraw).
+                                    The two chest crosses are on the torso piece (sheet C ✓).
+- DG_TAMMY_FRONT_EYES_<STATE>    <- OPEN / HALF / BLINK_01 / BLINK_02 / CLOSED_HAPPY + BLINK_CYCLE
+                                    (assembled 4-frame strip open->half->closed->half)
+- DG_TAMMY_FRONT_MOUTH_<FAM>_<SHAPE> <- families NEUTRAL + HAPPY, shapes REST A I O U F MBP L
+- DG_TAMMY_FRONT_NECKCHOKER      <- sheet C small piece (neck + spiked choker + bat-wing pendant)
+- DG_TAMMY_FRONT_TORSO           <- sheet C dress (shoulders + chest crosses + full hem)
+- DG_TAMMY_FRONT_LARM / LARM_FRONT / RARM / RARM_FRONT / HAND_R / TABLET  <- sheet D (+D2 for R upper)
+- DG_TAMMY_FRONT_THIGH_L/R / SHIN_L/R / BOOT_L/R  <- sheet E (thighs x4 drawn, best pair ships)
+
+## Generation log (media.generate_image, source figure as reference, flat #00FF00 sheets)
+- Sheet A head kit (gen/media-generation-sheeta-headkit-0-*.webp): featureless face base ✓ (ears,
+  piercings, blush, brow chain; NO eyes/brows/nose/mouth), eyes rows: open / half / closed / happy ✓,
+  mouths row of 5 (rest pout, O, A, IE, wide) ✓ — eye states remapped per addendum; mouths superseded
+  by the full 2-family library sheet (next step) except as spares.
+- Sheet B hair ✓ both pieces complete. Sheet C torso + neck/choker ✓ (torso INCLUDES a bare neck
+  stub — kept on torso, tucks under head base; neck/choker piece overlays it).
+- Sheet D arms+tablet: forearm+hand L ✓, gripping hand R (+cuff) ✓, tablet ✓ (screen sketch + heart
+  bezel), long sleeve -> L upper arm ✓, diagonal sleeve -> R forearm ✓, bent one-piece arm = SPARE.
+  MISSING: R upper arm -> Sheet D2 next.
+- Sheet E legs ✓: thighs x4 (best pair), shins x2, boots x2 with ankle stubs (stub = overlap into shin).
+
 ## Log
-- 2026-11-11: checkpoint created. NEXT STEP: measure source anatomy bboxes, then generate
-  Sheet A (head kit: face base + eyes library + mouth library).
+- 2026-11-11: checkpoint created; source measured (figure 940x2282; hair x7-702 y12-945; skin
+  samples cheek (168,129,120), thigh (167,130,118) — the tone every redraw is checked against).
+- Sheets A-E generated + eye-checked (see above). NEXT STEP: generate mouth library sheet
+  (NEUTRAL + HAPPY families x REST A I O U F MBP L), Sheet D2 (R upper arm), BLINK_01 eye pair;
+  then extraction + registration script.
