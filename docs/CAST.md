@@ -1266,3 +1266,6 @@ On scene-red-hearttop-full__d45__wai.webp: 'this one looks more like her than th
 
 ## PORTRAIT VERDICT — TAMMY BLUE-FILIGREE SCENE d45 APPROVED (owner, 2026-11-11 12:05 CT, heart reaction)
 scene-blue-filigree-full__d45__wai.webp: APPROVED (heart).
+
+## PORTRAIT VERDICT — TAMMY BLUE-FILIGREE SCENE d52 KEPT BUT UNUSED (owner, 2026-11-11 12:05 CT)
+scene-blue-filigree-full__d52__wai.webp: 'good but the other one like it is better — keep this one but unused and the other will be used.' The d45 is the USED likeness; d52 stays on file, unused.
