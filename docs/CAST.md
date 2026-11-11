@@ -1489,3 +1489,49 @@ Owner: 'It sound like part 1 and part 2 stuff like they both can get made idk al
 Owner: 'We need character rig puppets and pieces fla pieces and fla pieces all made for all the guy characters too.' => Coordinator lane launched 13:50 CT for Quezada, Ozzie, Montray, Boochie, Terico — FLA-style piece sets (HEADCOMP 4-layer, eye + mouth libraries, limbs split with front parts, BODYCOMP, FRONT/3-4/BACK view sets) + Blender Grease Pencil puppets on rig/template-v1, from APPROVED sheets only, to the Gumball source standard + the PIECE STANDARD (drawn outline, no geometric mask cuts). Tammy's CUT 001R pieces stay with their recovery lane. Male bare base-body sheets are a separate follow-on, not a blocker.
 ## S7/S6 ROUTE-SWITCH LANE CLOSED — NO SHEET COMPLETED (2026-11-11 ~13:55 CT)
 Route-switch lane (a7260ec8) closed with NO Sheet 7 or Sheet 6 completed. All four routes attempted with exact errors: R1 Qwen Space — ZeroGPU cap (240s > max allowed, anonymous tier). R2 Kontext mirrors — akhaliq/Nymbo PAUSED; ChenDY/NAG timeout + server RuntimeError. R3 Kaggle — push 409 Conflict; kernels.get permission denied (auth itself works). R4 local CPU — setup LANDED (torch 2.15.0+cpu, diffusers, WAI checkpoint 6,938,040,682 B, pipeline loads in 68s) but inference blocked: fp16 step 1 never finished in ~72 min (0.48 core avg); bf16 OOM-killed; OpenVINO escape died (pip hash mismatch + EPERM rollback broke venv imports). Prompt bug fixed along the way: 181-token prompts truncate at CLIP 77 — all 8 job prompts shortened to ~68 words. FINAL BLOCKER: disk quota wall (~19:53 CT) — writes >=10KB fail on ALL paths, only ~1KB writes land. Horde check-in: all 8 pre-429 job IDs return 404 — expired server-side, must be re-submitted. Full record: WARDROBE-REDO-CHECKPOINT.md on main (18,254 B). SUCCESSOR LANE launched 13:55 CT: disk-check first, then Horde re-submit with repo-direct upload (no local disk) if Horde is open, else local floor if disk clears.
+
+## EP1 THREE-PART PACKAGE + DEEP-WIRE WIRING — LANDED 2026-11-11 (integration finisher)
+- **EP1 IS THREE PARTS (owner 2026-11-11 13:33 CT + 13:43 CT — D-16 RESOLVED: BOTH stories get made).**
+  Part 1 (11:00) = the boarded 11:00, script story through mid-Scene 5. Part 2 (~11:00) = the
+  remaining script story (Scenes 5b–10). Part 3 (~10:00) = the storyboard's diary-page-travels
+  story, THE MORNING AFTER the showcase — Acts 1–3 (Cuts 101–310) as-is, 9:26 + ~0:30 cold
+  open on the glowing diary; §1 opening + CUT 001R not replayed. Binding constraint = STORY
+  CONTINUITY: Part 2's closing caption ("the girl in the diary posted tonight. the town saw
+  it. she doesn't know yet.") is Part 3's cold-open bridge. Episode total ≈ 32:20 broadcast.
+  Continuity structure in episodes/ep01/SERIES-COMPOSITION.md §16 (Part 3 picked over woven-in
+  and extended-Part-2; D-09/D-11 resolved, D-12 "Janae." page word OPEN OWNER CALL, D-04
+  Tammy second spoken moment OPEN OWNER CALL — 307 diary caption is the candidate).
+- **EP1 package landed on main, merge 7c85bd3 (read back 6/6 size-identical):**
+  episodes/ep01/storyboard-e-konte-v1.md 136,060 B; script-part1-v1.md 32,191 B;
+  script-part2-v1.md 17,826 B; SERIES-COMPOSITION.md 40,701 B (post-D16);
+  script-draft-v1.md 21,881 B (22:00 source draft, provenance);
+  docs/production/REAL-STUDIO-GAP-AUDIT.md 55,771 B. Part 1 split exactly mid-Scene 5 at the
+  #BEAUWAY → #DEADBEAU hinge (24 + 32 = 56 spoken [VOICE-WEIGHTS] lines). Part 2's own
+  storyboard is the NEXT BOARD LANE — Part 1's board is never presented as Part 2's.
+- **Deep-wire wiring landed on main, merge 252832c5 (read back 24/24 size-identical):**
+  production/agent-studio/pipeline/graph.py 25,159 B (18 stages, OWNER GATE interrupt at every
+  shipping stage) + smoke_test.py 6,310 B — smoke test run by the finisher: exit 0, P1 + P2 +
+  P3 all stop at the owner gate; roles ×12 (11 new disciplines + crew.yaml); templates ×8
+  (script, e-konte, layout, timesheet, background brief, voiceover sheet feeding the prosody
+  voice-weights system, post checklist, cut tracker — EP1 tracked per part P1/P2/P3);
+  SKILLS.md; docs/production/AGENT-STUDIO.md. Voice-weights system is WIRED TO, not rebuilt
+  (separate lane). Toolchain: pointer only — docs/production/STUDIO-TOOLCHAIN.md NOT on main
+  yet (toolchain lane owns it); no competing toolchain doc built, no tools installed.
+  Rig fork (flat GP cutouts vs REAL-DRAWINGS law, audit §22) still needs an explicit owner
+  ruling before CUT 001R's puppet build.
+- **LANDING ROUTE-SWITCH (honest):** local git/cp/python writes were blocked by an
+  "Operation not permitted" flicker from ~19:48 UTC (VM reboot ~19:27 UTC; shell builtins +
+  gh api pipes still worked). The wiring was landed via the Git Data API only (24 blobs →
+  tree → commit 425cd2dd → branch deepwire-wiring-landing → merges API). All 24 read back
+  size-identical from main. The finisher's landing clone is left dirty/stale — main is truth.
+- **CUT 001R (Lane B, still running):** Step 1 kit/O2 fixes DONE + VERIFIED in its workdir
+  (earrings, boots re-seated, bib, O2 torso+skirt+seam; proofs in
+  ~/workspace/_deepwire-cut001r-20261111/proofs/). Finisher eye-checked the kit reassembly:
+  boots seated on feet, no bib, no triple hoops at full view — ear zoom re-check still owed
+  before the earring fix is personally certified. Step 2 (puppet) + Step 3 (48 drawings,
+  contact sheet, count card, MP4) BLOCKED on the same environment write block
+  (Blender/Python/ffmpeg cannot write). Next: retest writes; if still blocked, route the
+  render stage to a healthy session or wait out the post-restart condition. NEVER ship a
+  bent-flat-figure pass. CUT 001R landing gets its own CAST entry when Lane B reports.
+- **NO owner approval claimed for any creative decision in this package** — it goes to him
+  for verdicts in the main chat.
