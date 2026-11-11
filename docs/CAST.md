@@ -1662,3 +1662,5 @@ Owner heart-reacted to designs/valerie-portraits/valerie-portrait-3-catpaws.jpg 
 Owner heart-reacted to designs/valerie-portraits/valerie-portrait-2-closeup.jpg (143,191 B). Portraits 2 and 3 approved; portrait 1 (front) still awaits his verdict.
 ## VALERIE PORTRAIT 1 (FRONT) — OWNER-APPROVED ❤️ (2026-11-11 15:17 CT)
 Owner heart-reacted to designs/valerie-portraits/valerie-portrait-1-front.jpg (117,872 B). ALL THREE VALERIE PORTRAITS NOW OWNER-APPROVED (1 front, 2 close-up, 3 cat-paws) — the full portrait set is her keeper likeness reference for the sheet set.
+## VALERIE — FANGS (YAEBa) ADDED (owner 2026-11-11 15:21 CT)
+"She needs fangs like vampire or dog canine teeth like a cat or dog or vampire tho." The anime term is YAEBa (八重歯) — the fang teeth that show even with the mouth closed. Binding design addition: her smile shows visible pointed canine fangs (vampire/cat/dog style) in every head panel and every view where her mouth shows. The fangs ARE her mouth focus (mouth + nose). Approved portraits stay as the likeness base — fangs are a design addition in the sheets, not a portrait redo.
