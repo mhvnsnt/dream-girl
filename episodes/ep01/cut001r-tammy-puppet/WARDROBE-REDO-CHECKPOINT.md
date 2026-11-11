@@ -213,3 +213,22 @@ proven, this lane gains a re-pull path: fetch it back from the release per the m
 (the stage lane records the exact release + pull-back command in its checkpoint — read it
 before re-pulling). No change to this lane's brief: disk-check first, then Horde repo-direct
 or local floor.
+
+## RUN A2 — ALL 11 GENERATED, ALL 11 DOWNLOADS TRUNCATED (2026-11-11 ~20:03 CT)
+All 11 jobs submitted cleanly (no 429) and ALL reached done server-side. Zero uploads:
+every R2 result download failed IncompleteRead mid-read through this VM's egress path
+(same failure mode as the spicy full-body lane). Generations live server-side; re-fetch
+fast before Horde purges them. Recovery: ranged curl download (the 42-portrait lane's
+proven resume method), then straight-to-main upload as before.
+JOB IDS (all 11, alive at ~20:03 CT):
+s7-front-bb a837f3e3-4980-46e4-8091-9915f1273a82
+s6-front-bb e9f60c12-49d5-4b87-a4c1-4b0ade8904f5
+s6-tq-bb 2fa944d5-f8ae-4fa0-b7c3-f708f31e18e1
+s6-side-bb 99b8da44-6e44-4087-88e9-57017e94e2ac
+s6-back-bb fbc6c4c7-b9cf-4eda-be0e-16d3e848cfbf
+prop-witch-hat ea647969-6cdc-4b5c-a190-40d02cff25e6
+prop-red-cap 8cb7edfa-ef16-428f-a01b-03c535c38f6
+prop-heart-top 3d049824-396d-43cc-9827-ed49838def98
+s7-tq-bb c73a0a03-8dc1-4e38-b340-82f983ae2067
+s7-side-bb 1f2cdb22-a934-4119-aeab-1ffbe3f98560
+s7-back-bb daa0b364-f6fb-4af3-b84b-772ecdbde84a
