@@ -1393,3 +1393,6 @@ PER-SHEET INVENTORY:
 - Puffcon Twin Fit: front/3-4/back read solid black (= panel 01 set); the SIDE view — the sheet's closest hand — carries the detail: soft pink bed + BLACK FRENCH tips + tiny silver base bands. (panel 04, from the side view)
 - GIR Hat: long stiletto JUNK set — neon green + hot pink + silver glitter, green alien-head 3D charms, chain art; front/3-4/side consistent. (panel 05) Cross-ref: catalog 02 art family, but catalog set is XL SQUARE — in-sheet set is STILETTO shape.
 HONESTY DISCLOSURES: Ginger's BACK view and Base Body's SIDE view each render their white set BLACK (minority drift inside those sheets; majority views + the labeled base plate govern panel 03). Puffcon's split reading is disclosed on the sheet itself. Ginger redo portraits (redo 1/2/3) are head-and-shoulders — no nails readable in any of them. Panels 01/03/04 are sheet-only styles NOT in the 8-style catalog — this close-up sheet is their reference of record. NO owner approval claimed — he verdicts per file.
+
+## JANAE NAIL CLOSE-UPS APPROVED (owner, 2026-11-11 12:57 CT, heart reaction)
+janae-nail-closeups-v1.jpg: APPROVED (heart) — the 5 in-sheet sets at close-up scale are the continuity reference of record alongside the Nail Styles catalog sheet.
