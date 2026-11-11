@@ -1044,3 +1044,6 @@ body-black-2__d52__wai.webp: ACCEPTED but KEPT-UNUSED — 'the other one is the 
 
 ## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d45 ACCEPTED (owner, 2026-11-11 11:57 CT)
 body-ref-blue-birthday__d45__wai.webp: ACCEPTED by the owner.
+
+## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:57 CT)
+body-ref-blue-birthday__d52__wai.webp: ACCEPTED by the owner, with his note that the face 'could be closer in the face to her.'
