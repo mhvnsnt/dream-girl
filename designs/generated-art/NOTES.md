@@ -70,3 +70,4 @@ Owner on aw0qP v4: the FEATURES are PERFECT (extreme liner wings, multi nose pie
 Owner on v5: "close" — but word descriptions are not enough; LOOK at her pictures. v5's jawline was TOO SHARP and TOO LONG. From her actual photos (face-1 mirror selfie + silver-hair close-up): her lower face is SHORT and compact — chin sits close under her lips, chin SMALL and ROUNDED, jawline a soft smooth curve from full cheeks. 
 - janae-aw0qP-v6-softjaw.webp — jaw/chin rebuilt to the photos: short lower face, small rounded chin, soft curved jaw; v5 features + heart-shaped width kept. Parent-verified against both photos.
 - FACE SPEC of record now: narrower heart-shaped width + SHORT soft jaw + small rounded chin + perfect features (extreme wings, multi nose piercings, glossy lips).
+- aw0qP v6 (soft jaw): OWNER-APPROVED 2026-11-10 22:27 CT — "Way better, exactly." This face spec is her approved face of record.
