@@ -1047,3 +1047,6 @@ body-ref-blue-birthday__d45__wai.webp: ACCEPTED by the owner.
 
 ## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:57 CT)
 body-ref-blue-birthday__d52__wai.webp: ACCEPTED by the owner, with his note that the face 'could be closer in the face to her.'
+
+## PORTRAIT VERDICT — TAMMY GOTH-2022 d52 APPROVED (owner, 2026-11-11 11:57 CT, heart reaction)
+crop-black-goth-2022__d52__wai.webp: APPROVED (heart). Its d45 sibling (send #23) had no verdict at this point — left open, not assumed.
