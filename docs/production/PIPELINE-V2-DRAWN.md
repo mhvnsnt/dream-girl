@@ -1,11 +1,19 @@
-# Pipeline V2 — Drawn genga / douga (CUT 002 and forward)
+# Pipeline V2 — Drawn genga / douga (official show cuts)
 
-Owner verdict, 2026-11-11 (CST): CUT 002 and every cut after it must be
+Owner verdict, 2026-11-11 (CST): official episode cuts must be
 **real studio-style frame-by-frame animation** — multiple distinct
-drawings per cut, not one image deformed. This is that pipeline.
+drawings per cut, not one image deformed.
 
-V1 (cutout puppet) stays available for simple scenes; see
-[PIPELINE-V1-PUPPET.md](PIPELINE-V1-PUPPET.md).
+A later pass on CUT 101 v1/v2 (clean sheet ink, parts rotated) still
+failed that test: the owner called it a still image with edits, "a
+Microsoft Word slideshow." Those versions are filed as **V1 still-style**
+(`episodes/ep01/_v1-stills-library/`), not as V2. The first official
+CUT 101 under this pipeline is **`cut101-v3`**.
+
+V1 (cutout puppet / still-style) stays available only for intro, outro,
+and secondary/tertiary packaging; see
+[PIPELINE-V1-PUPPET.md](PIPELINE-V1-PUPPET.md). Even the intro will need
+better movement than the filed stills.
 
 ## What V2 is
 
@@ -32,6 +40,33 @@ The tool path is Blender Grease Pencil when the GP frame import holds,
 with Krita or Tahoma2D as a frame source if those DCC are installed.
 Raster cels (line + color + shadow + highlight) are always written so
 the cut still rebuilds if a GP API changes.
+
+
+## How new drawings are made
+
+Each unique exposure must be a **new drawing**: new silhouette and new
+line art for the pose, not a transform of one raster
+(`REAL-DRAWINGS-AND-LIKENESS-LAW.md`). The method of record for this
+show, matching the 3D-THAT-LOOKS-2D law, is:
+
+1. **Pose a 3D toon rig** to the key (and to each douga inbetween).
+2. **Render clean line art + cel** (inverted-hull or Grease Pencil Line
+   Art, Diffuse → Color Ramp / Emission toon, EEVEE). That render *is*
+   the under-drawing for the exposure.
+3. **Clean and lock color** to the owner's sheet (skin, hair, wardrobe,
+   markings). The sheet and approved cutouts are the identity reference,
+   not a sticker to be slid around.
+
+AI inbetweeners (ToonCrafter, AnimeInbet, EISAI, RIFE-anime) and
+pose-guided diffusion (ControlNet / OpenPose / line-art conditioning)
+are **not used on likeness-locked faces**. That conflicts with the
+likeness law and the media-proof rule against generating a new face for
+a locked character. If a later non-face use is approved, it gets its
+own honesty label.
+
+Every official cut ships `DIFF-REPORT.md` (per-pair pixel and silhouette
+change) and a key-pose contact sheet on which the poses are obviously
+different.
 
 ## Likeness
 

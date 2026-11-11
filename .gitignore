@@ -44,3 +44,5 @@ toolchain/dist/
 # CUT 101 v2 composite frames (pipe-rendered; mp4 is the deliverable)
 episodes/ep01/cut101-quezada-morning/cut101-v2/frames/
 *_silent.mp4
+
+episodes/ep01/cut101-quezada-morning/cut101-v3/frames/

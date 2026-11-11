@@ -544,7 +544,7 @@ def contact_and_checks_cut101(out: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cut", choices=["cut001r", "cut001r-v2", "cut002", "cut101-v2"])
+    ap.add_argument("cut", choices=["cut001r", "cut001r-v2", "cut002", "cut101-v2", "cut101-v3"])
     ap.add_argument("--skip-render", action="store_true")
     ap.add_argument("--from-frame", type=int, default=1)
     ap.add_argument("--to-frame", type=int, default=96)
@@ -574,6 +574,13 @@ def main():
         out = REPO / "episodes/ep01/cut101-quezada-morning/cut101-v2"
         preparer, blender_py, blend_name = "prepare_cut101_v2.py", "cut101_v2_blender.py", "cut101_v2.blend"
         OUT_MP4 = "dreamgirl_ep01_cut101_v2.mp4"
+        frames_end = 480
+        if args.to_frame == 96:
+            args.to_frame = 480
+    elif args.cut == "cut101-v3":
+        out = REPO / "episodes/ep01/cut101-quezada-morning/cut101-v3"
+        preparer, blender_py, blend_name = "prepare_cut101_v3.py", "cut101_v3_blender.py", "cut101_v3.blend"
+        OUT_MP4 = "dreamgirl_ep01_cut101_v3.mp4"
         frames_end = 480
         if args.to_frame == 96:
             args.to_frame = 480
@@ -609,6 +616,22 @@ def main():
                 "--width", "1280", "--height", "720",
                 "--out", str(silent),
             ])
+        elif args.cut == "cut101-v3":
+            pipe_py = TOOLS / "render_cut101_v3.py"
+            silent = out / "dreamgirl_ep01_cut101_v3_silent.mp4"
+            run([
+                blender, "-b", str(blend),
+                "--python", str(pipe_py),
+                "--",
+                "--start", str(args.from_frame),
+                "--end", str(args.to_frame),
+                "--width", "1920", "--height", "1080",
+                "--out", str(silent),
+                "--exposures", str(out / "exposures.json"),
+            ])
+            run([sys.executable, str(TOOLS / "finalize_cut101_v3.py")])
+            print("DONE", out / "dreamgirl_ep01_cut101_v3.mp4")
+            return
         else:
             frames_dir = out / "frames"
             frames_dir.mkdir(parents=True, exist_ok=True)

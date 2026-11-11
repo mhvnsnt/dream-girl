@@ -27,15 +27,16 @@ Details: `toolchain/README.md`, `docs/production/STUDIO-TOOLCHAIN.md`.
 
 | Pipeline | Use it when | Lives here | One command |
 |---|---|---|---|
-| **V1 — cutout puppet** | Simple / held acting, a blink, a small weight shift, a first layout pass. Honest **CUTOUT_PUPPET** counting. | [docs/production/PIPELINE-V1-PUPPET.md](production/PIPELINE-V1-PUPPET.md) · `tools/cuts/prepare_cut001r_*.py` · `tools/cuts/cut001r_*.py` | `python3 tools/cuts/build_cut.py cut001r` (or `cut001r-v2`) |
-| **V2 — drawn genga / douga** | **CUT 002 and every cut after it.** Distinct drawings: genga for pose changes, douga inbetweens on twos (ones for fast action, threes only when the board says so). Traced on-model from the owner's sheets. | [docs/production/PIPELINE-V2-DRAWN.md](production/PIPELINE-V2-DRAWN.md) · `tools/cuts/pipeline_v2/` · `tools/cuts/prepare_cut002.py` · `tools/cuts/cut002_blender.py` | `python3 tools/cuts/build_cut.py cut002` (CUT 101, the next boarded cut after 001R) |
+| **V1 — cutout puppet / still-style** | Simple held acting or a first layout pass, counted honestly as **CUTOUT_PUPPET**. Existing CUT 001R v1/v2 and CUT 101 v1/v2 are filed as **V1 still-style**: intro / outro / secondary / tertiary only, never official show clips. Even the intro will need better movement than these. | [docs/production/PIPELINE-V1-PUPPET.md](production/PIPELINE-V1-PUPPET.md) · [episodes/ep01/_v1-stills-library/README.md](../episodes/ep01/_v1-stills-library/README.md) | `python3 tools/cuts/build_cut.py cut001r` (or `cut001r-v2`) — rebuilds the filed stills, does not make them official |
+| **V2 — drawn genga / douga** | Official episode animation. **New drawings** per pose (changing silhouettes, head angles, arm arcs, follow-through), usually from a 3D toon rig posed and rendered as line art + cel, cleaned to the owner's sheet. Not a transform of one raster. | [docs/production/PIPELINE-V2-DRAWN.md](production/PIPELINE-V2-DRAWN.md) · `tools/cuts/pipeline_v2/` · `tools/cuts/cut101_v3_blender.py` | `python3 tools/cuts/build_cut.py cut101-v3` |
 | **3D-anime rig** | A character built as 3D that must **read as 2D** (MPFB + toon + Grease Pencil Line Art), or the show's Blender cutout-puppet *rig* template. | [docs/production/3D-CHARACTER-PIPELINE.md](production/3D-CHARACTER-PIPELINE.md) · [docs/RIG-SYSTEM.md](RIG-SYSTEM.md) · `rig/build_puppet_template.py` · `rig/DG_PUPPET_TEMPLATE.blend` | See those docs. Active work also lives on branch **`rig/tammy-3d-anime`** — pull or read that branch before assuming `main` has the latest rig. |
 | **BG / sets** | Episode locations, reusable plates, multiplane layers. **Do not invent a second BG tree per cut.** | [production/backgrounds/INDEX.md](../production/backgrounds/INDEX.md) | Paint or deposit plates under `production/backgrounds/epNN/<location>/` and register them in the INDEX. Active work also lives on branch **`bg/ep01-locations`**. |
 | **Hybrid comp** | A V2 (or V1) character cel / GP pass over a library BG, with a real camera move, cel shadow, rim, diffusion, grain, and SFX. | The cut's `*_blender.py` + `tools/cuts/build_cut.py` mux / media-proof | `python3 tools/cuts/build_cut.py <cut>` then look at the check frames (see `media-proof-standard`) |
 
-V1 is permitted for simple scenes (owner, 2026-11-11). It is not a
-license to count a transformed raster as a new drawing. V2 is required
-from CUT 002 / CUT 101 forward.
+V1 is permitted for simple scenes and for filed still-style packaging
+(owner, 2026-11-11, tightened the same day). It is not a license to
+count a transformed raster as a new drawing, and it is not official
+show animation. Official CUT 101 is `cut101-v3`.
 
 ## 2. Start a new episode
 
@@ -62,8 +63,10 @@ plan, script draft, e-konte, README) without touching an existing
    lens, timing, genga/douga rates, line, SFX).
 2. **Model** — owner's approved sheets / turnarounds / cutouts in
    `designs/` and `docs/CAST.md`. Never AI-generate a locked face.
-3. **Drawings** — V2: `tools/cuts/pipeline_v2/` (or GP / Krita / Tahoma
-   frames brought in). V1 only when the handbook says so.
+3. **Drawings** — V2: pose the toon rig / draw new genga and douga so
+   each unique exposure is a new silhouette and new line art
+   (`tools/cuts/pipeline_v2/`, `cut101-v3`). V1 still-style only for
+   intro/outro/secondary as filed in `_v1-stills-library/`.
 4. **BG** — plates from `production/backgrounds/`, not a one-off
    competing folder.
 5. **Comp** — Blender scene (camera, multiplane, cel, rim, diffusion,

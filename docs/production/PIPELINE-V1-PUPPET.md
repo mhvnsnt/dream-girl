@@ -10,8 +10,15 @@ Use V1 when the board is simple held acting, a settle, a blink, a small
 weight shift, or a first layout/blocking pass, **and** the timesheet can
 stay honest about what a "drawing" is.
 
-Do **not** use V1 for CUT 002 / CUT 101 or any later boarded cut. Those
-are V2 (frame-by-frame genga + douga).
+Owner follow-up, 2026-11-11 (t19u): the existing CUT 001R v1/v2 and
+CUT 101 v1/v2 reads are **V1 still-style** — usable later for intro /
+outro / secondary / tertiary moments only, never as official show clips.
+Even the intro will need better movement than these. Index:
+`episodes/ep01/_v1-stills-library/README.md`.
+
+Do **not** use V1 (or still-style part-transforms of one sheet drawing)
+for official episode animation. Official CUT 101 is `cut101-v3` and
+forward, under the real drawings test.
 
 ## What V1 is
 
@@ -65,3 +72,15 @@ CUT 001R — Tammy, colour-reveal performance (4 s, 96 f, 24 fps, on twos).
 E-konte: `episodes/ep01/storyboard-e-konte-v1.md` §2. Honest count: 46
 body/face exposures + 2 hair-layer offsets = 48 cutout-puppet exposures,
 not 48 newly inked genga.
+
+
+## V1 still-style library
+
+The following shipped version folders are **filed**, not deleted, as
+V1 still-style material (owner, 2026-11-11):
+
+- `episodes/ep01/cut001r-tammy-puppet/cut001r-v1/` and `cut001r-v2/`
+- `episodes/ep01/cut101-quezada-morning/cut101-v1/` and `cut101-v2/`
+
+Index and reuse rules: `episodes/ep01/_v1-stills-library/README.md`.
+Do not present them as production-level show animation.
