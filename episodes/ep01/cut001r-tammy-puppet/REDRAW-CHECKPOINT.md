@@ -81,6 +81,34 @@ Piece naming: DG_TAMMY_FRONT_<PART>.
   MISSING: R upper arm -> Sheet D2 next.
 - Sheet E legs ✓: thighs x4 (best pair), shins x2, boots x2 with ankle stubs (stub = overlap into shin).
 
+## OWNER SETTEI — OUTFIT 2 (landed on main 2026-11-11 08:58 CT; addendum)
+designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg + designs/tammy-outfit2-pieces-settei-OWNER-20261111.jpg
+= Tammy OUTFIT 2 (black gothic dress, white filigree, combat boots, plush bear ninja bag) drawn AS
+PRODUCTION ART: turnaround + labeled complete pieces (Head_Front lashes + PLAIN mouth,
+Blue_Hair_Front_Bangs separate, Blue_Hair_Back, Upper_Torso_Gothic_Dress F/3/4/S, Pelvis_Skirt,
+Upper_Arm_L/R, Forearm_L/R WITH SKIN CUFF at the wrist — the joint-cover solution, adopted,
+Hand library Open/Peace/Phone Grip/Fist, legs+boots per view, choker props) + expression chart.
+USE: piece-design reference for this redraw (boundaries, overlap cuffs, separate bangs, hand
+library, plain-mouth base) AND build OUTFIT 2 as a wardrobe variant in the same structure
+(shared head/hair/eye/mouth libraries; outfit-specific torso/arm/pelvis/leg pieces extracted
+from the settei art itself).
+FLAGS (carried, not silently adopted):
+(1) Turnaround color key labels its HAIR swatch red — WRONG label; hair is BLUE in every drawing
+    and stays blue. (Alt red-hair outfit exists in the sheet's section 02 as a separate variant.)
+(2) SUPERSEDED — see verdict below.
+(3) Turnaround hands sit lower/simpler than the pieces sheet — pieces sheet wins for hands.
+
+## OWNER VERDICT ON THE SETTEI FACE (2026-11-11 08:59 CT — supersedes flag 2)
+"This got her — she already looks like anime, likeness perfect." The SETTEI FACE IS Tammy's
+accepted anime likeness (also logged in CAST.md, merge fc28e8f). APPLY: settei governs pieces AND
+face for Outfit 2 production. For OUTFIT 1: match the settei's CLEAN PRODUCTION STYLE while
+keeping the approved sweater outfit + tablet. CONSEQUENCE FOR THIS LANE: the painterly v4-style
+redraw set (sheets A-G) stands as the structural/registration proof; the PRODUCTION Outfit 1 set
+is being rebuilt in settei style (clean flat cel, settei face) on the same landmarks, and the
+settei hair pieces (extracted from the owner's sheet) are shared by both outfits.
+OPEN NOTE: the settei face draws a small under-eye beauty mark, not the Bible's cross tattoo —
+carried as drawn per the verdict; flagged here for the owner, not silently resolved either way.
+
 ## Log
 - 2026-11-11: checkpoint created; source measured (figure 940x2282; hair x7-702 y12-945; skin
   samples cheek (168,129,120), thigh (167,130,118) — the tone every redraw is checked against).
