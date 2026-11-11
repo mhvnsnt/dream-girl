@@ -1,0 +1,52 @@
+{
+  "id": "ozzie",
+  "name": "Dion Blackhart",
+  "onShowName": "OZZIE BLACKHEART",
+  "productionName": "Dion Blackhart ('Dion' stays the production/reference name)",
+  "productionNumber": null,
+  "role": "Cast member with a transformation chain: BASE (durag) -> #BEAUWAY (wigged form) -> #DEADBEAU (zombie form). One character with forms, not three characters.",
+  "anchors": [
+    "BASE FACE is the reference standard in ALL forms (durag form, dion-blackhart-1.jpg) — the zombie form looks like HIM first, less zombified",
+    "Facial piercings (brow/cheek/nose) + hoop earring + Cuban chain",
+    "BLOOD LAW: his blood is BLACK at all times, in every form including zombie — the only RED blood is a bite victim's (the bite's blood)",
+    "DEADBEAU corrected study (LOCKED): all liquid glossy BLACK, face = his living face with all piercings, one small stitched scar, NO rot"
+  ],
+  "driftZone": [
+    "Some scenes push Junji Ito detail + Orochimaru androgynous stylization — always still HIM",
+    "PERCEPTION: he may READ tall in scenes (framing/presence language) — never a canon height change"
+  ],
+  "faceSpec": [
+    "Base/durag form face governs all three forms"
+  ],
+  "skinLock": "As in his refs per form; zombie form's dead read comes from the locked DEADBEAU study, not improvisation.",
+  "bodyLock": "As in his refs; height canon governs staging.",
+  "signatureItems": [
+    "Durag (base)",
+    "Rainbow wig + black cowboy hat + Scream tee (#BEAUWAY)",
+    "Cuban chain",
+    "Leaf pendant (zombie form refs)"
+  ],
+  "forefrontLikeness": [
+    "cast-refs/dion-blackhart-1.jpg (BASE = reference standard)",
+    "designs/ (Dion body + outfit sheet v1 — OWNER APPROVED 2026-11-10; DEADBEAU corrected study v1 — OWNER APPROVED + LOCKED)"
+  ],
+  "likenessLanguages": [
+    "Sheet v1 face (approved; durag/base is the standard)"
+  ],
+  "canonRules": [
+    "ON-SHOW NAME is OZZIE BLACKHEART; #BEAUWAY and #DEADBEAU are his FORMS/alter egos.",
+    "HEIGHT 5'6\" IS CANON (Dion's own statement) — any sheet printing 6'1\" is WRONG (fix pass queued); never stage him at 6'1\"."
+  ],
+  "voiceNotes": null,
+  "stats": {
+    "age": 28,
+    "ageBasis": "ESTIMATE — adopted from the v1 sheet's generated figure per Stats Law amendment",
+    "height": "5'6\"",
+    "heightBasis": "CANON — Dion's own statement (owner, 2026-11-10 16:25 CT); supersedes the adopted 6'1\" estimate"
+  },
+  "status": "Design-locked: sheet v1 approved, body+outfit v1 approved, DEADBEAU corrected study locked.",
+  "sourceRefs": [
+    "docs/BIBLE.md (Dion style variant, Dion Blood Law, Ozzie canon)",
+    "docs/CAST.md (character forms, canon correction — name + height)"
+  ]
+}
