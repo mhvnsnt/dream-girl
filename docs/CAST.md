@@ -1278,3 +1278,6 @@ On scene-blue-plush-full__d45__wai.webp (the stuffed-animal portrait, his conten
 
 ## PORTRAIT VERDICT — TAMMY BLUE-PLUSH d52 KEPT AS EXPRESSION/UNUSED (owner, 2026-11-11 12:06 CT)
 scene-blue-plush-full__d52__wai.webp: 'kept but as unused or a different expression.' Filed as an EXPRESSION-reserve piece; the d45 is the used portrait of the pair.
+
+## PORTRAIT VERDICT — TAMMY PINK-CATEARS d45 = PAIR LEAD WITH NOTE (owner, 2026-11-11 12:07 CT)
+crop-pink-catears-2022__d45__wai.webp: 'the better of the two but can look more like her.' Pair lead, carrying a closer-likeness note.
