@@ -1006,3 +1006,6 @@ janae-vanenburg-ginger__d45__wai.webp: REJECTED — 'doing a weird thing to her 
 
 ## PORTRAIT VERDICT — JANAE BLUE d45 ACCEPTED WITH NOTE (owner, 2026-11-11 11:45 CT)
 janae-vanenburg-blue__d45__wai.webp: ACCEPTED by the owner — 'even tho it could be closer to likeness.' Valid likeness language, mid-tier (same class as face-1 d52).
+
+## PORTRAIT VERDICT — JANAE BLUE d52 ACCEPTED AS EXPRESSION PIECE (owner, 2026-11-11 11:46 CT)
+janae-vanenburg-blue__d52__wai.webp: ACCEPTED by the owner with notes: likeness could be closer and it is LESS accurate than the d45, but kept for its FACE — 'seductive and sexy like involuntary or ahegao.' => Filed as an EXPRESSION asset for Janae (seductive/ahegao-class expression reference), likeness ranked below blue d45.
