@@ -54,3 +54,19 @@
   (docs that said 8.1.2 were not matching this box). Toon Boom Harmony not
   found. Krita / Tahoma2D / Rhubarb not preinstalled; pinned for optional
   `--download-dcc`.
+
+## 2026-11-11 — CUT 001R v1 (DreamBot)
+- First production cut of EP1 CUT 001R, 4.00 s / 96 f / 24 fps / 1920×1080,
+  character on twos (46 body/face exposures + H-01/H-02 = 48 cutout-puppet
+  exposures). Built in Blender 5.2.0 EEVEE as a 2.5D image-plane puppet
+  from the owner's approved `designs/tammy-figure-fullbody-v1.png` pieces
+  (never the pieces-v2 kit head; never an AI face).
+- Rebuild: `python3 tools/cuts/build_cut.py cut001r`. Output:
+  `episodes/ep01/cut001r-tammy-puppet/cut001r-v1/`.
+- Honesty labels in PROVENANCE.md: CUTOUT_PUPPET, SINGLE_ANGLE,
+  TABLET_POSE, MISSING_CLIP (VOX-TAMMY), SYNTHESIZED_STAND-IN SFX,
+  DERIVED_LIDS, BGs painted in-repo (not AI_PLATE).
+- The superseded draft in `episodes/ep01/cut001-tammy-weight-shift/`
+  was not overwritten or reused.
+- CUT 002 was not boarded as a production cut in this pass.
+

@@ -29,3 +29,8 @@ models/*.part3*
 models/*.part4*
 models/*.part5*
 models/*.part6*
+
+# CUT 001R: the 96-frame PNG sequence is rebuilt by tools/cuts/build_cut.py
+# (~299 MB). The mp4, check frames, timesheet, and PROVENANCE are committed.
+episodes/ep01/cut001r-tammy-puppet/cut001r-v1/frames/
+*.blend1

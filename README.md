@@ -48,3 +48,21 @@ Mirror: casting also logged in mhvnsnt/mguide; this repo is the show's home.
 CI (`.github/workflows/ci.yml`) runs those three tests on every push/PR.
 MiniMax H3 Image weights live on release `models-minimax-h3-w4a8-v1`;
 reassemble with `models/REASSEMBLE.sh --download`.
+
+
+## First cut — CUT 001R
+
+Episode 1, CUT 001R v1: Tammy, colour-reveal performance. 4.00 s, 96 frames,
+24 fps, 1920×1080, character animation on twos (48 cutout-puppet exposures,
+not 48 newly inked genga). Layout follows `episodes/ep01/storyboard-e-konte-v1.md` §2.
+
+```sh
+python3 tools/cuts/build_cut.py cut001r
+```
+
+Output lives in `episodes/ep01/cut001r-tammy-puppet/cut001r-v1/`
+(`dreamgirl_ep01_cut001r_v1.mp4`, `frames/`, timesheet, check frames,
+PROVENANCE.md). Requires Blender (discovered by `./setup_toolchain.sh`).
+See that folder's NOTES.md and PROVENANCE.md for honesty labels
+(CUTOUT_PUPPET, SINGLE_ANGLE, MISSING_CLIP, SYNTHESIZED_STAND-IN, DERIVED_LIDS).
+The pieces-v2 kit head is not used. Tammy's face is never AI-generated.
