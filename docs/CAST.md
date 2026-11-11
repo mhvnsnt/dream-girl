@@ -1033,29 +1033,185 @@ crop-lead-1__d52__wai.webp: ACCEPTED — 'this is better, it's more like her.' P
 ## TAMMY BATCH RANKINGS — #1 IDENTIFIED (owner, 2026-11-11 11:55 CT)
 crop-blue-1__d45__wai.webp (send #17): 'This is number 1 best of the batch for her.' => Tammy's #1 of the 28-portrait expansion batch; forefront-tier under the FOREFRONT LIKENESS RULE. This resolves his 11:35 top-three: #1 = blue-1 d45, #3 = the stuffed-animal (blue plush) portrait by content; #2 still to be pinned by his taps. crop-lead-1__d52 (send #16) additionally confirmed 'good from this batch for her' (top group with its 'more like her' verdict).
 
-## PORTRAIT VERDICT — TAMMY BLUE-1 d52 ACCEPTED (owner, 2026-11-11 11:56 CT)
-crop-blue-1__d52__wai.webp: ACCEPTED — 'acceptable but the other is better' (ranked below the d45, the batch #1).
+## TISAKOREAN — RESEARCH (public-source dossier, researched 2026-11-11)
 
-## PORTRAIT VERDICT — TAMMY BODY-BLACK d45 ACCEPTED (owner, 2026-11-11 11:56 CT)
-body-black-2__d45__wai.webp: ACCEPTED — 'this one is good I accept it.'
+Owner order 2026-11-11 11:51 CT: "Research her." Research only — public
+sources, no outreach. Every claim below carries its source; anything not
+found is marked NOT FOUND rather than guessed (Stats Law).
 
-## PORTRAIT VERDICT — TAMMY BODY-BLACK d52 KEPT BUT UNUSED (owner, 2026-11-11 11:56 CT)
-body-black-2__d52__wai.webp: ACCEPTED but KEPT-UNUSED — 'the other one is the one marked as better; this is kept but unused.' The d45 is the used likeness; d52 stays on file, NOT a production reference.
+### ⚠️ IDENTITY CONFLICT — READ FIRST (do not force a match)
+Two different public identities sit under this name, and the evidence
+does NOT merge them:
+1. THE EXACT NAME "TisaKorean / Tisakorean" is a MALE Houston rapper
+   (below, section A). No public source found connects him to Janae,
+   PuffCon, belt buckles, or the pink-hair stage photo. He is almost
+   certainly NOT the person in the PuffCon photo.
+2. THE WOMAN IN THE PUFFCON PHOTO — the person the owner's description
+   actually matches (bought Janae's buckle, wore/promoted it on stage
+   at PuffCon, pink hair) — is publicly identified by multiple
+   independent sources, including JANAE'S OWN POST, as the rapper
+   **TiaCorine** (section B). "Tisakorean" reads as the owner's
+   rendering of her name. TISAKOREAN stays the character's name of
+   record per the owner's word; this dossier files the research under
+   both identities so the naming call is the owner's, made with the
+   conflict in front of him. No source found describes TiaCorine as
+   Korean — her published background is a Shoshone mother and a
+   Japanese-African American father (Wikipedia, TiaCorine article).
 
-## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d45 ACCEPTED (owner, 2026-11-11 11:57 CT)
-body-ref-blue-birthday__d45__wai.webp: ACCEPTED by the owner.
+### A. THE EXACT NAME — TisaKorean (Domonic Patten), male rapper
+- Real name Domonic Patten, born September 15, 1994; rapper, producer
+  and dancer from Houston, Texas; known for "Dip (#thewoah)" and
+  "The Mop." (Last.fm artist wiki, last.fm/music/TisaKorean/+wiki)
+- Handles as shown: Instagram @tisakorean (280K followers, verified —
+  Instagram post summaries, searched 2026-11-11); TikTok @tisakorean
+  (695,900 followers, 12.1M likes — TikTok profile crawl summary,
+  searched 2026-11-11).
+- Connection to Janae / PuffCon / buckles: NOT FOUND in public
+  sources. Searches run 2026-11-11: web + Instagram/Facebook/Threads
+  social search for the exact name returned only this artist.
+- His height: NOT FOUND in public sources (not recorded; Stats Law).
 
-## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:57 CT)
-body-ref-blue-birthday__d52__wai.webp: ACCEPTED by the owner, with his note that the face 'could be closer in the face to her.'
+### B. THE PHOTO SUBJECT — TiaCorine (the Janae/PuffCon evidence chain)
+- Stage name TiaCorine (also styled Tia Corine). Real name: Tia Corine
+  Thompson Shults (Wikipedia infobox, en.wikipedia.org/wiki/TiaCorine);
+  HipHopDX artist page lists "Real Name: Tia Corine Shults"
+  (hiphopdx.com/artist/tiacorine). Some celeb-bio sites print the
+  variant "Tia Corina Shults" — the Thompson Shults / Corine Shults
+  forms are the better-sourced ones.
+- Born June 10, 1993 (HipHopDX + multiple bio sites agree) → age 33
+  in 2026. From Winston-Salem, North Carolina; still lives there as
+  of August 2025 (Wikipedia, citing Hypebeast 2025-08-28).
+- What she does: rapper/songwriter; self-described "anime trap"
+  artist; signed to South Coast Music Group (late 2019) and
+  Interscope. Debut EP 34Corine (2020-09-04); debut album I Can't
+  Wait (2022-09-09) incl. "FreakyT" (RIAA Gold, certified
+  2025-09-18 per her Instagram post); EP Almost There (2024-02-02);
+  second album Corinian (2025-10-10); member of rap group The Scythe
+  (formed Jan 2026; group album Strictly 4 the Scythe, 2026-03-06).
+  (Wikipedia discography/career sections.)
+- Handles (from her official YouTube video descriptions): Instagram
+  @tiacorine, TikTok @tiacorine, X/Twitter @tiacorine. Follower count
+  AS SHOWN: Instagram 400K (verified author line shown on her posts,
+  e.g. 2026-03-09 reel); aggregator snapshots vary (339,998–348.5K,
+  older crawls, one tagging a "Dallas" location that conflicts with
+  her Winston-Salem base — aggregator noise, not adopted). TikTok
+  follower count: NOT FOUND in reliable public sources this pass.
+- Background (Wikipedia, citing interviews): born/raised in
+  Winston-Salem to a Shoshone mother and a Japanese-African American
+  father; has a daughter (born 2015 or 2016); anime fan (Hunter x
+  Hunter, Inuyasha, Attack on Titan, Sailor Moon); known for a
+  diamond Kirby chain necklace.
 
-## PORTRAIT VERDICT — TAMMY GOTH-2022 d52 APPROVED (owner, 2026-11-11 11:57 CT, heart reaction)
-crop-black-goth-2022__d52__wai.webp: APPROVED (heart). Its d45 sibling (send #23) had no verdict at this point — left open, not assumed.
+### C. THE JANAE CONNECTION — EVIDENCE
+- Janae Vanenburg II's OWN Facebook post, posted 2026-10-05 11:38
+  (facebook.com/kiyanna.vanenburg.5/posts/
+  pfbid02Y3dWGVApjkajzonzRnpEX3LgL7xVr17cU53BxjHP3q7f9tovjKsiwMvcAGk2u64Zl):
+  celebrates rapper Tia Corine wearing a custom "FREAKYT" belt buckle
+  Janae made, at PuffCon. Slide 0 = Tia Corine on an outdoor stage,
+  pink hair, microphone, light blue fitted polo, dark baggy jeans,
+  tan boots, the featured belt with "FREAKYT" lettering and a
+  colorful cartoon buckle; Slide 1 = mirror selfie in the same
+  outfit. Engagement as shown: 1,005 likes, 37 comments. (Post opened
+  and read 2026-11-11.)
+- This repo's own earlier research (CAST, JANAE PAGE RESEARCH) already
+  recorded: "TiaCorine asked for one (Apr 11, 859 reactions) and wore
+  it at PuffCon (Oct 5, 1K reactions)" — i.e. the commission predates
+  the PuffCon wear by ~6 months.
+- CORRECTION to that same earlier section: its line crediting JANAE
+  as the PuffCon stage performer ("pink bob wig, mic") is a
+  misattribution — the performer in cast-refs/janae-vanenburg-
+  puffcon.jpg is TiaCorine wearing Janae's buckle. The buckle
+  close-up is cast-refs/janae-buckle-tiacorine.jpg (star-crowned
+  resin face buckle — the same buckle visible on her belt in the
+  stage photo).
+- PuffCon itself: Puffcon Block Party 2026, Los Angeles Center
+  Studios, Oct 3–4 2026; TiaCorine on the Sunday Oct 4 lineup
+  (Tixr event page), set time 5:40–6:10 PM Sunday Oct 4 (New York
+  420 Week Puffcon guide). Recaps listing her Sunday set: FOMO Blog
+  2026-10-06; Respect My Region Puffcon 2026 recap.
+- Independent photo coverage of her wearing the buckle on stage:
+  Instagram @zaeshootz carousel, posted 2026-10-05
+  (instagram.com/p/DeH3H3mj8W1) — "live performance by rapper Tia
+  Corine at PuffCon LA... bright pink hair in two braids, fitted
+  turquoise polo shirt, dark baggy jeans, distinctive white studded
+  belt reading 'FREAKYT' with a cartoon charm... close-ups showing
+  the belt and tattoos"; Instagram @ashamone carousel, posted
+  2026-10-15 (instagram.com/p/DefpcadmRoi) — PUFFCON BLOCK PARTY
+  photos: pink braided hair, tattoos, jeweled grillz, turquoise polo
+  + studded "FREAKYT" belt, backstage and on stage. Both tag
+  @tiacorine and @puffcon_la.
 
-## PORTRAIT VERDICT — TAMMY BLONDE-2023 d45 APPROVED (owner, 2026-11-11 11:58 CT, heart reaction)
-crop-blonde-2023__d45__wai.webp: APPROVED (heart).
+### D. HER LOOK — anchors from REAL photos only
+- PuffCon look (Oct 4–5 2026; Janae's post + @zaeshootz + @ashamone
+  + the source photo cast-refs/janae-vanenburg-puffcon.jpg, viewed
+  directly): bright pink hair — bob with bangs falling into two low
+  braids/twin-tails; turquoise/light-blue fitted polo; dark baggy
+  jeans; white studded "FREAKYT" belt with Janae's resin cartoon
+  heart/star buckle; tan boots (Janae post); jeweled grillz
+  (@ashamone); extensive dark tattoo work covering her visible upper
+  arm (source photo, direct view).
+- Face (Brooklyn 2023 photo, Wikimedia Commons, CC BY 3.0, saved as
+  cast-refs/tisakorean-brooklyn-2023.jpg, viewed directly): full
+  lips; jeweled grillz on her teeth; bold graphic eye makeup (white
+  and green cut-crease with winged liner) in that shoot; bright red
+  hair in a high ponytail — she changes hair color constantly
+  (biographical sources note she "often dyes her hair in numerous
+  colors"); neck tattoos visible. HER FOREHEAD IS BARE in this
+  clear front-facing photo.
+- Tattoos — documented in her own words (Interview Magazine,
+  2020-09-10): "I have a lot. I have a lot on my stomach, on my arm,
+  on my back. Some on the back of leg... pretty much everywhere."
+  Favorite at the time: a Komodo dragon stomach tattoo wrapping
+  front-to-back. Later favorite (Flaunt/FOMO interview, 2020-10-22):
+  Mew (Pokémon) tattooed on her neck — "That's what I think I am.
+  I'm Mew."
+- ⚠️ FOREHEAD ROSE TATTOO — NOT VERIFIED, PRESUMED MODEL INVENTION:
+  the rose on the forehead appears ONLY in the reclassified anime
+  portrait janae-vanenburg-puffcon__d52__wai.webp (viewed directly
+  2026-11-11; the d45 sibling does not carry it). It is NOT visible
+  in the real PuffCon photo (forehead covered by bangs there, no
+  rose at the exposed temple), NOT present in the clear 2023
+  front-facing photo (forehead bare), and NO public source found
+  mentions a forehead or rose tattoo on TiaCorine — or on the
+  exact-name TisaKorean. DO NOT record it as an anchor; treat as a
+  generation artifact unless a real photo source surfaces.
+- Note on the portraits' skin reading: both reclassified portraits
+  render her skin noticeably DARKER than the real stage photo. For
+  any future face spec, skin is judged from the real photos, never
+  from the portraits.
 
-## PORTRAIT VERDICT — TAMMY GOTH-2022 d45 ACCEPTED AS EXPRESSION PIECE (owner, 2026-11-11 11:58 CT)
-crop-black-goth-2022__d45__wai.webp: ACCEPTED — 'as a face expression of her from this look and angle.' Filed as an EXPRESSION asset for the goth look (the d52 sibling is the approved portrait of the pair).
+### E. STATS (Stats Law)
+- TiaCorine height: PUBLISHED BUT CONFLICTED — HipHopDX lists 5'4";
+  multiple celeb-bio sites list 5'6". Recorded as conflicted; NEITHER
+  value is adopted as canon.
+- TiaCorine age: born June 10, 1993 (published, multi-source) → 33.
+- Exact-name TisaKorean: born September 15, 1994 (published,
+  Last.fm) → 32 in 2026; height NOT FOUND in public sources.
 
-## PORTRAIT VERDICT REFINEMENT — GOTH-2022 d52 IS THE PAIR'S LIKENESS LEAD (owner, 2026-11-11 11:58 CT)
-On crop-black-goth-2022__d52__wai.webp: 'this one is better tho and looks more like her.' Confirms the d52 as the goth pair's lead portrait; the d45 stands as its expression piece.
+### F. FILES SAVED (this research pass, cast-refs/ on main)
+- cast-refs/tisakorean-puffcon-stage.jpg — the PuffCon stage photo
+  (TiaCorine performing in Janae's FREAKYT buckle belt). Same image
+  previously filed mislabeled as janae-vanenburg-puffcon.jpg;
+  source: Janae Vanenburg II's Facebook post, 2026-10-05 (URL in
+  section C).
+- cast-refs/tisakorean-brooklyn-2023.jpg — TiaCorine, Brooklyn 2023,
+  after performance (front-facing face reference; forehead bare).
+  Source: Wikimedia Commons, "TiaCorine Brooklyn 2023, after
+  performance.png" by Keinoflo, CC BY 3.0
+  (commons.wikimedia.org/wiki/File:TiaCorine_Brooklyn_2023,_
+  after_performance.png); saved as a JPG copy for repo size.
+- Instagram carousel photos (@zaeshootz / @ashamone) were NOT
+  downloaded — login-walled; recorded as links in section C instead.
+
+### G. GAPS / NOT FOUND IN PUBLIC SOURCES
+- Any public link between the exact-name TisaKorean (Domonic Patten)
+  and Janae/PuffCon/buckles: NOT FOUND.
+- Any source calling TiaCorine "Tisakorean" or describing her as
+  Korean: NOT FOUND.
+- TiaCorine's TikTok follower count from a reliable source: NOT
+  FOUND this pass (aggregator figures conflict).
+- A direct public source for the Apr 11 commission date beyond this
+  repo's own earlier page research: NOT FOUND this pass (the
+  2026-10-05 wear + post are directly sourced above).
+- Forehead rose tattoo on either identity: NOT FOUND — see the
+  warning in section D.
