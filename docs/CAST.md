@@ -1660,3 +1660,5 @@ Owner heart-reacted to designs/valerie-portraits/valerie-portrait-3-catpaws.jpg 
 "And some skin colored thing or blob behind the head and in front of the hair." A skin-colored blob/artifact sits behind her head, in front of her hair — the neck/torso connector piece showing through. v2 fix: head + neck as ONE connected piece, clean join, nothing skin-colored visible behind the head in front of the hair; eye-check the junction at zoom, front and 3/4, before assembly.
 ## VALERIE PORTRAIT 2 (CLOSE-UP) — OWNER-APPROVED ❤️ (2026-11-11 15:16 CT)
 Owner heart-reacted to designs/valerie-portraits/valerie-portrait-2-closeup.jpg (143,191 B). Portraits 2 and 3 approved; portrait 1 (front) still awaits his verdict.
+## VALERIE PORTRAIT 1 (FRONT) — OWNER-APPROVED ❤️ (2026-11-11 15:17 CT)
+Owner heart-reacted to designs/valerie-portraits/valerie-portrait-1-front.jpg (117,872 B). ALL THREE VALERIE PORTRAITS NOW OWNER-APPROVED (1 front, 2 close-up, 3 cat-paws) — the full portrait set is her keeper likeness reference for the sheet set.
