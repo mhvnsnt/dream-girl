@@ -109,9 +109,50 @@ settei hair pieces (extracted from the owner's sheet) are shared by both outfits
 OPEN NOTE: the settei face draws a small under-eye beauty mark, not the Bible's cross tattoo —
 carried as drawn per the verdict; flagged here for the owner, not silently resolved either way.
 
+## REFINEMENT — LIKENESS LANGUAGES COEXIST (owner 2026-11-11 09:07 CT, CAST.md merge dde43a1)
+The settei face is A main likeness language FOR PRODUCTION — it does NOT replace or demote the
+other owner-accepted Tammy faces. The v4 sheet of record and every accepted, non-rejected
+rendering stay valid art likenesses in their own right (covers / pinups / art use). Only REJECTED
+renderings are dead. CORRECTION to my earlier wording in this file: the painterly v4-language
+piece set (sheets A-G, pieces-v2/painterly/) is a LIVE parallel set, not a superseded proof —
+both languages ship; the puppet for CUT 001R animation is built in the settei production language.
+
+## STANDING USE — SETTEI = CANONICAL TRANSLATION PROOF (owner 2026-11-11 09:07 CT, CAST merge 29c1b24)
+The Outfit 2 settei are the canonical exhibit of Tammy's REAL face and REAL body translated into
+anime. Both settei sheets are fed as references in all redraw work alongside her photos (done for
+sheets H/I/J: settei turnaround + pieces + the approved full-body figure); any drift in face or
+body gets corrected against the settei + photos.
+
+## RE-SCOPE — OWNER PRODUCTION RIG KIT + WARDROBE SHEETS (2026-11-11 09:10 CT, CAST merge 2542084)
+Owner hand-delivered (via Gemini, on main): designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg
+(bald base heads F/3/4/S/B; FACIAL RIG PIECES: eyes Open/Half-Closed/Blink-Closed/Wink; brows
+Neutral/Confident/Raised; PHONEME MOUTHS A/E/I/O/U/Smirk/Closed in her glossy lips; 3 MODULAR HAIR
+SYSTEMS cobalt/crimson/jet as front-bangs + back-drape layers per view) + wardrobe sheets 1-4
+(black-hair horror bikini / platinum pink bikini / pink-hair bunny hat / blonde-fro crop tee; each
+= turnaround + head/face/bare ears + modular hair + SEPARATED RIG PIECES & PROPS).
+NEW SCOPE FOR THIS LANE: (1) EXTRACT production pieces from these sheets + the Outfit 2 settei
+with clean segmentation along the DRAWN outlines (pieces are drawn separately already; region-
+guided extraction, never geometric masks); (2) eye/mouth libraries come from the RIG KIT's facial
+rig pieces, registered on the kit's base head; (3) EARRING LAW (owner, HARD): NO earrings
+anywhere — the kit's base heads wrongly show hoops (generator artifact traced to an early Janae
+sheet); strip/ignore in every extraction, ears stay BARE; (4) any generative redraw still needed
+uses settei + these sheets as refs with a LIGHT touch ("she already looks like an anime character,
+you don't need to do too much"). The three gates stay: tight-crop sheet / reassembly vs source /
+joint test — now run against extractions from THESE sheets. My generated sets (painterly A-G,
+clean H/I/J) remain as the likeness-language alternates + the sweater-outfit body source until
+the kit-headed assembly passes the gates.
+
 ## Log
 - 2026-11-11: checkpoint created; source measured (figure 940x2282; hair x7-702 y12-945; skin
   samples cheek (168,129,120), thigh (167,130,118) — the tone every redraw is checked against).
 - Sheets A-E generated + eye-checked (see above). NEXT STEP: generate mouth library sheet
   (NEUTRAL + HAPPY families x REST A I O U F MBP L), Sheet D2 (R upper arm), BLINK_01 eye pair;
   then extraction + registration script.
+
+## KIT HEAD v2 — RESOLVED (2026-11-11 PM)
+- The kit head zoom (/tmp/kit-head-zoom.png, pre-v2) proved the ORIGINAL rembg head still carried FULL silver triple-hoop earrings (my first strip removed only 207 bright px; the hoops are dark gunmetal + hang below the lobes) AND the kit hair_front extraction was BROKEN at the source: rembg returned the bangs' face-window FILLED with a semi-transparent veil (partial alpha 16,709 of 32,300 px; only 145 fully opaque) — that veil was the white blob over the face in the first kit assembly, and the hair barely existed at all.
+- FIX: ALL kit regions re-extracted from the sheet by BACKGROUND-DISTANCE KEYING (bg = neutral gray (208,207,208); alpha ramp (dist-16)/30) — partial-alpha counts dropped to ~100-580 px per piece (clean). Hair systems now extract fully (cobalt back 38,426 full-alpha px vs 4,933 before).
+- EARRING LAW v2 on the new extraction: dangle boxes below the earlobes cleared (crop y236-305, x0-62 / x188-250) + silver-zone strip + barbell-metal recolor in the rim bands (15 px) + detached-comp cleanup. VERIFIED numerically on the built canvas piece: HEADBASE hoop zones (60x60 at canvas (250,534) and (580,534)) contain ZERO opaque px; in the final assembly the same sample points read SKIN (205,143,115) / (194,133,106), not metal — ears are BARE in the kit assembly. The dark arcs at the very top edge of small proof crops were the hair_back's own dark-blue shading strands, not earrings (measured: fully blue + opaque).
+- Kit assembly v2 (proofs/proof-kit-*.png): cobalt bangs sit correctly over the forehead; kit eyes/brows/mouth register on the kit face; joint test on the kit-headed assembly: 6/6 joints worst gap 0.
+- RESIDUAL (honest): kit brows sit slightly high vs the head's own brow line at this registration (the kit head carries its own brows+nose+closed mouth drawn in; the separate brow/eye/mouth pieces overlay them — in production the drawn-in features of the base head are the guide; if double-brow reads wrong in motion, drop the separate BROWS layer or nudge -8px). Kit mouth target y434 sits over the head's drawn mouth line as intended for swaps.
+- Wardrobe sheet extractions (step 4 of the re-scope) NOT started — time spent on the kit head v2 fix; they remain the next lane step after O2 region-guided re-extraction. Tooling directive (Gemini connector -> likeness chain -> built-in) noted: no generative completion was needed for the kit build (pure extraction); route logging applies when generation is used.
