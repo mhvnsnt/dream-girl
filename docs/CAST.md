@@ -985,3 +985,6 @@ TAMMY VERDICTS on the 28-portrait expansion set: the set's look is 'very good an
 
 ## JANAE — FOREFRONT LIKENESS OF RECORD (owner, 2026-11-11 11:36 CT)
 Owner on portrait #1, janae-vanenburg-profile__d45__wai.webp (designs/bootstrap-phase2/janae-portraits/): 'The one that looks most like her of all the art and character sheets and the best and favorite one.' => This portrait is JANAE'S #1 LIKENESS across all her art and sheets — her forefront identity anchor under the FOREFRONT LIKENESS RULE; the aw0qP v6 face and all other accepted renderings remain valid likeness languages, ranked below it. (Pattern of record: as with Tammy's hero set, the d45/lower-denoise render wins 'looks most like her.')
+
+## PORTRAIT VERDICT — JANAE PROFILE d52 REJECTED (owner, 2026-11-11 11:38 CT)
+janae-vanenburg-profile__d52__wai.webp: REJECTED by the owner — 'not enough like her.' Dead rendering (rejected = dead under the likeness languages rule). He noted it is a repeat option of #1 (the d45/d52 pairing) and endorsed the options structure itself ('it generates options that's good') — pairs stay the delivery format; each option is gated on its own likeness.
