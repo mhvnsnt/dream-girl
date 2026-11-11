@@ -1254,3 +1254,6 @@ On crop-black-goth-2022__d52__wai.webp: 'this one is better tho and looks more l
 
 ## PORTRAIT VERDICT — TAMMY PINK-BUNNY-2023 d52 COMPARATIVE (owner, 2026-11-11 12:02 CT)
 On crop-pink-bunny-2023__d52__wai.webp: 'The other one is better even tho it can be closer to her likeness.' => The d45 leads the pair (accepted at 11:59, itself carrying a could-be-closer note); the d52 gets no standalone acceptance — not a production likeness unless the owner later says otherwise.
+
+## CHARACTER NAME OF RECORD — FREAKYT (owner, 2026-11-11 12:03 CT)
+Owner: 'Oh yeah we call the character FreakyT then.' => The character based on TiaCorine is named FREAKYT (her signature record + the word on Janae's buckle for her). 'Tisakorean' stands in the record only as this morning's interim filing name (owner's rendering of TiaCorine, researched and resolved in the TISAKOREAN — RESEARCH dossier above); all future art, sheets, and credits use FREAKYT. Landed files keep their current names (cast-refs/tisakorean-*, the puffcon-named portraits) with this entry as the mapping of record.
