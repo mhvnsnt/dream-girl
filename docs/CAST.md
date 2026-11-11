@@ -1430,3 +1430,6 @@ Owner: 'Wire up all this to help us make our show and get it all in the repo' (h
 - DOCUMENTED-ONLY (phone-side, installs on his phone not the repo): Mobile-Harness, AndroidHarness, Termux+OpenCode, OpenCode Mobile/Orca, Claude Code tab, Replit mobile, GitHub Mobile.
 - NOT WIRED + why (in the doc): Superset/Emdash + Kiro (redundant IDE shells vs the wired config), n8n (future automation add), z-waif (future live/promo stack), Manus/OpenDroid (general phone agents, not production tooling).
 This is infrastructure — no creative content, no owner approval claimed or needed.
+
+## TAMMY SKULL-BIKINI CLOSER-FACE — ACCEPTED AS UNUSED (owner, 2026-11-11 13:12 CT)
+On scene-black-skullbikini-full__closerface__wai.webp: 'It's way closer body wise but not close enough face wise — it's good and can be accepted as unused, but it's not close enough to her face or our approved likeness portrait faces for her.' => Body praised as way closer; FACE does not meet her approved likeness portrait faces. Render is ACCEPTED BUT UNUSED — kept on file, NOT a production likeness. The closer-face task is NOT closed; her approved portrait faces (blue-1 d45, blonde-2023 d45, blue-plush d45, face-source set) remain the gate.
