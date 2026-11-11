@@ -1,0 +1,34 @@
+79c79
+<         for b in context.selected_pose_bones:
+---
+>         for b in (context.selected_pose_bones or []):   # Dream Girl patch: headless has no selection context
+83c83
+<             for b in context.selected_pose_bones:
+---
+>             for b in (context.selected_pose_bones or []):
+450a451,459
+> def _dg_set_col(b, scene):
+>     # Dream Girl patch (Blender 5.x): the scene master collection is an embedded ID and can no
+>     # longer be stored in an IDProperty pointer; upstream only uses this as a "checked" flag.
+>     try:
+>         b.wiggle.collision_col = scene.collection
+>     except (RuntimeError, TypeError):
+>         b.wiggle.collision_col = bpy.data.collections[0] if bpy.data.collections else None
+> 
+> 
+477c486
+<                     b.wiggle.collision_col = scene.collection
+---
+>                     _dg_set_col(b, scene)
+480c489
+<                     b.wiggle.collision_col = scene.collection
+---
+>                     _dg_set_col(b, scene)
+483c492
+<                     b.wiggle.collision_col = scene.collection
+---
+>                     _dg_set_col(b, scene)
+486c495
+<                     b.wiggle.collision_col = scene.collection
+---
+>                     _dg_set_col(b, scene)
