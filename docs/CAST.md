@@ -752,3 +752,6 @@ Cutouts depapered (exterior sheet-paper halo stripped; verified on dark backgrou
 
 ## BOOCHIE — OWNER APPROVAL (2026-11-10 21:15 CT)
 Owner reacted ❤️ to Boochie's body + outfit sheet v1 — approved as presented (the printed "6'1"" height remains an unlabeled estimate, not canon).
+
+## TERICO — OWNER APPROVAL (2026-11-10 21:15 CT)
+Owner reacted ❤️ to Terico's body + outfit sheet v1 — approved as presented (the printed "approx 5'9" / ~220lb" figures remain unlabeled estimates, not canon).
