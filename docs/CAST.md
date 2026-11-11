@@ -1275,3 +1275,6 @@ On scene-blue-filigree-full__d45__wai.webp: 'This one is better.' Confirms the p
 
 ## TAMMY TOP-LIKENESS LIST — BLUE-PLUSH d45 NEXT IN LINE (owner, 2026-11-11 12:06 CT)
 On scene-blue-plush-full__d45__wai.webp (the stuffed-animal portrait, his content-identified #3 favorite): 'This one looks just like her — it can be next in line for the top likeness list.' => Plush d45 joins the top-likeness queue directly behind the current top tier (blue-1 d45, blonde-2023 d45). Forefront-tier.
+
+## PORTRAIT VERDICT — TAMMY BLUE-PLUSH d52 KEPT AS EXPRESSION/UNUSED (owner, 2026-11-11 12:06 CT)
+scene-blue-plush-full__d52__wai.webp: 'kept but as unused or a different expression.' Filed as an EXPRESSION-reserve piece; the d45 is the used portrait of the pair.
