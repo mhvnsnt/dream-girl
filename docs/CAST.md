@@ -1368,3 +1368,6 @@ Addendum on janae-sheet-gir-v1.jpg: 'It looks a lot like her in anime style from
 
 ## JANAE BLUE SHEET APPROVED (owner, 2026-11-11 12:36 CT, heart reaction)
 janae-sheet-blue-v1.jpg: APPROVED (heart) — with the side view singled out in his verbal note.
+
+## JANAE IDENTITY ANCHOR — HER NAILS (owner, 2026-11-11 12:37 CT)
+Owner, on the blue sheet and across her sheets: 'Love that u make the nails long and styled and attractive like her nails — it has a lot of her identity.' => Janae's LONG STYLED STILETTO NAILS are a core identity anchor: keep them long, styled, and prominent in every Janae drawing/sheet; never shorten or plain them.
