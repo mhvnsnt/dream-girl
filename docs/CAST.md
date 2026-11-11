@@ -1320,3 +1320,6 @@ Refining the entry above: soften/smooth ONLY the line on OUR LEFT of the image �
 
 ## JANAE GINGER REPLACEMENT — REDO 1 ACCEPTED (owner, 2026-11-11 12:28 CT)
 janae-vanenburg-ginger__d45redo1__wai.webp: ACCEPTED — 'I like the art style and eyes.' This is the ginger replacement of record, superseding the rejected original d45. (Redo options 2 and 3 remain on file pending his word.)
+
+## JANAE GINGER REPLACEMENT — REDO 2 ACCEPTED MORE, NEW LEAD (owner, 2026-11-11 12:29 CT)
+janae-vanenburg-ginger__d45redo2__wai.webp: 'This one is better and looks more like her — I accept this one more.' => Redo 2 is the ginger replacement LEAD of record; redo 1 stays accepted as the second option. (His likeness call governs over the disclosed lighter-skin note, which came from the source photo's car light.)
