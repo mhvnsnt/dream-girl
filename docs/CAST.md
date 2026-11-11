@@ -749,3 +749,6 @@ Owner verdict on her body + outfit sheet v1: "that's really good. Lock that in..
 
 ## CAST SHOWCASE v4 (2026-11-10)
 Cutouts depapered (exterior sheet-paper halo stripped; verified on dark background, all heads). Composition rules now machine-checked in designs/build_showcase_v4.py: no figure covers another's face; front-row feet stay visible; Janae's 3/4 cut hidden behind the front row (83% band coverage); Tammy's mid-thigh source cut grounded at the poster floor with the EP.1 badge at its end; side texts placed ON TOP in verified open positions (Quezada block top-center in open sky; Tammy/Ozzie block bottom-left over art, never over a face).
+
+## BOOCHIE — OWNER APPROVAL (2026-11-10 21:15 CT)
+Owner reacted ❤️ to Boochie's body + outfit sheet v1 — approved as presented (the printed "6'1"" height remains an unlabeled estimate, not canon).
