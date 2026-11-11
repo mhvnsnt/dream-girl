@@ -21,3 +21,8 @@ Likeness of record: settei pair (tammy-outfit2-*-settei-OWNER-20261111) + rig ki
 
 ## Route 1 — Gemini connector (one attempt per look) — DONE, DEAD
 - All four looks (velma/witch/fishnet/redhair): `request failed: HTTP Error 403: Forbidden` (gemini_edit.py, gemini-2.5-flash-image, credential attached via surrogate). Consistent with the 2026-11-10 key revocation. Route closed; per law, moving to route 2 without stalling.
+
+## OWNER PRIORITY CORRECTION (2026-11-11 09:21 CT)
+- "You were supposed to make one of the new pictures I sent you, not a redo of the old outfit." ORDER REVERSED: SHEET 9 (red hair heart top) FIRST and delivered before the others; then witch/mesh, fishnet+cap, Velma in any order.
+- Route-test note: a Kontext probe was run on wardrobe2->Velma purely to prove the chain end-to-end (it worked: likeness held in panel 01, outfit swapped cleanly; known Kontext behaviors: turnaround/panel-03 follow the source sheet's content, titles copy the source). Probe is NOT a deliverable.
+- Earring precision: owner ACCEPTED the gothic pieces sheet WITH its drawn hoops as a kept artifact — nothing retro-fixed or deleted. The no-ADDED-earrings rule governs only new generation. All new sheets: bare ears.
