@@ -1383,3 +1383,13 @@ designs/janae-nailsheet-v1.jpg (569,512 B, main merge eb68f245): her real nail s
 
 ## JANAE NAIL SHEET APPROVED + SHEET-NAIL CLOSE-UPS ORDERED (owner, 2026-11-11 12:46 CT)
 janae-nailsheet-v1.jpg: 'Nice, perfect' — APPROVED. The sheet gives close-up nail references for her catalog styles. FOLLOW-UP ORDERED in the same breath: the nail styles she already wears IN her production sheets also need DETAILED CLOSE-UPS for continuity — one close-up reference per sheet-style, matching what each sheet actually shows. Lane launched 12:46 CT.
+
+## JANAE NAIL CLOSE-UPS — IN-SHEET STYLES INVENTORIED + CLOSE-UP SHEET BUILT (2026-11-11 12:46 CT order)
+Owner, approving the nail sheet: 'the nails styles she already has in her sheets will need detailed close ups too for continuity.' Every hand in every view of all six production sheets + base-body sheet was zoom-cropped and read. LANDED: designs/janae-nail-closeups-v1.jpg (518,364 B, merge 1b29caa6; read back size-identical) — 5 panels, macro + angled view each, format-matched to the Nail Styles sheet.
+PER-SHEET INVENTORY:
+- Black Zip: XL black gloss stiletto, all 4 views consistent. (close-up panel 01)
+- Blue Raglan: XL plain mirror-chrome stiletto, all views. Silver Fishnet (profile) wears the SAME set, all views. (panel 02 — one panel, both sheets) Cross-ref: chrome family of catalog 01, but the in-sheet finish is PLAIN chrome — no marble swirl art, no pearls.
+- Ginger Leopard: long matte WHITE stiletto + silver band rings (3/4 + side). Base Body default = same white set (its Panel 03 plate is literally labeled 'Hands - Stiletto Nails'; front/back agree). (panel 03 — one panel, both)
+- Puffcon Twin Fit: front/3-4/back read solid black (= panel 01 set); the SIDE view — the sheet's closest hand — carries the detail: soft pink bed + BLACK FRENCH tips + tiny silver base bands. (panel 04, from the side view)
+- GIR Hat: long stiletto JUNK set — neon green + hot pink + silver glitter, green alien-head 3D charms, chain art; front/3-4/side consistent. (panel 05) Cross-ref: catalog 02 art family, but catalog set is XL SQUARE — in-sheet set is STILETTO shape.
+HONESTY DISCLOSURES: Ginger's BACK view and Base Body's SIDE view each render their white set BLACK (minority drift inside those sheets; majority views + the labeled base plate govern panel 03). Puffcon's split reading is disclosed on the sheet itself. Ginger redo portraits (redo 1/2/3) are head-and-shoulders — no nails readable in any of them. Panels 01/03/04 are sheet-only styles NOT in the 8-style catalog — this close-up sheet is their reference of record. NO owner approval claimed — he verdicts per file.
