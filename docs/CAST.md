@@ -1314,3 +1314,6 @@ On scene-black-skullbikini-full__d52__wai.webp: accepted AND CAN BE USED (face c
 
 ## TAMMY FACE SPEC REFINEMENT — SOFTEN THE CHEEK SMILE LINE (owner, 2026-11-11 12:26 CT)
 Owner, on crop-blonde-2023__d45: Tammy has a little wrinkle/smile line on her cheek next to her mouth; SOFTEN AND SMOOTH that line in her anime face. The target is a more youthful, soft face and a more accurate likeness — keep the feature only as a faint, softened trace, never a hard/deep crease. Standing face-spec note for future Tammy renders and for the skull-bikini closer-face gate.
+
+## TAMMY SMILE-LINE SIDE PRECISION (owner, 2026-11-11 12:27 CT)
+Refining the entry above: soften/smooth ONLY the line on OUR LEFT of the image — Tammy's RIGHT cheek, next to her mouth. LEAVE THE OTHER SIDE ALONE (image-right / her left cheek stays exactly as it is). One side only.
