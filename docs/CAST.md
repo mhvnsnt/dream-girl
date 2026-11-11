@@ -1448,3 +1448,6 @@ designs/janae-sheet-ginger-v2.jpg: APPROVED (heart) — front view complete; she
 
 ## JANAE GIR SHEET v2 APPROVED (owner, 2026-11-11 13:27 CT, heart reaction)
 designs/janae-sheet-gir-v2.jpg: APPROVED (heart) — back view complete; sheet now stands complete (all four views).
+
+## JANAE GINGER v2 + GIR v2 — RECLASSIFIED AS EXTRAS (owner correction, 2026-11-11 13:27 CT)
+Owner: 'I don't think those were missing and I think that checklist ur showing are both done so u can save this as extras but I think those were already made.' => Per his word, the two v2 sheets are saved as EXTRAS, not as missing-view fixes. V1 sheets remain the sheets of record; v2s (approved by heart) are the extra complete versions. Parent check of the v1 files on disk (own eyes): ginger v1's top row carries 3/4 + SIDE + BACK only (no FRONT turnaround); GIR v1's top row carries FRONT + 3/4 + SIDE only (no BACK turnaround) — the looks themselves exist in other pieces (e.g. the generated-art GIR/back pieces), which is the likely source of the owner's read. No further 'missing view' language for these two sheets.
