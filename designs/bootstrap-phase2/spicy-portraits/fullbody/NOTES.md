@@ -64,3 +64,27 @@ passed 21:56 UTC (curl 3/3 byte-whole); 12/12 Horde jobs harvested via curl.
   seam); its full-body waits on a clean star-fixed portrait. cap__d52
   SKETCH2B FAIL (seated, hips far too wide for the seam).
 - Delivered count: 7/12 full-bodies.
+
+## Round 11d (2026-11-11 ~22:45 UTC, successor lane)
+- 4/4 submitted (nsfw:true), 4/4 harvested via curl, all uncensored.
+- STAR-REGEN4 (flat-fill starpaint3, denoise 0.85): d45 FAIL — the 0.85
+  denoise destroyed the composition (abstract orange/black graphic, no
+  chest at all). d52 usable at crop scale AND at zoom (clean regular
+  fishnet, no star shape in either star box) BUT the star boxes are mostly
+  LIGHTER hand skin — a masked paste would leave a light star-shaped
+  patch. High-denoise regen is NOT the star fix. Next: deterministic
+  phase-matched clone of the portrait's own adjacent bust fishnet over the
+  stars (no Horde, same skin/tone/scale).
+- fishnet-cap__d52 SKETCH2C FAIL — the model put GIANT black-and-white
+  stars on both thighs (the source crop's chest stars propagated). The cap
+  legs are blocked until the star fix lands (sketches must be built from a
+  star-free portrait).
+- redhair-hearttop1__d45 SKETCH2C: grey-bg sketch WORKED (lower background
+  is grey, matches the wall). Legs thick/warm/front/boots.
+- LANDED: redhair-hearttop1__d45__fullbody.webp (78,810 B, sha
+  9801ef27...) — hard seam (feather 8), grey background. The dark V at the
+  crotch was Telea-inpainted out (2,172 px, leg region only, boots and the
+  inner-thigh gap line excluded); a faint soft shadow remains where it was.
+  Disclosed residuals: small dark dash on the left thigh; labfix face ~1-2
+  shades lighter than the body.
+- Delivered count: 8/12 full-bodies.
