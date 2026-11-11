@@ -36,3 +36,11 @@ Redone against the owner-locked likeness + figure reference (media-generation-ja
 
 ## PusoE addendum (parent, 2026-11-10 21:15 CT)
 PusoE (black lace romper) redo attempted 3x via the built-in generator: all three misfired - the tool redrew the cast-showcase poster (or a Tammy-prop portrait) with Janae swapped in, instead of editing the solo portrait. All three are kept as REJECT-janae-pusoe-*.webp for the record; NONE is the fix. PusoE remains OUTSTANDING - routed to the Phase-2 photo-driven pipeline with Quezada's close-up. The other six redos above are verified complete.
+
+## V3 REDOS — anime style + locked likeness (2026-11-10 21:55 CT)
+Owner rejected the v2 round: kept the Grok pieces' painted style + a generic face; not anime enough, not her locked likeness. V3 method: redraw each piece in the LOCKED SHEET's anime manga style with her locked face + locked thick figure as references of record; originals supply outfit/pose/background ONLY. Parent eye-checked each against the lock:
+- janae-aw0qP-v3-anime-locked.webp (GIR hat close-up) — PASS, face dead on the lock.
+- janae-IyGmh-v3-anime-locked.webp (off-shoulder + jeans) — PASS, thick held, face on-lock.
+- janae-hWwik-v3-anime-locked.webp (full body, heart ribbons) — PASS; nit: left hand's nails read claw-long.
+- janae-FXUqe-v3-anime-locked.webp (striped nightcap) — PASS; note: waist a notch slimmer than the lock, still thick; face on-lock.
+BLOCKED on the built-in generator (refuses/misfires; do NOT keep retrying it): 5crk0 (GIR hat full body), oortX (back view), PusoE (black lace romper) — all three routed to the Phase-2 photo-driven img2img pipeline, same queue as Quezada's face close-up.
