@@ -56,3 +56,16 @@ walls with gibberish text — set dressing, not UI/watermarks. (3) crop-lead-1's
 source wears a thin necklace; the model swapped in a cross pendant.
 
 No owner approval implied — he gates in the main chat.
+
+## Closer-face render — skull-bikini FULL (2026-11-11, owner order 12:14 CT)
+scene-black-skullbikini-full__closerface__wai.webp (104,588 B) — same look/scene as the d45/d52 pair,
+face rebuilt to read closer to Tammy: head render from the source photo's head crop (hero close-up
+method, d52, calm/confident prompt) composited onto a photo-true full frame at natural scale
+(hair-silhouette mask, cut under the chin so the base's black choker continues), then a 0.18
+harmonization pass that fixed the purple iris tint + nose shading. GATE (parent eye-check vs the
+blue-1/blonde/plush/face-source anchors): round full cheeks, blush incl. nose bridge, large dark
+brown eyes, glossy nude-brown lips, gentle closed-mouth smile, small under-eye cross mark, no
+torso/thigh tattoos, no wings, straight hair. Smile line: faint trace on image-left (her right
+cheek) only, per the owner's 12:26-12:27 CT spec. Residuals: skin a shade lighter than the pair
+d45's deeper tone (internally consistent); bikini red marks render as pink petals (base drift);
+small bat wall ornament in the room background (a prop, not on her). NO owner approval claimed.
