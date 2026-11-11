@@ -63,3 +63,4 @@ Owner on aw0qP v4: the FEATURES are PERFECT (extreme liner wings, multi nose pie
 - janae-aw0qP-v5-heartface.webp — v4 features kept, face reshaped narrower/heart-shaped. Parent-verified.
 - 5crk0 redo (owner order 22:00 CT: everything the same, more anime, closer likeness, approved face): generator REFUSED again even with the single-photo recipe that worked for the other four. Stays in the Phase-2 photo-driven queue with PusoE + oortX. Do not keep retrying the built-in generator for this piece.
 - IyGmh v4 (off-shoulder/jeans, real-body): OWNER ❤️ 2026-11-10 22:10 CT — approved/loved. (The top's drift into a bandeau crop was noted by parent; owner approved the piece as-is.)
+- FXUqe v4 (nightcap, real-body): OWNER ❤️ 2026-11-10 22:11 CT — approved/loved.
