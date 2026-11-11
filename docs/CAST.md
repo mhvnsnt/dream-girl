@@ -964,3 +964,8 @@ Residuals: FRONT turnaround face is the pass redraw (Panel 01 carries her record
 FRONT rendering slightly glossier than the source cel style. Lane checkpoint:
 episodes/ep01/cut001r-tammy-puppet/BASEBODY-JANAE-FULL-CHECKPOINT.md. NO owner approval
 claimed — he gates in the main chat. (Blue-variant turnaround completion = bonus only, not run.)
+
+## JANAE FULL BASE BODY — OWNER APPROVED (2026-11-11 11:06 CT)
+Owner verdict on designs/janae-basebody-full-sheet-v1.jpg: 'Very good.' APPROVED — her anatomically complete base body of record (all four angles, proportions held, bare-eared base plates, hoops as separate accessory piece). Parent-disclosed residuals stand on the record (front turnaround face is the edit pass's redraw — Panel 01 carries her record plates; front view glossier; front-view sleeve faint; small lower-back marks) — approved with them visible. The blue-variant turnaround completion remains an unrun bonus, only if he asks.
+## SHEETS 7/6 — ROUTE-SWITCH ORDERED (owner, 2026-11-11 11:06 CT)
+Owner, on the Horde 429 hold: 'Try another.' Route-switch lane launched: Qwen Space retry -> alternate Kontext deployment -> Kaggle kernel -> local CPU Illustrious img2img floor, resuming from the redo checkpoint's staged assets (S7 head plate passed, S6 head recolor verified). Specs unchanged (S6 as-shot: sheer mesh + X pasties + no added coverage = gate).
