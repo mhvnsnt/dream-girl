@@ -15,10 +15,10 @@ Branch: agent-studio-wiring -> side-branch push + API merge to main
 - [x] opencode.json at REPO ROOT (root had no competing config) + SKILLS.md
 - [x] docs/production/AGENT-STUDIO.md — full disposition map (wired / phone-side documented / not wired + why)
 
-## NEXT (exact)
-1. Commit all, push side branch agent-studio-wiring-landing, API-merge to main.
-2. READ BACK every payload file from main (sizes) — list in final report.
-3. CAST.md append via fresh GET -> JSON-body PUT.
+## LANDED (2026-11-11)
+- Merged to main (merge 1f7411a). READ BACK from main: 22/22 payload files size-identical (opencode.json 1837 B; docs/production/AGENT-STUDIO.md 5515 B; characters 1707-4464 B; pipeline/graph.py 6552 B; roles 1223-2202 B; schema 2125 B; validator 1591 B).
+- CAST.md entry appended (commit 3aae134).
+- STATUS: COMPLETE.
 
 ## NOTES
 - Forefront portrait files cited from CAST records live under designs/bootstrap-phase2/ (branch bootstrap/tammy-phase2).
