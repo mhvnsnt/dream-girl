@@ -32,9 +32,10 @@
     "GIR alien hat (top-tier favorite outfit)"
   ],
   "forefrontLikeness": [
-    "designs/bootstrap-phase2/janae-portraits/janae-vanenburg-profile__d45__wai.webp (owner 2026-11-11: looks most like her of ALL her art and sheets — FOREFRONT LIKENESS OF RECORD; branch bootstrap/tammy-phase2)",
-    "designs/janae-basebody-full-sheet-v1.jpg (full base body, owner approved 2026-11-11)",
-    "designs/janae-sheet-profile-v1.jpg (silver sheer-top look — owner: favorite outfit, #1)"
+    "MISSING on main — cited path designs/bootstrap-phase2/janae-portraits/janae-vanenburg-profile__d45__wai.webp (owner 2026-11-11: looks most like her of ALL her art and sheets — FOREFRONT LIKENESS OF RECORD). Not in the 881151f^ restore set; not present on branch bootstrap/tammy-phase2 under that filename (that branch only has janae-vanenburg-ginger__d45redo{1,2,3}__wai.webp). Do not invent a substitute as the of-record portrait.",
+    "designs/generated-art/janae-aw0qP-v6-softjaw.webp (approved face of record / aw0qP v6; restored from 881151f^) — interim face file that DOES exist, not a replacement of the missing profile portrait",
+    "designs/janae-basebody-full-sheet-v1.jpg (full base body, owner approved 2026-11-11; restored from 881151f^)",
+    "designs/janae-sheet-profile-v1.jpg (silver sheer-top look — owner: favorite outfit, #1; already on main)"
   ],
   "likenessLanguages": [
     "aw0qP v6 softjaw (approved face of record)",
