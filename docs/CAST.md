@@ -1041,3 +1041,6 @@ body-black-2__d45__wai.webp: ACCEPTED — 'this one is good I accept it.'
 
 ## PORTRAIT VERDICT — TAMMY BODY-BLACK d52 KEPT BUT UNUSED (owner, 2026-11-11 11:56 CT)
 body-black-2__d52__wai.webp: ACCEPTED but KEPT-UNUSED — 'the other one is the one marked as better; this is kept but unused.' The d45 is the used likeness; d52 stays on file, NOT a production reference.
+
+## PORTRAIT VERDICT — TAMMY BLUE-BIRTHDAY d45 ACCEPTED (owner, 2026-11-11 11:57 CT)
+body-ref-blue-birthday__d45__wai.webp: ACCEPTED by the owner.
