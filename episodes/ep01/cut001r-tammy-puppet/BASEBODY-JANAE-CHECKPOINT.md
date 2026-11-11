@@ -18,7 +18,9 @@ Deliverable: designs/janae-basebody-sheet-v1.jpg (repo ~/workspace/dream-girl, m
 - [x] Step 2: Route 1 — REFUSED (integrity_check_failed). See ROUTE LOG.
 - [x] Step 3/4: Routes 2/3 — NOT attempted under the runtime bar (see ROUTE LOG).
 - [x] Step 5: Fallback v1 assembled from locked panels; eye-verified (2 passes).
-- [ ] Step 6: Land via side-branch + GitHub API merge; verify payload size read back from main.
+- [x] Step 6: LANDED on main 2026-11-11 — side branch basebody-janae-landing,
+  commit d27b9de, API merge 47516daa. Read back from main, sizes identical to
+  local: sheet 641,923 B; builder 6,629 B; checkpoint (this file) verified too.
 
 ## ANATOMY STANDARD (owner addendum, 2026-11-11 09:43 CT)
 The base body is drawn ANATOMICALLY COMPLETE, studied from her own photos in
