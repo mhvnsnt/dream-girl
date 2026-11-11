@@ -1272,3 +1272,6 @@ scene-blue-filigree-full__d52__wai.webp: 'good but the other one like it is bett
 
 ## PORTRAIT VERDICT REFINEMENT — BLUE-FILIGREE d45 CONFIRMED THE BETTER/USED ONE (owner, 2026-11-11 12:05 CT)
 On scene-blue-filigree-full__d45__wai.webp: 'This one is better.' Confirms the pair ruling: d45 used, d52 kept-unused.
+
+## TAMMY TOP-LIKENESS LIST — BLUE-PLUSH d45 NEXT IN LINE (owner, 2026-11-11 12:06 CT)
+On scene-blue-plush-full__d45__wai.webp (the stuffed-animal portrait, his content-identified #3 favorite): 'This one looks just like her — it can be next in line for the top likeness list.' => Plush d45 joins the top-likeness queue directly behind the current top tier (blue-1 d45, blonde-2023 d45). Forefront-tier.
