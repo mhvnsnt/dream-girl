@@ -764,3 +764,6 @@ Owner called it three times; he was right. Every cutout compared against its ORI
 - BOOCHIE — sheet draws the samurai figure to the ANKLES (no shoes in the sheet; diag-boochie-legs-sheet.png). My earlier cutout ALSO had shredded see-through white pants (binarize damage) — re-extracted (rembg+ink union, soft alpha) — pants solid. cutout-boochie.png (912x1102).
 - OZZIE / MONTRAY / JANAE — compared CLEAN against their sheets; nothing missing.
 Showcase rebuilt as v5 (designs/cast-showcase-v5.png) on the corrected cutouts. Standing rule from this audit: a cutout is never trusted until it has been compared against its full original sheet at full size.
+
+## JANAE V3 REDOS (2026-11-10 21:55 CT)
+Owner rejected the v2 redos (painted Grok style, generic face — not anime, not the lock). V3 redraws in the locked sheet's anime style + locked face/figure: 4 DONE + parent-verified against the lock — aw0qP (GIR close-up, face dead-on), IyGmh (off-shoulder/jeans), hWwik (full body heart ribbons; nit: claw-long nails on left hand), FXUqe (nightcap; waist a notch slimmer than lock). 3 BLOCKED on the built-in generator — 5crk0, oortX, PusoE — routed to the Phase-2 photo-driven pipeline. Full log: designs/generated-art/NOTES.md.
