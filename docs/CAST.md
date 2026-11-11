@@ -822,3 +822,9 @@ Files on main: designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg (full 
 OUTFIT 2 = long-sleeve black gothic dress with white/silver filigree, spiked choker, black combat boots, plush bear ninja crossbody bag, long coffin nails, stacked rings.
 OWNER VERDICT (2026-11-11 08:59 CT, on these settei): "This got her — she already looks like anime, likeness perfect." The settei face is Tammy's accepted anime likeness for Outfit 2 production. (Earlier note that the settei face is 'simpler than v4' is SUPERSEDED by this verdict — the owner's eye rules.)
 FLAGS kept honest: the turnaround color key's HAIR swatch prints red — art itself is blue; blue governs. These sheets were produced via Gemini (owner's route).
+
+## LIKENESS LANGUAGES — OWNER CLARIFICATION (2026-11-11 09:07 CT)
+Tammy (and by extension every character) carries MULTIPLE accepted likeness languages — each a slightly different redrawing that keeps likeness + identity. NONE of the accepted ones are discarded or demoted to 'reference only':
+- The Outfit 2 SETTEI face = a MAIN likeness language ('one of the ones we go to') — production/settei use.
+- The previously ACCEPTED faces (v4 sheet of record and every other owner-accepted, non-rejected rendering) STAY as art likenesses in their own right — usable, valid, kept.
+- Only REJECTED renderings are dead. Accepted = stays in the family. This refines the LIKENESS TIERS note: default/upgraded are not a replacement ladder; the likeness languages coexist.
