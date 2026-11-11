@@ -1263,3 +1263,6 @@ scene-red-hearttop-full__d45__wai.webp: APPROVED (heart). (The scene framing of 
 
 ## PORTRAIT VERDICT REFINEMENT — RED-HEARTTOP SCENE d45 IS THE PAIR LEAD (owner, 2026-11-11 12:04 CT)
 On scene-red-hearttop-full__d45__wai.webp: 'this one looks more like her than the second one like it' — the d45 outranks its d52 sibling (send #42) on likeness; d45 is the pair's lead.
+
+## PORTRAIT VERDICT — TAMMY BLUE-FILIGREE SCENE d45 APPROVED (owner, 2026-11-11 12:05 CT, heart reaction)
+scene-blue-filigree-full__d45__wai.webp: APPROVED (heart).
