@@ -232,3 +232,20 @@ prop-heart-top 3d049824-396d-43cc-9827-ed49838def98
 s7-tq-bb c73a0a03-8dc1-4e38-b340-82f983ae2067
 s7-side-bb 1f2cdb22-a934-4119-aeab-1ffbe3f98560
 s7-back-bb daa0b364-f6fb-4af3-b84b-772ecdbde84a
+
+## RUN B — RANGED RECOVERY: 10 OF 11 ON MAIN (2026-11-11 ~20:06 CT)
+Fix that worked: curl (not urllib) for the R2 download — the HEAD returned no
+content-length (chunked), and a single curl attempt with --retry 3 landed every
+file cleanly. The 32KB Range path was never needed. All 10 recovered: censored
+False, md5 not the black placeholder. Staged on main:
+views-redo/s7-front-bb.webp 68,534 B (72741e39) | s7-tq-bb.webp 70,700 B (72785c63)
+views-redo/s7-side-bb.webp 40,588 B (efbb9e01) | s7-back-bb.webp 80,632 B (60f016d5)
+views-redo/s6-front-bb.webp 67,758 B (1ea55c7e) | s6-tq-bb.webp 63,632 B (53ec6675)
+views-redo/s6-side-bb.webp 39,520 B (b585a6a3) | s6-back-bb.webp 67,790 B (6831422b)
+props-redo/prop-witch-hat.webp 32,152 B (f10d0f9f) | prop-heart-top.webp 113,776 B (c27c0010)
+LOST: prop-red-cap — its /generate/status returned HTTP 404 (purged server-side
+before recovery reached it). Re-submitted fresh (same seed/prompt) as Run B2;
+on landing it goes to props-redo/prop-red-cap.webp.
+NEXT: eye-gate the 10 staged views (parent gates before delivery), then in-memory
+extraction (extract.py border-flood logic) + PIL assembly per cfg-s7/cfg-s6 into
+designs/tammy-wardrobe7-fishnet-cap-v2.png + designs/tammy-wardrobe6-witch-mesh-v2.png.
