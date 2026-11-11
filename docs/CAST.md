@@ -994,3 +994,6 @@ janae-vanenburg-face-1__d45__wai.webp: REJECTED by the owner — 'ugly and doesn
 
 ## PORTRAIT VERDICT — JANAE FACE-1 d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:39 CT)
 janae-vanenburg-face-1__d52__wai.webp: ACCEPTED by the owner — valid likeness language, with his note that 'the face could be more like her.' (Its d45 sibling was rejected outright; the pair's options structure working as intended.)
+
+## PORTRAIT VERDICTS — JANAE MIRROR PAIR APPROVED (owner, 2026-11-11 11:40 CT, heart reactions)
+janae-vanenburg-mirror__d45__wai.webp: APPROVED (heart). janae-vanenburg-mirror__d52__wai.webp: APPROVED (heart). Both enter her accepted likeness languages under the forefront anchor (profile d45).
