@@ -42,6 +42,31 @@ AppImages run via `--appimage-extract` (no FUSE on this VM).
 Headless GUI tools run under `xvfb-run -a` (as Blender does).
 `/tmp` is a 512 MB tmpfs — never stage renders or extracts there.
 
+## Box inventory correction (DreamBot, 2026-11-11 ~2:30 PM CST)
+
+Recorded from this machine, after a real search, so the table above is not
+the only word:
+
+- **Blender 5.2.0 LTS** is installed at
+  `/workspace/dcc/blender-5.2.0-linux-x64/blender` (build date 2026-07-14).
+  The 5.2.3 / 5.2.4 paths cited above were not found. A second copy,
+  Blender 4.2.3, is at `/workspace/oss/blender/blender-4.2.3-linux-x64/blender`.
+  The 5.2.0 binary is the install of record for cuts on this box.
+- **ffmpeg** is `/usr/bin/ffmpeg` version **7.1.5** (Debian), not 8.1.2.
+- **Toon Boom Harmony** was not found on PATH, `/opt`, `/usr/local`,
+  `/home/box`, or `/workspace/dcc`. The repo has no `.xstage` files. Not
+  downloaded (proprietary).
+- **Krita, Tahoma2D, Rhubarb, Natron** were not preinstalled. Official pins
+  (Tahoma2D 1.6.3 sha256 `6ca47492…`, Krita 6.0.4 sha256 `4ec9a458…`,
+  Rhubarb 1.14.0 size 87,225,003) live in `./setup_toolchain.sh`. Pass
+  `--download-dcc` to fetch them into `.toolchain/` (gitignored).
+- Entry point for a fresh clone is the **repo-root** `./setup_toolchain.sh`
+  (discover + Python venv). `tools/setup_toolchain.sh` remains callable and
+  still defaults to the original box-local dest.
+- MiniMax H3 weights: `models/REASSEMBLE.sh` + `models/MANIFEST` (release
+  `models-minimax-h3-w4a8-v1`).
+
+
 ## 2. What each tool does in OUR pipeline
 
 - **Blender Grease Pencil (core):** puppet rigs (37-bone template-v1),

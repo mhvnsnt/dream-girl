@@ -1,0 +1,31 @@
+# Local toolchain + venv (rebuilt by ./setup_toolchain.sh)
+.venv/
+.toolchain/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Pipeline smoke-test / local run output
+production/agent-studio/pipeline/runs/
+*.log
+
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+
+# Model weights pulled by models/REASSEMBLE.sh (live on the GitHub release)
+models/*.safetensors
+models/*.part0*
+models/*.part1*
+models/*.part2*
+models/*.part3*
+models/*.part4*
+models/*.part5*
+models/*.part6*

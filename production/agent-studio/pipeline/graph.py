@@ -56,9 +56,27 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.types import interrupt
 
 HERE = pathlib.Path(__file__).resolve().parent
+REPO_ROOT = HERE.parents[2]
 SPECS_DIR = HERE.parent / "characters"
 VOICES_DIR = HERE.parent / "voices"
 TEMPLATES_DIR = HERE.parent / "templates"
+EP01 = REPO_ROOT / "episodes" / "ep01"
+SCRIPT_FILES = {
+    "EP1-P1": EP01 / "script-part1-v1.md",
+    "EP1-P2": EP01 / "script-part2-v1.md",
+}
+STORYBOARD_FILE = EP01 / "storyboard-e-konte-v1.md"
+SERIES_COMP_FILE = EP01 / "SERIES-COMPOSITION.md"
+
+def describe_artifact(path: pathlib.Path) -> str:
+    """Record whether a repo file actually exists. Never invent a path."""
+    try:
+        rel = path.resolve().relative_to(REPO_ROOT)
+    except ValueError:
+        rel = path
+    if path.is_file():
+        return f"EXISTS {rel} ({path.stat().st_size} B)"
+    return f"MISSING {rel}"
 
 # Drawing rates, docs/ANIME-PRODUCTION-STANDARDS.md: playback 24 fps.
 RATE_DRAWINGS_PER_SEC = {"on-ones": 24, "on-twos": 12, "on-threes": 8}
@@ -145,17 +163,22 @@ def series_composition(s: CutState):
     runtime = "~10:00" if part == "EP1-P3" else "11:00"
     return {"series_composition": (
         f"[{s['cut_id']}] {s.get('episode', 'EP1')} {part} — runtime target {runtime} per part. "
-        f"{board}. Composition source: docs/BIBLE.md (presence poles, hierarchy) + "
+        f"{board}. {describe_artifact(SERIES_COMP_FILE)}. Composition source: docs/BIBLE.md (presence poles, hierarchy) + "
         f"docs/VISION.md (diary/pink packaging, B&W manga intro pulling into color) + "
         f"episodes/ep01/PRODUCTION-PLAN.md (one cut at a time; owner approves each cut before the next). "
         f"Template: production/agent-studio/templates/cut-tracking-sheet-template.md.")}
 
 def script(s: CutState):
     part = s.get("part", "EP1-P1")
+    if part == "EP1-P3":
+        rec = ("Part 3 has no separate script file — it IS the storyboard Acts 1–3 "
+               f"(Cuts 101–310), boarded as-is ({describe_artifact(STORYBOARD_FILE)})")
+    else:
+        path = SCRIPT_FILES.get(part)
+        rec = describe_artifact(path) if path is not None else f"MISSING no script mapping for part {part}"
     return {"script": (
         f"[{s['cut_id']}] script beat from owner order: {s.get('owner_order','')[:120]} "
-        f"(part {part}; screenplay format per production/agent-studio/templates/script-template.md; "
-        f"{'Part 3 has no separate script file — it IS the storyboard Acts 1–3 (Cuts 101–310), boarded as-is' if part == 'EP1-P3' else 'script file episodes/ep01/script/ep01-' + part.lower() + '.md — Part 1 aligned to the storyboard at integration, Part 2 split from the 22:00 draft'}; "
+        f"(part {part}; {rec}; screenplay format per production/agent-studio/templates/script-template.md; "
         f"dialogue text is character dialogue, fed to the voiceover sheet at the sound node)")}
 
 def manga_storyboard(s: CutState):
@@ -172,7 +195,8 @@ def manga_storyboard(s: CutState):
     return {"storyboard": (
         f"[{s['cut_id']}] manga storyboard panels drafted from the script beat "
         f"(B&W manga over pink for intro language; episode body in full color anime language). "
-        f"{board_note}. Template: production/agent-studio/templates/e-konte-storyboard-template.md; "
+        f"{board_note}. {describe_artifact(STORYBOARD_FILE)}. "
+        f"Template: production/agent-studio/templates/e-konte-storyboard-template.md; "
         f"timing in seconds + frames per panel.")}
 
 def art_route(s: CutState):

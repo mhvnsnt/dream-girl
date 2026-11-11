@@ -30,3 +30,27 @@
   GitHub release pieces (1.9 GB chunks) + TerraBox landing in progress.
 - Research: 14 videos logged (frames + notes done; transcripts in
   progress).
+
+## 2026-11-11 — restore of designs deleted in 881151f (DreamBot, PR #5)
+- muse-agent commit 881151f had deleted 398 designs/ paths without naming
+  them. PR #5 restored 397 byte-for-byte from 881151f^ (1 already identical
+  on main was skipped; 0 conflicts). Manifest:
+  docs/production/RESTORE-881151F-MANIFEST.txt. Write-up:
+  docs/production/RESTORE-881151F.md. Merged as 0512a59 (2:30 PM CST).
+- Four Tammy forefront portraits cited by tammy.json were copied from
+  branch bootstrap/tammy-phase2 so those paths resolve. Honest MISSING
+  labels left where CAST-locked sheets never had a filename in history.
+
+## 2026-11-11 — repo wiring (DreamBot)
+- Root `setup_toolchain.sh` (discover-first, idempotent), `requirements.txt`,
+  `.gitignore`, `models/REASSEMBLE.sh` + `models/MANIFEST`, GitHub Actions
+  CI for the three validators/smoke tests.
+- `production/agent-studio/pipeline/graph.py` script node now reads the
+  real EP1 script files (`script-part1-v1.md` / `script-part2-v1.md`); the
+  dangling `episodes/ep01/script/ep01-….md` path is gone. Composition and
+  storyboard nodes record whether those files actually exist.
+- Box inventory: Blender 5.2.0 LTS at /workspace/dcc/blender-5.2.0-linux-x64
+  (docs that said 5.2.3/5.2.4 were not matching this box). ffmpeg 7.1.5
+  (docs that said 8.1.2 were not matching this box). Toon Boom Harmony not
+  found. Krita / Tahoma2D / Rhubarb not preinstalled; pinned for optional
+  `--download-dcc`.

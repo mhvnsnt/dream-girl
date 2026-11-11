@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Preferred entry point is the repo-root ./setup_toolchain.sh (discover +
+# Python venv; pass --download-dcc to land Tahoma2D/Krita/Rhubarb in .toolchain/).
+# This script remains callable and defaults to the original box-local dest.
 # Dream Girl studio toolchain — stand-up script (local + repo-native paths).
 #
 # Rebuilds the toolchain from the repo alone. Two sources, both free/open:
