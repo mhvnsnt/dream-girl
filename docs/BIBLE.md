@@ -498,3 +498,14 @@ The show builds fan-service moments as a standing production element, in classic
 
 ## ANATOMY STANDARD — UNCENSORED BASE, POST CENSOR (owner, 2026-11-11 09:43 CT)
 Base-body art is ANATOMICALLY COMPLETE and studied from the person's OWN photos (Tammy: her X/Twitter + the photos the owner added to cast-refs): real areolas and nipples, real vaginal anatomy, real butt anatomy — translated into the show's anime style, never Barbie-smoothed; without the real anatomy the fan service loses its flare (owner's words in substance). The base ALWAYS starts as least censored as possible, by research and study. The show's own anime-style partial censoring (sheet/fabric animation, steam, light, framing) is a PRODUCTION/POST layer applied to scenes — it is never baked into the base art. Applies to every fan-service body, each studied from that person's own photos.
+## VALERIE — CHARACTER CANON (owner, 2026-11-11)
+- NAME: Valerie (named by owner 14:31 CT, 2026-11-11). Based on zurihart.milk / Zuri Hart (Facebook professional account, 16,178 followers; reel 2026-11-09 "Am I ur type?"). Real-vs-AI: LIKELY REAL, NOT PROVEN — Fanvue @zurihart carries an FV Verified badge; owner confirms real + of age through his own contact before likeness art starts.
+- ROLE: goth-catgirl fan-service, later-episode entrant (EP2/EP3), rival/foil to Tammy.
+- BODY: thick in all the right places — very large bust, narrow cinched waist, wide hips, thick thighs. Never slimmed. Deep warm brown skin, never lightened (skin-tone lock).
+- HAIR: voluminous curly black hair, past shoulders, bangs over her eyes — her silhouette. Eyes are NEVER drawn; hair over eyes is the design, a feature, not a defect.
+- FACE FOCUS: mouth + nose (owner 14:33 CT). Broad smile, white teeth, full lips, broad nose with rounded tip.
+- FANGS — YAEBa (owner 15:21 CT, confirmed 15:24 CT): she has visible pointed canine fangs — vampire/cat/dog style, the anime yaeba (八重歯), the fang teeth that show even with the mouth closed. The fangs ARE her mouth focus: her smile always shows them. Binding in every head panel and every view where her mouth shows.
+- REEL LOOK (exactly as worn): black satin corset top, deep plunge, front lacing with eyelets; sheer black lace long bell sleeves with flared cuffs; short black pleated faux-leather mini skirt; sheer black thigh-high stockings; tall black lace-up platform knee-high boots; black spiked choker. NO cat ears (none observed). NO tattoos/piercings (none observed).
+- PERSONA: anime catgirl ("ohayo gozaimasu", "nya", "ara ara", cat-paw poses).
+- LIKENESS REFERENCES (owner-approved 2026-11-11): all three portraits — designs/valerie-portraits/valerie-portrait-1-front.jpg, valerie-portrait-2-closeup.jpg, valerie-portrait-3-catpaws.jpg.
+- SHEETS (in progress): bare-body base sheet first (anatomically complete), then the fully clothed reel-look sheet, then other outfit sheets collected from her actual public content.
