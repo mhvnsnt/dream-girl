@@ -21,7 +21,7 @@ LANDING: side-branch + gh api merges; commit ONLY my files; read back payload si
 - [x] Studied quad + wardrobe1 with own eyes. Quad faces: soft oval, full glossy lips, winged liner, small heart/dot under one eye, brow dots; skin warm brown; body thick in all 4 variants. Wardrobe1 format confirmed (title / 4 views + dashed guides / 01 HEAD FACE & BARE EARS / 02 MODULAR HAIR LAYERS / 03 SEPARATED RIG PIECES).
 - [x] Quadrant crops cut: designs/work/quadsplit/quad-v1..v4.jpg (~1030x600 each).
 - [x] SHEET 10 DONE — designs/tammy-sheet10-greentee-fishnet-rigsheet-v1.jpg via built-in generation (quad-v1 + wardrobe1 refs). v1 title wrongly copied wardrobe1's title verbatim; fixed by targeted resume-edit (title only). Eye-verified: turnaround complete, black lipstick, heart mark + brow dots, bare ears, hair layers, Panel 03 complete (tee/shorts/fishnet sleeves/boots/hands). Minor: small front bald head in Panel 01 has natural lips (big close-up carries the black lipstick).
-- [ ] SHEET 11 — same.
+- [x] SHEET 11 DONE — designs/tammy-sheet11-pinkcatear-rigsheet-v1.jpg via built-in generation (quad-v2 + wardrobe1 refs). v1 defects: '3/4 view' was a duplicate side profile; Panel 02 header wrongly read 'JET-BACK'. Both fixed in one targeted resume-edit (true 3/4 figure redrawn; header now 'MODULAR PINK HAIR LAYERS'). Eye-verified final: cat-ear headband + pink heart choker + open zip jacket + thigh-highs all present, bare ears, likeness held.
 - [ ] SHEET 12 — same.
 - [ ] SHEET 13 — same.
 - [ ] Final report to parent.
