@@ -33,3 +33,6 @@ Redone against the owner-locked likeness + figure reference (media-generation-ja
 - janae-hWwik-v2-likeness-fixed.webp — supersedes hWwik.jpg (full body stripes + GIR hat, black bg, heart ribbons)
 - janae-oortX-v2-likeness-fixed.webp — supersedes oortX.jpg (back view, striped set, cat-ear hat, pink diary bg)
 - PusoE.jpg (black lace romper) — redo still outstanding: the generation call errored out before producing output; needs a re-run.
+
+## PusoE addendum (parent, 2026-11-10 21:15 CT)
+PusoE (black lace romper) redo attempted 3x via the built-in generator: all three misfired - the tool redrew the cast-showcase poster (or a Tammy-prop portrait) with Janae swapped in, instead of editing the solo portrait. All three are kept as REJECT-janae-pusoe-*.webp for the record; NONE is the fix. PusoE remains OUTSTANDING - routed to the Phase-2 photo-driven pipeline with Quezada's close-up. The other six redos above are verified complete.
