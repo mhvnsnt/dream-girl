@@ -1296,3 +1296,6 @@ scene-black-skullbikini-mirror__d52__wai.webp: ACCEPTED — 'good too... but can
 
 ## PORTRAIT VERDICT — TAMMY PINK-BUNNY-2024 d52 ACCEPTED, PAIR LEAD WITH NOTE (owner, 2026-11-11 12:11 CT)
 crop-pink-bunny-2024__d52__wai.webp: ACCEPTED — 'better and acceptable but can be closer to her actual face, like less but anime style' (closer to her real face, stylization dialed toward her while staying anime). Pair lead over the d45.
+
+## PORTRAIT VERDICT — TAMMY PINK-BUNNY-2024 d45 REJECTED (owner, 2026-11-11 12:11 CT)
+crop-pink-bunny-2024__d45__wai.webp: REJECTED — 'too far from her likeness.' Dead rendering; the d52 is the pair's only likeness.
