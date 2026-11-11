@@ -1311,3 +1311,6 @@ scene-black-skullbikini-full__d52__wai.webp: APPROVED (heart). With this verdict
 
 ## PORTRAIT VERDICT REFINEMENT + NEW RENDER ORDER — SKULLBIKINI-FULL d52 (owner, 2026-11-11 12:14 CT)
 On scene-black-skullbikini-full__d52__wai.webp: accepted AND CAN BE USED (face could be a bit closer — note stands; pair status: d45 = best of the outfit, d52 = accepted/usable). NEW ORDER: one more render of this skull-bikini-full look with a CLOSER anime-face likeness to Tammy, face anchored on her top likeness set. Lane launched on the Horde pipeline.
+
+## TAMMY FACE SPEC REFINEMENT — SOFTEN THE CHEEK SMILE LINE (owner, 2026-11-11 12:26 CT)
+Owner, on crop-blonde-2023__d45: Tammy has a little wrinkle/smile line on her cheek next to her mouth; SOFTEN AND SMOOTH that line in her anime face. The target is a more youthful, soft face and a more accurate likeness — keep the feature only as a faint, softened trace, never a hard/deep crease. Standing face-spec note for future Tammy renders and for the skull-bikini closer-face gate.
