@@ -737,3 +737,6 @@ drawing of him is checked against it before shipping.
   before at times — "sometimes he seems really tall" is a
   universe language of perception. In-scene height reads may
   shift with framing/presence; canon height stays 5'6".
+
+## CAST CUTOUTS + SHOWCASE — 2026-11-10 (owner order 16:43 CT)
+Clean cutouts extracted from the locked sheets (segmentation + ink-force + component cleanup, every one eye-checked on light AND dark pink): designs/cutout-quezada.png, cutout-ozzie.png (Dion BASE form), cutout-janae.png, cutout-montray.png, cutout-boochie.png, cutout-terico.png. Terico's face is drawn in light pencil on his v3 sheet and segmentation kept dropping it — restored with measured source-pixel flood patches (his own sheet pixels, no fabrication); face verified by eye. CAST SHOWCASE v1 = designs/cast-showcase-v1.png (builder designs/build_showcase_v1.py): Tammy hero front-right with tablet, Ozzie front-left, Quezada front-center, Janae center, Montray leaping top-left, Terico back-right, Boochie peeking behind the tablet at the right edge; katakana cast band along the bottom. Extraction scripts + contact sheets + check renders live in designs/work/showcase-20261110/.
