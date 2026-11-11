@@ -1323,3 +1323,6 @@ janae-vanenburg-ginger__d45redo1__wai.webp: ACCEPTED — 'I like the art style a
 
 ## JANAE GINGER REPLACEMENT — REDO 2 ACCEPTED MORE, NEW LEAD (owner, 2026-11-11 12:29 CT)
 janae-vanenburg-ginger__d45redo2__wai.webp: 'This one is better and looks more like her — I accept this one more.' => Redo 2 is the ginger replacement LEAD of record; redo 1 stays accepted as the second option. (His likeness call governs over the disclosed lighter-skin note, which came from the source photo's car light.)
+
+## JANAE GINGER REDO 3 — ACCEPTED AS PARTS SOURCE, PORTRAIT UNUSED (owner, 2026-11-11 12:30 CT)
+janae-vanenburg-ginger__d45redo3__wai.webp: ACCEPTED but UNUSED as a portrait — designated a PARTS SOURCE: 'it has nice eyes and lips, we can use those as parts cut out, and the nose and eyebrows.' => Its EYES, LIPS, NOSE, and EYEBROWS are approved cutout parts for Janae production. Ginger portrait of record stays redo 2 (lead), redo 1 second.
