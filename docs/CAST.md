@@ -969,3 +969,6 @@ claimed — he gates in the main chat. (Blue-variant turnaround completion = bon
 Owner verdict on designs/janae-basebody-full-sheet-v1.jpg: 'Very good.' APPROVED — her anatomically complete base body of record (all four angles, proportions held, bare-eared base plates, hoops as separate accessory piece). Parent-disclosed residuals stand on the record (front turnaround face is the edit pass's redraw — Panel 01 carries her record plates; front view glossier; front-view sleeve faint; small lower-back marks) — approved with them visible. The blue-variant turnaround completion remains an unrun bonus, only if he asks.
 ## SHEETS 7/6 — ROUTE-SWITCH ORDERED (owner, 2026-11-11 11:06 CT)
 Owner, on the Horde 429 hold: 'Try another.' Route-switch lane launched: Qwen Space retry -> alternate Kontext deployment -> Kaggle kernel -> local CPU Illustrious img2img floor, resuming from the redo checkpoint's staged assets (S7 head plate passed, S6 head recolor verified). Specs unchanged (S6 as-shot: sheer mesh + X pasties + no added coverage = gate).
+
+## SHEET 8 VELMA — OWNER APPROVED (2026-11-11 11:07 CT, heart reaction)
+Owner hearted Sheet 8 (designs/tammy-wardrobe8-velma-v1.png) on delivery — APPROVED as the photo-based Velma sheet of record, standing alongside Sheet 12 (quad-based) per his earlier ruling that both builds are kept.
