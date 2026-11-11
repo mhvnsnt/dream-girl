@@ -1417,3 +1417,6 @@ On designs/tammy-sheet14-gothfishnet-rigsheet-v1.jpg: 'Keep it but it's too cens
 
 ## TAMMY SHEET 15 (SUKUNA TEE + FISHNET) APPROVED (owner, 2026-11-11 13:03 CT, heart reaction)
 designs/tammy-sheet15-sukunafishnet-rigsheet-v1.jpg: APPROVED (heart).
+
+## TAMMY SHEET 14 v1 HEARTED (owner, 2026-11-11 13:04 CT, heart reaction)
+Sheet 14 v1 also hearted by the owner — kept/liked as the censored version; the REVEALING V2 order above stands unchanged and is in build.
