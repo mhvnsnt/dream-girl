@@ -58,6 +58,26 @@ SKIN MEDIANS (BEFORE, measured on thigh/calf patches): V1 (200,135,100); V4 (202
 through notch mask ONLY — rest of view 1 pixel-identical); V2/V3 rematch d0.45 + d0.52 pairs.
 From-scratch S9 Horde views (batch1) are MOOT for S9 under this spec — left to finish, unused for S9.
 
+## S9 v2 — BUILT + LANDED (repair of v1 per salvage spec)
+File: designs/tammy-wardrobe9-redhair-hearttop-v2.png. Method per repair_v2.py:
+(1) NOTCH: Kontext generative completion composited through the bite mask ONLY (tight crop = the context
+where Kontext holds); residual ~4x8px nick the generation also left as bg closed by extending the filled
+cardigan's own flat tone up to the hair (documented micro-fix). Front-view changes CONFINED to
+x364-399/y224-297 (diff-measured) — the notch zone and nothing else.
+(2) SKIN RE-MATCH (V2 3/4 + V3 side): generative routes exhausted first — Horde 429 HARD STOP (this attempt),
+Qwen ZeroGPU quota exhausted, Kontext full-figure redraw (changes the drawing itself, rejected for a repair).
+Fallback used: measured Lab/Reinhard transfer on the ORIGINAL pixels (shading preserved by per-channel
+mean/std rescale — not a flat wash). EVIDENCE (skin medians): target V1 (199,135,101); V2 (244,198,172) ->
+(200,137,102); V3 (243,196,172) -> (200,138,103). Eye-gate on the built sheet: all four views now read the
+same warm brown family; knee/arm shading intact.
+(3) UNTOUCHED, PROVEN: bottom row changed px = 0; back view changed px = 0 (region diffs vs v1).
+Sheets S7/S6/S8: Horde jobs submitted pre-429 (IDs in route log) are UNRETRIEVED — Horde is closed for this
+attempt; remaining routes for full-figure generation are Kontext (redraws — unfit for views) and Qwen (quota
+out). S7/S6/S8 sheets therefore CANNOT be completed this attempt without Horde access; they resume from the
+recorded job IDs / job files (jobs-batch1/2/3, jobs-props) in a later attempt. Pieces already on disk:
+S7 + S8 Kontext head plates PASSED (panels/head-s7-bob.png, panels/head-s8-velma.png); hair-recolor method
+verified (assets/test-hair-*.png, head-s9-crimson.png, head-s6-platinum.png); assembler + compositor written.
+
 ## Gate log (per view: verdict + comparison basis)
 S9 FRONT (chassis = settei dress figure):
 - Kontext #1 (seed 4242): FAIL — output reframed/cropped at mid-thigh; invented black lace panty + straps;
@@ -75,6 +95,17 @@ S8 FRONT (chassis = settei dress figure, small canvas):
   face is a different generic character (green eyes, no liner/marks). Outfit items right, person gone.
   VERDICT ON KONTEXT: re-designs characters at full-body scale — OUT for views. Trustworthy only for
   tight head plates (S7 bob head + S8 Velma head both PASSED: face fills frame, identity held).
+
+### 429 HARD STOP — AI HORDE CLOSED FOR THIS ATTEMPT (2026-11-11 ~10:38 CT)
+jobs-s9-repair.json submissions ALL failed: HTTP 429 TOO MANY REQUESTS (5/5). Per the hard-stop rule, NO
+further Horde requests this attempt — all four polling drivers (batch1/2/3, props2) were STOPPED by PID.
+Submitted-but-unretrieved Horde job IDs (server-side queue; retrieve in a LATER attempt, do not poll now):
+S9-bb(front/tq/side/back): c549ae78, 28c9a0e3, eca5c98f, 3446408d (MOOT for S9 under salvage spec)
+S7-front: 22bf4641 | S6 front/tq/side/back: b25934bf, 569ef76b, 3a5719d6, c5966945
+S8 front/tq/side/back (settei chassis): bd0bc643, dbb37c4e, 60f06f62, ff2e83c1
+Props hat/cap/heart-top: 180dd01d, f7fc8fba, 16104d78
+Only Horde results on disk: s9-front-d62/d72 (test batch, both gated FAIL/PARTIAL — see gate log).
+REPAIR PIVOT: S9 v2 repairs move to HF Spaces — Kontext (tight crops) + Qwen-Image-Edit (rewrite_prompt=False).
 
 ## Route log (attempts + exact errors)
 - 2026-11-11: built-in media.generate_image, S9 FRONT edit (chassis-conditioned) -> integrity_check_failed
