@@ -133,3 +133,74 @@ The same cut parts then feed three things:
   - A-pose from the settei
   - macros and targets from the owner sheets
 - The face is not generated. It is the owner's kit drawings, mapped as decals.
+
+---
+
+## 9. v2 research (2026-11-11): production anime 3D, reverse-engineered (technique only)
+
+No assets were copied. Files that were opened for study were deleted afterwards.
+
+### 9a. Hair physics: VRM SpringBone, MMD, Wiggle 2
+- **VRMC_springBone-1.0** (https://github.com/vrm-c/vrm-specification, `specification/VRMC_springBone-1.0`):
+  - Per joint: verlet step, then a stiffness pull back toward the initial local rotation, then drag,
+    gravity, and fixed bone length.
+  - Colliders are spheres and capsules on body bones, with a hit radius per joint.
+  - This is the industry baseline for anime avatar hair and skirts.
+- **UniVRM sample avatar (AliciaSolid), structure only:**
+  - 3 spring groups: hair stiffness 2 / drag 0.7; side hair + braid stiffness 1.6; skirt gravity 0.05.
+  - Hit radius 0.02.
+  - Sphere colliders on hips, legs, hands, and head (r 0.084).
+  - Hair is one 20.6k-vert / 7.4k-tri mesh.
+  - The face has 49 morph targets in 17 blendshape groups.
+  - MToon face ShadeShift −0.5; outline width 0.05.
+  - **Lessons we applied:** stiff roots, soft tips, few bones per lock, colliders slightly fatter than the skin.
+- **MMD/PMX physics:**
+  - Rigid bodies plus joints on hair bone chains. The first rigid body follows the bone, and the rest are physics-driven.
+  - Same idea as our "first 2 bones rigid on the scalp".
+- **What we use:** **Wiggle 2** (GPL-3, vendored in `third_party/blender-wiggle-2/`).
+  - Blender spring bones with mesh/collection colliders, wind force fields, and bake to keys.
+  - Dream Girl settings are in its README.
+- **Findings from our tests:**
+  1. Wiggle's closest-point collision snaps bones to the wrong side of **open** meshes. The dress
+     neckline and hem made the hair flail, so we collide only with a closed, decimated, skinned body proxy
+     with +6 mm radius.
+  2. The reset frame must be the rest pose. Our first head-turn started at 35° yaw, and the hair spawned
+     off the body and exploded (max bone rotation 169°). Starting front-facing gives 58° max.
+  3. 23-bone chains were unstable. We now use 1 bone per 2 layout points, with the first 2 bones rigid.
+  4. Bake by stepping frames and recording pose bases with no keys present, then key them with wiggle
+     muted. Wiggle uses the animated pose as its spring target.
+
+### 9b. Faces, shading and lines
+- **Guilty Gear Xrd** (Motomura, GDC 2015):
+  - Hand-edited vertex normals for clean shadow shapes.
+  - Vertex-colour channel as a per-vertex shadow-threshold offset.
+  - Inverted-hull outlines with vertex-colour width.
+  - "Motomura lines": inner lines drawn as UV-aligned texture beams, so they stay crisp.
+  - Limited animation on twos/threes with per-frame pose tweaks.
+- **Face SDF shadow threshold maps** (Genshin / Uma Musume style):
+  - A greyscale map per face: the lit side is where `threshold < f(light angle)`. This gives a hand-drawn
+    nose and cheek shadow at any light angle.
+  - Tools: **QuickSDFBlender** (Blender 5.1/5.2 extension), `akasaki1211/sdf_shadow_threshold_map`, and
+    lilToon's SDF face shadow (MIT).
+  - Status: **not built yet for Tammy.** The face is still the owner's kit decals with flat lighting.
+- **UTS2/UTS3:**
+  - Base / 1st shade / 2nd shade with step and feather.
+  - "Angel Ring": a view-fixed hair highlight band, which we do with highlight cards.
+- **MToon:** shade toony / shift, rim, matcap, outline width. **lilToon:** matcap, rim, SDF face, MIT.
+- **Outlines:** inverted hull (in use) and Grease Pencil Line Art (for inner lines, a later pass).
+
+### 9c. Toolchain notes
+- **Blender 5.2** is the host. Grease Pencil v3 can do inner lines and painted FX.
+- **Tahoma2D** (open source, BSD-3, OpenToonz fork): a candidate for 2D FX, timing and the comp of hair
+  smears. Not installed.
+- **Toon Boom Harmony:** commercial and not available on the box. Not used.
+- **"Ghibli-style painted looks":** these come from painted BG plates plus flat cel characters with soft
+  colour-only shadows. That fits our 2D-BG-plate comp pipeline. No tool is needed beyond the plates.
+
+### 9d. Owner-repo findings (`gh repo list mhvnsnt` + code search)
+- `mhvnsnt/physics-playground-pwa`: Poly Haven CC0 "Blue Photo Studio" HDRI and ambientCG textures.
+  We reuse the same HDRI (`production/materials/hdri/`).
+- `mhvnsnt/Bannon/assets/reference/shaders/*.metal`: grade shaders (LUT, curves, levels, wheels,
+  vignette, grain, clarity, glow, chroma key). These are references for the comp/grade stage.
+- `dream-girl/docs/production/COLOR-AND-BACKGROUND-STANDARDS.md`: B&W manga over pink diary, with colour
+  as a secondary language. This is why the materials use few flat bands.
