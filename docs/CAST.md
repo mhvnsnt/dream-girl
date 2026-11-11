@@ -1221,3 +1221,6 @@ On crop-blonde-2023__d45__wai.webp (hearted at 11:58): 'This one looks so much l
 
 ## PORTRAIT VERDICT — TAMMY BLONDE-2023 d52 COMPARATIVE ONLY (owner, 2026-11-11 11:59 CT)
 On crop-blonde-2023__d52__wai.webp: 'The other one is way better.' Comparative verdict only — no acceptance given; the d45 is the pair's likeness of record and the d52 is NOT a production likeness unless the owner later says otherwise.
+
+## PORTRAIT VERDICT — TAMMY PINK-BUNNY-2023 d45 ACCEPTED (owner, 2026-11-11 11:59 CT)
+crop-pink-bunny-2023__d45__wai.webp: ACCEPTED by the owner.
