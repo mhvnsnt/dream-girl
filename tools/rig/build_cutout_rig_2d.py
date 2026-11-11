@@ -125,6 +125,7 @@ arm["dg_cutout"] = json.dumps({"char": CH, "view": VIEW, "m_per_px": S, "source"
 sc.render.engine = "BLENDER_EEVEE"
 sc.view_settings.view_transform = "Standard"
 sc.render.fps = 24
+bpy.context.preferences.filepaths.save_version = 0   # no .blend1 backups in the repo
 bpy.ops.file.pack_all()
 OUT = os.path.join(ODIR, "%s_cutout_%s_v1.blend" % (CH, VIEW))
 bpy.ops.wm.save_as_mainfile(filepath=OUT, compress=True)

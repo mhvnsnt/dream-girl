@@ -1457,6 +1457,7 @@ scene.render.fps = 24
 for p_ in arm.pose.bones:
     p_.location = (0, 0, 0)
     p_.rotation_quaternion = (1, 0, 0, 0)
+bpy.context.preferences.filepaths.save_version = 0   # no .blend1 backups in the repo
 bpy.ops.file.pack_all()
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 bpy.ops.wm.save_as_mainfile(filepath=OUT, compress=True)
