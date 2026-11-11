@@ -1023,3 +1023,6 @@ Owner on the two 'puffcon' portraits (#13 d45, #14 d52): 'That's not her — tha
 
 ## NAME CORRECTION — TISAKOREAN (owner, 2026-11-11 11:50 CT)
 The character's name is spelled TISAKOREAN. The 'TusaKorean' spelling in the entry above is superseded — TISAKOREAN is the name of record everywhere (files, sheets, credits).
+
+## PORTRAIT VERDICT — TAMMY LEAD-1 d45 ACCEPTED WITH NOTE (owner, 2026-11-11 11:54 CT)
+crop-lead-1__d45__wai.webp: ACCEPTED by the owner — 'acceptable... a little whitewashed but I think she had on light makeup in that one.' The lightness is attributed to the source photo's light makeup (owner's read, matching the parent's filter-lit flag); accepted as-is.
