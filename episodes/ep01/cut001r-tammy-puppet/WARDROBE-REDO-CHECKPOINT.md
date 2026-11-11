@@ -188,3 +188,17 @@ assets/head-s6-platinum.png (recolor verified). Workdir ~/workspace/_dreamgirl-w
 5. Head plates pre-gated: S7 bob plate skin reads lighter than basebody family (measure + Lab/Reinhard match at
    assembly); S6 platinum plate is recolor-only (no bangs/lipstick) — prefer a head crop from the gated S6 front
    view when it exists. Both plates carry a 'NEUTRAL' text sliver at the bottom edge — crop before assembly.
+
+## SUCCESSOR LANE — RUN A, HORDE REPO-DIRECT (2026-11-11 ~19:57 CT; disk wall UP)
+Disk probe: writes >=10KB fail EPERM on ALL paths (/tmp, /home, workspace); 1KB writes land.
+Route 1 per brief: Horde repo-direct, zero local writes; results upload straight to main.
+Driver submitted 11 jobs from the on-disk job files (read-only): the 8 expired re-submits
+(S7-front, S6 front/tq/side/back, 3 props) PLUS 3 S7 views never submitted before
+(tq/side/back, seeds 918222-918224) — a full S7 sheet needs all four views.
+Prompt fix: the word "nude" dropped from S7 prompts per the standing Horde rule
+("large-diamond fishnet bodysuit").
+ENV EVENT: driver SIGTERM'd ~48s in (runtime restart pattern) after 2 submits.
+s7-front-bb a837f3e3-4980-46e4-8091-9915f1273a82 | s6-front-bb e9f60c12-49d5-4b87-a4c1-4b0ade8904f5
+Both checked alive in queue after the restart (pos 318/324, ETA ~240s, is_possible True).
+No 429 anywhere. Resume: submit the remaining 9, poll all 11, upload each result to
+episodes/ep01/cut001r-tammy-puppet/views-redo/<name>.webp or props-redo/<name>.webp.
