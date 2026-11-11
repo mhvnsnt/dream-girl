@@ -17,3 +17,15 @@ hair_back, so head turns stay subtle in this cut (rotation + hair_front sway car
 Then: puppet build -> genga (6 keys) -> douga (48 drawings on twos) -> bg plate (2 parallax layers)
 -> fx layer (sparkles/petals on threes) -> composite 96 frames -> MP4 + 48-drawing contact sheet + count card.
 Owner verdict on this cut gates CUT 002.
+
+## OWNER REJECTION + REDRAW ORDER (2026-11-11 08:42 CT)
+The step-1 geometric-mask separation is REJECTED by the owner: the head is a visible oval mask-cut,
+limbs split by straight lines — "circular and square crops that don't follow the outlines on the
+character... not industry standard." Only the hair separation read acceptably (color-keyed to her
+actual hair outline). The pieces/ set is SUPERSEDED. Puppet renders built on them are void.
+REDRAW LANE LAUNCHED (same day): every piece REDRAWN as a complete production drawing with anatomy
+outlines + overlap under neighbors (rig standard), incl. featureless face base + drawn eye/mouth swap
+libraries. Gate before anything reaches the owner: tight-crop piece sheet + reassembly vs source +
+joint-gap test at +-8 deg, all eye-checked. See REDRAW-CHECKPOINT.md.
+LESSON (standing): reassembly math (coverage/diff) does NOT make a separation good. A piece is only
+good if its drawn outline follows the character. Never present mask-cut pieces as production pieces.
