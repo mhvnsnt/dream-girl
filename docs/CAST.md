@@ -1317,3 +1317,6 @@ Owner, on crop-blonde-2023__d45: Tammy has a little wrinkle/smile line on her ch
 
 ## TAMMY SMILE-LINE SIDE PRECISION (owner, 2026-11-11 12:27 CT)
 Refining the entry above: soften/smooth ONLY the line on OUR LEFT of the image — Tammy's RIGHT cheek, next to her mouth. LEAVE THE OTHER SIDE ALONE (image-right / her left cheek stays exactly as it is). One side only.
+
+## JANAE GINGER REPLACEMENT — REDO 1 ACCEPTED (owner, 2026-11-11 12:28 CT)
+janae-vanenburg-ginger__d45redo1__wai.webp: ACCEPTED — 'I like the art style and eyes.' This is the ginger replacement of record, superseding the rejected original d45. (Redo options 2 and 3 remain on file pending his word.)
