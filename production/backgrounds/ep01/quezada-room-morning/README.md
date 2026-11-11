@@ -17,3 +17,11 @@
 
 The cut's Blender scene should load these files from this folder, not
 from a second copy under the cut directory.
+
+## v2 upgrade (CUT 101 v2)
+
+Same location, new plates: `bg-room-v2.png`, `mid-shaft-v2.png`,
+`mid-shadow-v2.png`, `fg-bed-v2.png`, painted by
+`tools/cuts/pipeline_v2/paint_room_v2.py`. v1 plates are unchanged so
+existing cuts keep their lookup. The backgrounds workstream can adopt
+the v2 set as the location default when ready.

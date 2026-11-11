@@ -210,6 +210,19 @@ def mux(ffmpeg: str, out: Path):
             "[1]adelay=1050|1050[p];[2]adelay=3500|3500[s];[0][p]amix=inputs=2:duration=first:dropout_transition=0[a];[a][s]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[out]",
             "-map", "[out]", "-c:a", "pcm_s16le", str(audio),
         ])
+    silent = out / Path(OUT_MP4).name.replace(".mp4", "_silent.mp4")
+    if silent.exists():
+        run([
+            ffmpeg, "-y",
+            "-i", str(silent),
+            "-i", str(audio),
+            "-shortest",
+            "-c:v", "copy",
+            "-c:a", "aac", "-b:a", "192k",
+            "-movflags", "+faststart",
+            str(mp4),
+        ])
+        return mp4
     # grain overlay via ffmpeg noise as a backup even if compositor grain failed
     # frames are named f0001.png? Blender default is f#### if filepath is .../f
     # With filepath .../frames/f  we get f0001.png
@@ -531,7 +544,7 @@ def contact_and_checks_cut101(out: Path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cut", choices=["cut001r", "cut001r-v2", "cut002"])
+    ap.add_argument("cut", choices=["cut001r", "cut001r-v2", "cut002", "cut101-v2"])
     ap.add_argument("--skip-render", action="store_true")
     ap.add_argument("--from-frame", type=int, default=1)
     ap.add_argument("--to-frame", type=int, default=96)
@@ -557,6 +570,13 @@ def main():
         frames_end = 480
         if args.to_frame == 96:
             args.to_frame = 480
+    elif args.cut == "cut101-v2":
+        out = REPO / "episodes/ep01/cut101-quezada-morning/cut101-v2"
+        preparer, blender_py, blend_name = "prepare_cut101_v2.py", "cut101_v2_blender.py", "cut101_v2.blend"
+        OUT_MP4 = "dreamgirl_ep01_cut101_v2.mp4"
+        frames_end = 480
+        if args.to_frame == 96:
+            args.to_frame = 480
     else:
         sys.exit("unknown cut")
     out.mkdir(parents=True, exist_ok=True)
@@ -576,24 +596,38 @@ def main():
     if not args.skip_render:
         print("== render ==")
         blend = out / blend_name
-        frames_dir = out / "frames"
-        frames_dir.mkdir(parents=True, exist_ok=True)
-        # Chunked render so a 480-frame cut can fit a tight disk: 24-frame
-        # windows, no extra copies.
-        chunk = 24 if frames_end >= 480 else (args.to_frame - args.from_frame + 1)
-        start = args.from_frame
-        while start <= args.to_frame:
-            end = min(args.to_frame, start + chunk - 1)
-            print(f"  frames {start}-{end}")
+        if args.cut == "cut101-v2":
+            # ffmpeg pipe, no PNG sequence (disk). 1280x720 preview+delivery.
+            pipe_py = TOOLS / "render_pipe_mp4.py"
+            silent = out / "dreamgirl_ep01_cut101_v2_silent.mp4"
             run([
                 blender, "-b", str(blend),
-                "--engine", "BLENDER_EEVEE",
-                "-o", str(frames_dir / "f"),
-                "-F", "PNG",
-                "-s", str(start), "-e", str(end),
-                "-a",
+                "--python", str(pipe_py),
+                "--",
+                "--start", str(args.from_frame),
+                "--end", str(args.to_frame),
+                "--width", "1280", "--height", "720",
+                "--out", str(silent),
             ])
-            start = end + 1
+        else:
+            frames_dir = out / "frames"
+            frames_dir.mkdir(parents=True, exist_ok=True)
+            # Chunked render so a 480-frame cut can fit a tight disk: 24-frame
+            # windows, no extra copies.
+            chunk = 24 if frames_end >= 480 else (args.to_frame - args.from_frame + 1)
+            start = args.from_frame
+            while start <= args.to_frame:
+                end = min(args.to_frame, start + chunk - 1)
+                print(f"  frames {start}-{end}")
+                run([
+                    blender, "-b", str(blend),
+                    "--engine", "BLENDER_EEVEE",
+                    "-o", str(frames_dir / "f"),
+                    "-F", "PNG",
+                    "-s", str(start), "-e", str(end),
+                    "-a",
+                ])
+                start = end + 1
         print("== mux ==")
         mp4 = mux(ffmpeg, out)
         print("== contact + check frames ==")
