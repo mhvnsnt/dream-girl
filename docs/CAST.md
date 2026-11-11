@@ -755,3 +755,12 @@ Owner reacted ❤️ to Boochie's body + outfit sheet v1 — approved as present
 
 ## TERICO — OWNER APPROVAL (2026-11-10 21:15 CT)
 Owner reacted ❤️ to Terico's body + outfit sheet v1 — approved as presented (the printed "approx 5'9" / ~220lb" figures remain unlabeled estimates, not canon).
+
+## CROP AUDIT — sheet-vs-cutout, all 7 (2026-11-10 21:50 CT)
+Owner called it three times; he was right. Every cutout compared against its ORIGINAL sheet at full size (evidence: designs/work/showcase-20261110/cmp-originals-1.png + cmp-originals-2.png + diag-*-sheet.png):
+- QUEZADA — WAS CUT: my extraction dropped his RAISED right arm (pointing up, tattooed forearm) and left a phantom horizontal sleeve. Re-extracted from the sheet (silhouette method, full window) — arm restored. cutout-quezada.png (496x1240).
+- TERICO — WAS CUT: his right HAND (resting at his thigh, sheet x to ~0.64) sat outside every crop window used (0.535, then 0.605). Re-extracted at X1=0.66 with panel sever-band + interior-paper cleanup — both hands in, panels out. cutout-terico.png (398x1290).
+- TAMMY — NOT a crop: her v4 sheet's panel 1 ("MAIN FULL BODY") itself ends at MID-THIGH (panel border; full-sheet halves in diag-tammy-sheet-top/bottom.png). The cutout holds everything the sheet draws (thighs, hanging hand, tablet). A full-legs Tammy = new art, not an extraction fix.
+- BOOCHIE — sheet draws the samurai figure to the ANKLES (no shoes in the sheet; diag-boochie-legs-sheet.png). My earlier cutout ALSO had shredded see-through white pants (binarize damage) — re-extracted (rembg+ink union, soft alpha) — pants solid. cutout-boochie.png (912x1102).
+- OZZIE / MONTRAY / JANAE — compared CLEAN against their sheets; nothing missing.
+Showcase rebuilt as v5 (designs/cast-showcase-v5.png) on the corrected cutouts. Standing rule from this audit: a cutout is never trusted until it has been compared against its full original sheet at full size.
