@@ -1281,3 +1281,6 @@ scene-blue-plush-full__d52__wai.webp: 'kept but as unused or a different express
 
 ## PORTRAIT VERDICT — TAMMY PINK-CATEARS d45 = PAIR LEAD WITH NOTE (owner, 2026-11-11 12:07 CT)
 crop-pink-catears-2022__d45__wai.webp: 'the better of the two but can look more like her.' Pair lead, carrying a closer-likeness note.
+
+## PORTRAIT VERDICT — TAMMY PINK-CATEARS d52 KEPT AS ANGLE PIECE (owner, 2026-11-11 12:08 CT)
+crop-pink-catears-2022__d52__wai.webp: KEPT — 'as a tilted back head view of the other.' Supplementary angle piece for the cat-ears look; the d45 stays the pair's lead portrait.
