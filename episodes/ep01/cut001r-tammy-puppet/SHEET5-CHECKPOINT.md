@@ -46,5 +46,5 @@ designs/tammy-sheet5-outfit2gothic-rigsheet-v1.jpg
 - [x] Gemini connector attempt (403 recorded)
 - [x] Fallback likeness chain (Kontext ran/likeness PASS/edit FAIL; Qwen quota-blocked)
 - [x] Eye-audit final (above)
-- [ ] Land on main via side-branch + API merge, read back size
-- [ ] Final report
+- [x] Land on main via side-branch + API merge, read back size
+- [x] Final report (to parent agent)
