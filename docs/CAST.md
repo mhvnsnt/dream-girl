@@ -991,3 +991,6 @@ janae-vanenburg-profile__d52__wai.webp: REJECTED by the owner — 'not enough li
 
 ## PORTRAIT VERDICT — JANAE FACE-1 d45 REJECTED (owner, 2026-11-11 11:38 CT)
 janae-vanenburg-face-1__d45__wai.webp: REJECTED by the owner — 'ugly and doesn't look like her at all.' Dead rendering.
+
+## PORTRAIT VERDICT — JANAE FACE-1 d52 ACCEPTED WITH NOTE (owner, 2026-11-11 11:39 CT)
+janae-vanenburg-face-1__d52__wai.webp: ACCEPTED by the owner — valid likeness language, with his note that 'the face could be more like her.' (Its d45 sibling was rejected outright; the pair's options structure working as intended.)
