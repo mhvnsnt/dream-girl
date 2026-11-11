@@ -485,3 +485,10 @@ bikini-style pictures) remain queued on the photo-driven routes
 (logged 11:25 CT, not yet produced). Saved layered, not just
 flat: designs/cover-ep1-default.ora + designs/layers-ep1-cover/
 + the rerunnable builder, so any layer can be changed later.
+
+## ROUTE-SWITCHING LAW (owner 2026-11-11)
+When a generation route is down (Lightning outage, Kaggle quota, revoked key), NEVER just report
+the outage and wait. We have tens/hundreds of GPU options (Colab, HF ZeroGPU, Modal/Replicate/fal
+free tiers, SageMaker Studio Lab, and more): TRY THE NEXT ROUTE in the same run. Reporting "this
+is down" on repeat while work sits still is a violation. A route earns a "blocked" note only after
+one real attempt with the actual error recorded; then the next route starts immediately.
