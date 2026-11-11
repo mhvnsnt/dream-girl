@@ -1,0 +1,342 @@
+{
+ "character": "tammy",
+ "sheet": "designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg",
+ "look": "Outfit 2 gothic dress settei (owner sheet) \u2014 turnaround front / 3-4 / side / back",
+ "_units": "sheet pixels (2048x1143). Capsule = [x0,y0,x1,y1,radius]: limb region along the bone; pivot = first point (the joint the part rotates around).",
+ "bg_tolerance": 40,
+ "views": {
+  "FR": {
+   "box": [
+    115,
+    95,
+    612,
+    745
+   ],
+   "parts": [
+    {
+     "name": "hair_back",
+     "kind": "colour",
+     "colour": "blue",
+     "pivot": [
+      362,
+      150
+     ],
+     "parent": "head",
+     "z": 0
+    },
+    {
+     "name": "upperarm_R",
+     "kind": "capsule",
+     "capsule": [
+      300,
+      250,
+      212,
+      343,
+      30
+     ],
+     "pivot": [
+      300,
+      250
+     ],
+     "parent": "torso",
+     "z": 1
+    },
+    {
+     "name": "lowerarm_R",
+     "kind": "capsule",
+     "capsule": [
+      212,
+      343,
+      170,
+      390,
+      24
+     ],
+     "pivot": [
+      212,
+      343
+     ],
+     "parent": "upperarm_R",
+     "z": 2
+    },
+    {
+     "name": "hand_R",
+     "kind": "capsule",
+     "capsule": [
+      170,
+      390,
+      140,
+      432,
+      30
+     ],
+     "pivot": [
+      170,
+      390
+     ],
+     "parent": "lowerarm_R",
+     "z": 3
+    },
+    {
+     "name": "upperarm_L",
+     "kind": "capsule",
+     "capsule": [
+      428,
+      250,
+      518,
+      343,
+      30
+     ],
+     "pivot": [
+      428,
+      250
+     ],
+     "parent": "torso",
+     "z": 1
+    },
+    {
+     "name": "lowerarm_L",
+     "kind": "capsule",
+     "capsule": [
+      518,
+      343,
+      557,
+      390,
+      24
+     ],
+     "pivot": [
+      518,
+      343
+     ],
+     "parent": "upperarm_L",
+     "z": 2
+    },
+    {
+     "name": "hand_L",
+     "kind": "capsule",
+     "capsule": [
+      557,
+      390,
+      595,
+      432,
+      30
+     ],
+     "pivot": [
+      557,
+      390
+     ],
+     "parent": "lowerarm_L",
+     "z": 3
+    },
+    {
+     "name": "pelvis",
+     "kind": "box",
+     "claim": 0.5,
+     "box": [
+      255,
+      395,
+      475,
+      486
+     ],
+     "pivot": [
+      362,
+      420
+     ],
+     "parent": "torso",
+     "z": 4
+    },
+    {
+     "name": "thigh_R",
+     "kind": "capsule",
+     "capsule": [
+      322,
+      440,
+      318,
+      565,
+      50
+     ],
+     "pivot": [
+      322,
+      440
+     ],
+     "parent": "pelvis",
+     "z": 1
+    },
+    {
+     "name": "shin_R",
+     "kind": "capsule",
+     "capsule": [
+      318,
+      565,
+      318,
+      640,
+      38
+     ],
+     "pivot": [
+      318,
+      565
+     ],
+     "parent": "thigh_R",
+     "z": 2
+    },
+    {
+     "name": "foot_R",
+     "kind": "box",
+     "box": [
+      285,
+      635,
+      355,
+      730
+     ],
+     "pivot": [
+      318,
+      640
+     ],
+     "parent": "shin_R",
+     "z": 3
+    },
+    {
+     "name": "thigh_L",
+     "kind": "capsule",
+     "capsule": [
+      405,
+      440,
+      410,
+      565,
+      50
+     ],
+     "pivot": [
+      405,
+      440
+     ],
+     "parent": "pelvis",
+     "z": 1
+    },
+    {
+     "name": "shin_L",
+     "kind": "capsule",
+     "capsule": [
+      410,
+      565,
+      410,
+      640,
+      38
+     ],
+     "pivot": [
+      410,
+      565
+     ],
+     "parent": "thigh_L",
+     "z": 2
+    },
+    {
+     "name": "foot_L",
+     "kind": "box",
+     "box": [
+      375,
+      635,
+      445,
+      730
+     ],
+     "pivot": [
+      410,
+      640
+     ],
+     "parent": "shin_L",
+     "z": 3
+    },
+    {
+     "name": "torso",
+     "kind": "box",
+     "box": [
+      200,
+      228,
+      530,
+      396
+     ],
+     "pivot": [
+      362,
+      400
+     ],
+     "parent": "root",
+     "z": 5
+    },
+    {
+     "name": "neck",
+     "kind": "box",
+     "box": [
+      335,
+      212,
+      392,
+      240
+     ],
+     "pivot": [
+      362,
+      236
+     ],
+     "parent": "torso",
+     "z": 6
+    },
+    {
+     "name": "head",
+     "kind": "ellipse",
+     "ellipse": [
+      362,
+      165,
+      48,
+      58
+     ],
+     "pivot": [
+      362,
+      218
+     ],
+     "parent": "neck",
+     "z": 7
+    },
+    {
+     "name": "hair_front",
+     "kind": "colour",
+     "colour": "blue",
+     "within": [
+      290,
+      100,
+      440,
+      180
+     ],
+     "pivot": [
+      362,
+      120
+     ],
+     "parent": "head",
+     "z": 8
+    }
+   ]
+  },
+  "TQ": {
+   "box": [
+    680,
+    95,
+    1110,
+    745
+   ],
+   "parts": []
+  },
+  "SD": {
+   "box": [
+    1250,
+    135,
+    1470,
+    745
+   ],
+   "parts": []
+  },
+  "BK": {
+   "box": [
+    1515,
+    95,
+    1995,
+    745
+   ],
+   "parts": []
+  }
+ },
+ "overlap_pad_px": 6
+}

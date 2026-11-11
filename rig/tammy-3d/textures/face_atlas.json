@@ -1,0 +1,123 @@
+{
+  "units": "kit head px (250x370 owner head crop)",
+  "texels_per_px": 3.2,
+  "source": "designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg via pieces-v2/kit",
+  "eyes": {
+    "states": [
+      "OPEN",
+      "HALF",
+      "CLOSED",
+      "HAPPY",
+      "SURPRISED",
+      "WINK"
+    ],
+    "derived": [
+      "HAPPY",
+      "SURPRISED"
+    ],
+    "cols": 3,
+    "rows": 2,
+    "cell_px": [
+      83.75,
+      60.0
+    ],
+    "centre_R_screen_left": [
+      80.0,
+      152.0
+    ],
+    "centre_L_screen_right": [
+      170.0,
+      152.0
+    ],
+    "iris": {
+      "radius_px": 17.086386554621843,
+      "centre_offset_px": [
+        7.798319327731092,
+        -1.663462184873944
+      ],
+      "colour_srgb": [
+        0.2823529541492462,
+        0.1725490242242813,
+        0.14509804546833038
+      ],
+      "derived": "disc re-drawn at the measured centre/radius/colour of the owner's OPEN eye"
+    },
+    "iris_cell_px": 36.5625
+  },
+  "brows": {
+    "states": [
+      "NEUTRAL",
+      "CONFIDENT",
+      "RAISED"
+    ],
+    "cols": 3,
+    "rows": 1,
+    "cell_px": [
+      70.0,
+      30.0
+    ],
+    "centre_R_screen_left": [
+      76.0,
+      122.0
+    ],
+    "centre_L_screen_right": [
+      174.0,
+      122.0
+    ]
+  },
+  "mouths": {
+    "states": [
+      "CLOSED",
+      "A",
+      "E",
+      "I",
+      "O",
+      "U",
+      "SMILE"
+    ],
+    "cols": 4,
+    "rows": 2,
+    "cell_px": [
+      70.0,
+      40.0
+    ],
+    "centre": [
+      125.0,
+      229.0
+    ],
+    "rhubarb": {
+      "A": "CLOSED",
+      "B": "I",
+      "C": "E",
+      "D": "A",
+      "E": "O",
+      "F": "U",
+      "G": "I",
+      "H": "E",
+      "X": "CLOSED"
+    },
+    "rhubarb_stand_ins": {
+      "G": "F/V has no owner drawing yet -> I (teeth on lip read)",
+      "H": "L has no owner drawing yet -> E"
+    }
+  },
+  "nose": {
+    "box_px": [
+      98,
+      172,
+      152,
+      214
+    ],
+    "note": "owner kit nose drawing incl. septum ring + nostril stud, skin keyed out"
+  },
+  "marks": {
+    "box_px": [
+      0,
+      0,
+      250,
+      370
+    ],
+    "contents": "blush (cheeks + nose bridge), cross tattoo + face gems on her RIGHT (screen-left) per V4 sheet",
+    "note": "vector shapes placed by reading the V4 sheet; not copied pixels"
+  }
+}

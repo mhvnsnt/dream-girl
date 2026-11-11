@@ -1,0 +1,446 @@
+{
+ "character": "tammy",
+ "view": "FR",
+ "source_sheet": "designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg",
+ "source_sha256": "177512cc5219d58450bdd997009e401098f22e476d961dc9e7e24f42b7b465ea",
+ "view_box_sheet_px": [
+  115,
+  95,
+  612,
+  745
+ ],
+ "paper_rgb": [
+  222.0,
+  209.0,
+  208.0
+ ],
+ "full": {
+  "file": "TAMMY_FR_full.png",
+  "bbox_sheet_px": [
+   133,
+   108,
+   605,
+   726
+  ],
+  "sha256": "23a40089bf5e792616c9b0385d39931c81ffa4e0eb987c6b391e460c4a59b849",
+  "figure_height_px": 618,
+  "figure_width_px": 472
+ },
+ "parts": [
+  {
+   "name": "hair_front",
+   "file": "TAMMY_FR_hair_front.png",
+   "parent": "head",
+   "z": 8,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    313,
+    108,
+    425,
+    186
+   ],
+   "pivot_sheet_px": [
+    362,
+    120
+   ],
+   "pivot_local_px": [
+    49,
+    12
+   ],
+   "pixels": 4464,
+   "sha256": "1a1f75df6f1e00d48519d92651a43f451f9d8e71b1a7a5ee8c310ab71c1e523b"
+  },
+  {
+   "name": "hair_back",
+   "file": "TAMMY_FR_hair_back.png",
+   "parent": "head",
+   "z": 0,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    280,
+    174,
+    458,
+    391
+   ],
+   "pivot_sheet_px": [
+    362,
+    150
+   ],
+   "pivot_local_px": [
+    82,
+    -24
+   ],
+   "pixels": 6926,
+   "sha256": "d451e740e71a8aee27accc7a50b3091fadc7d096515404db9e1578cfb0cd8928"
+  },
+  {
+   "name": "pelvis",
+   "file": "TAMMY_FR_pelvis.png",
+   "parent": "torso",
+   "z": 4,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    273,
+    389,
+    465,
+    486
+   ],
+   "pivot_sheet_px": [
+    362,
+    420
+   ],
+   "pivot_local_px": [
+    89,
+    31
+   ],
+   "pixels": 17603,
+   "sha256": "295d2008af0ead563e168bd185d5359a13880f01aaf012dc381a757d1a1dd3e4"
+  },
+  {
+   "name": "hand_R",
+   "file": "TAMMY_FR_hand_R.png",
+   "parent": "lowerarm_R",
+   "z": 3,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    133,
+    359,
+    206,
+    439
+   ],
+   "pivot_sheet_px": [
+    170,
+    390
+   ],
+   "pivot_local_px": [
+    37,
+    31
+   ],
+   "pixels": 2223,
+   "sha256": "6b74009939607bb1e25766660417920c74a139b85e05e13371277c78f0cb9a49"
+  },
+  {
+   "name": "hand_L",
+   "file": "TAMMY_FR_hand_L.png",
+   "parent": "lowerarm_L",
+   "z": 3,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    525,
+    356,
+    605,
+    439
+   ],
+   "pivot_sheet_px": [
+    557,
+    390
+   ],
+   "pivot_local_px": [
+    32,
+    34
+   ],
+   "pixels": 2427,
+   "sha256": "3314c4cd26c23b5ee1c733fcf31d691c678fdc736ee3c1fc635b9996da9c81c2"
+  },
+  {
+   "name": "lowerarm_R",
+   "file": "TAMMY_FR_lowerarm_R.png",
+   "parent": "upperarm_R",
+   "z": 2,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    184,
+    316,
+    243,
+    387
+   ],
+   "pivot_sheet_px": [
+    212,
+    343
+   ],
+   "pivot_local_px": [
+    28,
+    27
+   ],
+   "pixels": 2191,
+   "sha256": "f0fe9db345e1c1a7bb6db04a06be0b1fb6fb5e61757f6e99f8ffbf34f04b00d2"
+  },
+  {
+   "name": "lowerarm_L",
+   "file": "TAMMY_FR_lowerarm_L.png",
+   "parent": "upperarm_L",
+   "z": 2,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    488,
+    315,
+    552,
+    380
+   ],
+   "pivot_sheet_px": [
+    518,
+    343
+   ],
+   "pivot_local_px": [
+    30,
+    28
+   ],
+   "pixels": 2294,
+   "sha256": "26259d844d5fec991dc03aa96b4ae0ebd2f077725f5ac549e0a667cea4827774"
+  },
+  {
+   "name": "shin_R",
+   "file": "TAMMY_FR_shin_R.png",
+   "parent": "thigh_R",
+   "z": 2,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    297,
+    521,
+    360,
+    679
+   ],
+   "pivot_sheet_px": [
+    318,
+    565
+   ],
+   "pivot_local_px": [
+    21,
+    44
+   ],
+   "pixels": 7561,
+   "sha256": "2a05f2e6f778d93258f1070817e43d91fb89d01c85c433e88162c0de5d01642a"
+  },
+  {
+   "name": "shin_L",
+   "file": "TAMMY_FR_shin_L.png",
+   "parent": "thigh_L",
+   "z": 2,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    376,
+    521,
+    441,
+    679
+   ],
+   "pivot_sheet_px": [
+    410,
+    565
+   ],
+   "pivot_local_px": [
+    34,
+    44
+   ],
+   "pixels": 7750,
+   "sha256": "40233b1c2e8c820656ec8454d7c80593b1922a75b44bf5b5fa570b485d1f37ca"
+  },
+  {
+   "name": "upperarm_R",
+   "file": "TAMMY_FR_upperarm_R.png",
+   "parent": "torso",
+   "z": 1,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    219,
+    223,
+    335,
+    373
+   ],
+   "pivot_sheet_px": [
+    300,
+    250
+   ],
+   "pivot_local_px": [
+    81,
+    27
+   ],
+   "pixels": 6127,
+   "sha256": "68249c8307333e06fdb9d0e3d47112267efec813387b101c343e6b157d52d23b"
+  },
+  {
+   "name": "upperarm_L",
+   "file": "TAMMY_FR_upperarm_L.png",
+   "parent": "torso",
+   "z": 1,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    399,
+    222,
+    518,
+    363
+   ],
+   "pivot_sheet_px": [
+    428,
+    250
+   ],
+   "pivot_local_px": [
+    29,
+    28
+   ],
+   "pixels": 6191,
+   "sha256": "807dafca7898817ed8a8992a0fad54ca992e28f75c2e3aec5301fcdaeb5ad6e4"
+  },
+  {
+   "name": "thigh_R",
+   "file": "TAMMY_FR_thigh_R.png",
+   "parent": "pelvis",
+   "z": 1,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    282,
+    390,
+    376,
+    565
+   ],
+   "pivot_sheet_px": [
+    322,
+    440
+   ],
+   "pivot_local_px": [
+    40,
+    50
+   ],
+   "pixels": 4728,
+   "sha256": "fdb145602b7b4ed914aead4214123192927eb78514665b2280d9953d9cfb98be"
+  },
+  {
+   "name": "thigh_L",
+   "file": "TAMMY_FR_thigh_L.png",
+   "parent": "pelvis",
+   "z": 1,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    366,
+    390,
+    457,
+    547
+   ],
+   "pivot_sheet_px": [
+    405,
+    440
+   ],
+   "pivot_local_px": [
+    39,
+    50
+   ],
+   "pixels": 4481,
+   "sha256": "e4f1b07f72fae2c91cb707ad00fb2394fb50200d8e36d02dbfd73a849cf196c5"
+  },
+  {
+   "name": "head",
+   "file": "TAMMY_FR_head.png",
+   "parent": "neck",
+   "z": 7,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    314,
+    108,
+    404,
+    230
+   ],
+   "pivot_sheet_px": [
+    362,
+    218
+   ],
+   "pivot_local_px": [
+    48,
+    110
+   ],
+   "pixels": 5670,
+   "sha256": "e7566e9dafd4e2c1d56bc37338f5632f942cd678b5e21590f164b1d39aacf354"
+  },
+  {
+   "name": "neck",
+   "file": "TAMMY_FR_neck.png",
+   "parent": "torso",
+   "z": 6,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    338,
+    215,
+    399,
+    246
+   ],
+   "pivot_sheet_px": [
+    362,
+    236
+   ],
+   "pivot_local_px": [
+    24,
+    21
+   ],
+   "pixels": 1415,
+   "sha256": "3b9fdeba66c9c8cda14627d1daac4a80aadc8663bcb725b644e00488503d4ee2"
+  },
+  {
+   "name": "torso",
+   "file": "TAMMY_FR_torso.png",
+   "parent": "root",
+   "z": 5,
+   "pad_px": 0,
+   "bbox_sheet_px": [
+    239,
+    226,
+    459,
+    395
+   ],
+   "pivot_sheet_px": [
+    362,
+    400
+   ],
+   "pivot_local_px": [
+    123,
+    174
+   ],
+   "pixels": 19128,
+   "sha256": "81259324560ec20001ba0bd481fb488813b51df8728004f09fa9f06d12a87e5b"
+  },
+  {
+   "name": "foot_R",
+   "file": "TAMMY_FR_foot_R.png",
+   "parent": "shin_R",
+   "z": 3,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    304,
+    661,
+    352,
+    726
+   ],
+   "pivot_sheet_px": [
+    318,
+    640
+   ],
+   "pivot_local_px": [
+    14,
+    -21
+   ],
+   "pixels": 2279,
+   "sha256": "7eb96d27bcdbe65843738f1ae9a3004d85dcc6fcd2f38ad13c4f851d5904fca9"
+  },
+  {
+   "name": "foot_L",
+   "file": "TAMMY_FR_foot_L.png",
+   "parent": "shin_L",
+   "z": 3,
+   "pad_px": 6,
+   "bbox_sheet_px": [
+    386,
+    668,
+    435,
+    726
+   ],
+   "pivot_sheet_px": [
+    410,
+    640
+   ],
+   "pivot_local_px": [
+    24,
+    -28
+   ],
+   "pixels": 2229,
+   "sha256": "218e1ea64ce27527b5c4e11cdb240892c26ad4146f9657e74d2f077d8364a274"
+  }
+ ],
+ "status": "split into 18 parts"
+}
