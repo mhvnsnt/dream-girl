@@ -1056,3 +1056,6 @@ crop-blonde-2023__d45__wai.webp: APPROVED (heart).
 
 ## PORTRAIT VERDICT — TAMMY GOTH-2022 d45 ACCEPTED AS EXPRESSION PIECE (owner, 2026-11-11 11:58 CT)
 crop-black-goth-2022__d45__wai.webp: ACCEPTED — 'as a face expression of her from this look and angle.' Filed as an EXPRESSION asset for the goth look (the d52 sibling is the approved portrait of the pair).
+
+## PORTRAIT VERDICT REFINEMENT — GOTH-2022 d52 IS THE PAIR'S LIKENESS LEAD (owner, 2026-11-11 11:58 CT)
+On crop-black-goth-2022__d52__wai.webp: 'this one is better tho and looks more like her.' Confirms the d52 as the goth pair's lead portrait; the d45 stands as its expression piece.
