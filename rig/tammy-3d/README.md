@@ -1,3 +1,59 @@
+# Tammy Fudo: 3D anime rig v2 (`tammy_rig_v2.blend`): production rig (WIP)
+
+**v1 stays canon as in-universe artwork:** "Tammy's v1 self-model, in-universe artwork" (owner note,
+2026-11-11; see `docs/CAST.md`). v2 is the production rig. **Honesty label: WIP, not yet production
+anime quality.** See `proofs-v2/V4-CHECKLIST.md`.
+
+## Rebuild v2
+```
+B=/workspace/dcc/blender-5.2.0-linux-x64/blender
+$B -b --factory-startup -P tools/rig/build_tammy_rig_v2.py -- --out rig/tammy-3d/tammy_rig_v2.blend
+$B -b --factory-startup -P tools/rig/v2/render_v2_proofs.py -- --blend rig/tammy-3d/tammy_rig_v2.blend --out rig/tammy-3d/proofs-v2   # turn,anim,wind (~12 min)
+$B -b --factory-startup -P tools/rig/make_proof_boards.py -- --blend rig/tammy-3d/tammy_rig_v2.blend --out rig/tammy-3d/proofs-v2  # compare + IoU
+python3 tools/rig/v2/v4_checklist_board.py
+```
+`render_v2_proofs.py -- ... --only anim --quick 1` gives a 4-frame physics check in about 90 s.
+
+## What's in v2
+- **Body:** MPFB 2.0.18, fitted to the base body of record `designs/tammy-basebody-OWNER-20261111.jpg`
+  (adult, 31) by `tools/rig/v2/sheetfit.py`.
+- **Hair:**
+  - `tools/rig/v2/hair_chains.py`: clumps ray-cast-draped on the body, tapered tip strands,
+    angel-ring highlight cards.
+  - Physics: **Wiggle 2** spring bones (vendored, `third_party/blender-wiggle-2/`), colliding with
+    `TAMMY_collider_body`.
+  - `TAMMY_wind` wind field (strength 0 by default; key it per shot).
+  - Bake: `bake_hair()` in `render_v2_proofs.py`. **Start sims from the rest pose.**
+- **Materials:** `production/materials/` (chrome, silver, gem, leather, ink are in use).
+  - All materials are driven by `CTRL_master["light_az"]` and `["light_el"]`.
+- **Modular layers.** `CTRL_master` props, all driven to visibility:
+  - `dg_outfit` (1 = V4 sweater set, 0 = none)
+  - `dg_hair` (1)
+  - `dg_bare_base` (0, off by default)
+  - `dg_censor` (1 = steam, 2 = light bar, 3 = shadow shroud)
+  - `dg_cover_chest`, `dg_cover_groin`, `dg_cover_rear`
+- **Collections:**
+  - `TAMMY_BODY__base_always_on`
+  - `TAMMY_BASE_BODY_BARE__ADULT_off_by_default`
+  - `TAMMY_WARDROBE_01__V4_sweater_dress_set`
+  - `TAMMY_HAIR_01__V4_cobalt_sleek_sim`
+  - `TAMMY_CENSOR__steam_lightbar_shroud`
+- **Adding a garment:** follow the recipe in `arm["dg_layers"]`, with a shrinkwrap `DG_fit_outside_body`
+  per garment. The build queue is `docs/TAMMY-3D-WARDROBE-INVENTORY.md`.
+- **Bare base:** smooth MPFB anatomy. No extra anatomical detail has been modelled yet.
+
+## v2 proofs (`proofs-v2/`)
+- `compare_v4_sheet.jpg`
+- `ortho_silhouette_check.jpg` + `silhouette_iou.json` (FR 0.854 / SD 0.825 / BK 0.864)
+- `turnaround_8*.jpg`
+- `hair_crops_shoulders_back.jpg`
+- `test_headturn_blink_mouths_24fps_1280x720.mp4` (+ `_check_frames.jpg` and the timesheet)
+- `test_wind_hair_24fps_1280x720.mp4` (+ check frames)
+- `hair_penetration.json`
+- `v4_checklist_crops.jpg` + `V4-CHECKLIST.md`
+
+---
+
 # Tammy Fudo: 3D anime rig v1 (`tammy_rig_v1.blend`)
 
 A turnable 3D rig built to read as a 2D anime drawing from every angle, for compositing over the

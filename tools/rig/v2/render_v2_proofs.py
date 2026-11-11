@@ -210,7 +210,7 @@ def clear_hair_keys():
         P[n].location, P[n].rotation_quaternion = (0, 0, 0), (1, 0, 0, 0)
 
 
-report = {"note": "hair = Wiggle 2 spring chains with mesh colliders (skinned body + dress proxies) + TAMMY_wind; "
+report = {"note": "hair = Wiggle 2 spring chains with one mesh collider (skinned, decimated body proxy; dress not a collider) + TAMMY_wind; "
                   "penetration = hair-clump mesh vertices > 4 mm inside the skinned body collider proxy (decimated 0.25, so ~mm-level proxy error), per rendered frame"}
 body_c = (0.0, -0.05, 0.86)
 head_c = (FACE["hc"][0], FACE["hc"][1], (FACE["z_crown"] + FACE["z_chin"]) / 2 - 0.01)

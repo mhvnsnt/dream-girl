@@ -1,0 +1,104 @@
+{
+ "note": "hair = Wiggle 2 spring chains with one mesh collider (skinned, decimated body proxy; dress not a collider) + TAMMY_wind; penetration = hair-clump mesh vertices > 4 mm inside the skinned body collider proxy (decimated 0.25, so ~mm-level proxy error), per rendered frame",
+ "turnaround_rest": {
+  "clumps_front": 67,
+  "clumps_back": 300,
+  "checked": 22709
+ },
+ "anim_max_hair_bone_rot_deg": 57.60143730862956,
+ "headturn_penetration_by_frame": {
+  "1": {
+   "clumps_front": 67,
+   "clumps_back": 263,
+   "checked": 22709
+  },
+  "9": {
+   "clumps_front": 70,
+   "clumps_back": 261,
+   "checked": 22709
+  },
+  "17": {
+   "clumps_front": 83,
+   "clumps_back": 388,
+   "checked": 22709
+  },
+  "25": {
+   "clumps_front": 100,
+   "clumps_back": 530,
+   "checked": 22709
+  },
+  "33": {
+   "clumps_front": 97,
+   "clumps_back": 493,
+   "checked": 22709
+  },
+  "41": {
+   "clumps_front": 101,
+   "clumps_back": 455,
+   "checked": 22709
+  },
+  "49": {
+   "clumps_front": 79,
+   "clumps_back": 267,
+   "checked": 22709
+  },
+  "57": {
+   "clumps_front": 95,
+   "clumps_back": 379,
+   "checked": 22709
+  },
+  "65": {
+   "clumps_front": 85,
+   "clumps_back": 457,
+   "checked": 22709
+  },
+  "73": {
+   "clumps_front": 92,
+   "clumps_back": 438,
+   "checked": 22709
+  },
+  "81": {
+   "clumps_front": 82,
+   "clumps_back": 432,
+   "checked": 22709
+  },
+  "89": {
+   "clumps_front": 81,
+   "clumps_back": 266,
+   "checked": 22709
+  }
+ },
+ "wind_max_hair_bone_rot_deg": 75.19886645984465,
+ "wind_penetration_by_frame": {
+  "1": {
+   "clumps_front": 68,
+   "clumps_back": 264,
+   "checked": 22709
+  },
+  "13": {
+   "clumps_front": 67,
+   "clumps_back": 293,
+   "checked": 22709
+  },
+  "25": {
+   "clumps_front": 76,
+   "clumps_back": 259,
+   "checked": 22709
+  },
+  "37": {
+   "clumps_front": 87,
+   "clumps_back": 258,
+   "checked": 22709
+  },
+  "49": {
+   "clumps_front": 102,
+   "clumps_back": 259,
+   "checked": 22709
+  },
+  "61": {
+   "clumps_front": 80,
+   "clumps_back": 260,
+   "checked": 22709
+  }
+ }
+}

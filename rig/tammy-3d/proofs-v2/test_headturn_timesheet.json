@@ -1,0 +1,295 @@
+{
+ "fps": 24,
+ "drawing": "on twos (48 unique renders)",
+ "hair": "Wiggle 2 baked on ones",
+ "timeline": [
+  {
+   "frame": 1,
+   "yaw_deg": 0.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 3,
+   "yaw_deg": 0.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 5,
+   "yaw_deg": 0.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 7,
+   "yaw_deg": 0.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 9,
+   "yaw_deg": 0.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 11,
+   "yaw_deg": 1.45,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 13,
+   "yaw_deg": 7.18,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 15,
+   "yaw_deg": 12.72,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 17,
+   "yaw_deg": 17.92,
+   "mouth": "E",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 19,
+   "yaw_deg": 22.62,
+   "mouth": "E",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 21,
+   "yaw_deg": 26.71,
+   "mouth": "O",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 23,
+   "yaw_deg": 30.07,
+   "mouth": "O",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 25,
+   "yaw_deg": 32.61,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 27,
+   "yaw_deg": 34.26,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 29,
+   "yaw_deg": 34.97,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 31,
+   "yaw_deg": 34.73,
+   "mouth": "CLOSED",
+   "eyes": "HALF"
+  },
+  {
+   "frame": 33,
+   "yaw_deg": 33.54,
+   "mouth": "CLOSED",
+   "eyes": "CLOSED"
+  },
+  {
+   "frame": 35,
+   "yaw_deg": 31.44,
+   "mouth": "SMILE",
+   "eyes": "CLOSED"
+  },
+  {
+   "frame": 37,
+   "yaw_deg": 28.48,
+   "mouth": "SMILE",
+   "eyes": "HALF"
+  },
+  {
+   "frame": 39,
+   "yaw_deg": 24.75,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 41,
+   "yaw_deg": 20.34,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 43,
+   "yaw_deg": 15.37,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 45,
+   "yaw_deg": 9.99,
+   "mouth": "I",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 47,
+   "yaw_deg": 4.33,
+   "mouth": "I",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 49,
+   "yaw_deg": -1.45,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 51,
+   "yaw_deg": -7.18,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 53,
+   "yaw_deg": -12.72,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 55,
+   "yaw_deg": -17.92,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 57,
+   "yaw_deg": -22.62,
+   "mouth": "U",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 59,
+   "yaw_deg": -26.71,
+   "mouth": "U",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 61,
+   "yaw_deg": -30.07,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 63,
+   "yaw_deg": -32.61,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 65,
+   "yaw_deg": -34.26,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 67,
+   "yaw_deg": -34.97,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 69,
+   "yaw_deg": -34.73,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 71,
+   "yaw_deg": -33.54,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 73,
+   "yaw_deg": -31.44,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 75,
+   "yaw_deg": -28.48,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 77,
+   "yaw_deg": -24.75,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 79,
+   "yaw_deg": -20.34,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 81,
+   "yaw_deg": -15.37,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 83,
+   "yaw_deg": -9.99,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 85,
+   "yaw_deg": -4.33,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 87,
+   "yaw_deg": -0.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 89,
+   "yaw_deg": -0.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 91,
+   "yaw_deg": -0.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 93,
+   "yaw_deg": -0.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 95,
+   "yaw_deg": -0.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  }
+ ]
+}

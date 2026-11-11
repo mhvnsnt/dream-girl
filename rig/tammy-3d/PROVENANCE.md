@@ -29,3 +29,18 @@ no face, texture, mask or part.
 - **STAND-IN:** Rhubarb G and H; the MPFB body. **NOT IN V4 FRAME:** feet and footwear. **Not canon:** the 1.60 m staging height.
 
 Checksums for every file in this lane: `rig/tammy-3d/SHA256SUMS`.
+
+## v2 (2026-11-11)
+- **`tammy_rig_v2.blend`:** built by `tools/rig/build_tammy_rig_v2.py` (+ `tools/rig/v2/*`) from:
+  - MPFB 2.0.18 (GPL code, CC0 assets)
+  - the base body of record `designs/tammy-basebody-OWNER-20261111.jpg`
+  - the V4 sheet (colours, jewellery offsets, hem)
+  - the owner's face kit decals. **The face is not AI-generated.**
+- **Third-party tools:**
+  - Wiggle 2 v2.2.4 (GPL-3, pinned commit; see `third_party/blender-wiggle-2/README.md`)
+  - Poly Haven CC0 HDRIs (`production/materials/hdri/ATTRIBUTION.md`)
+- **`proofs-v2/*`:** rendered from that blend by `render_v2_proofs.py`, `make_proof_boards.py` and
+  `v4_checklist_board.py`. The hair sim is baked in the head-turn and wind tests.
+- **Labels:**
+  - **WIP:** face, hands/nails, dress folds, hair polish.
+  - **STAND-IN:** bare base anatomy (smooth MPFB).
