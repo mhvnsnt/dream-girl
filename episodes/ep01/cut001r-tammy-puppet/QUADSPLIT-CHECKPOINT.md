@@ -22,7 +22,7 @@ LANDING: side-branch + gh api merges; commit ONLY my files; read back payload si
 - [x] Quadrant crops cut: designs/work/quadsplit/quad-v1..v4.jpg (~1030x600 each).
 - [x] SHEET 10 DONE — designs/tammy-sheet10-greentee-fishnet-rigsheet-v1.jpg via built-in generation (quad-v1 + wardrobe1 refs). v1 title wrongly copied wardrobe1's title verbatim; fixed by targeted resume-edit (title only). Eye-verified: turnaround complete, black lipstick, heart mark + brow dots, bare ears, hair layers, Panel 03 complete (tee/shorts/fishnet sleeves/boots/hands). Minor: small front bald head in Panel 01 has natural lips (big close-up carries the black lipstick).
 - [x] SHEET 11 DONE — designs/tammy-sheet11-pinkcatear-rigsheet-v1.jpg via built-in generation (quad-v2 + wardrobe1 refs). v1 defects: '3/4 view' was a duplicate side profile; Panel 02 header wrongly read 'JET-BACK'. Both fixed in one targeted resume-edit (true 3/4 figure redrawn; header now 'MODULAR PINK HAIR LAYERS'). Eye-verified final: cat-ear headband + pink heart choker + open zip jacket + thigh-highs all present, bare ears, likeness held.
-- [ ] SHEET 12 — same.
+- [x] SHEET 12 DONE (RESTORED per owner 09:25 CT — second Velma sheet, both kept) — designs/tammy-sheet12-velma-rigsheet-v1.jpg via built-in generation (quad-v3 + wardrobe1 refs), clean on first pass. Eye-verified: title correct, true 3/4 view, glasses on turnaround + bald base heads, Panel 02 header correct, Panel 03 complete (turtleneck/skirt/glasses/knee socks/Mary Janes/hands), bare ears, likeness held. Minor: Panel 02 back-layer minis read front/side rather than pure back mass.
 - [ ] SHEET 13 — same.
 - [ ] Final report to parent.
 
