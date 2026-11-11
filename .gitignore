@@ -34,3 +34,9 @@ models/*.part6*
 # (~299 MB). The mp4, check frames, timesheet, and PROVENANCE are committed.
 episodes/ep01/cut001r-tammy-puppet/cut001r-v1/frames/
 *.blend1
+
+# Cut composite frames (rebuilt by tools/cuts/build_cut.py) and DCC dist
+episodes/ep01/cut001r-tammy-puppet/cut001r-v2/frames/
+episodes/ep01/cut101-quezada-morning/cut101-v1/frames/
+toolchain/dist/
+.toolchain/dcc-dist/

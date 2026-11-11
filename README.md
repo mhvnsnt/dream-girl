@@ -38,8 +38,12 @@ Mirror: casting also logged in mhvnsnt/mguide; this repo is the show's home.
 ## Run from a fresh clone
 
 ```sh
+# Studio handbook (pipelines, new episode, toolchain restore):
+#   docs/STUDIO-HANDBOOK.md
+#   python3 tools/new_episode.py 2
+#   ./toolchain/REASSEMBLE.sh --download --install   # exact Blender/Krita/Tahoma/Rhubarb pins
 ./setup_toolchain.sh          # discovers box tools, creates .venv, installs requirements.txt
-# optional: ./setup_toolchain.sh --download-dcc   # Tahoma2D 1.6.3, Krita 6.0.4, Rhubarb 1.14.0
+# optional: ./setup_toolchain.sh --download-dcc   # Blender 5.2.0 (if missing), Tahoma2D 1.6.3, Krita 6.0.4, Rhubarb 1.14.0
 .venv/bin/python production/agent-studio/validate_characters.py
 .venv/bin/python production/agent-studio/voices/validate_profiles.py
 .venv/bin/python production/agent-studio/pipeline/smoke_test.py

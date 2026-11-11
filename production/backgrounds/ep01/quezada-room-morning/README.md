@@ -1,0 +1,19 @@
+# Location — Quezada's room, morning
+
+- Episode: EP1
+- First cut: CUT 101 (build alias `cut002`), e-konte
+  `episodes/ep01/storyboard-e-konte-v1.md` § CUT 101
+- Honesty: **NOT AI_PLATE**. Painted in-repo by
+  `tools/cuts/prepare_cut002.py` (`paint_bg_room`, `paint_mid_shaft`,
+  `paint_fg_bed`, `paint_shadow_plate`).
+- Canvas: 2560×1440 (16:9 overscan) so a 50 mm MS push-in and a last-2 s
+  CU of the mirror still have picture.
+- Lighting: morning window on the left wall (gold), cooler back wall,
+  light shaft + dust as a mid plane, contact shadow under the figure,
+  FG bed / pouch for multiplane parallax.
+- Contents: perspective floor and walls, typographic/abstract posters
+  (no faces), hook and chains, tall framed mirror (reflection and Stand
+  are drawn cels in the cut, not painted into the glass).
+
+The cut's Blender scene should load these files from this folder, not
+from a second copy under the cut directory.
