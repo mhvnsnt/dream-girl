@@ -2,12 +2,26 @@
 # The crew serves the LangGraph pipeline (../pipeline/graph.py); each role
 # owns one stage and the owner gate sits between QA and the log. Nothing
 # ships without the owner's verdict.
+# Deep-wire 2026-11-11: full production line — the audit's MISSING
+# disciplines (series composition, layout, backgrounds, genga, douga,
+# shiage, coloring, compositing, FX, sound/voice, edit/post, tracking)
+# each get a role wired to its graph stage. EP1 is THREE parts (owner
+# 2026-11-11 13:43 CT: P1 boarded, P2 remaining draft, P3 boarded as-is);
+# the graph tracks part per cut.
 crew: dream-girl-production
 process: sequential-with-owner-gate
+parts:
+  - EP1-P1    # boarded 11:00 — e-konte v1: 57 panels / 41 cuts / 6,192 drawings
+  - EP1-P2    # remaining ~11:00 of the 22:00 script draft; its own storyboard is the next board lane
+  - EP1-P3    # ~10:00 — storyboard Acts 1–3 (Cuts 101–310) as-is, the morning after; §1 opening + 001R not replayed
 stages:
   - stage: intake
     owner_role: null            # the owner's order IS the intake; recorded verbatim
     graph_node: intake
+  - stage: series_composition
+    owner_role: roles/series_composer.yaml
+    graph_node: series_composition
+    note: "Episode/part structure first — no cut order except by the manga storyboard for its part."
   - stage: script
     owner_role: roles/scriptwriter.yaml
     graph_node: script
@@ -18,15 +32,63 @@ stages:
   - stage: art_route
     owner_role: roles/visual_director.yaml
     graph_node: art_route
+  - stage: layout
+    owner_role: roles/layout_artist.yaml
+    graph_node: layout
+    note: "Camera + staging + background brief + timesheet — no genga starts without a layout sheet."
+  - stage: key_animation
+    owner_role: roles/key_animator.yaml
+    graph_node: key_animation
+    note: "Genga — the extremes of the movement, drawn from settei/rig. CUT 001R reference: 6 keys for 4 s."
+  - stage: inbetween
+    owner_role: roles/inbetweener.yaml
+    graph_node: inbetween
+    note: "Douga — redrawn in-betweens at the cut rate (on twos 12/sec standard). Slides do not count; DIFF-REPORT.md gates every pair."
+  - stage: cleanup
+    owner_role: roles/key_animator.yaml
+    graph_node: cleanup
+    note: "Shiage inking — line cleanup + gap closing, drawn outline follows the anatomy. No dedicated cleanup role yet; the key animator owns it until one is staffed."
+  - stage: coloring
+    owner_role: roles/colorist.yaml
+    graph_node: coloring
+    note: "Shiage color — cel shading per settei. No hex palette file exists yet; colors are locked in settei, not invented."
+  - stage: backgrounds
+    owner_role: roles/background_artist.yaml
+    graph_node: backgrounds
+    note: "fg/mid/bg plates with overscan for multiplane parallax. First location: Tammy's room."
+  - stage: compositing
+    owner_role: roles/compositor.yaml
+    graph_node: compositing
+    note: "24 fps; MP4 + contact sheet + drawing-count card. Effects only after the motion is correct."
+  - stage: fx
+    owner_role: roles/fx_artist.yaml
+    graph_node: fx
+    note: "Sparkle/petal on threes + light sweep. Quezada Stand light-bodies are character, not FX add-ons."
+  - stage: sound_voiceover
+    owner_role: roles/sound_voice_director.yaml
+    graph_node: sound_voiceover
+    note: "FEEDS the voice-weights system (docs/production/VOICE-WEIGHTS-SYSTEM.md) — voiceover sheet rows only. Clips are built SILENT; voices/SFX/music laid in post. No voice is fitted until the owner hears a sample."
+  - stage: edit_post
+    owner_role: roles/editor.yaml
+    graph_node: edit_post
+    note: "Grade, sound mix, conform. Delivery: 24 fps MP4 + contact sheet + drawing-count card. No resolution/codec standard exists yet — flagged, not invented."
   - stage: qa
     owner_role: roles/qa_validator.yaml
     graph_node: qa
+    note: "Skin lock, anchor check, likeness gate, clean-extraction standard, drawing-count check. PASS-TO-OWNER only — the owner gate is the only ship gate."
   - stage: owner_gate
     owner_role: THE OWNER       # human-in-the-loop interrupt; no agent may pass this gate for him
     graph_node: owner_gate
   - stage: cast_log
     owner_role: roles/continuity_keeper.yaml
     graph_node: cast_log
+  - stage: cut_tracking
+    owner_role: roles/production_manager.yaml
+    graph_node: null            # tracking runs alongside the graph, not inside it — the tracker is updated the moment a verdict lands
+    note: "Cut tracker + schedule + owner-gate queue. Template: ../templates/cut-tracking-sheet-template.md."
 characters_dir: ../characters/
+voices_dir: ../voices/
+templates_dir: ../templates/
 schema: ../schema/character.schema.json
 validator: ../validate_characters.py
+voice_validator: ../voices/validate_profiles.py

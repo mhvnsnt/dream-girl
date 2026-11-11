@@ -20,10 +20,56 @@ Each entry names the doc or code that IS the skill — read it before use.
   + `validate_characters.py` — run the validator after any spec edit.
 
 ## production-pipeline (LangGraph)
-- `production/agent-studio/pipeline/graph.py` — intake -> script -> manga
-  storyboard -> art route -> QA -> OWNER GATE (interrupt) -> CAST log.
-  Smoke test: `pipeline/smoke_test.py` (needs langgraph; the mguide venv
-  python has it: ~/workspace/mguide/.venv/bin/python).
+- `production/agent-studio/pipeline/graph.py` — intake -> series composition
+  -> script -> MANGA storyboard -> art route -> layout -> genga -> douga
+  -> shiage (cleanup + coloring) -> backgrounds -> compositing -> FX
+  -> sound/voiceover -> edit/post -> QA -> OWNER GATE (interrupt) -> CAST log.
+  18 stages; EP1 tracked per part (EP1-P1 boarded 11:00, EP1-P2 remaining
+  ~11:00, EP1-P3 boarded ~10:00 — storyboard Acts 1–3 as-is). Smoke test: `pipeline/smoke_test.py` (needs langgraph; the mguide venv
+  python has it: ~/workspace/mguide/.venv/bin/python). Full-chain run stops
+  at the owner gate; cast_log runs only after resume-approve.
+
+## studio-toolchain (POINTER — owned by the toolchain lane, not this file)
+- Owner order 2026-11-11 13:42 CT: the visual production runs on the real
+  studio stack — open-source Ghibli software (OpenToonz/Tahoma2D) + Krita
+  + Blender Grease Pencil + Blender + everything else free that fits.
+- The toolchain lane owns: `docs/production/STUDIO-TOOLCHAIN.md` + setup
+  script + per-tool proofs (inventory -> install -> wire into the repo ->
+  prove each tool with a real artifact). STATUS 2026-11-11 ~13:43 CT: that
+  doc does NOT exist on main yet — this entry is a pointer, not a toolchain.
+  Do NOT build a competing toolchain doc and do NOT install tools from here.
+  When STUDIO-TOOLCHAIN.md lands, every template/role tool line points at it.
+- Tool-adjacent templates that carry the pointer: `templates/background-art-brief-template.md`,
+  `templates/post-production-checklist-template.md`.
+
+## production-disciplines (deep-wire 2026-11-11)
+- Roles: `production/agent-studio/roles/*.yaml`, wired stage-by-stage in
+  `roles/crew.yaml` — series_composer, scriptwriter, visual_director,
+  layout_artist, key_animator, inbetweener, colorist, background_artist,
+  compositor, fx_artist, sound_voice_director, editor, qa_validator,
+  continuity_keeper, production_manager. Each role lists the repo files
+  it must read first.
+- Templates: `production/agent-studio/templates/` — script, e-konte/manga
+  storyboard, layout sheet, timesheet (extends
+  `docs/production/templates/TIMESHEET-NOTES.md` — reference, do not
+  duplicate), background art brief, voiceover sheet, post-production
+  checklist, cut tracking sheet.
+- Series composition: EP1 = three parts (P1 boarded 11:00, e-konte
+  v1: 57 panels / 41 cuts / 6,192 drawings; P2 = remaining ~11:00 of the
+  22:00 draft, board not yet made; P3 = storyboard Acts 1–3, the morning
+  after, boarded as-is ~10:00). Track parts separately everywhere.
+- Drawing-count check (QA): 24 fps; on-twos 12/sec standard, on-threes 8,
+  on-ones 24. A drawing counts only when the line art itself is a different
+  drawing (REAL DRAWINGS law §2); DIFF-REPORT.md gates every consecutive
+  pair. The graph's `qa()` records expected vs claimed; 0 claimed is
+  recorded as 0, never invented.
+- Voiceover feed: `templates/voiceover-sheet-template.md` + the graph's
+  `sound_voiceover` node build VOX rows (line, character, voice-profile
+  slot from `voices/voice_profiles.json`, prosody/emotion direction,
+  sample status) that `voices/voiceover.py` renders. The voice-weights
+  system (`docs/production/VOICE-WEIGHTS-SYSTEM.md`) owns the voices;
+  this pipeline never renders audio and never claims a voice fitted.
+  Owner gates each voice by hearing samples.
 
 ## rig-standard (2D puppets)
 - `docs/production/CHARACTER-RIG-STANDARD.md` (built from the ACTUAL Gumball
