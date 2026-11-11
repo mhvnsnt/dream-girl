@@ -1411,3 +1411,6 @@ designs/tammy-sheet12-velma-rigsheet-v1.jpg: APPROVED (heart). Stands alongside 
 
 ## TAMMY SHEET 13 (PINK MINI DRESS) APPROVED (owner, 2026-11-11 13:02 CT, heart reaction)
 designs/tammy-sheet13-pinkminidress-rigsheet-v1.jpg: APPROVED (heart).
+
+## TAMMY SHEET 14 — KEPT BUT TOO CENSORED; REVEALING V2 ORDERED (owner, 2026-11-11 13:02 CT)
+On designs/tammy-sheet14-gothfishnet-rigsheet-v1.jpg: 'Keep it but it's too censored — u need the more revealing version with the no panties and the froth texture and skin and the vaginal anatomy and the breast X pasties and anatomy.' => Sheet 14 v1 KEPT as the censored version. REVEALING V2 ordered: same goth fishnet look, sheer textured fishnet over skin, breast X pasties, NO panties, anatomically complete per the ANATOMY STANDARD (real areola/breast, vaginal, and butt anatomy in the show's anime style). Build on the uncensored pipeline (Horde), composition-first. Lane launched 13:02 CT.
