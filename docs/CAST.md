@@ -1405,3 +1405,6 @@ On Sheet 10: 'The natural lips are good for reference and the black lipstick.' =
 
 ## TAMMY SHEET 11 (PINK CAT-EAR) APPROVED (owner, 2026-11-11 13:01 CT, heart reaction)
 designs/tammy-sheet11-pinkcatear-rigsheet-v1.jpg: APPROVED (heart).
+
+## TAMMY SHEET 12 (VELMA, QUAD-BASED) APPROVED (owner, 2026-11-11 13:02 CT, heart reaction)
+designs/tammy-sheet12-velma-rigsheet-v1.jpg: APPROVED (heart). Stands alongside Sheet 8 (photo-based Velma), both kept per his earlier ruling.
