@@ -1260,3 +1260,6 @@ Owner: 'Oh yeah we call the character FreakyT then.' => The character based on T
 
 ## PORTRAIT VERDICT — TAMMY RED-HEARTTOP SCENE d45 APPROVED (owner, 2026-11-11 12:04 CT, heart reaction)
 scene-red-hearttop-full__d45__wai.webp: APPROVED (heart). (The scene framing of the heart-top look — distinct from the earlier whitewashed single-portrait attempts of the same look.)
+
+## PORTRAIT VERDICT REFINEMENT — RED-HEARTTOP SCENE d45 IS THE PAIR LEAD (owner, 2026-11-11 12:04 CT)
+On scene-red-hearttop-full__d45__wai.webp: 'this one looks more like her than the second one like it' — the d45 outranks its d52 sibling (send #42) on likeness; d45 is the pair's lead.
