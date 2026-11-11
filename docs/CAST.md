@@ -946,3 +946,21 @@ Owner, on the fishnet-back portrait: 'expand these photos too so we see full bod
 - SHEET 9 v2 (designs/tammy-wardrobe9-redhair-hearttop-v2.png, 886,713 B, merge 2df7992): salvage repair per owner spec — bottom row + back view pixel-identical to v1; front shoulder notch closed (Kontext completion, changes confined to the notch zone); views 2/3 skin re-matched to views 1/4 (measured: (244,198,172) -> (200,137,102) / (243,196,172) -> (200,138,103) vs target (199,135,101)). METHOD DISCLOSED: re-match done by measured color transfer, NOT generatively — every generative route had closed; redo generatively when Horde resets if the owner insists. Parent eye-verified: all four views read the same warm brown; composition unchanged per his verdict.
 - SHEET 8 VELMA v1 (designs/tammy-wardrobe8-velma-v1.png, 927,502 B, merge c9b1c6e): built — four views, exact Velma kit, thick body, warm brown skin, natural hands, bare-ear plates, full Panel 03. Parent eye-verified clean; residuals disclosed (hairline sliver on one bald plate edge).
 - SHEETS 7 (fishnet) + 6 (witch): NOT completed — AI Horde returned HTTP 429 mid-lane; hard-stop respected, no further Horde requests that attempt. All views were submitted pre-429; job IDs + resume instructions live in episodes/ep01/cut001r-tammy-puppet/WARDROBE-REDO-CHECKPOINT.md on main. Resume on Horde reset. Route note of record: Kontext is reliable only at tight head-plate framing; at full-body scale it re-designs the character.
+
+## JANAE BASE BODY — ANATOMICALLY COMPLETE SHEET (2026-11-11, lane build)
+Owner order 10:03 CT ("u gotta do it") + confirmations 10:26/10:27 CT ("remove the BRA AND
+PANTIES" — the grey undergarments on his Argon sheets). COMPLETED as an EDIT of the owner's
+sanitized sheet (designs/janae-basebody-OWNER-20261111.jpg): all four turnaround views
+(FRONT / 3/4 / SIDE / BACK) garment-free with anatomy drawn per the ANATOMY STANDARD (natural
+areolas/nipples, vulva detail in front views, butt anatomy + gluteal fold in back) — no
+mannequin smoothing. Method: AI Horde img2img (WAI-NSFW-illustrious-SDXL), garment-prepainted
+crops, denoise 0.30-0.58 across 4 rounds with per-view eye-verification; invented tattoos /
+gold hair ornament / thong strap removed via targeted passes + paint-outs. Proportions,
+silhouette and deep warm brown skin held from the source views; tattoo sleeve + stiletto
+nails survive. Sheet: designs/janae-basebody-full-sheet-v1.jpg (2048x1560) — Panel 01 face
+plates are BARE-EARED (owner rule 10:06 CT: earrings are a changeable accessory layer, never
+baked onto the base head); her hoops appear only as a labeled accessory piece in Panel 03.
+Residuals: FRONT turnaround face is the pass redraw (Panel 01 carries her record face);
+FRONT rendering slightly glossier than the source cel style. Lane checkpoint:
+episodes/ep01/cut001r-tammy-puppet/BASEBODY-JANAE-FULL-CHECKPOINT.md. NO owner approval
+claimed — he gates in the main chat. (Blue-variant turnaround completion = bonus only, not run.)
