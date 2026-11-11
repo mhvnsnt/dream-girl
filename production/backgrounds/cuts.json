@@ -1,0 +1,383 @@
+{
+ "_doc": "EP01 Part 1 BG plate orders (BG\u539f\u56f3 equivalents). bg_method rule table: docs/production/BG-PIPELINE.md \u00a73. plate=[w,h] includes overscan.",
+ "cuts": [
+  {
+   "cut": "000D",
+   "part": "EP01-P1",
+   "location": "tammy_room",
+   "tod": "interior_morning",
+   "camera": "CAM_000D_PAN_WIDE",
+   "plate": [
+    3840,
+    1080
+   ],
+   "book": true,
+   "post": "manga_bw",
+   "bg_method": "2D_PAN+BOOK",
+   "camera_move": "18 s lateral PAN across the room; FG garland BOOK faster than BG (\u5bc6\u7740\u30de\u30eb\u30c1)",
+   "ekonte": "e-konte \u00a71 CUT 000D P-008",
+   "script_scene": null,
+   "note": "B&W manga plate; pink moving layer is the comp's job"
+  },
+  {
+   "cut": "000E",
+   "part": "EP01-P1",
+   "location": "tammy_room",
+   "tod": "interior_morning",
+   "camera": "CAM_000E_DESK_BACK",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "manga_bw",
+   "bg_method": "2D_FIX",
+   "camera_move": "MS from behind, slow push-in (T.U ~10%) -> 110% overscan",
+   "ekonte": "e-konte \u00a71 CUT 000E P-011",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "001R",
+   "part": "EP01-P1",
+   "location": "tammy_room",
+   "tod": "interior_morning",
+   "camera": "CAM_001R_MS",
+   "plate": [
+    2304,
+    1296
+   ],
+   "book": true,
+   "post": "colour",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "truck-in 4% + drift 2% L; BG-1 (BG) slower than BG-2 (BOOK) - 120% overscan per e-konte 2.1",
+   "ekonte": "e-konte \u00a72.1 CUT 001R",
+   "script_scene": "Sc.1",
+   "note": ""
+  },
+  {
+   "cut": "101",
+   "part": "EP01-P1",
+   "location": "quezada_room",
+   "tod": "morning",
+   "camera": "CAM_101_MS_MIRROR",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": true,
+   "post": "colour",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "MS slow push-in on mirror; FG bed/pouch BOOK",
+   "ekonte": "e-konte \u00a73 CUT 101 P-016",
+   "script_scene": null,
+   "note": "mirror glass painted empty: reflection + Stand are character/FX layers"
+  },
+  {
+   "cut": "102A",
+   "part": "EP01-P1",
+   "location": "skate_park",
+   "tod": "morning",
+   "camera": "CAM_102A_PAN_WIDE",
+   "plate": [
+    3840,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_PAN",
+   "camera_move": "Wide->MS tracking pan right as he steps on (pan paper 2x)",
+   "ekonte": "e-konte \u00a73 CUT 102 P-018",
+   "script_scene": "Sc.3",
+   "note": ""
+  },
+  {
+   "cut": "102B",
+   "part": "EP01-P1",
+   "location": "skate_park",
+   "tod": "morning",
+   "camera": "CAM_102B_LOW_TILT",
+   "plate": [
+    1920,
+    2160
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_PAN",
+   "camera_move": "low angle at bowl lip: PAN up f1-240 / down f241-480 (tall plate)",
+   "ekonte": "e-konte \u00a73 CUT 102 P-019",
+   "script_scene": "Sc.3",
+   "note": ""
+  },
+  {
+   "cut": "103",
+   "part": "EP01-P1",
+   "location": "record_shop",
+   "tod": "day",
+   "camera": "CAM_103_MS_DRIFT",
+   "plate": [
+    2400,
+    1080
+   ],
+   "book": true,
+   "post": "colour",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "MS slow drift left; record-crate BOOK parallax vs shelves",
+   "ekonte": "e-konte \u00a73 CUT 103 P-020",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "104",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "day",
+   "camera": "CAM_104_MS_DUTCH",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": true,
+   "post": "colour",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "MS dutch 5 deg, slow push-in; parked-car BOOK",
+   "ekonte": "e-konte \u00a73 CUT 104",
+   "script_scene": "Sc.2 (setting differs, D-06)",
+   "note": ""
+  },
+  {
+   "cut": "105",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "day",
+   "camera": "CAM_105_MS_WALL",
+   "plate": [
+    2400,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "MS eye-level, slow drift right (slide on wide plate)",
+   "ekonte": "e-konte \u00a73 CUT 105",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "106",
+   "part": "EP01-P1",
+   "location": "diary_space",
+   "tod": "-",
+   "camera": "DIARY_PAPER",
+   "plate": [
+    1920,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_PAINTED",
+   "camera_move": "CU on page, locked - the paper moves, not the camera",
+   "ekonte": "e-konte \u00a73 CUT 106",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "107",
+   "part": "EP01-P1",
+   "location": "alley_rooftop",
+   "tod": "golden",
+   "camera": "CAM_107_ROOF_LOW",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": true,
+   "post": "colour",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "Wide->MS low angle; rooftop AC/pipe BOOK; clouds on SKY layer",
+   "ekonte": "e-konte \u00a73 CUT 107",
+   "script_scene": "Sc.4 (D-07)",
+   "note": ""
+  },
+  {
+   "cut": "108",
+   "part": "EP01-P1",
+   "location": "skate_park",
+   "tod": "late_afternoon",
+   "camera": "CAM_108_HIGH_DOWN",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "MS high angle down at sketchbook, slow push-in",
+   "ekonte": "e-konte \u00a73 CUT 108",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "109",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "dark_pole",
+   "camera": "CAM_109_LOW_LAMP",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": true,
+   "post": "dark_pole",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "MS low angle, slow push-in, darkness closes in; car BOOK",
+   "ekonte": "e-konte \u00a73 CUT 109",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "110",
+   "part": "EP01-P1",
+   "location": "record_shop",
+   "tod": "evening",
+   "camera": "CAM_110_STAGE_DRIFT",
+   "plate": [
+    2400,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "MS drift right (slide on 2400-wide plate); audience parallax is the character/crowd layer, not BG",
+   "ekonte": "e-konte \u00a73 CUT 110",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "111",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "evening",
+   "camera": "CAM_111_MS_POSTER",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "MS eye-level push-in on double-take",
+   "ekonte": "e-konte \u00a73 CUT 111",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "112",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "night",
+   "camera": "CAM_112_PHONE_TILT",
+   "plate": [
+    1920,
+    1620
+   ],
+   "book": false,
+   "post": "defocus",
+   "bg_method": "2D_PAN",
+   "camera_move": "CU phone, BG street defocused; tilt up f289-432 (tall plate)",
+   "ekonte": "e-konte \u00a73 CUT 112",
+   "script_scene": null,
+   "note": ""
+  },
+  {
+   "cut": "SC02-EST",
+   "part": "EP01-P1",
+   "location": "quickie_mart",
+   "tod": "morning",
+   "camera": "CAM_SC02_EST_WIDE",
+   "plate": [
+    2400,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_PAN",
+   "camera_move": "establishing, slow pan; script Part 1 Sc.2",
+   "ekonte": "script-part1 Sc.2",
+   "script_scene": "Sc.2",
+   "note": ""
+  },
+  {
+   "cut": "SC02-LOT",
+   "part": "EP01-P1",
+   "location": "quickie_mart",
+   "tod": "morning",
+   "camera": "CAM_SC02_LOT_MS",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "lot / curb ramp lesson MS",
+   "ekonte": "script-part1 Sc.2",
+   "script_scene": "Sc.2",
+   "note": ""
+  },
+  {
+   "cut": "SC03-BOWL",
+   "part": "EP01-P1",
+   "location": "skate_park",
+   "tod": "late_afternoon",
+   "camera": "CAM_SC03_BOWL_WIDE",
+   "plate": [
+    2400,
+    1080
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "3D_REQUIRED",
+   "camera_move": "trick run: camera follows rider round the bowl (orbit/travel) -> full 3D toon BG; this plate is the layout still",
+   "ekonte": "script-part1 Sc.3",
+   "script_scene": "Sc.3",
+   "note": "moving-camera version must be rendered per frame from the 3D set (3D_REQUIRED)"
+  },
+  {
+   "cut": "SC04-ALLEY",
+   "part": "EP01-P1",
+   "location": "alley_rooftop",
+   "tod": "dark_pole",
+   "camera": "CAM_SC04_ALLEY_MOUTH",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "dark_pole",
+   "bg_method": "2.5D_MULTIPLANE",
+   "camera_move": "alley mouth, heckler; red light-body erupts (FX layer)",
+   "ekonte": "script-part1 Sc.4",
+   "script_scene": "Sc.4",
+   "note": ""
+  },
+  {
+   "cut": "SC05A-DOOR",
+   "part": "EP01-P1",
+   "location": "town_street",
+   "tod": "late_afternoon",
+   "camera": "CAM_SC05A_DOORWAY",
+   "plate": [
+    2112,
+    1188
+   ],
+   "book": false,
+   "post": "colour",
+   "bg_method": "2D_FIX",
+   "camera_move": "Ozzie at his doorway watching the alley",
+   "ekonte": "script-part1 Sc.5a",
+   "script_scene": "Sc.5a",
+   "note": ""
+  }
+ ]
+}
