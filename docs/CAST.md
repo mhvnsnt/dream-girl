@@ -1013,3 +1013,6 @@ janae-vanenburg-blue__d52__wai.webp: ACCEPTED by the owner with notes: likeness 
 ## PORTRAIT VERDICTS — GINGER d52 + GIR d45 (owner, 2026-11-11 11:48 CT)
 - janae-vanenburg-ginger__d52__wai.webp: ACCEPTED — 'better than the first' (the rejected d45), with his note it could be closer to her face/skin reading. This SUPERSEDES the redo order for d52: d52 stands accepted; the ginger redo now targets replacing the rejected d45 only, judged against d52 + the profile d45 anchor.
 - janae-vanenburg-gir__d45__wai.webp: ACCEPTED with note — 'could be closer to her face tho.' Valid likeness language, mid-tier.
+
+## PORTRAIT VERDICT — JANAE GIR d52 ACCEPTED (owner, 2026-11-11 11:49 CT)
+janae-vanenburg-gir__d52__wai.webp: ACCEPTED — 'a bit better' than the d45, same standing note (face could be closer to hers).
