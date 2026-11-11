@@ -67,6 +67,22 @@ Two methods, both in `measure_render.py`:
   fix already in `build_janae.py`, build 14 — see the blocker below).
   The back view's strand-split curtain reads as hair, not a slab.
 
+## LANDED (2026-11-11 ~20:14 CT)
+- Branch `janae-3d-v0` (commit c989a58) merged to main:
+  **6fb3241a1f395a6dcc56dad3dcf94b98c8dc3467**.
+- Read back from main (Contents API + recursive tree): EVERY payload
+  size matches local exactly — janae_v0.blend 2,123,691; janae_gnm_head.obj
+  4,024,862; comparison_board.png 1,192,320; renders front 696,263 /
+  threeq 691,718 / side 673,010 / back 663,869; build_janae.py 23,959;
+  gnm_fit.py 9,227; janae_gnm_params.json 9,482; janae_params.json 3,596;
+  measure_render.py 3,412; make_board.py 2,970; CHECKPOINT.md 5,763;
+  TOOLCHAIN.md 2,834; setup_toolchain.sh 1,881;
+  docs/production/3D-CHARACTER-PIPELINE.md 3,590.
+- Generation note: landed blend + renders are build-13 generation;
+  landed build_janae.py is build-14 (backing-shell fix included).
+  Re-run the build command in the VM-blocker section once mmap works
+  again to regenerate the matching blend + renders.
+
 ## VM BLOCKER (2026-11-11 ~19:53 CT, still active at 20:12 CT)
 The VM's sandbox started denying `mmap` system-wide (Python `mmap`
 → PermissionError; Blender prints `mmap() failed: Operation not
