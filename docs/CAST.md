@@ -828,3 +828,6 @@ Tammy (and by extension every character) carries MULTIPLE accepted likeness lang
 - The Outfit 2 SETTEI face = a MAIN likeness language ('one of the ones we go to') — production/settei use.
 - The previously ACCEPTED faces (v4 sheet of record and every other owner-accepted, non-rejected rendering) STAY as art likenesses in their own right — usable, valid, kept.
 - Only REJECTED renderings are dead. Accepted = stays in the family. This refines the LIKENESS TIERS note: default/upgraded are not a replacement ladder; the likeness languages coexist.
+
+## SETTEI = THE TRANSLATION PROOF (owner, 2026-11-11 09:07 CT)
+Owner on the Outfit 2 settei: it is 'perfect to show what her real face and body looks like translated into anime — a perfect example.' Standing use: these two sheets are the canonical demonstration of Tammy's real face + real body in anime form — the exhibit to point at (and to feed as reference) whenever likeness/body translation is in question for her, alongside her real photos. Body held thick/curvaceous exactly as her real body; face held as her real face. Any future Tammy art that drifts from what these sheets prove gets corrected against them + the photos.
