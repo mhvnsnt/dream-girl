@@ -1374,3 +1374,6 @@ Owner, on the blue sheet and across her sheets: 'Love that u make the nails long
 
 ## JANAE NAILS — REFINEMENT + NAIL SHEET ORDERED (owner, 2026-11-11 12:38 CT)
 Refining the anchor above: 'She doesn't always have the nails in all of them, but the ones she does — and research her page — she does nail art and stuff often, so u can make different nail styles for her character, like nail sheets and angles of real styles she's done.' => (1) Nails are a FREQUENT signature, not mandatory in every drawing. (2) NEW PRODUCTION ITEM: a JANAE NAIL SHEET — her REAL nail styles researched from her page/photos, multiple styles shown at angles, as swappable character parts (her label is BIG FAT NAILZ — nail art is her craft). Lane launched 12:38 CT.
+
+## JANAE NAIL VARIETY IN SHEETS — OWNER NOTICED + APPROVED (owner, 2026-11-11 12:45 CT)
+'I see she does have different style nails of various lengths in all ur sheets as well.' => The variety across the production sheets is owner-approved; the nail-sheet lane catalogs her real page styles AND keeps the sheet variety as her style range.
