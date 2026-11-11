@@ -1611,3 +1611,42 @@ Owner named the character based on zurihart.milk / Zuri Hart: **VALERIE**. This 
 Owner on the side render: "That looks like a male body and the neck and head aren't connected properly and the face is not accurate at all." PARENT CODE CHECK (read build_janae.py + gnm_fit.py + janae_params.json + janae_gnm_params.json on main myself): the lane REALLY DID call MPFB 2.0.18 + Google GNM Head v3 (mpfb import/register, HumanService/TargetService, weights size+SHA gate on gnm_head.npz). The failure is HOW they were used: (1) GNM fit solved only 7 jaw/cheek numbers, identity params slammed to the ±4.0 clamp (dozens pinned at exactly ±4.0), eyes_000–079 ALL 0.0 (never fitted) — the face is a blank generic template with a narrower jaw, no features; (2) body needed a HAND-WRITTEN post-bake X-widening warp (waist +13%, bust +8%) because MPFB targets saturate ~10% short of her sheet — the warp widens side-to-side, not forward, so the chest reads flat/male from the side; (3) head was cut off the MPFB body at the neck and the GNM head welded on (throat seam/fin artifact). V1 redo lane updated with these exact mechanisms as named targets: face from her real anchors with real features (or the lane says plainly GNM cannot carry it), body from her measured values with no hand warp, head + neck as one connected piece, side view must read unmistakably female + unmistakably Janae at a glance.
 ## VALERIE — ANIME PORTRAITS AUTHORIZED (owner 2026-11-11 14:41 CT)
 "U can make anime portraits of her with these but remove the strips and words." Portraits from the two reel frames (front + close-up), with the on-screen text STRIPS REMOVED — top bar ("one man's cringe is another man's treasure") and bottom words ("GOZAIMASU", "ARA") must be gone from every portrait, no fragments, no black bars. Portraits lane launched 14:41 CT (3 portraits: front, close-up, cat-paws). Same design direction as the sheet (mouth + nose focus, eyes never drawn, thick, deep warm brown skin).
+
+## CUT 001R RENDER v1 — LANDED 2026-11-11 (Lane B complete; finisher landed + eye-checked)
+- **Landed on main, merge 6519243c (81/81 SHA-verified on main, 74,406,942 B total; branch
+  cut001r-landing, commit 1a8cff18):** `episodes/ep01/cut001r-tammy-puppet/render-v1/` —
+  fixed/ (10 pieces: O1 HEADBASE v6, NECKCHOKER v2, BOOT_L/R, LEG_L/R, kit HEADBASE,
+  head_front_bare_FIXED, O2 TORSO, O2 PELVIS), cut001r_render.py, contact-sheet-48.png
+  (4,896,604 B), drawing-count-card.png/.txt, cut001r-tammy-idle-96f.mp4 (1,300,279 B),
+  drawings/ (48), verify/ (16 proofs), render log, CHECKPOINT.md.
+- **The cut:** Tammy 4-second idle, 96 frames @ 24 fps = 4.000 s (ffprobe-verified); 48
+  character drawings on twos (d01–d48); 83 drawings total (48 character + 2 BG + 32 FX on
+  threes + 1 light sweep f24–47); weight shift ±0.4° + hips ±6 px, one breath cycle, head
+  turn +3° → −1.5° → +3° (loop-closed), ONE blink d31 HALF / d32 BLINK / d33 HALF
+  (frames 60–65), hair sway ±1.2° lagging; diary-room BG, 2 parallax layers.
+- **Fixes (Lane B, eye-verified at zoom):** earrings v6 — 199 px lobe studs removed, silver
+  0/0 in both dangle zones; bib v2 — 334 px erased, chest clean; boots v4b — rebuilt from
+  the source figure's own boots, soles planted; O2 torso hole 28,049 → 0 interior px;
+  kit HEADBASE v4 — hoops gone, ear intact.
+- **Finisher eye-check (own eyes):** contact sheet — 48 real distinct drawings, d32
+  closed vs open neighbours; f062 blink frame — eyes fully closed, boots planted on the
+  rug, chest black with natural décolletage and no bib arcs; v6 ear zooms — NO hoops, NO
+  studs, NO silver, ears bare (the dark marks at the ears are the ear's own inner line
+  work). Earring fix personally certified by the finisher at zoom.
+- **HONEST METHOD NOTE:** rendered by PIL compositing, NOT Blender Grease Pencil —
+  Blender is unusable on this VM (mmap blocked by the quota-wall sandbox + libEGL.so.1
+  absent, EEVEE cannot start headless). The lane's render is pixel-equivalent to flat
+  unlit ortho EEVEE planes by construction (same rigid per-piece transforms, draw order,
+  alpha). The RIG-FORK ruling (flat GP cutouts vs REAL-DRAWINGS law, audit §22) is STILL
+  OWED — this is a pipeline-proof render, not a Blender GP puppet render; do not present
+  it as one.
+- **Residuals carried (lane's, for the owner to rule on):** head reads large/chibi vs the
+  sweater body (pre-existing in the piece set — needs a redraw-lane proportion pass, not
+  a render change); hanging-arm elbow slight seam; thin blue hair spike top-right of head
+  in some frames; BG poster plain (pink pentagon on cream); O2 pelvis 36 px bottom-edge
+  sliver; kit HEADBASE lobe-bottom shadow ~21 px; boot pull-tab kept (source's own tab);
+  bib 7 px ambiguous spike-tip/arc-fragment at (230–232, 473–475).
+- **96 composite frames NOT in the repo** (reproducible intermediates, 108 MB — workdir
+  ~/workspace/_deepwire-cut001r-20261111/outputs/frames/ only; regenerate with
+  render-v1/cut001r_render.py). The MP4 + contact sheet + 48 drawings ARE the deliverables.
+- **NO owner approval claimed** — the cut goes to him for verdict in the main chat.
