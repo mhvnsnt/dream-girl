@@ -1,0 +1,198 @@
+{
+ "character": "Janae Vanenburg II (Dream Girl)",
+ "gnm_params_file": "janae_gnm_params_v1.json",
+ "hair": {
+  "color_srgb": [
+   0.095,
+   0.072,
+   0.065
+  ],
+  "style": "v1: curve-based strands from the sheet silhouette (separate pass, pending); this run renders bald for the body/head gate"
+ },
+ "mpfb": {
+  "macro": {
+   "african": 1.0,
+   "age": 0.45,
+   "asian": 0.0,
+   "caucasian": 0.0,
+   "cupsize": 1.0,
+   "firmness": 0.35,
+   "gender": 1.0,
+   "height": 0.5,
+   "muscle": 0.3,
+   "proportions": 0.5,
+   "weight": 1.0
+  },
+  "targets": [
+   [
+    "hip/hip-scale-horiz-incr",
+    1.0
+   ],
+   [
+    "buttocks/buttocks-volume-incr",
+    1.0
+   ],
+   [
+    "torso/measure-waist-circ-incr",
+    0.75
+   ],
+   [
+    "torso/measure-bust-circ-incr",
+    0.9
+   ],
+   [
+    "torso/measure-hips-circ-incr",
+    0.8
+   ],
+   [
+    "pelvis/bulge-incr",
+    0.7
+   ],
+   [
+    "breast/breast-trans-down",
+    0.25
+   ],
+   [
+    "arms/l-upperarm-fat-incr",
+    1.0
+   ],
+   [
+    "arms/r-upperarm-fat-incr",
+    1.0
+   ],
+   [
+    "arms/l-upperarm-scale-horiz-incr",
+    0.4
+   ],
+   [
+    "arms/r-upperarm-scale-horiz-incr",
+    0.4
+   ],
+   [
+    "legs/l-upperleg-fat-incr",
+    1.0
+   ],
+   [
+    "legs/r-upperleg-fat-incr",
+    1.0
+   ],
+   [
+    "legs/l-upperleg-scale-horiz-incr",
+    0.8
+   ],
+   [
+    "legs/r-upperleg-scale-horiz-incr",
+    0.8
+   ],
+   [
+    "legs/measure-thigh-circ-incr",
+    1.0
+   ],
+   [
+    "legs/l-lowerleg-fat-incr",
+    0.7
+   ],
+   [
+    "legs/r-lowerleg-fat-incr",
+    0.7
+   ],
+   [
+    "legs/upperlegs-height-decr",
+    0.25
+   ],
+   [
+    "legs/lowerlegs-height-decr",
+    0.15
+   ],
+   [
+    "torso/torso-scale-horiz-incr",
+    0.55
+   ],
+   [
+    "torso/torso-vshape-decr",
+    0.4
+   ],
+   [
+    "stomach/stomach-pregnant-incr",
+    0.1
+   ],
+   [
+    "torso/measure-underbust-circ-incr",
+    0.3
+   ],
+   [
+    "breast/breast-dist-incr",
+    1.0
+   ],
+   [
+    "breast/breast-volume-vert-up",
+    1.0
+   ],
+   [
+    "breast/breast-point-incr",
+    1.0
+   ],
+   [
+    "torso/measure-frontchest-dist-incr",
+    1.0
+   ],
+   [
+    "torso/torso-muscle-pectoral-incr",
+    0.5
+   ],
+   [
+    "legs/l-lowerleg-scale-horiz-incr",
+    0.5
+   ],
+   [
+    "legs/r-lowerleg-scale-horiz-incr",
+    0.5
+   ],
+   [
+    "neck/measure-neck-circ-incr",
+    1.0
+   ],
+   [
+    "neck/neck-scale-horiz-incr",
+    0.8
+   ],
+   [
+    "neck/neck-scale-depth-incr",
+    0.6
+   ],
+   [
+    "torso/torso-scale-depth-incr",
+    0.6
+   ],
+   [
+    "hip/hip-scale-depth-incr",
+    0.8
+   ]
+  ]
+ },
+ "note": "v1.4: join only -- zipper loft (neck_loft.bridge_zipper) replaces the 1:1 index stitch. The 1:1 stitch sheared the quads (mean angular mismatch 28 deg, max 161 deg; all 124 loft quads non-planar) and rendered as a thick black band. The zipper triangulates by angle (198 faces, 0 inward normals in the isolated test). Body params identical to v1.2/v1.3.",
+ "sheet_ratios_front": {
+  "_source": "measured 2026-11-11 from janae-basebody-full-sheet-v1.jpg front view (silhouette runs)",
+  "belly_over_height": 0.288,
+  "bust_span_over_height": 0.31,
+  "head_over_height": 0.133,
+  "hips_over_height": 0.314,
+  "waist_over_height": 0.283,
+  "waist_over_hips": 0.9
+ },
+ "skin": {
+  "_source": "sampled from her approved base-body sheet (belly lit tone RGB ~ (199,120,92)); deep warm brown, never lightened",
+  "base_srgb": [
+   0.75,
+   0.44,
+   0.33
+  ],
+  "shadow_srgb": [
+   0.55,
+   0.315,
+   0.22
+  ]
+ },
+ "staging_total_height_m": 1.66,
+ "version": "v1.4"
+}
