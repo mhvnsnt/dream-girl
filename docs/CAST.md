@@ -1371,3 +1371,6 @@ janae-sheet-blue-v1.jpg: APPROVED (heart) — with the side view singled out in 
 
 ## JANAE IDENTITY ANCHOR — HER NAILS (owner, 2026-11-11 12:37 CT)
 Owner, on the blue sheet and across her sheets: 'Love that u make the nails long and styled and attractive like her nails — it has a lot of her identity.' => Janae's LONG STYLED STILETTO NAILS are a core identity anchor: keep them long, styled, and prominent in every Janae drawing/sheet; never shorten or plain them.
+
+## JANAE NAILS — REFINEMENT + NAIL SHEET ORDERED (owner, 2026-11-11 12:38 CT)
+Refining the anchor above: 'She doesn't always have the nails in all of them, but the ones she does — and research her page — she does nail art and stuff often, so u can make different nail styles for her character, like nail sheets and angles of real styles she's done.' => (1) Nails are a FREQUENT signature, not mandatory in every drawing. (2) NEW PRODUCTION ITEM: a JANAE NAIL SHEET — her REAL nail styles researched from her page/photos, multiple styles shown at angles, as swappable character parts (her label is BIG FAT NAILZ — nail art is her craft). Lane launched 12:38 CT.
