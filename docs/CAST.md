@@ -1287,3 +1287,6 @@ crop-pink-catears-2022__d52__wai.webp: KEPT — 'as a tilted back head view of t
 
 ## PORTRAIT VERDICT — TAMMY SKULLBIKINI-MIRROR d45 APPROVED (owner, 2026-11-11 12:08 CT, heart reaction)
 scene-black-skullbikini-mirror__d45__wai.webp: APPROVED (heart).
+
+## PORTRAIT VERDICT REFINEMENT — SKULLBIKINI-MIRROR d45 IS THE PAIR LEAD (owner, 2026-11-11 12:08 CT)
+On scene-black-skullbikini-mirror__d45__wai.webp: 'better than the one underneath and closer to her likeness' — the d45 leads its d52 sibling (send #34) on likeness.
