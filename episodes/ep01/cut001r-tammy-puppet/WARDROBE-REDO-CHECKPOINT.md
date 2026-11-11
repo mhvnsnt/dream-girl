@@ -202,3 +202,14 @@ s7-front-bb a837f3e3-4980-46e4-8091-9915f1273a82 | s6-front-bb e9f60c12-49d5-4b8
 Both checked alive in queue after the restart (pos 318/324, ETA ~240s, is_possible True).
 No 429 anywhere. Resume: submit the remaining 9, poll all 11, upload each result to
 episodes/ep01/cut001r-tammy-puppet/views-redo/<name>.webp or props-redo/<name>.webp.
+
+## HEADS-UP — MODELS STAGED TO PIECES (owner, 2026-11-11 14:02 CT)
+Owner ordered the image models stored to GitHub/TeraBox in pieces for use from the repo
+at any time. A disk-stage lane is staging the WAI checkpoint (and other models) to GitHub
+Releases in hash-verified pieces with a manifest + pull-back script. The LOCAL checkpoint
+(models/waiNSFWIllustrious_v150.safetensors, 6,938,040,682 B) STAYS PUT until this lane is
+done — it will not be deleted under this lane. Once the staged copy is verified + pull-back
+proven, this lane gains a re-pull path: fetch it back from the release per the manifest
+(the stage lane records the exact release + pull-back command in its checkpoint — read it
+before re-pulling). No change to this lane's brief: disk-check first, then Horde repo-direct
+or local floor.
