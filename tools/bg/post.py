@@ -89,11 +89,11 @@ def kuwahara(a, r):
     return out
 
 def expose(a, tod):
-    tgt = {"night": 0.80, "interior_night": 0.85, "dark_pole": None, "evening": 0.95}.get(tod, 0.97)
+    tgt = {"night": 0.80, "interior_night": 0.85, "dark_pole": None, "evening": 0.88, "golden": 0.88}.get(tod, 0.97)
     if tgt is None: return a
     lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
     p = float(np.percentile(lum, 98.0))
-    g = float(np.clip(tgt / max(p, 1e-3), 0.7, 1.3 if tod in ("golden", "evening") else 1.6))
+    g = float(np.clip(tgt / max(p, 1e-3), 0.7, 1.12 if tod in ("golden", "evening") else 1.6))
     return np.clip(a * g, 0, 1.2)
 
 def painterly(a, scale):

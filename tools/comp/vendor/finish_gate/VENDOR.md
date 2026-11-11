@@ -8,6 +8,11 @@
 - Wired in: `tools/comp/build_hybrid_shot.py` renders a per-frame character matte pass and writes
   `production/comp/hybrid_shot_template/EP01_<cut>_hybrid_<move>_v002_integration_report.json`.
   Numbers are ADVISORY (owner judges), exactly as in finish-gate.
+
+SHA-256 of the vendored files (`sha256sum -c` from this folder):
+
+```
 d929cd2a0a21fea44500afd3191b0bccd2cb29ff993360caf88288bb9b796bbf  _common.py
 470f92a6afe142509dd1b021108b6fd0cffc1370e57b2f8329418eafc447a0b0  integration_grade.py
 73a80045deae0d5b4e67c8986d46d2e634d3be391be3803d815b8c35b57aba82  shadow_match.py
+```

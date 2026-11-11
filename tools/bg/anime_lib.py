@@ -348,8 +348,8 @@ def plane(name, size, loc, mat, rot=(0,0,0), collection="SET", lines=True):
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     return _finish(ob, mat, collection, 0, lines)
 
-def torus(name, R, r, loc, mat, rot=(0,0,0), collection="SET"):
-    bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=r, location=loc, rotation=[math.radians(x) for x in rot], major_segments=32, minor_segments=8)
+def torus(name, R, r, loc, mat, rot=(0,0,0), collection="SET", segs=32):
+    bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=r, location=loc, rotation=[math.radians(x) for x in rot], major_segments=segs, minor_segments=8)
     ob = bpy.context.active_object; ob.name = name
     return _finish(ob, mat, collection, 0)
 
@@ -480,8 +480,12 @@ def world_sky(ambient=0.15):
     ramp = N.new("ShaderNodeValToRGB"); cr = ramp.color_ramp; cr.interpolation = "EASE"
     hor = p["sky_hor"]
     if STATE.get("style") == "paint":   # painted skies keep colour down to the horizon
-        hor = tuple(0.35*hor[i] + 0.65*p["sky_top"][i] for i in range(3))
-        mr.inputs["From Max"].default_value = 0.30
+        if STATE["tod"] in ("golden", "evening"):   # magic-hour skies: warm band at the horizon, cool zenith (夕景)
+            hor = tuple(0.85*hor[i] + 0.15*p["sky_top"][i] for i in range(3))
+            mr.inputs["From Max"].default_value = 0.50
+        else:
+            hor = tuple(0.35*hor[i] + 0.65*p["sky_top"][i] for i in range(3))
+            mr.inputs["From Max"].default_value = 0.30
     cr.elements[0].color = (*hor,1); cr.elements[1].color = (*p["sky_top"],1)
     cr.elements[0].position = 0.0; cr.elements[1].position = 1.0
     L.new(mr.outputs["Result"], ramp.inputs[0])

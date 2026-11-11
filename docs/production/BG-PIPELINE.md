@@ -75,8 +75,8 @@ Sources:
 | Dolly / track THROUGH space, orbit, crane, follow round a subject, crowds or vehicles moving | `3D_REQUIRED` | per-frame render from the 3D set (the set is already toon-shaded); a still plate is only the layout key |
 | Paper / diary / title art | `2D_PAINTED` | procedural 2D plate |
 
-**Verdict (confirms the default expectation, with one correction):** most EP01 cuts are 2D/2.5D — 9 of 21
-Part 1 plates are `2D_FIX`/`2D_PAN`, 8 are `2.5D_MULTIPLANE`, 1 is `2D_PAINTED`, and only **SC03-BOWL
+**Verdict (confirms the default expectation, with one correction):** most EP01 cuts are 2D/2.5D — 12 of 21
+Part 1 plates are `2D_FIX`/`2D_PAN`(+BOOK), 7 are `2.5D_MULTIPLANE`, 1 is `2D_PAINTED`, and only **SC03-BOWL
 (the trick run following Montray round the bowl)** is `3D_REQUIRED`. Correction: in this pipeline even
 the 2D plates *come from* the 3D sets (3D layout → toon render → 撮影 post), exactly like J.C.STAFF's
 "3D背景 then 2D retouch" — so "2D" here means *handled as a flat plate in compositing*, not hand-painted

@@ -108,21 +108,31 @@ def anime_tree(name, loc, h=5.0, seed=0, leaf=(0.36,0.62,0.36), collection="SET"
             dm = ob.modifiers.new("lumps", "DISPLACE"); dm.texture = tex; dm.strength = 0.35; dm.texture_coords = "GLOBAL"
         A._finish(ob, lm, collection, 0)
 
-def building(name, x0, y0, w, d, h, wall, rows, cols, win=(0.55,0.70,0.85), frame=(0.92,0.9,0.88), face="-y", collection="SET", seed=0, lit_windows=0.0):
-    """Facade block with inset windows on the camera-facing side."""
+def building(name, x0, y0, w, d, h, wall, rows, cols, win=(0.55,0.70,0.85), frame=(0.92,0.9,0.88), face="-y", collection="SET", seed=0, lit_windows=0.0, z0=1.2):
+    """Facade block with inset windows on the camera-facing side. z0: bottom of the window band (above shopfronts)."""
     rnd = random.Random(seed)
     box(name, (w, d, h), (x0+w/2, y0+d/2, h/2), toon(f"wall_{name}", wall), collection=collection)
     box(f"{name}_cap", (w+0.2, d+0.2, 0.25), (x0+w/2, y0+d/2, h+0.12), toon("cap", tuple(c*0.8 for c in wall)), collection=collection)
+    if A.STATE.get("style") == "paint": win = (0.34,0.44,0.56)   # glass reads darker than the wall in TV BGs
     wm = toon("glass", win, split=0.2, paint=0.22, grad=0.55); fm = toon("frame", frame); lw = glow("win_lit", (1.0,0.72,0.42), 1.1)
     yy = y0 - 0.02 if face == "-y" else y0 + d + 0.02
     for r in range(rows):
         for c in range(cols):
-            cx = x0 + (c+0.5)*w/cols; cz = 1.2 + (r+0.5)*(h-1.4)/rows if rows else 0
+            cx = x0 + (c+0.5)*w/cols; cz = z0 + (r+0.5)*(h-z0-0.2)/rows if rows else 0
             if rows == 0: continue
-            ww = w/cols*0.55; hh = (h-1.4)/rows*0.55
+            ww = w/cols*0.55; hh = (h-z0-0.2)/rows*0.55
             box(f"{name}_wf{r}_{c}", (ww+0.14, 0.06, hh+0.14), (cx, yy, cz), fm, collection=collection)
             m = lw if rnd.random() < lit_windows else wm
             box(f"{name}_w{r}_{c}", (ww, 0.08, hh), (cx, yy - (0.02 if face == "-y" else -0.02), cz), m, collection=collection)
+            if A.STATE.get("style") == "paint":   # TV-BG window read: mullions, sill, curtain, not a blue slab
+                sg = -1 if face == "-y" else 1; yf = yy + sg*0.07
+                box(f"{name}_mv{r}_{c}", (0.05, 0.03, hh), (cx, yf, cz), fm, collection=collection)
+                box(f"{name}_mh{r}_{c}", (ww, 0.03, 0.05), (cx, yf, cz + hh*0.12), fm, collection=collection)
+                box(f"{name}_sill{r}_{c}", (ww+0.3, 0.22, 0.08), (cx, yy + sg*0.1, cz - hh/2 - 0.1), fm, collection=collection)
+                if m is wm and rnd.random() < 0.55:
+                    cc = rnd.choice(((0.95,0.92,0.84),(0.92,0.80,0.78),(0.82,0.86,0.92)))
+                    cw = ww*rnd.uniform(0.25, 0.45); side = rnd.choice((-1, 1))
+                    box(f"{name}_cur{r}_{c}", (cw, 0.02, hh*0.95), (cx + side*(ww-cw)/2, yy + sg*0.055, cz), toon("curtain", cc, paint=0.15), collection=collection)
 
 def power_lines(x0, x1, y, h=8.5, n=3, collection="SET"):
     pm = toon("pole", (0.55,0.5,0.48)); wm = toon("wire", (0.12,0.1,0.15))
@@ -477,7 +487,7 @@ def _bowl(name, R=5.5, depth=2.2, deck=16.0, mat=None):
     prof += [(R, 0.0), (R+0.25, 0.0), (deck, 0.0)]
     return _revolve(name, prof, mat)
 
-def _revolve(name, prof, mat, segs=64):
+def _revolve(name, prof, mat, segs=192):
     bm_ = bmesh.new(); rings = []
     for k in range(segs):
         th = k/segs*2*math.pi
@@ -497,9 +507,9 @@ def skate_park(tod):
     graffiti wall, fence, trees, light poles - #universityofskate."""
     conc = toon("concrete", (0.64,0.64,0.72), split=0.36); cope = toon("coping", (0.62,0.64,0.72))
     _bowl("BOWL", mat=conc)
-    torus("COPING", 5.55, 0.06, (0, 0, 0.02), cope)
+    torus("COPING", 5.55, 0.06, (0, 0, 0.02), cope, segs=192)
     # deck wear: expansion joints, cracks, grind/wheel marks, leaves (what a high-angle insert actually sees)
-    rk = random.Random(21); crack = toon("crack", (0.22,0.20,0.26)); mark = toon("wheelmark", (0.30,0.28,0.32)); leafm = toon("leaf_f", (0.85,0.6,0.3))
+    rk = random.Random(21); crack = toon("crack", (0.22,0.20,0.26)); mark = toon("wheelmark", (0.46,0.44,0.50)); leafm = toon("leaf_f", (0.85,0.6,0.3))
     for i in range(16):
         a = i/16*2*math.pi
         plane(f"JOINT_{i}", (0.025, 10.2), (math.cos(a)*11.0, math.sin(a)*11.0, 0.002), crack, rot=(0,0,math.degrees(a)), lines=False)
@@ -508,11 +518,22 @@ def skate_park(tod):
         plane(f"CRACK_{i}", (rk.uniform(0.15, 0.6), 0.008), (math.cos(a)*r, math.sin(a)*r, 0.003), crack, rot=(0,0,rk.uniform(0,180)), lines=False)
     for i in range(40):
         a = rk.uniform(0, 2*math.pi); r = rk.uniform(5.8, 9)
-        plane(f"WHEEL_{i}", (rk.uniform(0.6, 1.8), 0.02), (math.cos(a)*r, math.sin(a)*r, 0.0025), mark, rot=(0,0,math.degrees(a)+90+rk.uniform(-20,20)), lines=False)
+        plane(f"WHEEL_{i}", (rk.uniform(0.3, 0.9), 0.035), (math.cos(a)*r, math.sin(a)*r, 0.0025), mark, rot=(0,0,math.degrees(a)+90+rk.uniform(-20,20)), lines=False)
     for i in range(30):
         a = rk.uniform(0, 2*math.pi); r = rk.uniform(5.8, 14)
         sphere(f"LEAF_{i}", 0.05, (math.cos(a)*r, math.sin(a)*r, 0.01), leafm, scale=(1.4,0.8,0.1), seg=8)
-    _revolve("GROUND", [(16.0, 0.0), (90.0, 0.0)], toon("grass", (0.42,0.68,0.36)))
+    paint = A.STATE.get("style") == "paint"
+    _revolve("GROUND", [(16.0, 0.0), (90.0, 0.0)], toon("grass", (0.46,0.62,0.38) if paint else (0.42,0.68,0.36), paint=0.22 if paint else 0.10))
+    if paint:   # far treeline + low rooftops so the horizon is never an empty CG grass plane
+        rt = random.Random(33); tl = [toon(f"treeline{k}", c, paint=0.25) for k, c in enumerate(((0.30,0.48,0.34),(0.36,0.54,0.36),(0.28,0.42,0.36)))]
+        for i in range(110):
+            a = i/110*2*math.pi + rt.uniform(-0.02, 0.02); r = rt.uniform(31, 37); sz = rt.uniform(1.5, 2.8)
+            sphere(f"TREELINE_{i}", sz, (math.cos(a)*r, math.sin(a)*r, sz*0.9), tl[i%3], scale=(1.0,1.0,1.15), seg=12)
+        for i in range(24):
+            a = i/24*2*math.pi + 0.13; r = 40
+            x, y = math.cos(a)*r, math.sin(a)*r
+            box(f"FARHOUSE_{i}", (6, 6, 4.5), (x, y, 2.25), toon(f"farhouse{i%3}", [(0.86,0.80,0.74),(0.78,0.78,0.84),(0.90,0.84,0.72)][i%3], paint=0.08), rot=(0,0,math.degrees(a)))
+            box(f"FARROOF_{i}", (6.4, 6.4, 0.6), (x, y, 4.8), toon(f"farroof{i%2}", [(0.55,0.36,0.34),(0.36,0.42,0.52)][i%2], paint=0.08), rot=(0,0,math.degrees(a)))
     for i, (x, y, r) in enumerate(((-10, 8, 25), (9, -9, -30))):
         wedge(f"QUARTER_{i}", 4, 2.2, 1.4, (x, y, 0), conc, rotz=r)
     box("FUNBOX", (3, 2, 0.5), (11, 6, 0.25), conc, bevel=0.03)
@@ -636,8 +657,20 @@ def town_street(tod):
     cols = [(0.92,0.80,0.70),(0.78,0.82,0.92),(0.95,0.86,0.86),(0.86,0.92,0.82),(0.88,0.80,0.90)]
     lw = {"night": 0.45, "evening": 0.3, "dark_pole": 0.12}.get(tod, 0.0)
     for i in range(6):
-        building(f"NB_{i}", -30 + i*9.5, 8.5, 9.2, 8, 7 + (i%3)*2.5, cols[i%5], 2 + (i%2), 3, seed=i, lit_windows=lw)
-        building(f"SB_{i}", -30 + i*9.5, -16.5, 9.2, 8, 7 + ((i+1)%3)*2.5, cols[(i+2)%5], 2, 3, face="+y", seed=10+i, lit_windows=lw)
+        z0 = 3.5 if A.STATE.get("style") == "paint" else 1.2
+        building(f"NB_{i}", -30 + i*9.5, 8.5, 9.2, 8, 7 + (i%3)*2.5, cols[i%5], 2 + (i%2), 3, seed=i, lit_windows=lw, z0=z0)
+        building(f"SB_{i}", -30 + i*9.5, -16.5, 9.2, 8, 7 + ((i+1)%3)*2.5, cols[(i+2)%5], 2, 3, face="+y", seed=10+i, lit_windows=lw, z0=z0)
+    if A.STATE.get("style") == "paint":   # ground-floor shopfronts + awnings (street life, not blank walls)
+        aw = [(0.85,0.30,0.30),(0.25,0.50,0.62),(0.90,0.72,0.30),(0.40,0.58,0.40)]
+        for i in range(6):
+            for side, y0f, sg in (("N", 8.5, -1), ("S", -8.5, 1)):
+                if side == "N" and i in (2, 3): continue
+                cx = -30 + i*9.5 + 4.6
+                box(f"SHOP_{side}{i}", (6.4, 0.06, 2.1), (cx, y0f + sg*0.03, 1.25), toon("shopglass", (0.22,0.26,0.32), split=0.2, paint=0.2, grad=0.5))
+                box(f"SHOP_{side}{i}_fr", (6.7, 0.04, 2.35), (cx, y0f + sg*0.01, 1.2), toon("frame", (0.92,0.9,0.88)))
+                box(f"AWN_{side}{i}", (6.9, 1.0, 0.08), (cx, y0f + sg*0.5, 2.55), toon(f"awn{(i+len(side))%4}", aw[(i+len(side))%4], paint=0.2))
+                bpy.data.objects[f"AWN_{side}{i}"].rotation_euler[0] = math.radians(-14*sg)
+                box(f"SIGN_{side}{i}", (3.2, 0.08, 0.5), (cx, y0f + sg*0.05, 3.0), toon(f"sign{i%3}", ((0.96,0.94,0.88),(0.2,0.25,0.35),(0.95,0.85,0.6))[i%3]))
     # Ozzie's doorway + stoop (NB_2 front)
     st = toon("stoop", (0.72,0.66,0.64))
     for k in range(3):
