@@ -997,3 +997,6 @@ janae-vanenburg-face-1__d52__wai.webp: ACCEPTED by the owner — valid likeness 
 
 ## PORTRAIT VERDICTS — JANAE MIRROR PAIR APPROVED (owner, 2026-11-11 11:40 CT, heart reactions)
 janae-vanenburg-mirror__d45__wai.webp: APPROVED (heart). janae-vanenburg-mirror__d52__wai.webp: APPROVED (heart). Both enter her accepted likeness languages under the forefront anchor (profile d45).
+
+## PORTRAIT VERDICT REFINEMENT — JANAE MIRROR PAIR (owner, 2026-11-11 11:40 CT)
+Owner on the mirror pair: 'I like the first one better but I like this one too just as much as a second mirror expression.' => mirror d45 = the preferred mirror portrait; mirror d52 = kept equally as her SECOND mirror expression (expression variant, not a lesser duplicate).
