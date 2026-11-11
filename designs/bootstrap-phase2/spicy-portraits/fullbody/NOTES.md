@@ -38,3 +38,29 @@ passed 21:56 UTC (curl 3/3 byte-whole); 12/12 Horde jobs harvested via curl.
   ~1-2 shades lighter than the body in all 4 redhair files.
 - urllib downloads from this VM: truncate mid-stream. Curl ONLY (harvest_curl.py).
 - Horde 429 = hard stop. No owner approval claimed for any file.
+
+## Round 11c (2026-11-11 ~22:21 UTC, successor lane)
+- 9/9 submitted (nsfw:true), 9/9 harvested via curl, all uncensored.
+- STAR-REGEN3 (flat-fill starpaint3, denoise 0.65): stars gone at crop scale,
+  BUT masked paste still shows star outlines at portrait scale — the 0.65
+  regen draws BOLD black grid lines inside the flat patch (verified at zoom:
+  fixed3 == regen3 exactly in the star boxes, MAE 0.0; the shape lives in the
+  regen, not the mask). Next: STAR-REGEN4 at denoise 0.85 (masked paste only
+  takes the star regions, so high denoise is safe).
+- witch1__d45 SKETCH2-RETRY: FRONT this time (orientation fixed) but legs
+  PINK, thin, hard top edge. 3rd strike — blocked for this route.
+- redhair SKETCH2B (legs widened 175->215, notch dropped): legs thick, warm
+  brown, front, black boots in 3/4. d52-hearttop1 FAIL (seated pose).
+- LANDED: redhair-hearttop2__d45__fullbody.webp (89,020 B), 
+  redhair-hearttop2__d52__fullbody.webp (98,498 B) — hard seam (feather 8),
+  legs thick/warm/front/boots, background matches. Disclosed residuals:
+  subtle thigh dash marks; labfix face ~1-2 shades lighter than body; the
+  red zigzag at the seam center is the cardigan's OWN hem print (verified:
+  944/1413 red px in the portraits' bottom bands), not a composite artifact.
+- redhair-hearttop1__d45: NOT landed. v1 red background; v2 hard seam + red
+  halo; v3 soft bg key SPECKLED the legs grey-orange (key caught warm-brown
+  skin). Needs a source-level fix: sketch with forced grey wall background.
+- fishnet-cap__d45 SKETCH2B legs usable (torso a different character, above
+  seam); its full-body waits on a clean star-fixed portrait. cap__d52
+  SKETCH2B FAIL (seated, hips far too wide for the seam).
+- Delivered count: 7/12 full-bodies.
