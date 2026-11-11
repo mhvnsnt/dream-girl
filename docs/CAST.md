@@ -988,3 +988,6 @@ Owner on portrait #1, janae-vanenburg-profile__d45__wai.webp (designs/bootstrap-
 
 ## PORTRAIT VERDICT — JANAE PROFILE d52 REJECTED (owner, 2026-11-11 11:38 CT)
 janae-vanenburg-profile__d52__wai.webp: REJECTED by the owner — 'not enough like her.' Dead rendering (rejected = dead under the likeness languages rule). He noted it is a repeat option of #1 (the d45/d52 pairing) and endorsed the options structure itself ('it generates options that's good') — pairs stay the delivery format; each option is gated on its own likeness.
+
+## PORTRAIT VERDICT — JANAE FACE-1 d45 REJECTED (owner, 2026-11-11 11:38 CT)
+janae-vanenburg-face-1__d45__wai.webp: REJECTED by the owner — 'ugly and doesn't look like her at all.' Dead rendering.
