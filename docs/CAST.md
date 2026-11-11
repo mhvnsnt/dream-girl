@@ -1399,3 +1399,6 @@ janae-nail-closeups-v1.jpg: APPROVED (heart) — the 5 in-sheet sets at close-up
 
 ## TAMMY SHEET 10 (GREEN TEE + FISHNET) APPROVED (owner, 2026-11-11 13:01 CT, heart reaction)
 designs/tammy-sheet10-greentee-fishnet-rigsheet-v1.jpg: APPROVED (heart).
+
+## TAMMY SHEET 10 — BOTH LIP VARIANTS ARE REFERENCES (owner, 2026-11-11 13:01 CT)
+On Sheet 10: 'The natural lips are good for reference and the black lipstick.' => The small bald plate's natural lips are a KEPT reference (the earlier gap note is retired), and the big close-up's black lipstick stands as a reference too. Both lip variants kept.
