@@ -1,12 +1,17 @@
 # Dream Girl — Studio Toolchain
 
-**Status: v1 — 2026-11-11 ~14:10 CT.** Living doc. Tools marked PROVEN have a
+**Status: v2 — 2026-11-11 ~14:25 CT.** Living doc. Tools marked PROVEN have a
 rendered artifact in `production/toolchain-proofs/` (or a version + run
 record below). Tools marked IN FLIGHT are installed/downloading with a
 retry loop riding the current disk-write wall (see §7). Nothing here is
 claimed without its proof artifact. Grease Pencil stays the rig/animation
 core (2026-10-13 decision); OpenToonz/Tahoma2D join for what they are
-best at (cleanup, in-betweening, compositing).
+best at (cleanup, in-betweening, compositing). **Repo-native path (§8):**
+where a tool/model can be used from within the repo, it is wired that
+way — staged pieces are fetched from GitHub Releases + reassembled +
+hash-verified on demand (`setup_toolchain.sh`). Local copies stay as long
+as they are needed; nothing is cleared just to clear it (owner order
+2026-11-11 14:08 CT).
 
 ## 1. Inventory
 
@@ -15,7 +20,9 @@ best at (cleanup, in-betweening, compositing).
 | Blender + Grease Pencil | 5.2.4 LTS | yes (`--version`) | `proofs/gp/` (3-frame render, template-v1 37-bone puppet) | IN FLIGHT — first render died on the disk wall; rerun queued |
 | Tahoma2D | 1.6.3 | pending extract | `proofs/cut001r-tnz/` (CUT 001R .tnz + tcomposer frames) | IN FLIGHT — tarball on disk (328,382,822 B, sha256 6ca47492…), extraction retrying |
 | OpenToonz | 1.8.0 | **NO** | — | BLOCKED — no /dev/fuse (flatpak), no official Linux build upstream (macOS/Windows only); Tahoma2D carries the hand-drawn 2D role |
-| Krita | 6.0.4 | pending download | `proofs/krita/` (manga page template .kra + preview) | IN FLIGHT — correct URL `krita-6.0.4-x86_64.AppImage` (capital A/I); download retrying |
+| Krita | 6.0.4 | pending download (binary) | `production/toolchain-proofs/krita/` — template layer PNGs + preview (6 files, merge 6a2e546b) | TEMPLATE LAYERS PROVEN; .kra build awaits the Krita binary |
+| ToonCrafter (interp) | 512-pruned-fp16 | archive slices only | — | IN ARCHIVE — 5 slices, 3,175,466,358 B total; reassemble via `setup_toolchain.sh --tools tooncrafter` |
+| GNM Head v3 weights | v3.0 | local `~/.cache/wh-gnm/` (Janae 3D lane) | — | PENDING stage-2 upload — expected tag `gnmface-20261109-20261110` NOT in the clouddog-storage release list at 14:25 CT check; local stage parts exist (`_repo-staging-20261110/stage/gnmface-20261109/`, 3 parts, tar.done) |
 | Rhubarb Lip Sync | 1.14.0 | pending download | `proofs/lipsync/` (Rhubarb run on voice-weights WAV) | IN FLIGHT — download retrying |
 | Natron | 2.5.0 | pending download | `proofs/composite/` (Natron composite test) | IN FLIGHT — download retrying |
 | Synfig | 1.5.5 | pending download | `proofs/synfig/` (vector tween smoke test) | IN FLIGHT — download retrying (optional; only if it fits) |
@@ -23,8 +30,8 @@ best at (cleanup, in-betweening, compositing).
 | RIFE (interpolation) | v4.6 (PyTorch) | pending weights | `proofs/upscale/rife-test/` | IN FLIGHT — script ready, weights self-fetch with retry |
 | RealESRGAN-anime | x4plus_anime_6B | pending weights | `proofs/upscale/esrgan-test/` | IN FLIGHT — script ready, weights self-fetch with retry |
 | Python / torch CPU | 3.12.3 / torch 2.15.0+cpu | yes | torch imports, CPU-only confirmed | PROVEN |
-| GIMP / Inkscape | — | not yet verified | — | TODO — inventory still owed |
-| Godot | 4.7.2 | per Oct 31 wire-up | — | TODO — re-verify binary runs (Oct 31 record) |
+| GIMP / Inkscape | — | in archive, not yet extracted | — | ARCHIVE — GIMP in chunks 000/001/002/009/012/013/014/015/017; Inkscape in 011b/012/014/017 (see §8) |
+| Godot | 4.7.2 | per Oct 31 wire-up | — | ARCHIVE — install in chunks 010/011b/015/018/019a; export templates as 2 slices (see §8) |
 
 Install paths (lane workdir; durable path recorded per TOOLCHAIN-IN-REPO
 LAW once proven): `~/workspace/_dreamgirl-toolchain-20261111/tools/`
@@ -87,10 +94,16 @@ checkpoint when its tool's proof lands.
 
 ## 4. Stand-up script
 
-`setup_toolchain.sh` — rebuilds this stack from the repo alone
-(downloads from the official URLs in §1, verifies sizes/sha256, extracts
-AppImages, smoke-tests each binary). **Pending:** lands with the first
-full proof set; until then the lane workdir + this doc are the record.
+`tools/setup_toolchain.sh` — rebuilds this stack from the repo alone. **LANDED
+with this doc (v2).** Two sources, both free/open:
+- **LOCAL (fresh):** official upstreams (Tahoma2D tarball, Krita AppImage,
+  Rhubarb zip, Natron tar, Synfig AppImage), verified size/sha256.
+- **REPO-NATIVE:** staged pieces on GitHub Releases, fetched + reassembled
+  + hash-verified on demand (see §8). Default `--source auto`: fresh first
+  (cheapest per tool), archive fallback. Idempotent; smoke-tests each
+  binary. Staging dir defaults to `/var/tmp/toolchain` (wall-safe; wiped
+  on restart — chunks are consumed immediately and deleted after extract).
+  Usage: `setup_toolchain.sh [--tools tahoma2d,krita,natron,rhubarb,synfig,godot,tooncrafter,gnm] [--source fresh|archive|auto] [--dest DIR] [--tmpdir DIR]`.
 
 ## 5. Proof commands (verified patterns)
 
@@ -119,13 +132,73 @@ full proof set; until then the lane workdir + this doc are the record.
   (torch CPU exists in the lane venv, but the floor needs its own
   diffusers setup). Horde remains the working generation route.
 
-## 7. Current blocker (2026-11-11 ~14:10 CT)
+## 7. Current blocker (2026-11-11 ~14:25 CT)
 
 VM-wide disk-write wall: child-process file writes fail with
 `Operation not permitted` (EPERM), flickering open for seconds at a
-time. A disk-stage-2 lane (owner order ~13:58 CST) is freeing space;
-a retry loop (lane workdir `refill3.log`, pid 27659 at last check)
-rides the flicker for the remaining downloads + extractions. Proofs
-land as the wall opens, in this order: Tahoma2D extract → CUT 001R
-.tnz render → Krita template → GP proof rerun → Rhubarb → Natron/Synfig
-smoke tests → RIFE/RealESRGAN. This doc updates per proof.
+time. A disk-stage-2 lane (owner order ~13:58 CST) is freeing space
+(~1.44 GB freed by 13:58 CST; stage queue 3.0 GB left, 9 items);
+`/var/tmp` (2.0 GB tmpfs) is verified writable and is the wall-safe
+staging area. A retry loop (lane workdir `refill3.log`, pid 27659 at last
+check) rides the flicker for the remaining fresh downloads + extractions.
+Landed THROUGH the wall so far: this doc v1 (merge 9cb2d5c8), the manga
+template layers (merge 6a2e546b — built in memory, PUT via `gh api`
+stdin, zero disk writes). Proofs land as the wall opens, in this order:
+Tahoma2D extract → CUT 001R .tnz render → Krita .kra → GP proof rerun →
+Rhubarb → Natron/Synfig smoke tests → RIFE/RealESRGAN. This doc updates
+per proof.
+
+## 8. Repo-native path — use it from within the repo (owner order 2026-11-11 14:08 CT)
+
+Local copies stay as long as they are needed. Where a tool/model CAN be
+used from within the repo, it is wired that way. The standing store is
+**`tools-archive-2026-10-31` on `mhvnsnt/western-heart`** — the Oct 31
+wire-up's `~/workspace/tools/` (31,294,823,506 B, 251,892 files), 21 chunk
+tarballs + `MANIFEST-tools.md` / `MANIFEST-tools.json` (21 MB, per-chunk
+file lists + sha256). Every piece verified after upload (asset size ==
+local size AND sha256 match); pull-back tested 2026-11-01 (chunk-020).
+Reassembly: `chunk-NNN.tar.gz` → `gunzip | tar -x` at the restore root;
+`.segNN` slices → `cat` in order. `setup_toolchain.sh` fetches the
+manifest live and verifies each chunk's sha256 against it.
+
+**Per-tool chunk map (verified against MANIFEST-tools.json 2026-11-11):**
+
+| Tool | Archive chunks | Archive download | Fresh download | Cheaper route |
+|---|---|---|---|---|
+| Tahoma2D 1.6.3 (extracted install + tarball + `run-tahoma2d.sh` / `run-tcomposer.sh` + WIRING.md) | 017 + 018 | 1,595,428,295 B | 328,382,822 B | fresh |
+| Krita 6.0.4 (already-extracted `squashfs-root`) | 003+006+009+013+014+015+019b | 3,529,609,199 B | ~350 MB | fresh |
+| Natron 2.5.0 (extracted install) | 006+014+015+019b | 2,264,307,324 B | 147 MB | fresh |
+| Rhubarb 1.14.0 (binary + `res/`) | 014+016+017+018 | 3,057,211,959 B | 87 MB | fresh |
+| Synfig 1.5.5 (extracted + AppImage) | 009+012+017 | 1,616,662,350 B | 115 MB | fresh |
+| Godot 4.7.2 (+ export templates, 2 slices) | 010+011b+015+018+019a | ~2.9 GB | — | archive |
+| ToonCrafter 512 interp checkpoint | 5 slices (`seg00`–`seg04`), 3,175,466,358 B | 3,175,466,358 B | — | archive only |
+
+**Honest cost:** per-tool archive pulls cost 5–35× the fresh download
+(chunks are mixed bags — one tool's files span several big chunks).
+Fresh wins for a single tool; the archive wins for a FULL-STACK restore
+and for archive-only items (Oct 31 WIRING.md + run scripts,
+krita-ai-diffusion, ToonCrafter checkpoint, Godot export templates).
+`setup_toolchain.sh --source auto` encodes exactly this choice.
+Targeted extract: `tar -xzf chunk-NNN.tar.gz -C $DEST --wildcards
+'<tool>/*'` — only the tool's paths are written.
+
+**Models — repo-native state (verified 2026-11-11 ~14:25 CT):**
+- **GNM Head v3 weights — PENDING.** Expected tag
+  `gnmface-20261109-20261110` on `mhvnsnt/clouddog-storage` was NOT in
+  the release list at check time; local stage parts exist
+  (`_repo-staging-20261110/stage/gnmface-20261109/`, 3 parts, tar.done).
+  The stage-2 lane owns the upload; `setup_toolchain.sh --tools gnm`
+  checks the release live and reports — it does not claim success.
+  The Janae 3D lane's local copy (`~/.cache/wh-gnm/`, hash-verified)
+  stays until the release lands.
+- **WAI-NSFW-illustrious-SDXL — NOT a repo source.** Release
+  `wai-nsfw-illustrious-v150-20261111` on clouddog-storage exists but
+  has **0 assets** (never uploaded). Use the local copy
+  (`_dreamgirl-wardrobe-redo-20261111/models/waiNSFWIllustrious_v150.safetensors`,
+  6.9 GB) — do not re-download from upstream without an order.
+- **Stage-queue releases (clouddog-storage)** hold production assets
+  (faces, afro proofs, Adri lifecut), not tools — the toolchain uses
+  their pull-back pattern (`gh release download <tag> --pattern <part>`,
+  sha256 vs the release SHA256SUMS, delete the part after verify),
+  documented in `_repo-staging-20261110/stage/<item>-pullback/pullback.sh`.
+  Do not confuse a stage item's tag with a tool release.
