@@ -1,0 +1,87 @@
+{
+  "canvas": [
+    940,
+    2282
+  ],
+  "pad": 32,
+  "layers": {
+    "BODY": {
+      "file": "derived/padded/BODY.png",
+      "bbox": [
+        0,
+        0,
+        940,
+        2282
+      ],
+      "padded_size": [
+        1004,
+        2346
+      ]
+    },
+    "HAIR_BACK": {
+      "file": "derived/padded/HAIR_BACK.png",
+      "bbox": [
+        0,
+        12,
+        703,
+        1200
+      ],
+      "padded_size": [
+        767,
+        1252
+      ]
+    },
+    "HAIR_FRONT": {
+      "file": "derived/padded/HAIR_FRONT.png",
+      "bbox": [
+        252,
+        173,
+        612,
+        555
+      ],
+      "padded_size": [
+        424,
+        446
+      ]
+    },
+    "HEAD_OPEN": {
+      "file": "derived/padded/HEAD_OPEN.png",
+      "bbox": [
+        292,
+        172,
+        528,
+        520
+      ],
+      "padded_size": [
+        300,
+        412
+      ]
+    },
+    "HEAD_HALF": {
+      "file": "derived/padded/HEAD_HALF.png",
+      "bbox": [
+        292,
+        172,
+        528,
+        520
+      ],
+      "padded_size": [
+        300,
+        412
+      ]
+    },
+    "HEAD_CLOSED": {
+      "file": "derived/padded/HEAD_CLOSED.png",
+      "bbox": [
+        292,
+        172,
+        528,
+        520
+      ],
+      "padded_size": [
+        300,
+        412
+      ]
+    }
+  }
+}

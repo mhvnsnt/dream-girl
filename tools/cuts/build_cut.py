@@ -3,6 +3,8 @@
 
 Usage (from repo root, after ./setup_toolchain.sh):
   python3 tools/cuts/build_cut.py cut001r
+  python3 tools/cuts/build_cut.py cut001r-v2
+  python3 tools/cuts/build_cut.py cut002
   python3 tools/cuts/build_cut.py cut001r --skip-render   # assets + scene only
   python3 tools/cuts/build_cut.py cut001r --from-frame 1 --to-frame 96
 
@@ -22,6 +24,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 CUT001R_OUT = REPO / "episodes/ep01/cut001r-tammy-puppet/cut001r-v1"
 TOOLS = Path(__file__).resolve().parent
+OUT_MP4 = "dreamgirl_ep01_cut001r_v1.mp4"
 
 # Timesheet rows from storyboard-e-konte-v1.md §2.4 (verbatim drawing IDs).
 # frame_start, frame_end, drawing, action, bg_fx
@@ -166,21 +169,47 @@ def write_timesheet(out: Path):
 
 def mux(ffmpeg: str, out: Path):
     frames = out / "frames"
-    mp4 = out / "dreamgirl_ep01_cut001r_v1.mp4"
+    mp4 = out / OUT_MP4
     audio = out / "sfx" / "mix.wav"
-    # mix room + petal at 1.05s + sparkle at 3.50s
     room = out / "sfx" / "room-tone-synthesized.wav"
+    shimmer = out / "sfx" / "shimmer-synthesized.wav"
+    cloth1 = out / "sfx" / "cloth1.ogg"
+    cloth2 = out / "sfx" / "cloth2.ogg"
     petal = out / "sfx" / "petal-synthesized.wav"
     spark = out / "sfx" / "sparkle-synthesized.wav"
-    run([
-        ffmpeg, "-y",
-        "-i", str(room),
-        "-i", str(petal),
-        "-i", str(spark),
-        "-filter_complex",
-        "[1]adelay=1050|1050[p];[2]adelay=3500|3500[s];[0][p]amix=inputs=2:duration=first:dropout_transition=0[a];[a][s]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[out]",
-        "-map", "[out]", "-c:a", "pcm_s16le", str(audio),
-    ])
+    if shimmer.exists() and cloth1.exists():
+        # CUT 101: room under 20 s; cloth1 at 0 s, cloth2 at 18.00 s (f433);
+        # shimmer at 12.00 s (f289), peak near f460–480.
+        cmd = [ffmpeg, "-y", "-i", str(room), "-i", str(cloth1)]
+        filt = "[1]adelay=0|0,volume=0.35[c1];"
+        inputs = 2
+        if cloth2.exists():
+            cmd += ["-i", str(cloth2)]
+            filt += f"[{inputs}]adelay=18000|18000,volume=0.35[c2];"
+            inputs += 1
+        cmd += ["-i", str(shimmer)]
+        sh = inputs
+        filt += (
+            f"[{sh}]adelay=12000|12000[sh];"
+            "[0][c1]amix=inputs=2:duration=first:dropout_transition=0[a1];"
+        )
+        if cloth2.exists():
+            filt += "[a1][c2]amix=inputs=2:duration=first:dropout_transition=0[a2];[a2][sh]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[out]"
+        else:
+            filt += "[a1][sh]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[out]"
+        cmd += ["-filter_complex", filt, "-map", "[out]", "-c:a", "pcm_s16le", str(audio)]
+        run(cmd)
+    else:
+        # CUT 001R: room + petal at 1.05s + sparkle at 3.50s
+        run([
+            ffmpeg, "-y",
+            "-i", str(room),
+            "-i", str(petal),
+            "-i", str(spark),
+            "-filter_complex",
+            "[1]adelay=1050|1050[p];[2]adelay=3500|3500[s];[0][p]amix=inputs=2:duration=first:dropout_transition=0[a];[a][s]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.95[out]",
+            "-map", "[out]", "-c:a", "pcm_s16le", str(audio),
+        ])
     # grain overlay via ffmpeg noise as a backup even if compositor grain failed
     # frames are named f0001.png? Blender default is f#### if filepath is .../f
     # With filepath .../frames/f  we get f0001.png
@@ -284,8 +313,18 @@ def prove(ffmpeg: str, mp4: Path, out: Path):
     paths += list((out / "check-frames").glob("*.png"))
     if (out / "timesheet.pdf").exists():
         paths.append(out / "timesheet.pdf")
-    if (out / "cut001r_v1.blend").exists():
-        paths.append(out / "cut001r_v1.blend")
+    for name in ("cut001r_v1.blend", "cut001r_v2.blend", "cut101_v1.blend",
+                 "contact-sheet-drawings.png", "contact-sheet-stand.png"):
+        if (out / name).exists():
+            paths.append(out / name)
+    ba = out / "before-after"
+    if ba.is_dir():
+        paths += sorted(ba.glob("*.png"))
+    drawings = out / "drawings"
+    if drawings.is_dir():
+        paths.append(drawings / "MANIFEST.json")
+        paths += sorted(drawings.glob("*.png"))
+        paths += sorted((drawings / "stand").glob("S-*.png"))
     lines = []
     for p in paths:
         if p.is_file():
@@ -294,11 +333,99 @@ def prove(ffmpeg: str, mp4: Path, out: Path):
     print("wrote", sums, "entries", len(lines))
 
 
-def write_provenance(out: Path, blender: str):
+def write_provenance(out: Path, blender: str, cut: str = "cut001r"):
     try:
         ver = subprocess.check_output([blender, "--version"], text=True).splitlines()[0]
     except Exception:
         ver = blender
+    if cut == "cut001r-v2":
+        text = f"""# PROVENANCE — CUT 001R v2
+
+Dream Girl Episode 1, CUT 001R v2 — same 4.00 s / 96 f / 24 fps performance
+as v1, in a new folder (`cut001r-v2/`). v1 is untouched. Pipeline **V1
+(cutout puppet)** — see `docs/production/PIPELINE-V1-PUPPET.md`.
+
+## What changed vs v1
+
+- **Seams:** v1 used full 940×2282 rectangular meshes; art touching the
+  canvas edge read as white/pink vertical lines at the chest and hip.
+  v2 composites torso+legs+boots+arms into one BODY plane and crops every
+  character texture to its alpha bbox + 32 px transparent pad. Before/after
+  stills of the same frames are in `before-after/`. Looked at: f0001 chest,
+  f0001 hip (seams gone), f0080 face.
+- **Lids:** derived closed lids use cheek-sampled skin and a tighter
+  right-eye aperture cover. **The full 96-frame v2 render did not switch
+  the head to the closed lid at f80** (eyes stay open in
+  `check-frames/blink-closed-f80.png` and in the mp4). A pre-full-render
+  test of f80 had the lid fix; the scale-to-zero / layered-action blink
+  keys did not evaluate in the full run. Labeled **DERIVED_LIDS** and
+  **BLINK_NOT_IN_FULL_RENDER**. Further 001R polish was deprioritized
+  after the owner asked for Pipeline V2 on CUT 002.
+
+## Honesty labels
+
+Same as v1: **CUTOUT_PUPPET**, **SINGLE_ANGLE**, **TABLET_POSE**,
+**MISSING_CLIP**, **SYNTHESIZED_STAND-IN**, **DERIVED_LIDS**, **NOT AI_PLATE**,
+plus **BLINK_NOT_IN_FULL_RENDER**.
+
+## Tools
+
+- {ver}
+- Rebuild: `python3 tools/cuts/build_cut.py cut001r-v2`
+"""
+        (out / "PROVENANCE.md").write_text(text)
+        print("wrote", out / "PROVENANCE.md")
+        return
+    if cut == "cut002":
+        text = f"""# PROVENANCE — CUT 101 v1 (build alias cut002)
+
+Dream Girl Episode 1, **CUT 101 — QUEZADA, MORNING**. There is no boarded
+cut numbered CUT 002; this is the next episode-order cut after 001R,
+rebuilt by `python3 tools/cuts/build_cut.py cut002`.
+
+20.00 s, 480 frames, 24 fps, 1920×1080. Layout, angle (MS eye-level),
+50 mm, timing, and the last-2 s CU ending follow
+`episodes/ep01/storyboard-e-konte-v1.md` § CUT 101.
+
+**Pipeline V2** (drawn genga + douga), see
+`docs/production/PIPELINE-V2-DRAWN.md`. Not a cutout puppet.
+
+## Honesty labels
+
+- **CONSTRUCTED_GENGA / CONSTRUCTED_DOUGA** — each file under `drawings/`
+  is a distinct cel with freshly stroked on-model line art, flats, cel
+  shadow, and highlight, traced from the owner's approved
+  `designs/cutout-quezada.png` and the blue Stand on the approved design
+  sheet. Genga are constructed pose-change keys; douga are constructed
+  inbetweens of that line art. They are not hand-penciled by a human key
+  animator, and they are not one raster slid around. The timesheet
+  separates genga vs douga; the contact sheets show the distinct drawings.
+- **SINGLE_ANGLE** — the approved body is a front pointing pose. The
+  "point extends" and head-tilt keys are on-model constructions from that
+  sheet, not a newly drawn turnaround. The sheet's profile head study was
+  not interpolated into this version.
+- **MISSING_CLIP** — `VOX-QUEZADA` line *"…you're early."* is not in the
+  mix.
+- **SYNTHESIZED_STAND-IN** — room tone and Stand shimmer are synthesized
+  (`sfx/PROVENANCE-SFX.md`). Cloth rustles are Kenney RPG Audio, CC0.
+  A matching CC0 bedroom room-tone exists on Freesound but the WAV
+  download requires an account this environment does not have.
+- **NOT AI_PLATE** — BG plates are painted in-repo and live in the
+  location library `production/backgrounds/ep01/quezada-room-morning/`
+  (see `production/backgrounds/INDEX.md`; branch `bg/ep01-locations`
+  owns that library). No generative image model. Quezada's face was not
+  AI-generated.
+- The pieces-v2 kit head was not used (earring law; this cut is Quezada).
+
+## Tools
+
+- {ver}
+- Rebuild: `python3 tools/cuts/build_cut.py cut002`
+- Drawings: `tools/cuts/pipeline_v2/draw_cels.py`
+"""
+        (out / "PROVENANCE.md").write_text(text)
+        print("wrote", out / "PROVENANCE.md")
+        return
     text = f"""# PROVENANCE — CUT 001R v1
 
 ## What this cut is
@@ -373,9 +500,38 @@ was not built on (see that folder's NOTES.md).
     print("wrote", out / "PROVENANCE.md")
 
 
+def contact_and_checks_cut101(out: Path):
+    """Check frames at e-konte beats + copy the drawings contact sheets."""
+    check_dir = out / "check-frames"
+    check_dir.mkdir(exist_ok=True)
+    picks = {
+        "start-f001": 1,
+        "point-mid-f072": 72,
+        "point-end-f144": 144,
+        "breath-f216": 216,
+        "hold-end-f288": 288,
+        "stand-mid-f360": 360,
+        "stand-full-f432": 432,
+        "tilt-mid-f456": 456,
+        "end-cu-f480": 480,
+    }
+    written = []
+    for name, fr in picks.items():
+        src = out / "frames" / f"f{fr:04d}.png"
+        dst = check_dir / f"{name}.png"
+        if src.exists():
+            shutil.copy2(src, dst)
+            written.append(dst)
+            print("check frame", dst)
+        else:
+            print("MISSING check source", src)
+    print("check frames written", len(written))
+    return written
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cut", choices=["cut001r"])
+    ap.add_argument("cut", choices=["cut001r", "cut001r-v2", "cut002"])
     ap.add_argument("--skip-render", action="store_true")
     ap.add_argument("--from-frame", type=int, default=1)
     ap.add_argument("--to-frame", type=int, default=96)
@@ -383,41 +539,74 @@ def main():
     blender, ffmpeg = load_paths()
     if not blender or not Path(blender).exists():
         sys.exit("Blender not found. Run ./setup_toolchain.sh and check .toolchain/paths.env")
-    out = CUT001R_OUT
+    global OUT_MP4
+    if args.cut == "cut001r":
+        out = REPO / "episodes/ep01/cut001r-tammy-puppet/cut001r-v1"
+        preparer, blender_py, blend_name = "prepare_cut001r_assets.py", "cut001r_blender.py", "cut001r_v1.blend"
+        OUT_MP4 = "dreamgirl_ep01_cut001r_v1.mp4"
+        frames_end = 96
+    elif args.cut == "cut001r-v2":
+        out = REPO / "episodes/ep01/cut001r-tammy-puppet/cut001r-v2"
+        preparer, blender_py, blend_name = "prepare_cut001r_v2.py", "cut001r_v2_blender.py", "cut001r_v2.blend"
+        OUT_MP4 = "dreamgirl_ep01_cut001r_v2.mp4"
+        frames_end = 96
+    elif args.cut == "cut002":
+        out = REPO / "episodes/ep01/cut101-quezada-morning/cut101-v1"
+        preparer, blender_py, blend_name = "prepare_cut002.py", "cut002_blender.py", "cut101_v1.blend"
+        OUT_MP4 = "dreamgirl_ep01_cut101_v1.mp4"
+        frames_end = 480
+        if args.to_frame == 96:
+            args.to_frame = 480
+    else:
+        sys.exit("unknown cut")
     out.mkdir(parents=True, exist_ok=True)
 
     print("== prepare assets ==")
-    run([sys.executable, str(TOOLS / "prepare_cut001r_assets.py")])
-    write_timesheet(out)
+    run([sys.executable, str(TOOLS / preparer)])
+    if args.cut in ("cut001r", "cut001r-v2"):
+        write_timesheet(out)
 
     print("== blender scene ==")
     run([
         blender, "-b", "--factory-startup",
-        "--python", str(TOOLS / "cut001r_blender.py"),
+        "--python", str(TOOLS / blender_py),
         "--", "--repo", str(REPO), "--out", str(out),
     ])
 
     if not args.skip_render:
         print("== render ==")
-        blend = out / "cut001r_v1.blend"
-        run([
-            blender, "-b", str(blend),
-            "--engine", "BLENDER_EEVEE",
-            "-o", str(out / "frames" / "f"),
-            "-F", "PNG",
-            "-s", str(args.from_frame), "-e", str(args.to_frame),
-            "-a",
-        ])
+        blend = out / blend_name
+        frames_dir = out / "frames"
+        frames_dir.mkdir(parents=True, exist_ok=True)
+        # Chunked render so a 480-frame cut can fit a tight disk: 24-frame
+        # windows, no extra copies.
+        chunk = 24 if frames_end >= 480 else (args.to_frame - args.from_frame + 1)
+        start = args.from_frame
+        while start <= args.to_frame:
+            end = min(args.to_frame, start + chunk - 1)
+            print(f"  frames {start}-{end}")
+            run([
+                blender, "-b", str(blend),
+                "--engine", "BLENDER_EEVEE",
+                "-o", str(frames_dir / "f"),
+                "-F", "PNG",
+                "-s", str(start), "-e", str(end),
+                "-a",
+            ])
+            start = end + 1
         print("== mux ==")
         mp4 = mux(ffmpeg, out)
         print("== contact + check frames ==")
-        contact_and_checks(out)
+        if args.cut in ("cut001r", "cut001r-v2"):
+            contact_and_checks(out)
+        else:
+            contact_and_checks_cut101(out)
         print("== prove ==")
         prove(ffmpeg, mp4, out)
-        write_provenance(out, blender)
+        write_provenance(out, blender, cut=args.cut)
         print("DONE", mp4)
     else:
-        write_provenance(out, blender)
+        write_provenance(out, blender, cut=args.cut)
         print("SCENE ONLY (skip-render)")
 
 

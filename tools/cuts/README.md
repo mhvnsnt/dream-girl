@@ -1,19 +1,20 @@
 # Cut build tools
 
-Rebuild a cut from the repo root after `./setup_toolchain.sh`:
+From the repo root, after `./setup_toolchain.sh` (see `docs/STUDIO-HANDBOOK.md`):
 
-    python3 tools/cuts/build_cut.py cut001r
+    python3 tools/cuts/build_cut.py cut001r       # CUT 001R v1 — Pipeline V1 puppet
+    python3 tools/cuts/build_cut.py cut001r-v2    # CUT 001R v2 — same pipeline, seam + lid work
+    python3 tools/cuts/build_cut.py cut002        # CUT 101 (Quezada, morning) — Pipeline V2 drawn
 
-`build_cut.py` is the single entry point. It:
+`build_cut.py` is the single entry point. Flags: `--skip-render`,
+`--from-frame N`, `--to-frame N`.
 
-1. Runs `prepare_cut001r_assets.py` (derived blinks, BG plates, stand-in SFX)
-2. Writes the X-sheet (`timesheet.csv` / `.md` / `.pdf`)
-3. Builds `cut001r_v1.blend` via `cut001r_blender.py` (Blender 5.2 EEVEE, 2.5D cutout puppet)
-4. Renders 96 PNG frames at 1920×1080, 24 fps
-5. Mixes synthesized SFX, muxes an H.264 mp4, writes a 48-exposure contact sheet,
-   check frames, SHA256SUMS, and PROVENANCE.md
-
-Flags: `--skip-render`, `--from-frame N`, `--to-frame N`.
+- V1 (simple scenes only): `docs/production/PIPELINE-V1-PUPPET.md`
+- V2 (CUT 002 and forward): `docs/production/PIPELINE-V2-DRAWN.md`
+  · drawings built by `tools/cuts/pipeline_v2/draw_cels.py`
+- Background plates for CUT 101 live in
+  `production/backgrounds/ep01/quezada-room-morning/` (library INDEX:
+  `production/backgrounds/INDEX.md`).
 
 Do not use `episodes/ep01/cut001r-tammy-puppet/pieces-v2/` as Tammy's face
 (the kit head is a different design with hoop earrings).
