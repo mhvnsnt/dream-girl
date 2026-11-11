@@ -1308,3 +1308,6 @@ scene-red-hearttop-full__d52__wai.webp: 'ok but too far from her face likeness.'
 
 ## PORTRAIT VERDICT — TAMMY SKULLBIKINI-FULL d52 APPROVED + THE 42-PORTRAIT PASS COMPLETES (owner, 2026-11-11 12:13 CT, heart reaction)
 scene-black-skullbikini-full__d52__wai.webp: APPROVED (heart). With this verdict, ALL 42 portraits from the expansion set carry owner verdicts in this log. Top of the Tammy set: blue-1 d45 (#1 of batch; likeness #1-2 with blonde-2023 d45), blue-plush d45 next in line; Janae's forefront = profile d45. The puffcon pair stands reclassified as FREAKYT's first art.
+
+## PORTRAIT VERDICT REFINEMENT + NEW RENDER ORDER — SKULLBIKINI-FULL d52 (owner, 2026-11-11 12:14 CT)
+On scene-black-skullbikini-full__d52__wai.webp: accepted AND CAN BE USED (face could be a bit closer — note stands; pair status: d45 = best of the outfit, d52 = accepted/usable). NEW ORDER: one more render of this skull-bikini-full look with a CLOSER anime-face likeness to Tammy, face anchored on her top likeness set. Lane launched on the Horde pipeline.
