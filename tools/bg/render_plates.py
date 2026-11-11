@@ -19,7 +19,7 @@ import post
 from PIL import Image
 CUTS = os.path.join(ROOT, "production/backgrounds/cuts.json")
 PL = os.path.join(ROOT, "production/backgrounds/plates/ep01")
-VER = "v001"
+VER = "v002"   # v002 = painterly TV-BG look (real light, atmosphere, Kuwahara brushwork); v001 = cel/ink look (git history)
 
 def load():
     return {c["cut"]: c for c in json.load(open(CUTS))["cuts"]}
@@ -29,7 +29,13 @@ def diary_plate(c, out_bg):
     im = Image.open(os.path.join(ROOT, "production/backgrounds/textures/diary_paper_0.jpg")).convert("RGB").resize((w, h), Image.LANCZOS)
     im.save(out_bg, optimize=True)
 
-def render_cut(c, samples=16):
+LIBRARY_COPIES = {"101": ("production/backgrounds/ep01/quezada-room-morning/bg-room-paint-v002.png",
+                          "production/backgrounds/ep01/quezada-room-morning/fg-bed-paint-v002.png")}
+
+def style_of(c):
+    return "cel" if c["post"] == "manga_bw" else "paint"
+
+def render_cut(c, samples=24):
     cut = c["cut"]; d = os.path.join(PL, cut); os.makedirs(d, exist_ok=True)
     bg = os.path.join(d, f"EP01_{cut}_BG_{VER}.png"); bk = os.path.join(d, f"EP01_{cut}_BOOK_{VER}.png")
     w, h = c["plate"]; t0 = time.time()
@@ -38,7 +44,7 @@ def render_cut(c, samples=16):
     else:
         with tempfile.TemporaryDirectory() as td:
             raw_bg = os.path.join(td, "bg.png"); raw_bk = os.path.join(td, "book.png")
-            args = ["--samples", str(samples), "--render", f"{c['camera']}:{raw_bg}:{w}x{h}:BG"]
+            args = ["--samples", str(samples), "--style", style_of(c), "--render", f"{c['camera']}:{raw_bg}:{w}x{h}:BG"]
             if c["book"]: args += ["--render", f"{c['camera']}:{raw_bk}:{w}x{h}:BOOK"]
             cmd = [blender_bin(), "-b", "--factory-startup", "--python-exit-code", "1", "-P",
                    os.path.join(ROOT, "tools/bg/_blender_build.py"), "--", c["location"], c["tod"]] + args
@@ -49,11 +55,15 @@ def render_cut(c, samples=16):
             import shutil
             shutil.copy(raw_bg, os.path.join(raw_dir, "bg_raw.png"))
             if c["book"]: shutil.copy(raw_bk, os.path.join(raw_dir, "book_raw.png"))
-            post.process(raw_bg, bg, mode=c["post"], tod=c["tod"])
+            post.process(raw_bg, bg, mode=c["post"], tod=c["tod"], style=style_of(c))
             if c["book"]:
-                post.process(raw_bk, bk, mode=c["post"], tod=c["tod"])
+                post.process(raw_bk, bk, mode=c["post"], tod=c["tod"], style=style_of(c))
     if os.path.exists(bk) and Image.open(bk).getextrema()[3][1] == 0:
         os.remove(bk); print(f"  {cut}: BOOK pass empty in this framing -> no BOOK file (flag: book=true in cuts.json but nothing in frame)")
+    if cut in LIBRARY_COPIES:   # adopted location-library slots (one source of truth, see INDEX.md)
+        import shutil
+        for src, dst in ((bg, LIBRARY_COPIES[cut][0]), (bk, LIBRARY_COPIES[cut][1])):
+            if os.path.exists(src): shutil.copy(src, os.path.join(ROOT, dst))
     # review composite
     im = Image.open(bg).convert("RGBA")
     if os.path.exists(bk):
@@ -85,7 +95,15 @@ def write_index():
            "repo's 3D sets) or PROCEDURAL_2D_PLATE; **no AI_PLATE is used**. bg_method rules: docs/production/BG-PIPELINE.md §3.", "",
            "| Cut | Location | TOD | BG method | Plate px | BG | BOOK | Camera preset | Camera move |",
            "|---|---|---|---|---|---|---|---|---|"]
-    open(os.path.join(ROOT, "production/backgrounds/INDEX.md"), "w").write("\n".join(hdr + rows) + "\n")
+    lib = ["", "## Location library `production/backgrounds/ep01/<location-slug>/` (deposits adopted, one source of truth)", "",
+           "Cuts may deposit a plate they need now; this workstream adopts it here instead of starting a second tree.",
+           "Folder convention from the CUT 101 deposit (PR #8): `bg-*.png` (bottom), `mid-*.png` (light / shadow layers), `fg-*.png` (BOOK, RGBA).", "",
+           "| Cut | Location slug | Plates | Origin | Notes |", "|---|---|---|---|---|",
+           "| CUT 101 (`cut002`) v1 | `ep01/quezada-room-morning/` | `bg-room.png`, `mid-shaft.png`, `mid-shadow.png`, `fg-bed.png` | CUT 101 v1 deposit, `tools/cuts/prepare_cut002.py` (PIL paint), NOT AI_PLATE | kept unchanged so existing cut lookups work |",
+           "| CUT 101 v2 | `ep01/quezada-room-morning/` | `bg-room-v2.png`, `mid-shaft-v2.png`, `mid-shadow-v2.png`, `fg-bed-v2.png` | CUT 101 v2 deposit, `tools/cuts/pipeline_v2/paint_room_v2.py`, NOT AI_PLATE | kept unchanged |",
+           "| CUT 101 BG-lane painted set (**location default**) | `ep01/quezada-room-morning/` | `bg-room-paint-v002.png`, `fg-bed-paint-v002.png` | this workstream: same layout as v2 (window left, posters + candle shelf, chains, mirror back-right, bed FG) rebuilt as a lit 3D set (`tools/bg/sets.py::quezada_room`) + painterly 撮影 post | identical to `plates/ep01/101/EP01_101_{BG,BOOK}_v002.png`; 2560x1440 like the deposit, light shaft baked into BG |",
+           ]
+    open(os.path.join(ROOT, "production/backgrounds/INDEX.md"), "w").write("\n".join(hdr + rows + lib) + "\n")
     # SHA256SUMS over everything committed under production/backgrounds (except sets/*.blend build products)
     base = os.path.join(ROOT, "production/backgrounds"); lines = []
     for dp, dn, fn in os.walk(base):
@@ -105,20 +123,22 @@ def write_provenance():
         bv = "Blender 5.2 (version query failed)"
     L = ["# PROVENANCE — EP01 background plates, sets, donors, textures", "",
          "Generated by `tools/bg/render_plates.py` (re-run any command to refresh). Per-file SHA-256: `SHA256SUMS`.", "",
-         "## Tools", f"- {bv} (EEVEE, Freestyle, Standard view transform)", f"- Python {platform.python_version()} + numpy + Pillow (post / textures / sheets)",
+         "## Tools", f"- {bv} (EEVEE ray-traced GI + soft shadows, Standard view transform; Freestyle only for the manga B&W cuts)", f"- Python {platform.python_version()} + numpy + Pillow (post / textures / sheets)",
          "- ffmpeg (hybrid proof encode)", "", "## Labels",
          "- `BLENDER_PLATE`: rendered from the repo's 3D sets (`tools/bg/sets.py`) + post (`tools/bg/post.py`).",
          "- `PROCEDURAL_2D_PLATE`: diary paper painted by `tools/bg/paint_textures.py`.",
-         "- **AI_PLATE: none.** No AI image model touched any BG plate, texture or set in v1.",
+         "- **AI_PLATE: none.** No AI image model touched any BG plate, texture or set (v001 or v002).",
          "- STAND-IN: all wall posters (generic art, not licensed anime/K-pop art); #BEAUWAY poster (graphic, face blank); the hybrid-proof character (until rig/tammy-3d-anime lands).", "",
          "## Painted textures (procedural, deterministic, this repo)",
          "`production/backgrounds/textures/*` — cloud cards, posters, #BEAUWAY poster, diary paper, QUICKIE MART sign, graffiti tags. Fonts: DejaVu Sans Bold (Bitstream Vera licence), Comic Relief Bold (SIL OFL 1.1) if present on the build machine.", "",
-         "## Third-party donor geometry (CC0 1.0, Poly Haven) — textures stripped to flat colour, re-skinned with toon materials", "",
+         "## Third-party donor geometry (CC0 1.0, Poly Haven) — textures stripped to flat colour, re-skinned with the repo's painted materials", "",
          "| Asset | Source | Authors | Source glTF SHA-256 | Committed GLB SHA-256 |", "|---|---|---|---|---|"]
     for k in sorted(man):
         m = man[k]
         L.append(f"| {k} | {m['page']} | {', '.join(m.get('authors', []))} | `{m['source_gltf_sha256'][:16]}…` | `{m['glb_sha256'][:16]}…` |")
-    L += ["", "Licence: https://polyhaven.com/license (CC0 — no attribution required; credited anyway).", "",
+    L += ["", "## Adopted deposits", "- `ep01/quezada-room-morning/` v1/v2 plates: deposited by the CUT 101 work (PR #8), painted in-repo with PIL, NOT AI_PLATE; bytes unchanged here (see that folder's README).",
+          "- `ep01/quezada-room-morning/*-paint-v002.png`: copies of this workstream's CUT 101 v002 plates.", "",
+          "Licence: https://polyhaven.com/license (CC0 — no attribution required; credited anyway).", "",
           "## Research sources", "See `docs/production/BG-PIPELINE.md` §1–§2 (studio process, hybrid 2D/3D, Guilty Gear Xrd, Blender projection)."]
     open(os.path.join(base, "PROVENANCE.md"), "w").write("\n".join(L) + "\n")
 
@@ -134,8 +154,8 @@ def main():
     if a.repost:
         for k in (list(C) if a.all else a.cuts):
             c = C[k]; d = os.path.join(PL, k); raw = os.path.join(PL, "_raw", k)
-            post.process(os.path.join(raw, "bg_raw.png"), os.path.join(d, f"EP01_{k}_BG_{VER}.png"), mode=c["post"], tod=c["tod"])
-            if c["book"]: post.process(os.path.join(raw, "book_raw.png"), os.path.join(d, f"EP01_{k}_BOOK_{VER}.png"), mode=c["post"], tod=c["tod"])
+            post.process(os.path.join(raw, "bg_raw.png"), os.path.join(d, f"EP01_{k}_BG_{VER}.png"), mode=c["post"], tod=c["tod"], style=style_of(c))
+            if c["book"]: post.process(os.path.join(raw, "book_raw.png"), os.path.join(d, f"EP01_{k}_BOOK_{VER}.png"), mode=c["post"], tod=c["tod"], style=style_of(c))
             im = Image.open(os.path.join(d, f"EP01_{k}_BG_{VER}.png")).convert("RGBA")
             if c["book"]: im.alpha_composite(Image.open(os.path.join(d, f"EP01_{k}_BOOK_{VER}.png")).convert("RGBA"))
             pv = im.convert("RGB"); pv.thumbnail((960, 960)); pv.save(os.path.join(d, f"EP01_{k}_preview.jpg"), quality=86)

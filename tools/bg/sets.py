@@ -21,6 +21,44 @@ def lit_plane(name, file, size, loc, rot, collection="SET", base=(0.92,0.9,0.92)
 def tex_plane(name, file, size, loc, rot, collection="SET", strength=1.0, alpha=True, tint=(1,1,1)):
     return plane(name, size, loc, image_mat(name, T(file), alpha=alpha, strength=strength, tint=tint), rot=rot, collection=collection)
 
+# ---------------------------------------------------------------- v002 set-dressing helpers (perspective-carrying detail)
+def plank_floor(name, x0, y0, W, D, base, plank=0.14, along="y", seed=5, collection="SET"):
+    """Board-by-board wood floor: the plank seams are the perspective lines a BG painter lays in first."""
+    rk = random.Random(seed); n = int((W if along == "y" else D) / plank) + 1
+    for i in range(n):
+        v = rk.uniform(0.86, 1.10); c = tuple(min(1, base[k]*v*(1.0 + (0.03 if k == 0 else 0)*rk.uniform(-1, 1))) for k in range(3))
+        m = toon(f"{name}_{i%6}", c, paint=0.08)
+        if along == "y":
+            box(f"{name}_{i}", (plank-0.006, D, 0.04), (x0 + plank*(i+0.5), y0 + D/2, -0.02), m)
+        else:
+            box(f"{name}_{i}", (W, plank-0.006, 0.04), (x0 + W/2, y0 + plank*(i+0.5), -0.02), m)
+    box(f"{name}_GAP", (W, D, 0.02), (x0+W/2, y0+D/2, -0.035), toon("plank_gap", tuple(x*0.35 for x in base)))
+
+def wall_x_with_window(name, x, D, H, y0, y1, z0, z1, mat, t=0.1):
+    """Wall in the YZ plane at x with a real opening (so sun actually enters and lands on the floor)."""
+    box(f"{name}_A", (t, y0, H), (x, y0/2, H/2), mat)
+    box(f"{name}_B", (t, D-y1, H), (x, (y1+D)/2, H/2), mat)
+    box(f"{name}_C", (t, y1-y0, z0), (x, (y0+y1)/2, z0/2), mat)
+    box(f"{name}_D", (t, y1-y0, H-z1), (x, (y0+y1)/2, (z1+H)/2), mat)
+
+def window_dressing(name, x, yc, zc, w, h, frame_mat, inward=1, curtain=(0.82,0.78,0.86), sill=True):
+    fw = 0.05
+    for k, (sy, sz, py, pz) in enumerate(((w+2*fw, fw, 0, h/2+fw/2), (w+2*fw, fw, 0, -h/2-fw/2), (fw, h, w/2+fw/2, 0), (fw, h, -w/2-fw/2, 0),
+                                           (0.03, h, 0, 0), (w, 0.03, 0, 0))):
+        box(f"{name}_F{k}", (0.12, sy, sz), (x, yc+py, zc+pz), frame_mat)
+    if sill:
+        box(f"{name}_SILL", (0.22, w+0.25, 0.04), (x+inward*0.06, yc, zc-h/2-0.07), frame_mat, bevel=0.01)
+    cm = toon(f"{name}_curtain", curtain, paint=0.06)
+    for side in (-1, 1):   # gathered curtains: a row of thin vertical folds
+        for f in range(7):
+            cyl(f"{name}_CUR{side}_{f}", 0.035, h+0.5, (x+inward*0.12, yc+side*(w/2+0.08+f*0.045), zc+0.1), cm, verts=8)
+    cyl(f"{name}_ROD", 0.012, w+0.9, (x+inward*0.13, yc, zc+h/2+0.32), frame_mat, rot=(90,0,0))
+
+def sun_dir(strength, direction, angle_deg=1.5):
+    s_ = A.sun(strength=strength, angle_deg=angle_deg)
+    s_.rotation_euler = Vector(direction).normalized().to_track_quat("-Z", "Y").to_euler()
+    return s_
+
 def catenary(name, p0, p1, sag, n, mat, r=0.008, bulbs=None, collection="SET"):
     """String/wire between two points with sag; optional glowing bulbs (string lights)."""
     pts = []
@@ -54,12 +92,20 @@ def anime_tree(name, loc, h=5.0, seed=0, leaf=(0.36,0.62,0.36), collection="SET"
     trunk = toon("trunk", (0.45,0.33,0.28))
     cyl(f"{name}_trunk", 0.18, h*0.5, (loc[0], loc[1], h*0.25), trunk, r2=0.12, verts=10, collection=collection)
     lm = toon(f"leaf_{seed%3}", leaf, split=0.38)
-    for i in range(7):
-        a = rnd.uniform(0, 2*math.pi); rr = rnd.uniform(0.2, 1.0)
-        c = (loc[0]+math.cos(a)*rr, loc[1]+math.sin(a)*rr, h*0.62 + rnd.uniform(-0.4, 0.9))
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=rnd.uniform(0.9, 1.4), location=c)
+    paint = A.STATE.get("style") == "paint"
+    if paint:   # leaf clumps: many smooth lumpy masses (painted foliage reads as clumps of light, not facets)
+        lm = toon(f"leaf_{seed%3}", leaf, paint=0.22, grad=0.3)
+        tex = bpy.data.textures.get("leaf_clouds") or bpy.data.textures.new("leaf_clouds", "CLOUDS")
+        tex.noise_scale = 0.35
+    for i in range(16 if paint else 7):
+        a = rnd.uniform(0, 2*math.pi); rr = rnd.uniform(0.2, 1.2)
+        c = (loc[0]+math.cos(a)*rr, loc[1]+math.sin(a)*rr, h*0.62 + rnd.uniform(-0.5, 1.0))
+        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3 if paint else 2, radius=rnd.uniform(0.6, 1.1) if paint else rnd.uniform(0.9, 1.4), location=c)
         ob = bpy.context.active_object; ob.name = f"{name}_leaf{i}"
         ob.scale = (1, 1, rnd.uniform(0.75, 0.95))
+        if paint:
+            bpy.ops.object.shade_smooth()
+            dm = ob.modifiers.new("lumps", "DISPLACE"); dm.texture = tex; dm.strength = 0.35; dm.texture_coords = "GLOBAL"
         A._finish(ob, lm, collection, 0)
 
 def building(name, x0, y0, w, d, h, wall, rows, cols, win=(0.55,0.70,0.85), frame=(0.92,0.9,0.88), face="-y", collection="SET", seed=0, lit_windows=0.0):
@@ -67,7 +113,7 @@ def building(name, x0, y0, w, d, h, wall, rows, cols, win=(0.55,0.70,0.85), fram
     rnd = random.Random(seed)
     box(name, (w, d, h), (x0+w/2, y0+d/2, h/2), toon(f"wall_{name}", wall), collection=collection)
     box(f"{name}_cap", (w+0.2, d+0.2, 0.25), (x0+w/2, y0+d/2, h+0.12), toon("cap", tuple(c*0.8 for c in wall)), collection=collection)
-    wm = toon("glass", win, split=0.2); fm = toon("frame", frame); lw = glow("win_lit", (1.0,0.72,0.42), 1.1)
+    wm = toon("glass", win, split=0.2, paint=0.22, grad=0.55); fm = toon("frame", frame); lw = glow("win_lit", (1.0,0.72,0.42), 1.1)
     yy = y0 - 0.02 if face == "-y" else y0 + d + 0.02
     for r in range(rows):
         for c in range(cols):
@@ -97,13 +143,20 @@ def tammy_room(tod):
     Hello Kitty flip phone, wigs on stands (blue / black / pink / red RARE), drawing tablet."""
     night = "night" in tod
     W, D, H = 5.2, 4.2, 2.7
-    pink = toon("wall_pink", (1.0,0.80,0.86)); pink2 = toon("wall_pink2", (0.98,0.72,0.82))
+    pink = toon("wall_pink", (0.94,0.72,0.80) if A.STATE.get("style") == "paint" else (1.0,0.80,0.86)); pink2 = toon("wall_pink2", (0.98,0.72,0.82))
     floor = toon("floor_wood", (0.86,0.70,0.66)); white = toon("white", (0.98,0.95,0.96))
     lilac = toon("lilac", (0.80,0.70,0.95)); hot = toon("hotpink", (1.0,0.45,0.66))
     box("FLOOR", (W, D, 0.1), (W/2, D/2, -0.05), floor)
     box("CEIL", (W, D, 0.1), (W/2, D/2, H+0.05), pink2)
     box("WALL_BACK", (W, 0.1, H), (W/2, D+0.05, H/2), pink)
-    box("WALL_L", (0.1, D, H), (-0.05, D/2, H/2), pink)
+    if A.STATE.get("style") == "paint":   # real opening so the sun lands in the room
+        wall_x_with_window("WALL_L", -0.05, D, H, 0.92, 2.28, 0.97, 2.13, pink)
+        box("WIN_OUT_SKY", (0.02, 4.0, 3.0), (-1.8, 1.6, 1.6), glow("winsky_out", A.TOD[tod]["sky_hor"], 1.4 if not night else 0.3))
+        bpy.data.objects["WIN_OUT_SKY"].visible_shadow = False
+        for i, (yy, zz, rr) in enumerate(((1.0, 2.2, 0.8), (2.1, 2.5, 0.7))):
+            sphere(f"WIN_OUT_TREE_{i}", rr, (-2.6, yy, zz), toon("t_tree", (0.40,0.62,0.40), paint=0.2), scale=(1,1.2,0.85), seg=12)
+    else:
+        box("WALL_L", (0.1, D, H), (-0.05, D/2, H/2), pink)
     box("WALL_R", (0.1, D, H), (W+0.05, D/2, H/2), pink)
     # wainscot stripe + skirting (anime room detail)
     box("SKIRT_B", (W, 0.04, 0.12), (W/2, D-0.02, 0.06), white)
@@ -126,7 +179,11 @@ def tammy_room(tod):
     # ---- window on left wall with curtains
     sky = A.TOD[tod]["sky_hor"]
     box("WIN_FRAME", (0.12, 1.5, 1.3), (0.02, 1.6, 1.55), white)
-    box("WIN_GLASS", (0.13, 1.36, 1.16), (0.02, 1.6, 1.55), glow("winsky", sky, 1.6 if not night else 0.4))
+    if A.STATE.get("style") != "paint":
+        box("WIN_GLASS", (0.13, 1.36, 1.16), (0.02, 1.6, 1.55), glow("winsky", sky, 1.6 if not night else 0.4))
+    else:
+        bpy.data.objects.remove(bpy.data.objects["WIN_FRAME"])
+        window_dressing("T_WIN", 0.0, 1.6, 1.55, 1.36, 1.16, white, inward=1, curtain=(1.0,0.66,0.80))
     box("WIN_MULLION", (0.14, 0.05, 1.16), (0.02, 1.6, 1.55), white)
     for s in (-1, 1):
         box(f"CURTAIN_{s}", (0.08, 0.38, 1.9), (0.12, 1.6 + s*0.88, 1.6), toon("curtain", (1.0,0.66,0.80)), bevel=0.03)
@@ -227,6 +284,12 @@ def tammy_room(tod):
         A.point("PROJ_GLOW", (1.65, 2.2, 1.0), 120, (0.6,0.45,1.0), 0.5)
         A.point("STRING_FILL", (2.6, D-0.6, 2.3), 140, (1.0,0.75,0.6), 1.0)
         A.point("FILL_ROOM", (2.6, 1.0, 2.3), 60, (0.5,0.45,0.9), 1.0)
+    elif A.STATE.get("style") == "paint":
+        s = sun_dir(4.0, (0.85, 0.50, -0.45), 1.2); s.data.color = (1.0, 0.82, 0.62)   # warm morning sun through the left window
+        A.point("CEIL_FILL", (2.6, 2.0, 2.5), 45, (1.0,0.90,0.95), 1.5, kind="AREA")
+        A.point("FRONT_FILL", (2.6, -0.5, 1.6), 35, (0.92,0.90,1.0), 1.0)
+        A.light_shaft("T_SHAFT", [(0.0, 0.95, 1.0), (0.0, 2.25, 1.0), (0.0, 2.25, 2.1), (0.0, 0.95, 2.1)], (0.85, 0.50, -0.45), 3.0,
+                      color=(1.0, 0.85, 0.65), strength=0.04)
     else:
         s = A.sun(strength=5.0, angle_deg=3)
         s.rotation_euler = (math.radians(62), 0, math.radians(-75))  # through the left window
@@ -246,45 +309,98 @@ def tammy_room(tod):
 
 # ======================================================================= QUEZADA'S ROOM
 def quezada_room(tod):
-    """INT. QUEZADA'S ROOM, morning (e-konte CUT 101). Gothic: dark walls, posters, chains on a hook,
-    crossbody pouch on the bed, full-length mirror he points at. Bed = BOOK (FG) layer."""
-    W, D, H = 4.4, 3.8, 2.6
-    wall = toon("q_wall", (0.36,0.33,0.42)); trim = toon("q_trim", (0.18,0.16,0.22))
-    floor = toon("q_floor", (0.42,0.34,0.32)); sheet = toon("q_sheet", (0.16,0.14,0.2))
-    box("FLOOR", (W, D, 0.1), (W/2, D/2, -0.05), floor); box("CEIL", (W, D, 0.1), (W/2, D/2, H+0.05), wall)
+    """INT. QUEZADA'S ROOM, morning (e-konte CUT 101). Layout adopted from the CUT 101 deposit
+    (production/backgrounds/ep01/quezada-room-morning, PR #8): window on the LEFT wall throwing morning sun
+    across the floor, typographic/occult posters + candle shelf on the back wall, chains on a hook,
+    tall dark-framed mirror back-right, bed + crossbody pouch = BOOK. Gothic, but a lit morning room."""
+    W, D, H = 4.6, 4.0, 2.6
+    wall = toon("q_wall", (0.44,0.47,0.62), paint=0.12); trim = toon("q_trim", (0.22,0.19,0.24))
+    ceil = toon("q_ceil", (0.80,0.78,0.84)); sheet = toon("q_sheet", (0.13,0.12,0.15), paint=0.16)
+    plank_floor("Q_FLOOR", 0, -1.0, W, D+1.0, (0.56,0.40,0.30), along="y")
+    box("CEIL", (W, D+1, 0.1), (W/2, (D-1)/2, H+0.05), ceil)
     box("WALL_BACK", (W, 0.1, H), (W/2, D+0.05, H/2), wall)
-    box("WALL_L", (0.1, D, H), (-0.05, D/2, H/2), wall); box("WALL_R", (0.1, D, H), (W+0.05, D/2, H/2), wall)
-    box("SKIRT", (W, 0.04, 0.14), (W/2, D-0.02, 0.07), trim)
-    # window (right wall) - morning light source
-    box("WIN_FRAME", (0.12, 1.3, 1.2), (W-0.02, 1.5, 1.55), trim)
-    box("WIN_GLASS", (0.13, 1.16, 1.06), (W-0.02, 1.5, 1.55), glow("q_winsky", A.TOD[tod]["sky_hor"], 1.4))
-    box("BLIND", (0.05, 1.3, 0.35), (W-0.08, 1.5, 2.0), toon("blind", (0.85,0.82,0.8)))
-    # mirror: tall dark-framed, painted glass (pale gradient + highlight streaks)
-    box("MIRROR_FRAME", (0.9, 0.08, 1.9), (2.2, D-0.06, 1.05), toon("mframe", (0.12,0.1,0.14)), bevel=0.02)
-    box("MIRROR_GLASS", (0.78, 0.02, 1.78), (2.2, D-0.11, 1.05), toon("mglass", (0.70,0.76,0.86), paint=0.03, split=0.2))
-    for i, (x, w) in enumerate(((1.95, 0.025), (2.02, 0.01), (2.45, 0.015))):
-        box(f"MIRROR_STREAK_{i}", (w, 0.01, 1.4), (x, D-0.125, 1.15), glow("streak", (0.86,0.9,0.98), 0.9), rot=(0,22,0), collection="GLOW")
-    # posters (dark, gothic/graphic; STAND-IN generic art)
-    for k, (x, z, w) in enumerate(((0.6, 1.6, 0.5), (1.25, 1.75, 0.42), (3.2, 1.65, 0.55), (3.85, 1.35, 0.4), (0.7, 0.9, 0.36))):
-        lit_plane(f"Q_POSTER_{k}", f"poster_{[3,9,5,11,2][k]}.png", (w, w*1.4), (x, D-0.005, z), (90, 0, 0))
-    # chains on a hook
-    box("HOOK", (0.04, 0.08, 0.04), (3.4, D-0.05, 1.95), toon("chrome", (0.75,0.75,0.82)))
-    cm = toon("chain", (0.78,0.78,0.84))
-    for j in range(2):
-        for i in range(12):
-            torus(f"CHAIN_{j}_{i}", 0.018, 0.005, (3.4 + j*0.05, D-0.09, 1.92 - i*0.03 - j*0.05), cm, rot=(0, 90*(i%2), 0))
-    # dresser + boombox
-    box("DRESSER", (1.0, 0.45, 0.8), (3.6, D-0.25, 0.4), trim, bevel=0.02)
-    donor("boombox", (3.6, D-0.3, 0.8), height=0.22)
+    wall_x_with_window("WALL_L", -0.05, D, H, 0.7, 2.1, 0.9, 2.15, wall)
+    box("WALL_L_FRONT", (0.1, 1.0, H), (-0.05, -0.5, H/2), wall)
+    box("WALL_R", (0.1, D+1, H), (W+0.05, (D-1)/2, H/2), wall)
+    window_dressing("Q_WIN", 0.0, 1.4, 1.525, 1.4, 1.25, trim, inward=1, curtain=(0.30,0.22,0.36))
+    box("Q_WIN_SKY", (0.02, 3.0, 2.4), (-1.6, 1.4, 1.5), glow("q_winsky", A.TOD[tod]["sky_hor"], 1.6))  # bright sky beyond, sun passes
+    # outside the window: neighbour's wall + roof edge + a tree mass, so the opening isn't a white hole
+    box("Q_OUT_HOUSE", (0.3, 3.0, 3.0), (-3.2, 2.2, 0.8), toon("q_out_house", (0.86,0.78,0.70)))
+    box("Q_OUT_ROOF", (1.2, 3.2, 0.12), (-2.9, 2.2, 2.35), toon("q_out_roof", (0.30,0.28,0.40)), rot=(0, 18, 0))
+    for i, (yy, zz, rr) in enumerate(((0.6, 2.6, 0.7), (1.1, 2.9, 0.6), (0.3, 3.0, 0.5))):
+        sphere(f"Q_OUT_TREE_{i}", rr, (-2.4, yy, zz), toon("q_tree", (0.36,0.56,0.34), paint=0.2), scale=(1, 1.2, 0.85), seg=12)
+    sky_card = bpy.data.objects["Q_WIN_SKY"]; sky_card.visible_shadow = False
+    try: sky_card.hide_probe_volume = True
+    except Exception: pass
+    for wall_name, y, xs in (("SKIRT_B", D-0.012, None),):
+        box(wall_name, (W, 0.025, 0.12), (W/2, y, 0.06), trim)
+    box("SKIRT_R", (0.025, D+1, 0.12), (W-0.012, (D-1)/2, 0.06), trim)
+    box("CROWN_B", (W, 0.04, 0.06), (W/2, D-0.02, H-0.03), trim)
+    # door + switch on the right wall (perspective + scale cues)
+    box("DOOR_R", (0.04, 0.85, 2.05), (W-0.02, 0.7, 1.025), toon("q_door", (0.34,0.28,0.34)), bevel=0.01)
+    for k, (sy, sz, py, pz) in enumerate(((0.06, 2.1, -0.455, 1.05), (0.06, 2.1, 0.455, 1.05), (0.97, 0.06, 0, 2.1))):
+        box(f"DOOR_CASE_{k}", (0.05, sy, sz), (W-0.03, 0.7+py, pz), trim)
+    sphere("DOOR_KNOB", 0.03, (W-0.06, 0.38, 1.0), toon("brass", (0.8,0.65,0.35)))
+    box("SWITCH", (0.02, 0.07, 0.11), (W-0.015, 1.25, 1.25), toon("plastic", (0.9,0.88,0.86)))
+    # mirror back-right: tall dark frame, painted glass (reflection/Stand are cels in the cut)
+    MX = 3.45
+    box("MIRROR_FRAME", (1.0, 0.08, 2.05), (MX, D-0.06, 1.1), toon("mframe", (0.10,0.08,0.12)), bevel=0.02)
+    box("MIRROR_GLASS", (0.86, 0.02, 1.9), (MX, D-0.105, 1.1), toon("mglass", (0.46,0.52,0.64), paint=0.05))
+    for i, (x, w) in enumerate(((MX-0.25, 0.03), (MX-0.17, 0.012), (MX+0.22, 0.018))):
+        box(f"MIRROR_STREAK_{i}", (w, 0.01, 1.4), (x, D-0.12, 1.2), glow("streak", (0.70,0.74,0.84), 0.30), rot=(0,22,0), collection="GLOW")
+    # posters (typographic / occult, no faces) + candle shelf - the deposit's wall arrangement
+    for k, (x, z, w, f) in enumerate(((0.85, 1.75, 0.55, 3), (1.5, 1.8, 0.48, 9), (2.1, 1.72, 0.42, 5), (1.05, 1.05, 0.5, 11), (1.75, 1.05, 0.5, 2))):
+        lit_plane(f"Q_POSTER_{k}", f"poster_{f}.png", (w, w*1.35), (x, D-0.005, z), (90, 0, 0))
+    box("Q_SHELF", (1.6, 0.16, 0.03), (1.45, D-0.08, 0.68), trim)
+    wax = toon("wax", (0.92,0.86,0.76)); flame = glow("flame", (1.0,0.7,0.35), 4.0)
+    for i, x in enumerate((0.8, 0.95, 1.9, 2.1)):
+        cyl(f"CANDLE_{i}", 0.022, 0.12 + 0.03*(i%2), (x, D-0.09, 0.76 + 0.015*(i%2)), wax, verts=12)
+    # chains on a hook between posters and mirror
+    box("HOOK", (0.04, 0.08, 0.04), (2.62, D-0.05, 1.95), toon("chrome", (0.80,0.80,0.86)))
+    cm = toon("chain", (0.80,0.80,0.86))
+    for j in range(3):
+        for i in range(14 - 3*j):
+            torus(f"CHAIN_{j}_{i}", 0.018, 0.005, (2.6 + j*0.05, D-0.09, 1.92 - i*0.03 - j*0.05), cm, rot=(0, 90*(i%2), 0))
+    # dresser right of the mirror's left edge? keep it on the right wall so the mirror stays clear
+    box("DRESSER", (0.45, 1.0, 0.8), (W-0.25, 2.3, 0.4), toon("dresser", (0.24,0.20,0.26)), bevel=0.02)
+    for d_ in range(3):
+        box(f"DRAWER_{d_}", (0.02, 0.9, 0.2), (W-0.48, 2.3, 0.15 + d_*0.24), toon("drawer", (0.30,0.25,0.32)), bevel=0.01)
+    donor("boombox", (W-0.25, 2.3, 0.8), rot=(0,0,90), height=0.22)
+    # rug catches the sun patch
+    box("RUG", (1.6, 1.1, 0.012), (2.0, 2.2, 0.006), toon("rug", (0.42,0.20,0.26), paint=0.14))
     # bed (camera-near) -> BOOK, with crossbody pouch
     box("BOOK_BED", (1.9, 1.2, 0.55), (0.95, 1.45, 0.275), sheet, bevel=0.05, collection="BOOK")
     box("BOOK_BED_FRAME", (1.95, 1.25, 0.2), (0.95, 1.45, 0.1), trim, collection="BOOK")
+    box("BOOK_DUVET", (1.5, 1.24, 0.06), (1.15, 1.45, 0.57), toon("q_duvet", (0.22,0.20,0.30), paint=0.18), bevel=0.03, collection="BOOK")
+    box("BOOK_PILLOW", (0.5, 0.35, 0.12), (0.35, 1.45, 0.6), toon("pillow", (0.70,0.66,0.76)), bevel=0.05, collection="BOOK")
     box("BOOK_POUCH", (0.28, 0.1, 0.18), (1.25, 1.6, 0.64), toon("pouch", (0.1,0.1,0.12)), rot=(0,0,20), bevel=0.02, collection="BOOK")
     catenary("BOOK_POUCH_STRAP", (1.1, 1.55, 0.68), (1.4, 1.7, 0.66), 0.1, 10, toon("strap", (0.2,0.18,0.22)), r=0.01, collection="BOOK")
-    s_ = A.sun(strength=5.0); s_.rotation_euler = (math.radians(65), 0, math.radians(80))
-    A.point("Q_FILL", (2.2, 1.0, 2.3), 120, (0.8,0.75,1.0), 1.5, kind="AREA")
-    fw = box("WALL_FRONT", (W, 0.1, H), (W/2, -0.6, H/2), wall); fw.visible_camera = False
-    A.camera("CAM_101_MS_MIRROR", (1.7, -0.2, 1.15), (2.2, D, 1.3), lens=30)  # MS eye-level, push-in on mirror; bed FG
+    night = "night" in tod
+    _s = sun_dir(0.6 if night else 5.0, (0.80, 0.62, -0.30), 1.0)
+    if not night: _s.data.color = (1.0, 0.66, 0.40)   # warm morning sun against a cool room = the colour script's key contrast
+    A.point("Q_BOUNCE", (1.8, 2.0, 0.4), 40 if not night else 10, (1.0,0.85,0.75), 1.5, kind="AREA")
+    A.point("Q_FILL", (2.3, 0.2, 2.4), 70, (0.80,0.80,1.0), 1.5, kind="AREA")
+    if A.STATE.get("style") == "paint":
+        if not night:
+            A.light_shaft("Q_SHAFT", [(0.0, 0.75, 1.0), (0.0, 2.05, 1.0), (0.0, 2.05, 2.1), (0.0, 0.75, 2.1)], (0.80, 0.62, -0.30), 3.6,
+                          color=(1.0, 0.80, 0.55), strength=0.028)
+    # lived-in clutter: nightstand + lamp, book stacks, sneakers, hoodie on the floor
+    nst = toon("q_nst", (0.26,0.21,0.26))
+    box("NIGHTSTAND", (0.4, 0.38, 0.5), (0.25, 2.35, 0.25), nst, bevel=0.015)
+    donor("desk_lamp_arm_01", (0.25, 2.4, 0.5), rot=(0,0,-60), height=0.42)
+    rk = random.Random(9)
+    for st, (bx, by) in enumerate(((2.95, D-0.35), (0.28, 2.42))):
+        z = 0.5 if st == 1 else 0.0
+        for i in range(5 - 2*st):
+            hh = rk.uniform(0.025, 0.045)
+            box(f"BOOKS_{st}_{i}", (rk.uniform(0.17, 0.24), rk.uniform(0.22, 0.28), hh), (bx, by, z + hh/2), toon(f"bk{i%4}", [(0.55,0.15,0.2),(0.15,0.2,0.35),(0.85,0.8,0.7),(0.2,0.2,0.22)][i%4]), rot=(0,0,rk.uniform(-15,15)))
+            z += hh
+    for i, (x, y, r) in enumerate(((2.75, 1.3, 30), (2.95, 1.2, 10))):
+        box(f"SNEAKER_{i}", (0.28, 0.1, 0.09), (x, y, 0.045), toon("sneaker", (0.86,0.86,0.88)), rot=(0,0,r), bevel=0.03)
+    for i in range(4):
+        sphere(f"HOODIE_{i}", 0.18, (3.3 + 0.12*i, 1.6 + 0.05*(i%2), 0.03), toon("hoodie", (0.12,0.11,0.14), paint=0.2), scale=(1.3, 1.0, 0.25), seg=12)
+    fw = box("WALL_FRONT", (W, 0.1, H), (W/2, -1.05, H/2), wall); fw.visible_camera = False
+    A.camera("CAM_101_MS_MIRROR", (2.9, -0.7, 1.25), (2.2, D, 1.2), lens=22)  # MS eye-level, push-in on mirror; bed FG
     A.camera("CAM_PLAN_TOP", (W/2, D/2, 12), (W/2, D/2+0.001, 0), lens=50)
     return ["CAM_101_MS_MIRROR"]
 
@@ -383,7 +499,7 @@ def skate_park(tod):
     _bowl("BOWL", mat=conc)
     torus("COPING", 5.55, 0.06, (0, 0, 0.02), cope)
     # deck wear: expansion joints, cracks, grind/wheel marks, leaves (what a high-angle insert actually sees)
-    rk = random.Random(21); crack = toon("crack", (0.36,0.34,0.42)); mark = toon("wheelmark", (0.56,0.55,0.62)); leafm = toon("leaf_f", (0.85,0.6,0.3))
+    rk = random.Random(21); crack = toon("crack", (0.22,0.20,0.26)); mark = toon("wheelmark", (0.30,0.28,0.32)); leafm = toon("leaf_f", (0.85,0.6,0.3))
     for i in range(16):
         a = i/16*2*math.pi
         plane(f"JOINT_{i}", (0.025, 10.2), (math.cos(a)*11.0, math.sin(a)*11.0, 0.002), crack, rot=(0,0,math.degrees(a)), lines=False)
@@ -422,7 +538,7 @@ def skate_park(tod):
         box(f"LIGHTHEAD_{i}", (0.8, 0.3, 0.18), (x, y, 7), toon("pole", (0.55,0.5,0.48)))
     for i in range(10):
         h = 10 + (i*53 % 22)
-        box(f"CITY_{i}", (8, 8, h), (-45 + i*10, 60, h/2), toon(f"far_bld{i%3}", [(0.78,0.80,0.92),(0.86,0.82,0.92),(0.74,0.78,0.88)][i%3], paint=0.04))
+        box(f"CITY_{i}", (8, 8, h), (-45 + i*10, 60, h/2), toon(f"far_bld{i%3}", [(0.78,0.74,0.72),(0.70,0.72,0.80),(0.84,0.80,0.70)][i%3], paint=0.06, facade=((0.36,0.46,0.62), 1.6, 1.4)))
     A.sun(strength=5.0)
     A.cloud_cards((0, 0, 0), 140, 10, (35, 65), (45, 80), seed=6)
     A.camera("CAM_102A_PAN_WIDE", (-3, -12, 1.5), (0, 2, 1.0), lens=28)            # wide, tracks right (pan plate)
@@ -486,8 +602,14 @@ def alley_rooftop(tod):
         h = 12 + (i*41 % 30)
         a = -math.pi*0.15 + i*0.09
         x, y = 8 + math.cos(a+math.pi/2)*90, 10 + math.sin(a+math.pi/2)*90
-        box(f"SKYLINE_{i}", (10, 10, h), (x - 40 + i*6, y, h/2), toon(f"far_bld{i%3}", [(0.70,0.68,0.86),(0.78,0.70,0.86),(0.66,0.66,0.82)][i%3], paint=0.04))
+        box(f"SKYLINE_{i}", (10, 10, h), (x - 40 + i*6, y, h/2), toon(f"far_bld{i%3}", [(0.70,0.68,0.80),(0.78,0.72,0.70),(0.66,0.68,0.78)][i%3], paint=0.06, facade=((0.34,0.42,0.58), 1.8, 1.5)))
     A.sun(strength=5.5)
+    if tod == "dark_pole":   # drowned darks, but the alley must still read: one sodium security lamp + a cold far bounce
+        donor("security_light", (1.55, -6.0, 3.6), rot=(0,0,90), height=0.35)
+        A.point("ALLEY_SODIUM", (1.1, -6.0, 3.4), 700, (1.0,0.62,0.35), 0.25)
+        A.point("ALLEY_FAR", (0.0, 7.0, 4.5), 900, (0.55,0.50,1.0), 0.6)
+        A.light_shaft("ALLEY_LAMP_SHAFT", [(1.0,-6.25,3.35), (1.0,-5.75,3.35), (1.3,-5.75,3.35), (1.3,-6.25,3.35)], (-0.15, 0.0, -1.0), 3.3,
+                      color=(1.0, 0.70, 0.45), strength=0.05)
     A.cloud_cards((8, 10, 0), 160, 10, (40, 80), (50, 90), seed=8, facing=(8, -10, 0))
     # BOOK: parapet corner close to the 107 camera (foreground overlay)
     donor("exterior_aircon_unit", (4.4, -6.2, R), rot=(0,0,30), height=1.1, collection="BOOK")

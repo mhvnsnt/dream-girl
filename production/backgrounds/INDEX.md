@@ -7,24 +7,35 @@ repo's 3D sets) or PROCEDURAL_2D_PLATE; **no AI_PLATE is used**. bg_method rules
 
 | Cut | Location | TOD | BG method | Plate px | BG | BOOK | Camera preset | Camera move |
 |---|---|---|---|---|---|---|---|---|
-| 000D | tammy_room | interior_morning | 2D_PAN+BOOK | 3840x1080 | `production/backgrounds/plates/ep01/000D/EP01_000D_BG_v001.png` | `production/backgrounds/plates/ep01/000D/EP01_000D_BOOK_v001.png` | CAM_000D_PAN_WIDE | 18 s lateral PAN across the room; FG garland BOOK faster than BG (密着マルチ) |
-| 000E | tammy_room | interior_morning | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/000E/EP01_000E_BG_v001.png` | - | CAM_000E_DESK_BACK | MS from behind, slow push-in (T.U ~10%) -> 110% overscan |
-| 001R | tammy_room | interior_morning | 2.5D_MULTIPLANE | 2304x1296 | `production/backgrounds/plates/ep01/001R/EP01_001R_BG_v001.png` | `production/backgrounds/plates/ep01/001R/EP01_001R_BOOK_v001.png` | CAM_001R_MS | truck-in 4% + drift 2% L; BG-1 (BG) slower than BG-2 (BOOK) - 120% overscan per e-konte 2.1 |
-| 101 | quezada_room | morning | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/101/EP01_101_BG_v001.png` | `production/backgrounds/plates/ep01/101/EP01_101_BOOK_v001.png` | CAM_101_MS_MIRROR | MS slow push-in on mirror; FG bed/pouch BOOK |
-| 102A | skate_park | morning | 2D_PAN | 3840x1080 | `production/backgrounds/plates/ep01/102A/EP01_102A_BG_v001.png` | - | CAM_102A_PAN_WIDE | Wide->MS tracking pan right as he steps on (pan paper 2x) |
-| 102B | skate_park | morning | 2D_PAN | 1920x2160 | `production/backgrounds/plates/ep01/102B/EP01_102B_BG_v001.png` | - | CAM_102B_LOW_TILT | low angle at bowl lip: PAN up f1-240 / down f241-480 (tall plate) |
-| 103 | record_shop | day | 2.5D_MULTIPLANE | 2400x1080 | `production/backgrounds/plates/ep01/103/EP01_103_BG_v001.png` | `production/backgrounds/plates/ep01/103/EP01_103_BOOK_v001.png` | CAM_103_MS_DRIFT | MS slow drift left; record-crate BOOK parallax vs shelves |
-| 104 | town_street | day | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/104/EP01_104_BG_v001.png` | `production/backgrounds/plates/ep01/104/EP01_104_BOOK_v001.png` | CAM_104_MS_DUTCH | MS dutch 5 deg, slow push-in; parked-car BOOK |
-| 105 | town_street | day | 2D_FIX | 2400x1080 | `production/backgrounds/plates/ep01/105/EP01_105_BG_v001.png` | - | CAM_105_MS_WALL | MS eye-level, slow drift right (slide on wide plate) |
-| 106 | diary_space | - | 2D_PAINTED | 1920x1080 | `production/backgrounds/plates/ep01/106/EP01_106_BG_v001.png` | - | DIARY_PAPER | CU on page, locked - the paper moves, not the camera |
-| 107 | alley_rooftop | golden | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/107/EP01_107_BG_v001.png` | `production/backgrounds/plates/ep01/107/EP01_107_BOOK_v001.png` | CAM_107_ROOF_LOW | Wide->MS low angle; rooftop AC/pipe BOOK; clouds on SKY layer |
-| 108 | skate_park | late_afternoon | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/108/EP01_108_BG_v001.png` | - | CAM_108_HIGH_DOWN | MS high angle down at sketchbook, slow push-in |
-| 109 | town_street | dark_pole | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/109/EP01_109_BG_v001.png` | `production/backgrounds/plates/ep01/109/EP01_109_BOOK_v001.png` | CAM_109_LOW_LAMP | MS low angle, slow push-in, darkness closes in; car BOOK |
-| 110 | record_shop | evening | 2D_FIX | 2400x1080 | `production/backgrounds/plates/ep01/110/EP01_110_BG_v001.png` | - | CAM_110_STAGE_DRIFT | MS drift right (slide on 2400-wide plate); audience parallax is the character/crowd layer, not BG |
-| 111 | town_street | evening | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/111/EP01_111_BG_v001.png` | - | CAM_111_MS_POSTER | MS eye-level push-in on double-take |
-| 112 | town_street | night | 2D_PAN | 1920x1620 | `production/backgrounds/plates/ep01/112/EP01_112_BG_v001.png` | - | CAM_112_PHONE_TILT | CU phone, BG street defocused; tilt up f289-432 (tall plate) |
-| SC02-EST | quickie_mart | morning | 2D_PAN | 2400x1080 | `production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_BG_v001.png` | - | CAM_SC02_EST_WIDE | establishing, slow pan; script Part 1 Sc.2 |
-| SC02-LOT | quickie_mart | morning | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_BG_v001.png` | - | CAM_SC02_LOT_MS | lot / curb ramp lesson MS |
-| SC03-BOWL | skate_park | late_afternoon | 3D_REQUIRED | 2400x1080 | `production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_BG_v001.png` | - | CAM_SC03_BOWL_WIDE | trick run: camera follows rider round the bowl (orbit/travel) -> full 3D toon BG; this plate is the layout still |
-| SC04-ALLEY | alley_rooftop | dark_pole | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_BG_v001.png` | - | CAM_SC04_ALLEY_MOUTH | alley mouth, heckler; red light-body erupts (FX layer) |
-| SC05A-DOOR | town_street | late_afternoon | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_BG_v001.png` | - | CAM_SC05A_DOORWAY | Ozzie at his doorway watching the alley |
+| 000D | tammy_room | interior_morning | 2D_PAN+BOOK | 3840x1080 | `production/backgrounds/plates/ep01/000D/EP01_000D_BG_v002.png` | `production/backgrounds/plates/ep01/000D/EP01_000D_BOOK_v002.png` | CAM_000D_PAN_WIDE | 18 s lateral PAN across the room; FG garland BOOK faster than BG (密着マルチ) |
+| 000E | tammy_room | interior_morning | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/000E/EP01_000E_BG_v002.png` | - | CAM_000E_DESK_BACK | MS from behind, slow push-in (T.U ~10%) -> 110% overscan |
+| 001R | tammy_room | interior_morning | 2.5D_MULTIPLANE | 2304x1296 | `production/backgrounds/plates/ep01/001R/EP01_001R_BG_v002.png` | `production/backgrounds/plates/ep01/001R/EP01_001R_BOOK_v002.png` | CAM_001R_MS | truck-in 4% + drift 2% L; BG-1 (BG) slower than BG-2 (BOOK) - 120% overscan per e-konte 2.1 |
+| 101 | quezada_room | morning | 2.5D_MULTIPLANE | 2560x1440 | `production/backgrounds/plates/ep01/101/EP01_101_BG_v002.png` | `production/backgrounds/plates/ep01/101/EP01_101_BOOK_v002.png` | CAM_101_MS_MIRROR | MS slow push-in on mirror; FG bed/pouch BOOK |
+| 102A | skate_park | morning | 2D_PAN | 3840x1080 | `production/backgrounds/plates/ep01/102A/EP01_102A_BG_v002.png` | - | CAM_102A_PAN_WIDE | Wide->MS tracking pan right as he steps on (pan paper 2x) |
+| 102B | skate_park | morning | 2D_PAN | 1920x2160 | `production/backgrounds/plates/ep01/102B/EP01_102B_BG_v002.png` | - | CAM_102B_LOW_TILT | low angle at bowl lip: PAN up f1-240 / down f241-480 (tall plate) |
+| 103 | record_shop | day | 2.5D_MULTIPLANE | 2400x1080 | `production/backgrounds/plates/ep01/103/EP01_103_BG_v002.png` | `production/backgrounds/plates/ep01/103/EP01_103_BOOK_v002.png` | CAM_103_MS_DRIFT | MS slow drift left; record-crate BOOK parallax vs shelves |
+| 104 | town_street | day | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/104/EP01_104_BG_v002.png` | `production/backgrounds/plates/ep01/104/EP01_104_BOOK_v002.png` | CAM_104_MS_DUTCH | MS dutch 5 deg, slow push-in; parked-car BOOK |
+| 105 | town_street | day | 2D_FIX | 2400x1080 | `production/backgrounds/plates/ep01/105/EP01_105_BG_v002.png` | - | CAM_105_MS_WALL | MS eye-level, slow drift right (slide on wide plate) |
+| 106 | diary_space | - | 2D_PAINTED | 1920x1080 | `production/backgrounds/plates/ep01/106/EP01_106_BG_v002.png` | - | DIARY_PAPER | CU on page, locked - the paper moves, not the camera |
+| 107 | alley_rooftop | golden | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/107/EP01_107_BG_v002.png` | `production/backgrounds/plates/ep01/107/EP01_107_BOOK_v002.png` | CAM_107_ROOF_LOW | Wide->MS low angle; rooftop AC/pipe BOOK; clouds on SKY layer |
+| 108 | skate_park | late_afternoon | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/108/EP01_108_BG_v002.png` | - | CAM_108_HIGH_DOWN | MS high angle down at sketchbook, slow push-in |
+| 109 | town_street | dark_pole | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/109/EP01_109_BG_v002.png` | `production/backgrounds/plates/ep01/109/EP01_109_BOOK_v002.png` | CAM_109_LOW_LAMP | MS low angle, slow push-in, darkness closes in; car BOOK |
+| 110 | record_shop | evening | 2D_FIX | 2400x1080 | `production/backgrounds/plates/ep01/110/EP01_110_BG_v002.png` | - | CAM_110_STAGE_DRIFT | MS drift right (slide on 2400-wide plate); audience parallax is the character/crowd layer, not BG |
+| 111 | town_street | evening | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/111/EP01_111_BG_v002.png` | - | CAM_111_MS_POSTER | MS eye-level push-in on double-take |
+| 112 | town_street | night | 2D_PAN | 1920x1620 | `production/backgrounds/plates/ep01/112/EP01_112_BG_v002.png` | - | CAM_112_PHONE_TILT | CU phone, BG street defocused; tilt up f289-432 (tall plate) |
+| SC02-EST | quickie_mart | morning | 2D_PAN | 2400x1080 | `production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_BG_v002.png` | - | CAM_SC02_EST_WIDE | establishing, slow pan; script Part 1 Sc.2 |
+| SC02-LOT | quickie_mart | morning | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_BG_v002.png` | - | CAM_SC02_LOT_MS | lot / curb ramp lesson MS |
+| SC03-BOWL | skate_park | late_afternoon | 3D_REQUIRED | 2400x1080 | `production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_BG_v002.png` | - | CAM_SC03_BOWL_WIDE | trick run: camera follows rider round the bowl (orbit/travel) -> full 3D toon BG; this plate is the layout still |
+| SC04-ALLEY | alley_rooftop | dark_pole | 2.5D_MULTIPLANE | 2112x1188 | `production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_BG_v002.png` | - | CAM_SC04_ALLEY_MOUTH | alley mouth, heckler; red light-body erupts (FX layer) |
+| SC05A-DOOR | town_street | late_afternoon | 2D_FIX | 2112x1188 | `production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_BG_v002.png` | - | CAM_SC05A_DOORWAY | Ozzie at his doorway watching the alley |
+
+## Location library `production/backgrounds/ep01/<location-slug>/` (deposits adopted, one source of truth)
+
+Cuts may deposit a plate they need now; this workstream adopts it here instead of starting a second tree.
+Folder convention from the CUT 101 deposit (PR #8): `bg-*.png` (bottom), `mid-*.png` (light / shadow layers), `fg-*.png` (BOOK, RGBA).
+
+| Cut | Location slug | Plates | Origin | Notes |
+|---|---|---|---|---|
+| CUT 101 (`cut002`) v1 | `ep01/quezada-room-morning/` | `bg-room.png`, `mid-shaft.png`, `mid-shadow.png`, `fg-bed.png` | CUT 101 v1 deposit, `tools/cuts/prepare_cut002.py` (PIL paint), NOT AI_PLATE | kept unchanged so existing cut lookups work |
+| CUT 101 v2 | `ep01/quezada-room-morning/` | `bg-room-v2.png`, `mid-shaft-v2.png`, `mid-shadow-v2.png`, `fg-bed-v2.png` | CUT 101 v2 deposit, `tools/cuts/pipeline_v2/paint_room_v2.py`, NOT AI_PLATE | kept unchanged |
+| CUT 101 BG-lane painted set (**location default**) | `ep01/quezada-room-morning/` | `bg-room-paint-v002.png`, `fg-bed-paint-v002.png` | this workstream: same layout as v2 (window left, posters + candle shelf, chains, mirror back-right, bed FG) rebuilt as a lit 3D set (`tools/bg/sets.py::quezada_room`) + painterly 撮影 post | identical to `plates/ep01/101/EP01_101_{BG,BOOK}_v002.png`; 2560x1440 like the deposit, light shaft baked into BG |

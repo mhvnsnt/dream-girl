@@ -1,4 +1,4 @@
-# DREAM GIRL — Background (美術 / BG) Pipeline v1
+# DREAM GIRL — Background (美術 / BG) Pipeline v2
 
 Owner mandate (2026-11-11): "make the backgrounds, the scenery, however it's done" — to real anime
 industry standard, full production level. This document is the law for the BG lane, alongside
@@ -31,8 +31,8 @@ Blender is found via `$BLENDER`, `../dcc/blender-5.*/blender`, `dcc/…`, `/work
 | Location design | 美術設定 *bijutsu settei* | Line drawings that fix the structure of every recurring place: architecture, room layout, door/window positions, prop sizes — so any angle reads as the same place. Often from location scouting (ロケハン). | `production/backgrounds/locations/<loc>/` floor plan + camera map, built from `tools/bg/sets.py` |
 | Art board | 美術ボード (+ 色変えボード per time of day) | Coloured key paintings that lock palette, light direction, materials, mood; colour design picks character colours *against* these boards. One board per location **and per time of day** (morning, sunset…). | `<loc>_tod_<tod>.jpg` boards + `TOD` palette table in `tools/bg/anime_lib.py` |
 | Layout | レイアウト (LO) / 背景原図 BG genzu | The animator's per-cut layout: camera, framing, character placement, perspective; the BG part is copied as the **BG genzu** (order sheet) to the art studio. BOOK parts are marked separately. | `production/backgrounds/cuts.json` (one entry per cut = the BG order: location, TOD, camera preset, plate size incl. overscan, BOOK yes/no, method) |
-| BG painting | 背景 / 美術 | Each cut's BG painted from LO + settei + board; checked by the art director (美術監督). | `tools/bg/render_plates.py` → `EP01_<cut>_BG_v001.png` |
-| BOOK | ブック | A background element painted on its own sheet and placed **in front of** the character cels (grass, pillars, rocks, multi-layer clouds). Numbered BOOK①②… bottom-up. Abroad it is called an *overlay*. | `EP01_<cut>_BOOK_v001.png` (RGBA), rendered from the set's `BOOK` collection with everything else held out |
+| BG painting | 背景 / 美術 | Each cut's BG painted from LO + settei + board; checked by the art director (美術監督). | `tools/bg/render_plates.py` → `EP01_<cut>_BG_v002.png` |
+| BOOK | ブック | A background element painted on its own sheet and placed **in front of** the character cels (grass, pillars, rocks, multi-layer clouds). Numbered BOOK①②… bottom-up. Abroad it is called an *overlay*. | `EP01_<cut>_BOOK_v002.png` (RGBA), rendered from the set's `BOOK` collection with everything else held out |
 | Photography / compositing | 撮影 | Stacks BG → cels → BOOK, moves layers at different speeds (密着マルチ multiplane), adds light (diffusion/bloom), grading, camera work. | `tools/bg/post.py` (grade/bloom/grain/manga/defocus/dark-pole) + `tools/comp/build_hybrid_shot.py` |
 
 Sources:
@@ -90,32 +90,33 @@ from nothing. The sets are reusable so any cut can be upgraded to 2.5D/3D later 
 script / e-konte ─► cuts.json (BG order per cut: loc, TOD, camera preset, plate size, BOOK, method)
                          │
 tools/bg/sets.py ─► 3D set per location (SET / BOOK / SKY / GLOW collections, CAM_<cut> presets)
-   ▲  anime_lib.py (toon cel ramp + chosen shadow colours, painted gradient, Freestyle ink, sky, clouds)
+   ▲  anime_lib.py (v002 painted-light materials, sky fill, aerial haze, light shafts; v001 cel+ink for manga cuts)
    │  donors/*.glb (CC0 Poly Haven geometry, re-skinned toon)   textures/*.png (procedurally painted)
                          │
 _blender_build.py ─► raw BG pass (BOOK excluded) + raw BOOK pass (all else holdout, RGBA)
                          │
-post.py (撮影) ─► grade + bloom + grain | manga_bw | defocus | dark_pole
+post.py (撮影) ─► expose + Kuwahara brushwork + grade + bloom + grain | manga_bw | defocus | dark_pole
                          │
-plates/ep01/<cut>/EP01_<cut>_BG_v001.png, _BOOK_v001.png, _preview.jpg
+plates/ep01/<cut>/EP01_<cut>_BG_v002.png, _BOOK_v002.png, _preview.jpg
 INDEX.md + plates.json (cut → files, consumed by cut builders) + SHA256SUMS + PROVENANCE.md
 ```
 
-### 3.1 Anime BG look recipe (anime_lib.toon)
-- Every surface is an **Emission** shader fed by `Diffuse → Shader to RGB → ColorRamp` (2-tone cel split with a
-  narrow eased edge) mixing a **lit colour** and an **explicitly chosen shadow colour** (TOD shadow tint, cool/violet
-  by day, magenta-violet at golden hour, near-black violet for the dark pole) — Guilty Gear's "colours are picked,
-  not computed" rule. No AO, no normal maps, Standard view transform (no Filmic/AgX curve).
-- Low-frequency object-space noise + a vertical value falloff on every material so flats read as **painted gradients**
-  (BG painters never fill flat).
-- **Freestyle ink** (silhouette / border / crease / contour) in a tinted line colour per TOD, only on the SET
-  collection (sky, clouds, glows excluded). Detail density (Junji Ito) is carried by geometry: record spines, garlands,
-  plush stitching proxies, chains, fire escapes.
-- **Painted sky**: camera-ray-only gradient world + painted cumulus cards (`textures/cloud_<tod>_*.png`, built by
-  `paint_textures.py`: painter's-order puffs, 3 picked tones + rim), stars for night.
-- **撮影 post** (`post.py`): saturation + soft S-curve, shadows pulled toward the TOD hue, bloom (threshold → blur →
-  screen), fixed-seed paper grain; `manga_bw` (auto-levelled 4-band screentone + Sobel ink) for the B&W opening;
-  `defocus` for CU plates; `dark_pole` crush for the Ito / Ghoul / Psycho-Pass light grammar (style only, no setting change).
+### 3.1 Anime BG look recipe — v002 "TV BG" look (owner quality bar 2026-11-11)
+Owner bar: *professional TV-anime BG quality — painterly detail, real lighting/atmosphere, readable perspective;
+not graphic flat shapes, not dark boxy rooms.* v001 (cel ramp + Freestyle ink on every edge) read as graphic
+flats, so v002 changes the recipe. What studios actually do, and how the code follows it:
+
+| Studio practice (source) | v002 implementation |
+|---|---|
+| BG painters paint **light**, not outlines: BGs carry no ink lines; lines belong to the cels. Value + colour temperature do the drawing (美術ボード per time of day). (§1.1 sources; Shinkai paint-over breakdown, mclelun) | `anime_lib._paint_mat`: every surface is a Principled BSDF lit by **real lights** — a warm sun/window key + a coloured sky fill (cool shadow side comes from the sky colour, i.e. picked per TOD), EEVEE ray-traced GI + soft shadows. Freestyle is **off** for colour plates (kept only for the manga B&W opening 000D/000E). |
+| Brushwork: flat-brush patches, never CG gradients or photo texture | Two-scale value mottling + warm/cool hue drift + directional brush streak noise in every material, plus **CC0 Poly Haven surface detail** (value-only, `TEXMAP`), then Blender's built-in **anisotropic Kuwahara** compositor node in-render (`_blender_build.paint_compositor`) that turns render noise/gradients/photo detail into flat brush patches with clean edges (filter: https://en.wikipedia.org/wiki/Kuwahara_filter); RGBA BOOK layers get the box-Kuwahara in `post.painterly`. |
+| Readable perspective: board-by-board floors, skirting, crown, window/door casings, shelves — the BG layout's perspective lines | `plank_floor`, `wall_x_with_window` (a real opening, so the sun lands on the floor/back wall), `window_dressing` (frame, sill, gathered curtain folds, rod), skirting/crown/door casings, clutter (books, shoes, clothes, lamp donors). |
+| Atmosphere is added in 撮影: 透過光/入射光 (light shafts), diffusion, flare; light layers are screen-blended with a gradient falloff from the source; depth info drives BG blur (泉津井陽一 in https://www.filmart.co.jp/pickup/25113/ ; https://mapdate.net/post-0055/ ; diffusion/glow: https://fantasist.org/anime-techniques/e-08/) | `light_shaft`: additive prism from each window along the sun direction, fading with distance and toward its edges (撮影-style 光線, not a volume sim); bloom/diffusion + grain in `post.py`; exteriors get **aerial perspective** (distance haze mixed in the shader by camera distance toward the TOD horizon colour). |
+| Distant city/skyline: painted window rhythm, value lifted toward the sky | `toon(..., facade=(glass, cell_w, cell_h))` paints a window grid procedurally on far blocks; foliage = many smooth, lumpy leaf clumps (displaced) instead of faceted icospheres. |
+| Exposure set per board, not per light count; one grade per time of day shared by every cut | `post.expose`: per-TOD white point; then the **Dream Girl LUT** `library/dg/DG_<tod>.cube` (our grade + the owner-approved cape-jones 33³ base LUT at a pinned mix). Fill light = CC0 HDRI per TOD, tinted to the board. See `docs/production/LOOK-LIBRARY.md` (required library for all lanes). |
+
+v001 (cel ramp + ink) is still selectable (`--style cel`) and is what the manga B&W cuts use. The v001 plates
+remain in git history.
 
 ### 3.2 Overscan law
 A plate keeps the 1920×1080 frame's pixel density: `plate_px / 1920` multiplies the sensor, so 2304×1296 = 120%
@@ -127,7 +128,7 @@ interior_night — each has sky top/horizon, sun colour/elevation/azimuth, lit t
 set. `build_set.py --list` shows which TODs each location carries.
 
 ### 3.4 Labels
-All plates are `BLENDER_PLATE` (rendered from repo sets) or `PROCEDURAL_2D_PLATE`. **No `AI_PLATE` exists in v1.**
+All plates are `BLENDER_PLATE` (rendered from repo sets) or `PROCEDURAL_2D_PLATE`. **No `AI_PLATE` exists (v001 or v002).**
 Posters in the sets are **STAND-IN generic art** (we do not paint licensed JJK / Naruto / K-pop art); the #BEAUWAY
 poster is a graphic stand-in with the face left blank for the character lane.
 

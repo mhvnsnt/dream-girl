@@ -6,6 +6,7 @@ grain:   fixed-seed paper grain (1-2%) so flat areas read as painted, not CG
 modes:   colour (default) | manga_bw (B&W manga screentone, opening cuts 000A-000F)
          | defocus (CU plates with BG out of focus) | dark_pole (Ito/Ghoul darkness, 2D way)
 """
+import os
 import numpy as np
 from PIL import Image, ImageFilter
 
@@ -69,7 +70,47 @@ def dark_pole(a):
     deep = np.array([0.05, 0.02, 0.07], np.float32)
     return np.clip(deep + (a - deep)*(crush/np.maximum(lum, 1e-3)), 0, 1)
 
-def process(src, dst, mode="colour", tod="day", bloom_k=0.20):
+def kuwahara(a, r):
+    """Box Kuwahara (4-quadrant) - flattens texture into brush-like patches while keeping edges: the
+    'painted poster-colour' surface of a hand BG instead of CG gradients."""
+    from scipy.ndimage import uniform_filter
+    k = int(max(2, r)) + 1
+    lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    best_v = None; out = np.empty_like(a)
+    for oy in (-(k//2), (k-1)//2):
+        for ox in (-(k//2), (k-1)//2):
+            m = uniform_filter(lum, k, origin=(oy, ox)); m2 = uniform_filter(lum*lum, k, origin=(oy, ox))
+            v = m2 - m*m
+            mc = np.stack([uniform_filter(a[..., c], k, origin=(oy, ox)) for c in range(3)], -1)
+            if best_v is None:
+                best_v = v; out[:] = mc
+            else:
+                sel = v < best_v; best_v = np.where(sel, v, best_v); out[sel] = mc[sel]
+    return out
+
+def expose(a, tod):
+    tgt = {"night": 0.80, "interior_night": 0.85, "dark_pole": None, "evening": 0.95}.get(tod, 0.97)
+    if tgt is None: return a
+    lum = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    p = float(np.percentile(lum, 98.0))
+    g = float(np.clip(tgt / max(p, 1e-3), 0.7, 1.3 if tod in ("golden", "evening") else 1.6))
+    return np.clip(a * g, 0, 1.2)
+
+def painterly(a, scale):
+    a = kuwahara(a, 3*scale)
+    a = kuwahara(a, 2*scale)
+    soft = _blur(a, 1.2*scale)
+    return np.clip(a + 0.6*(a - soft), 0, 1)   # re-crisp the patch edges like a flat brush
+
+SHADOW_HUE = {"golden": (0.55, 0.30, 0.60), "evening": (0.40, 0.25, 0.60), "night": (0.15, 0.15, 0.40),
+              "dark_pole": (0.20, 0.05, 0.12), "interior_night": (0.30, 0.18, 0.55)}
+
+def grade_paint(a, tod):
+    """v002 colour grade (pointwise -> bakeable into DG_<tod>.cube)."""
+    sh = SHADOW_HUE.get(tod, (0.42, 0.40, 0.72))
+    return grade(a, shadow_tint=sh, sat=(1.22 if tod not in ("night", "dark_pole") else 1.08) * 1.12, contrast=0.16)
+
+def process(src, dst, mode="colour", tod="day", bloom_k=0.20, style="paint"):
     im = Image.open(src); has_a = im.mode == "RGBA"
     alpha = np.asarray(im.split()[3], np.float32)/255.0 if has_a else None
     a = np.asarray(im.convert("RGB"), np.float32)/255.0
@@ -79,7 +120,17 @@ def process(src, dst, mode="colour", tod="day", bloom_k=0.20):
     if mode == "manga_bw":
         a = manga_bw(a, scale=max(scale, 0.5))
     else:
-        a = grade(a, shadow_tint=sh, sat=1.22 if tod not in ("night", "dark_pole") else 1.08)
+        if style == "paint":
+            if not has_a: a = expose(a, tod)
+            # brushwork is done in-render by Blender's anisotropic Kuwahara compositor node (_blender_build.paint_compositor);
+            # BOOK layers (RGBA) skip it there, so they get the scipy box-Kuwahara here for a matching surface
+            if has_a: a = painterly(np.clip(a, 0, 1), max(scale, 0.5))
+        if style == "paint":
+            import lut as _lut
+            p = _lut.dg_path(tod)
+            a = _lut.apply(np.clip(a, 0, 1), p) if os.path.exists(p) else grade_paint(a, tod)   # DG LUT = grade + base LUT
+        else:
+            a = grade(a, shadow_tint=sh, sat=1.22 if tod not in ("night", "dark_pole") else 1.08)
         if mode == "dark_pole" or tod == "dark_pole":
             a = dark_pole(a)
         if not has_a:

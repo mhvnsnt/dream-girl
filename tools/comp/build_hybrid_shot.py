@@ -9,7 +9,7 @@ Needs the cut's plates (python3 tools/bg/render_plates.py <cut>) - built automat
 Writes production/comp/hybrid_shot_template/:
   HYBRID_SHOT_TEMPLATE_<cut>.blend   open in Blender 5.2 - PROJECTOR_* camera, SHOT_CAM, PROJ_BG/PROJ_BOOK
                                      materials, CHAR_* (rig link or STAND-IN), CONTACT_SHADOW
-  EP01_<cut>_hybrid_<move>_v001.mp4  1920x1080 / 24 fps H.264
+  EP01_<cut>_hybrid_<move>_v002.mp4  1920x1080 / 24 fps H.264
   EP01_<cut>_hybrid_<move>_check_*.png  check frames (first / mid / last)
 """
 import argparse, json, os, shutil, subprocess, sys, tempfile
@@ -38,7 +38,7 @@ def main():
         plates = json.load(open(plates_p))
     shot = SHOTS[a.cut]; os.makedirs(OUT, exist_ok=True)
     w, h = map(int, a.res.split("x"))
-    tag = f"EP01_{a.cut}_hybrid_{a.move}_v001"
+    tag = f"EP01_{a.cut}_hybrid_{a.move}_v002"
     with tempfile.TemporaryDirectory() as td:
         cfg = {"plate": plates[a.cut], "mark": shot["mark"], "frames": shot["frames"], "move": shot["moves"][a.move],
                "rig": a.rig, "rig_collection": a.rig_collection, "res": [w, h], "frames_dir": td,
@@ -56,6 +56,19 @@ def main():
         n = shot["frames"]
         for f in (1, n//2, n):
             shutil.copy(os.path.join(td, f"f_{f:04d}.png"), os.path.join(OUT, f"{tag}_check_f{f:03d}.png"))
+        # integration measurers vendored from the owner's finish-gate repo (advisory numbers, owner judges)
+        md = os.path.join(td, "masks"); os.makedirs(md)
+        for fn in sorted(os.listdir(td)):
+            if fn.startswith("m_"): shutil.move(os.path.join(td, fn), os.path.join(md, fn))
+        sys.path.insert(0, os.path.join(HERE, "vendor", "finish_gate"))
+        from pathlib import Path
+        import integration_grade, shadow_match
+        rep = {"tool_source": "mhvnsnt/finish-gate@247a41f2bb28 tools/ (vendored: tools/comp/vendor/finish_gate)", "status": status}
+        for nm, mod in (("integration_grade", integration_grade), ("shadow_match", shadow_match)):
+            try: rep[nm] = mod.analyse(Path(mp4), Path(td) / f"scr_{nm}", md)
+            except Exception as e: rep[nm] = {"error": str(e)}
+        json.dump(rep, open(os.path.join(OUT, f"{tag}_integration_report.json"), "w"), indent=1)
+        print("integration report", json.dumps(rep)[:600])
     print(status); print("wrote", os.path.relpath(mp4, ROOT))
 
 if __name__ == "__main__":

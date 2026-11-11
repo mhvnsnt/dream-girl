@@ -12,7 +12,7 @@ from mathutils import Vector
 argv = sys.argv[sys.argv.index("--")+1:]
 cfg = json.loads(argv[0])
 P = cfg["plate"]; tod = P["tod"]; loc = P["location"]
-A.STATE["tod"] = tod
+A.STATE["tod"] = tod; A.STATE["style"] = cfg.get("style", "paint")   # geometry must match the plate's build style
 sc = A.reset(); A.world_sky()
 cams = sets.LOCATIONS[loc](tod)
 proj = bpy.data.objects[P["camera"]]
@@ -62,6 +62,8 @@ def proj_mat(name, img_path, use_alpha):
 bg_m = proj_mat("PROJ_BG", os.path.join(ROOT, P["bg"]), False)
 book_m = proj_mat("PROJ_BOOK", os.path.join(ROOT, P["book"]), True) if P.get("book") else None
 # projection proxy = the set's own layout geometry (3DLO). SKY gets a far backdrop card inside the frustum.
+for ob in list(bpy.data.objects):   # 撮影 light layers / volumes are already baked into the plate: drop their geometry
+    if "SHAFT" in ob.name or ob.name.startswith("ROOM_AIR"): bpy.data.objects.remove(ob)
 for ob in list(bpy.data.objects):
     if ob.type not in ("MESH", "CURVE", "FONT"): continue
     cname = ob.users_collection[0].name if ob.users_collection else ""
@@ -101,7 +103,8 @@ try:
 except Exception:
     pass
 
-# ---------------- character: rig link or STAND-IN
+# ---------------- character: rig link or STAND-IN (characters are cel-shaded even when the BG is the painted v002 look)
+A.STATE["style"] = "cel"
 mark = Vector(cfg["mark"]); face = math.atan2(*(Vector((start.x - mark.x, start.y - mark.y)).yx)) if False else math.atan2(start.y - mark.y, start.x - mark.x)
 char_objs = []
 rig = cfg.get("rig")
@@ -186,5 +189,14 @@ sc["dg_hybrid_status"] = status
 if cfg.get("save"):
     bpy.ops.wm.save_as_mainfile(filepath=cfg["save"], compress=True, relative_remap=True)
 if cfg.get("render", True):
+    bpy.ops.render.render(animation=True)
+    # character matte pass (finish-gate measurers need per-frame character masks): character only, transparent film
+    keep = set(char_objs) | {o for o in bpy.data.objects if o.parent and o.parent.name == "CHAR_STANDIN_ROOT"}
+    for o in bpy.data.objects:
+        if o.type in ("MESH", "CURVE", "FONT", "EMPTY") and o not in keep and o.name != "CHAR_STANDIN_ROOT":
+            o.hide_render = True
+    sc.render.film_transparent = True; sc.render.image_settings.color_mode = "RGBA"
+    sc.eevee.taa_render_samples = 1
+    sc.render.filepath = cfg["frames_dir"] + "/m_"
     bpy.ops.render.render(animation=True)
 print("HYBRID_STATUS", status)

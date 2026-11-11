@@ -1,7 +1,7 @@
 {
  "000D": {
-  "bg": "production/backgrounds/plates/ep01/000D/EP01_000D_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/000D/EP01_000D_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/000D/EP01_000D_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/000D/EP01_000D_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/000D/EP01_000D_preview.jpg",
   "size": [
    3840,
@@ -16,7 +16,7 @@
   "label": "BLENDER_PLATE"
  },
  "000E": {
-  "bg": "production/backgrounds/plates/ep01/000E/EP01_000E_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/000E/EP01_000E_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/000E/EP01_000E_preview.jpg",
   "size": [
@@ -32,8 +32,8 @@
   "label": "BLENDER_PLATE"
  },
  "001R": {
-  "bg": "production/backgrounds/plates/ep01/001R/EP01_001R_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/001R/EP01_001R_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/001R/EP01_001R_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/001R/EP01_001R_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/001R/EP01_001R_preview.jpg",
   "size": [
    2304,
@@ -48,12 +48,12 @@
   "label": "BLENDER_PLATE"
  },
  "101": {
-  "bg": "production/backgrounds/plates/ep01/101/EP01_101_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/101/EP01_101_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/101/EP01_101_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/101/EP01_101_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/101/EP01_101_preview.jpg",
   "size": [
-   2112,
-   1188
+   2560,
+   1440
   ],
   "location": "quezada_room",
   "tod": "morning",
@@ -64,7 +64,7 @@
   "label": "BLENDER_PLATE"
  },
  "102A": {
-  "bg": "production/backgrounds/plates/ep01/102A/EP01_102A_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/102A/EP01_102A_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/102A/EP01_102A_preview.jpg",
   "size": [
@@ -80,7 +80,7 @@
   "label": "BLENDER_PLATE"
  },
  "102B": {
-  "bg": "production/backgrounds/plates/ep01/102B/EP01_102B_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/102B/EP01_102B_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/102B/EP01_102B_preview.jpg",
   "size": [
@@ -96,8 +96,8 @@
   "label": "BLENDER_PLATE"
  },
  "103": {
-  "bg": "production/backgrounds/plates/ep01/103/EP01_103_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/103/EP01_103_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/103/EP01_103_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/103/EP01_103_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/103/EP01_103_preview.jpg",
   "size": [
    2400,
@@ -112,8 +112,8 @@
   "label": "BLENDER_PLATE"
  },
  "104": {
-  "bg": "production/backgrounds/plates/ep01/104/EP01_104_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/104/EP01_104_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/104/EP01_104_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/104/EP01_104_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/104/EP01_104_preview.jpg",
   "size": [
    2112,
@@ -128,7 +128,7 @@
   "label": "BLENDER_PLATE"
  },
  "105": {
-  "bg": "production/backgrounds/plates/ep01/105/EP01_105_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/105/EP01_105_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/105/EP01_105_preview.jpg",
   "size": [
@@ -144,7 +144,7 @@
   "label": "BLENDER_PLATE"
  },
  "106": {
-  "bg": "production/backgrounds/plates/ep01/106/EP01_106_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/106/EP01_106_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/106/EP01_106_preview.jpg",
   "size": [
@@ -160,8 +160,8 @@
   "label": "PROCEDURAL_2D_PLATE"
  },
  "107": {
-  "bg": "production/backgrounds/plates/ep01/107/EP01_107_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/107/EP01_107_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/107/EP01_107_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/107/EP01_107_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/107/EP01_107_preview.jpg",
   "size": [
    2112,
@@ -176,7 +176,7 @@
   "label": "BLENDER_PLATE"
  },
  "108": {
-  "bg": "production/backgrounds/plates/ep01/108/EP01_108_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/108/EP01_108_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/108/EP01_108_preview.jpg",
   "size": [
@@ -192,8 +192,8 @@
   "label": "BLENDER_PLATE"
  },
  "109": {
-  "bg": "production/backgrounds/plates/ep01/109/EP01_109_BG_v001.png",
-  "book": "production/backgrounds/plates/ep01/109/EP01_109_BOOK_v001.png",
+  "bg": "production/backgrounds/plates/ep01/109/EP01_109_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/109/EP01_109_BOOK_v002.png",
   "preview": "production/backgrounds/plates/ep01/109/EP01_109_preview.jpg",
   "size": [
    2112,
@@ -208,7 +208,7 @@
   "label": "BLENDER_PLATE"
  },
  "110": {
-  "bg": "production/backgrounds/plates/ep01/110/EP01_110_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/110/EP01_110_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/110/EP01_110_preview.jpg",
   "size": [
@@ -224,7 +224,7 @@
   "label": "BLENDER_PLATE"
  },
  "111": {
-  "bg": "production/backgrounds/plates/ep01/111/EP01_111_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/111/EP01_111_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/111/EP01_111_preview.jpg",
   "size": [
@@ -240,7 +240,7 @@
   "label": "BLENDER_PLATE"
  },
  "112": {
-  "bg": "production/backgrounds/plates/ep01/112/EP01_112_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/112/EP01_112_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/112/EP01_112_preview.jpg",
   "size": [
@@ -256,7 +256,7 @@
   "label": "BLENDER_PLATE"
  },
  "SC02-EST": {
-  "bg": "production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_preview.jpg",
   "size": [
@@ -272,7 +272,7 @@
   "label": "BLENDER_PLATE"
  },
  "SC02-LOT": {
-  "bg": "production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_preview.jpg",
   "size": [
@@ -288,7 +288,7 @@
   "label": "BLENDER_PLATE"
  },
  "SC03-BOWL": {
-  "bg": "production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_preview.jpg",
   "size": [
@@ -304,7 +304,7 @@
   "label": "BLENDER_PLATE"
  },
  "SC04-ALLEY": {
-  "bg": "production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_preview.jpg",
   "size": [
@@ -320,7 +320,7 @@
   "label": "BLENDER_PLATE"
  },
  "SC05A-DOOR": {
-  "bg": "production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_BG_v001.png",
+  "bg": "production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_BG_v002.png",
   "book": null,
   "preview": "production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_preview.jpg",
   "size": [

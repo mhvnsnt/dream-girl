@@ -44,7 +44,7 @@ TOD = {
                       shadow=(0.26,0.18,0.42), lit=(0.70,0.58,0.92), line=(0.06,0.02,0.10), ambient=0.0, clouds="night", haze=(0.4,0.2,0.6), haze_k=0.10, stars=True),
 }
 
-STATE = {"tod": "day", "mats": {}}
+STATE = {"tod": "day", "mats": {}, "style": "paint"}  # style: "paint" (v002 TV-BG look) | "cel" (v001 toon/ink, kept for manga B&W cuts)
 
 def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -56,6 +56,16 @@ def reset():
     sc.eevee.shadow_resolution_scale = 1.0
     sc.view_settings.view_transform = "Standard"
     sc.view_settings.look = "None"
+    if STATE.get("style") == "paint":
+        ee = sc.eevee
+        for k, v in (("use_raytracing", True), ("ray_tracing_method", "SCREEN"), ("fast_gi_method", "GLOBAL_ILLUMINATION"),
+                     ("use_fast_gi", True), ("fast_gi_distance", 2.5), ("volumetric_tile_size", "4"),
+                     ("volumetric_samples", 64), ("use_volumetric_shadows", True), ("volumetric_end", 60.0),
+                     ("shadow_ray_count", 2), ("shadow_step_count", 8)):
+            try: setattr(ee, k, v)
+            except Exception as e: print("eevee setting skipped", k, e)
+        try: ee.ray_tracing_options.resolution_scale = "2"
+        except Exception: pass
     sc.render.resolution_x, sc.render.resolution_y = 1920, 1080
     sc.render.film_transparent = False
     sc.render.fps = 24
@@ -78,9 +88,133 @@ def _in(node, ident):
 def _out(node, ident="Result_Color"):
     return next(o for o in node.outputs if o.identifier == ident)
 
-def toon(name, base, shadow=None, paint=0.10, grad=0.12, edge=0.03, split=0.33, emit_boost=1.0, unlit=False, img=None):
-    """Anime BG material. base: (r,g,b) lit colour before TOD tint. shadow: explicit shadow colour or None (TOD tint)."""
-    key = (name, tuple(round(x,3) for x in base), STATE["tod"], img)
+FOG = {"k": 0.0, "color": (1,1,1)}
+LIB = os.path.join(ROOT, "production", "backgrounds", "library")
+_PIN = json.load(open(os.path.join(ROOT, "tools", "bg", "library.json")))
+# Dream Girl material map: which vendored CC0 texture carries surface detail for which painted material.
+# (regex on material name, Poly Haven asset, detail strength). The painted base colour is kept; the texture only
+# modulates value/hue around its own mean, then Kuwahara turns it into brushwork.
+import re as _re
+TEXMAP = [
+    (r"^(Q_FLOOR|T_FLOOR|floor_wood|rs_floor|plank)", "wood_floor", 0.55),
+    (r"^(q_wall|wall_pink|rs_wall|pwall)", "painted_plaster_wall", 0.35),
+    (r"^(q_ceil|rs_ceil|wall_pink2|q_out_house|stoop)", "plastered_wall_04", 0.30),
+    (r"^(concrete|coping|ramp|walk|curb|alley_ground)", "concrete_floor_worn_001", 0.55),
+    (r"^(asphalt|road)", "asphalt_02", 0.55),
+    (r"^(brick|gwall)", "red_brick_03", 0.60),
+    (r"^(wall_|parapet|fascia|far_bld|cap)", "plastered_wall_04", 0.35),
+    (r"^(shed|shed_door|fence)", "corrugated_iron_02", 0.45),
+]
+_TEXMEAN = {}
+def _tex_for(name):
+    for rx, asset, k in TEXMAP:
+        if _re.match(rx, name):
+            pth = os.path.join(LIB, "textures", f"{asset}_diff_1k.jpg")
+            if os.path.exists(pth): return pth, _PIN["textures"][asset]["scale_m"], k
+    return None
+
+def _paint_mat(m, N, L, out, base, shadow, paint, grad, img, emit_boost, facade=None):
+    """v002 'TV BG' material: lit by real lights (sun / window / practicals + coloured sky fill),
+    painterly value+hue mottling at two scales, directional brush streaks, vertical value falloff,
+    aerial-perspective haze mixed in by camera distance. Brushwork is finished in post (Kuwahara)."""
+    for n in list(N):
+        if n != out: N.remove(n)
+    tc = N.new("ShaderNodeTexCoord")
+    def noise(scale, detail, vec=None, stretch=None):
+        nz = N.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = scale
+        nz.inputs["Detail"].default_value = detail; nz.inputs["Roughness"].default_value = 0.6
+        src = tc.outputs["Object"]
+        if stretch:
+            mp = N.new("ShaderNodeMapping"); mp.inputs["Scale"].default_value = stretch
+            L.new(src, mp.inputs["Vector"]); src = mp.outputs["Vector"]
+        L.new(src, nz.inputs["Vector"]); return nz
+    def rng(sock, a, b, lo=0.3, hi=0.7):
+        r = N.new("ShaderNodeMapRange"); r.inputs["From Min"].default_value = lo; r.inputs["From Max"].default_value = hi
+        r.inputs["To Min"].default_value = a; r.inputs["To Max"].default_value = b; r.clamp = True
+        L.new(sock, r.inputs["Value"]); return r.outputs["Result"]
+    def mul(a, b):
+        x = N.new("ShaderNodeMath"); x.operation = "MULTIPLY"
+        for i, v in enumerate((a, b)):
+            if isinstance(v, (int, float)): x.inputs[i].default_value = v
+            else: L.new(v, x.inputs[i])
+        return x.outputs[0]
+    pk = max(paint, 0.06)
+    broad = rng(noise(0.9, 2.0).outputs["Fac"], 1 - pk*1.4, 1 + pk*0.9)
+    brush = rng(noise(4.0, 1.0, stretch=(1.0, 1.0, 2.5)).outputs["Fac"], 1 - pk*0.35, 1 + pk*0.25)
+    geo = N.new("ShaderNodeNewGeometry"); sep = N.new("ShaderNodeSeparateXYZ"); L.new(geo.outputs["Position"], sep.inputs[0])
+    vg = rng(sep.outputs["Z"], 1.0 - max(grad, 0.10), 1.0, 0.0, 3.0)
+    val = mul(mul(broad, brush), vg)
+    # hue drift: warm <-> cool versions of the base, painted in big patches
+    hue = rng(noise(0.5, 1.0).outputs["Fac"], 0.0, 1.0, 0.35, 0.65)
+    hm = N.new("ShaderNodeMix"); hm.data_type = "RGBA"
+    _in(hm, "A_Color").default_value = (min(1, base[0]*1.06), base[1]*1.0, base[2]*0.90, 1)
+    _in(hm, "B_Color").default_value = (base[0]*0.92, base[1]*0.98, min(1, base[2]*1.08), 1)
+    L.new(hue, _in(hm, "Factor_Float"))
+    cm = N.new("ShaderNodeMix"); cm.data_type = "RGBA"; cm.blend_type = "MULTIPLY"; _in(cm, "Factor_Float").default_value = 1
+    L.new(_out(hm), _in(cm, "A_Color")); L.new(val, _in(cm, "B_Color")); col_ = _out(cm)
+    alpha = None
+    tx = _tex_for(m.name)
+    if tx and STATE.get("library", True):
+        pth, scale_m, k = tx
+        img_ = bpy.data.images.load(pth, check_existing=True)
+        if pth not in _TEXMEAN:
+            px = list(img_.pixels[:]) if img_.size[0] * img_.size[1] < 2_000_000 else []
+            _TEXMEAN[pth] = (sum(px[0::4]) + sum(px[1::4]) + sum(px[2::4])) / max(1, 3 * len(px) / 4) if px else 0.5
+        mp2 = N.new("ShaderNodeMapping"); mp2.inputs["Scale"].default_value = (1/scale_m, 1/scale_m, 1/scale_m)
+        L.new(tc.outputs["Object"], mp2.inputs["Vector"])
+        t2 = N.new("ShaderNodeTexImage"); t2.image = img_; t2.projection = "BOX"; t2.projection_blend = 0.25
+        L.new(mp2.outputs["Vector"], t2.inputs["Vector"])
+        nrm = N.new("ShaderNodeMix"); nrm.data_type = "RGBA"; nrm.blend_type = "DIVIDE"; _in(nrm, "Factor_Float").default_value = 1
+        bwt = N.new("ShaderNodeRGBToBW"); L.new(t2.outputs["Color"], bwt.inputs[0])   # value detail only: hue stays the board's
+        L.new(bwt.outputs[0], _in(nrm, "A_Color")); m_ = max(_TEXMEAN[pth], 0.05); _in(nrm, "B_Color").default_value = (m_, m_, m_, 1)
+        det = N.new("ShaderNodeMix"); det.data_type = "RGBA"; det.blend_type = "MULTIPLY"; _in(det, "Factor_Float").default_value = k
+        L.new(col_, _in(det, "A_Color")); L.new(_out(nrm), _in(det, "B_Color")); col_ = _out(det)
+    if facade:
+        wc, cw, ch = facade
+        geo2 = N.new("ShaderNodeNewGeometry"); sp = N.new("ShaderNodeSeparateXYZ"); L.new(geo2.outputs["Position"], sp.inputs[0])
+        ad = N.new("ShaderNodeMath"); ad.operation = "ADD"; L.new(sp.outputs["X"], ad.inputs[0]); L.new(sp.outputs["Y"], ad.inputs[1])
+        cb = N.new("ShaderNodeCombineXYZ"); L.new(ad.outputs[0], cb.inputs["X"]); L.new(sp.outputs["Z"], cb.inputs["Y"])
+        br = N.new("ShaderNodeTexBrick"); br.offset = 0.0; br.squash = 1.0
+        br.inputs["Scale"].default_value = 1.0; br.inputs["Brick Width"].default_value = cw; br.inputs["Row Height"].default_value = ch
+        br.inputs["Mortar Size"].default_value = min(cw, ch)*0.32; br.inputs["Mortar Smooth"].default_value = 0.1
+        br.inputs["Color1"].default_value = (*wc, 1); br.inputs["Color2"].default_value = (wc[0]*0.8, wc[1]*0.85, wc[2]*0.95, 1)
+        br.inputs["Bias"].default_value = 0.0
+        L.new(cb.outputs[0], br.inputs["Vector"])
+        # mortar (= wall) keeps the painted wall colour, bricks (= windows) take the glass colour
+        fm = N.new("ShaderNodeMix"); fm.data_type = "RGBA"
+        L.new(br.outputs["Fac"], _in(fm, "Factor_Float")); L.new(br.outputs["Color"], _in(fm, "A_Color")); L.new(col_, _in(fm, "B_Color"))
+        col_ = _out(fm)
+    if img:
+        t = N.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(img, check_existing=True); t.extension = "CLIP"
+        im = N.new("ShaderNodeMix"); im.data_type = "RGBA"; im.blend_type = "MULTIPLY"; _in(im, "Factor_Float").default_value = 1
+        L.new(col_, _in(im, "A_Color")); L.new(t.outputs["Color"], _in(im, "B_Color")); col_ = _out(im)
+    bs = N.new("ShaderNodeBsdfPrincipled")
+    L.new(col_, bs.inputs["Base Color"])
+    bs.inputs["Roughness"].default_value = 0.82
+    try: bs.inputs["Specular IOR Level"].default_value = 0.25
+    except Exception: pass
+    shader = bs.outputs[0]
+    if emit_boost and emit_boost > 1.0:   # self-lit surfaces (screens, signs) keep a share of emission
+        try:
+            L.new(col_, bs.inputs["Emission Color"]); bs.inputs["Emission Strength"].default_value = (emit_boost - 1.0)
+        except Exception: pass
+    if FOG["k"] > 0:
+        cd = N.new("ShaderNodeCameraData")
+        f = N.new("ShaderNodeMath"); f.operation = "MULTIPLY"; f.inputs[1].default_value = -FOG["k"]
+        L.new(cd.outputs["View Distance"], f.inputs[0])
+        e = N.new("ShaderNodeMath"); e.operation = "EXPONENT"; L.new(f.outputs[0], e.inputs[0])
+        inv = N.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 0.92; L.new(e.outputs[0], inv.inputs[1])
+        cl = N.new("ShaderNodeClamp"); L.new(inv.outputs[0], cl.inputs["Value"])
+        he = N.new("ShaderNodeEmission"); he.inputs["Color"].default_value = (*FOG["color"], 1); he.inputs["Strength"].default_value = 1.0
+        ms = N.new("ShaderNodeMixShader"); L.new(cl.outputs[0], ms.inputs[0]); L.new(shader, ms.inputs[1]); L.new(he.outputs[0], ms.inputs[2])
+        shader = ms.outputs[0]
+    L.new(shader, out.inputs["Surface"])
+    return m
+
+def toon(name, base, shadow=None, paint=0.10, grad=0.12, edge=0.03, split=0.33, emit_boost=1.0, unlit=False, img=None, facade=None):
+    """Anime BG material. base: (r,g,b) lit colour before TOD tint. shadow: explicit shadow colour or None (TOD tint).
+    facade: (window_rgb, cell_w_m, cell_h_m) paints a window grid procedurally (paint style only) - distant buildings."""
+    key = (name, tuple(round(x,3) for x in base), STATE["tod"], img, facade)
     if key in STATE["mats"]: return STATE["mats"][key]
     p = TOD[STATE["tod"]]
     m = bpy.data.materials.new(name)
@@ -108,6 +242,10 @@ def toon(name, base, shadow=None, paint=0.10, grad=0.12, edge=0.03, split=0.33, 
     L.new(nz.outputs["Fac"], nmap.inputs["Value"])
     mul = N.new("ShaderNodeMath"); mul.operation = "MULTIPLY"
     L.new(nmap.outputs["Result"], mul.inputs[0]); L.new(gmap.outputs["Result"], mul.inputs[1])
+    if STATE.get("style") == "paint" and not unlit:
+        m = _paint_mat(m, N, L, out, base, shadow, paint, grad, img, emit_boost, facade)
+        STATE["mats"][key] = m
+        return m
     if unlit:
         mix_fac = None
         cmix = N.new("ShaderNodeMix"); cmix.data_type = "RGBA"; cmix.blend_type = "MULTIPLY"
@@ -262,11 +400,61 @@ def donor(name, loc, rot=(0,0,0), scale=1.0, tint=None, collection="SET", height
 # ---------------------------------------------------------------- lights / world / sky
 def sun(strength=4.0, angle_deg=2.0):
     p = TOD[STATE["tod"]]
+    if STATE.get("style") == "paint": strength *= 0.62   # real-light exposure (cel ramp ignored absolute level)
     ld = bpy.data.lights.new("SUN", "SUN"); ld.energy = strength; ld.angle = math.radians(angle_deg)
     ld.color = p["sun"]
     ob = bpy.data.objects.new("SUN", ld); bpy.context.scene.collection.objects.link(ob)
     ob.rotation_euler = Euler((math.radians(90 - p["sun_e"]), 0, math.radians(p["sun_a"])), "XYZ")
     return ob
+
+def room_air(center, size, density=0.012, color=(1,1,1), anisotropy=0.55):
+    """Interior atmosphere: a low-density scatter volume so window/sun light draws visible shafts (光線)."""
+    bpy.ops.mesh.primitive_cube_add(size=1, location=center); ob = bpy.context.active_object
+    ob.name = "ROOM_AIR"; ob.scale = size
+    m = bpy.data.materials.new("room_air"); m.use_nodes = True; nt = m.node_tree
+    for n in list(nt.nodes): nt.nodes.remove(n)
+    o = nt.nodes.new("ShaderNodeOutputMaterial"); v = nt.nodes.new("ShaderNodeVolumePrincipled")
+    v.inputs["Density"].default_value = density; v.inputs["Color"].default_value = (*color, 1)
+    v.inputs["Anisotropy"].default_value = anisotropy
+    nt.links.new(v.outputs[0], o.inputs["Volume"]); ob.data.materials.append(m)
+    _link(ob, "GLOW"); return ob
+
+def light_shaft(name, corners, direction, length, color=(1.0,0.85,0.6), strength=0.35):
+    """撮影-style light shaft (光線): additive, fading prism extruded from an opening along the sun direction.
+    Studios add these in photography as a separate light layer rather than simulating volumes."""
+    import bmesh
+    d = Vector(direction).normalized()
+    me = bpy.data.meshes.new(name); bm = bmesh.new()
+    a = [bm.verts.new(Vector(c)) for c in corners]; b = [bm.verts.new(Vector(c) + d*length) for c in corners]
+    n = len(corners)
+    for i in range(n):
+        bm.faces.new((a[i], a[(i+1)%n], b[(i+1)%n], b[i]))
+    bm.normal_update(); bm.to_mesh(me); bm.free()
+    uv = me.uv_layers.new(name="fade")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            vi = me.loops[li].vertex_index; uv.data[li].uv = (0.0 if vi < n else 1.0, 0.0)
+    ob = bpy.data.objects.new(name, me); bpy.context.scene.collection.objects.link(ob)
+    m = bpy.data.materials.new(name + "_mat"); m.use_nodes = True; nt = m.node_tree
+    for x in list(nt.nodes): nt.nodes.remove(x)
+    o = nt.nodes.new("ShaderNodeOutputMaterial"); uvn = nt.nodes.new("ShaderNodeUVMap"); uvn.uv_map = "fade"
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ"); nt.links.new(uvn.outputs[0], sep.inputs[0])
+    mr = nt.nodes.new("ShaderNodeMapRange"); mr.inputs["To Min"].default_value = strength; mr.inputs["To Max"].default_value = 0.0
+    nt.links.new(sep.outputs["X"], mr.inputs["Value"])
+    e = nt.nodes.new("ShaderNodeEmission"); e.inputs["Color"].default_value = (*color, 1)
+    lw = nt.nodes.new("ShaderNodeLayerWeight"); lw.inputs["Blend"].default_value = 0.5
+    inv = nt.nodes.new("ShaderNodeMath"); inv.operation = "SUBTRACT"; inv.inputs[0].default_value = 1.0
+    nt.links.new(lw.outputs["Facing"], inv.inputs[1])
+    pw = nt.nodes.new("ShaderNodeMath"); pw.operation = "POWER"; pw.inputs[1].default_value = 2.5; nt.links.new(inv.outputs[0], pw.inputs[0])
+    mm = nt.nodes.new("ShaderNodeMath"); mm.operation = "MULTIPLY"
+    nt.links.new(mr.outputs["Result"], mm.inputs[0]); nt.links.new(pw.outputs[0], mm.inputs[1])
+    nt.links.new(mm.outputs[0], e.inputs["Strength"])
+    tr = nt.nodes.new("ShaderNodeBsdfTransparent"); ad = nt.nodes.new("ShaderNodeAddShader")
+    nt.links.new(e.outputs[0], ad.inputs[0]); nt.links.new(tr.outputs[0], ad.inputs[1]); nt.links.new(ad.outputs[0], o.inputs["Surface"])
+    try: m.surface_render_method = "BLENDED"; m.use_backface_culling = False
+    except Exception: pass
+    me.materials.append(m); ob.visible_shadow = False
+    return _link(ob, "GLOW")
 
 def point(name, loc, energy, color=(1,0.9,0.8), radius=0.1, kind="POINT"):
     ld = bpy.data.lights.new(name, kind); ld.energy = energy; ld.color = color
@@ -290,11 +478,28 @@ def world_sky(ambient=0.15):
     mr = N.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = -0.05; mr.inputs["From Max"].default_value = 0.55
     L.new(sep.outputs["Z"], mr.inputs["Value"])
     ramp = N.new("ShaderNodeValToRGB"); cr = ramp.color_ramp; cr.interpolation = "EASE"
-    cr.elements[0].color = (*p["sky_hor"],1); cr.elements[1].color = (*p["sky_top"],1)
+    hor = p["sky_hor"]
+    if STATE.get("style") == "paint":   # painted skies keep colour down to the horizon
+        hor = tuple(0.35*hor[i] + 0.65*p["sky_top"][i] for i in range(3))
+        mr.inputs["From Max"].default_value = 0.30
+    cr.elements[0].color = (*hor,1); cr.elements[1].color = (*p["sky_top"],1)
     cr.elements[0].position = 0.0; cr.elements[1].position = 1.0
     L.new(mr.outputs["Result"], ramp.inputs[0])
     bg_cam = N.new("ShaderNodeBackground"); L.new(ramp.outputs["Color"], bg_cam.inputs["Color"])
+    if STATE.get("style") == "paint":   # coloured sky fill = the cool shadow side of a TV BG (shadow colour comes from the sky)
+        ambient = p.get("fill", 0.55)
     bg_amb = N.new("ShaderNodeBackground"); bg_amb.inputs["Color"].default_value = (*p["sky_top"],1); bg_amb.inputs["Strength"].default_value = ambient
+    STATE["amb_node"] = bg_amb
+    hdr = next((os.path.join(LIB, "hdri", f"{k}_{v['res']}.hdr") for k, v in _PIN["hdri"].items() if STATE["tod"] in v["tods"]), None)
+    if STATE.get("style") == "paint" and hdr and os.path.exists(hdr) and STATE.get("library", True):
+        # vendored CC0 HDRI = the fill/bounce light's colour + directional variation; tinted 50% toward the board's sky
+        env = N.new("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(hdr, check_existing=True)
+        nrmz = N.new("ShaderNodeMix"); nrmz.data_type = "RGBA"; nrmz.blend_type = "MULTIPLY"; _in(nrmz, "Factor_Float").default_value = 0.5
+        L.new(env.outputs["Color"], _in(nrmz, "A_Color")); _in(nrmz, "B_Color").default_value = (*[min(1.0, c*1.6) for c in p["sky_top"]], 1)
+        clampc = N.new("ShaderNodeMix"); clampc.data_type = "RGBA"; clampc.clamp_result = True; _in(clampc, "Factor_Float").default_value = 0.0
+        L.new(_out(nrmz), _in(clampc, "A_Color"))   # clamp the HDRI's sun hot-spot: our own sun lamp is the key
+        L.new(_out(clampc), bg_amb.inputs["Color"])
+        STATE["hdri"] = os.path.basename(hdr)
     mix = N.new("ShaderNodeMixShader"); L.new(lp.outputs["Is Camera Ray"], mix.inputs[0])
     L.new(bg_amb.outputs[0], mix.inputs[1]); L.new(bg_cam.outputs[0], mix.inputs[2])
     L.new(mix.outputs[0], out.inputs["Surface"])
