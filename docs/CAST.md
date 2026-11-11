@@ -1020,3 +1020,6 @@ janae-vanenburg-gir__d52__wai.webp: ACCEPTED — 'a bit better' than the d45, sa
 ## NEW CHARACTER — TUSAKOREAN (owner identification, 2026-11-11 11:49 CT) + PUFFCON RECLASSIFICATION
 Owner on the two 'puffcon' portraits (#13 d45, #14 d52): 'That's not her — that can be another character — that's this Korean — she bought some of the belt buckles and products from Janae and promoted and supports her... That's TusaKorean.'
 => RECLASSIFIED: janae-vanenburg-puffcon__d45/d52__wai.webp are NOT Janae portraits. They are the FIRST ART of TUSAKOREAN — a Korean supporter of Janae who bought her belt buckles/products, wore and promoted them (the source photo is TusaKorean at PuffCon wearing Janae's resin heart buckle). The cast-refs source photo filed as 'janae-vanenburg-puffcon' is MISLABELED — it pictures TusaKorean, not Janae (the parent's earlier 'face off-spec' flag is resolved: it was never her). TusaKorean enters the cast as a character in Janae's orbit (customer/promoter/supporter); the branch NOTES.md line treating puffcon as a Janae portrait is superseded by this entry.
+
+## NAME CORRECTION — TISAKOREAN (owner, 2026-11-11 11:50 CT)
+The character's name is spelled TISAKOREAN. The 'TusaKorean' spelling in the entry above is superseded — TISAKOREAN is the name of record everywhere (files, sheets, credits).
