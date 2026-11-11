@@ -20,3 +20,39 @@ border elements (present in the source itself) — needs a tighter re-crop for c
 Cross tattoo drifts (appears on chest in the blue d52) at this fidelity.
 
 No owner approval implied — curation happens in the main chat.
+
+---
+
+# EXPANSION — Tammy, remaining crops + full-scene portrait framings (2026-11-11)
+
+Owner order 2026-11-11 10:27 CT: more AI Horde portraits of Tammy's different
+photos, same proven recipe (WAI-NSFW-illustrious-SDXL img2img, denoise 0.45 AND
+0.52 per source, 832x1152, cfg 6, steps 30, k_euler_a, karras, clip_skip 2,
+nsfw:false, censor_nsfw:false; warm brown skin locked; "nude" never appears in
+prompts — it returns black censor placeholders).
+
+Sources: the 9 Phase 2 input crops the hero set did not use (crop-lead-1,
+crop-blue-1, body-black-2, body-ref-blue-birthday, crop-black-goth-2022,
+crop-blonde-2023, crop-pink-bunny-2023, crop-pink-bunny-2024,
+crop-pink-catears-2022) + portrait framings cropped from 5 full-scene photos
+(scene-red-hearttop-full, scene-blue-plush-full, scene-blue-filigree-full,
+scene-black-skullbikini-mirror, scene-black-skullbikini-full).
+28 files = 14 sources x {d45, d52}. (Upload 1000183062 was a Facebook profile-page
+screenshot with no photo of her in it — skipped, recorded in the lane checkpoint.
+The six spicy photos are the separate spicy-portraits/ set, not this one.)
+
+Lane eye-check verdicts (vs source photos, 2026-11-11): all 28 are real anime
+portraits in her likeness — winged liner, igari blush, glossy lips, per-source
+hair color preserved; skin warm brown throughout (crop-lead-1's source is
+filter-lightened, so that pair lands medium warm brown — the lightest of the set,
+still brown); screenshot UI successfully excluded everywhere, incl. the FB
+screenshot sources; the bunny-hat pair keeps her wink/tongue-out attitude; the
+plush pair keeps the Kakashi plush.
+FLAGS (honest): (1) the model repeatedly INVENTS a small cross tattoo near the
+navel/hip on the skull-bikini portraits (body-black-2 pair, scene-black-
+skullbikini-full pair) — her real cross tattoo is the under-eye one; treat the
+navel cross as a model artifact. (2) Room backgrounds keep the sources' poster
+walls with gibberish text — set dressing, not UI/watermarks. (3) crop-lead-1's
+source wears a thin necklace; the model swapped in a cross pendant.
+
+No owner approval implied — he gates in the main chat.
