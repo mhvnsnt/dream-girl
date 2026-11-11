@@ -1,0 +1,19 @@
+CUT 001R — DRAWING COUNT CARD
+Tammy 4-second idle — 24fps — 96 frames — character on twos
+
+CHARACTER (on twos): 48 drawings
+  d01-d48  one drawing per 2 frames (f00-01 ... f94-95)
+  blink: d31 HALF, d32 BLINK, d33 HALF (frames 60-65)
+
+BACKGROUND: 2 layers (diary room)
+  far  — wall + window + poster + shelf + string lights
+  near — floor + rug + plant + desk corner with diary
+  parallax: far +/-4px, near +/-10px against the weight shift
+
+FX: sparkle / petal layer on threes: 32 drawings
+  one FX state per 3 frames (f00-02 ... f93-95)
+
+LIGHT SWEEP: 1 effect, frames 24-47 (soft diagonal band, L->R)
+
+TOTALS: 48 character + 2 BG + 32 FX + 1 sweep = 83 drawings
+COMPOSITE: 96 frames @ 24fps = 4.00 s
