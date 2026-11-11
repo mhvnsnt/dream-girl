@@ -135,3 +135,11 @@ Brown bob, black glasses, orange turtleneck, red skirt, orange knee socks.
   (L2, L3, L4, L5, L6, L7, L8, L13 photos + face refs) and all Janae photos — IN FLIGHT.
 - THIS SWEEP: this inventory + sheets for L7 and L10 only. No portraits produced
   (every look's portraits are covered by a named lane above).
+
+## SWEEP RESULT (2026-11-11, same day)
+- L7 sheet: BUILT by this sweep — `designs/tammy-sheet14-gothfishnet-rigsheet-v1.jpg` (450,683 B, on main).
+- L10 sheet: BUILT by this sweep — `designs/tammy-sheet15-sukunafishnet-rigsheet-v1.jpg` (487,808 B, on main).
+- Portraits produced by this sweep: NONE — per the 10:27 CT consolidation, the spicy lane
+  and the portrait-expansion lane cover every look (see lane map). No look is left uncovered.
+- Gate detail: episodes/ep01/cut001r-tammy-puppet/TAMMY-SWEEP-CHECKPOINT.md.
+- No owner approval is claimed for Sheets 14/15 — the owner gates them in the main chat.
