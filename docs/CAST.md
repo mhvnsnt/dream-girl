@@ -1353,3 +1353,6 @@ Addendum on janae-sheet-puffcon-v1.jpg: 'Love how fat and thick she is from all 
 
 ## JANAE GINGER SHEET — APPROVED AS FAR AS IT GOES (owner, 2026-11-11 12:34 CT, heart reaction)
 janae-sheet-ginger-v1.jpg: hearted — the 3/4 + side + back views stand approved; the FRONT view completion is still owed (one generation with the corrected base-body path).
+
+## JANAE GINGER SHEET — BACK VIEW + CHEETAH PRINT PRAISED (owner, 2026-11-11 12:35 CT)
+On janae-sheet-ginger-v1.jpg: 'Very sexy and thick from the back and I love the cheetah print.' Back view praised; the cheetah/leopard print of the ginger look is a liked element.
