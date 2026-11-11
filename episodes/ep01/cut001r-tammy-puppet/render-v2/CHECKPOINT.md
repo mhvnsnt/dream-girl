@@ -288,3 +288,23 @@ on the same runtime transport failure ~17:06 CT, NOT a work decision)
   (mp4 + contact sheet + count card) + Release zip for the 96 frames (same
   pattern as v1), read back every payload size + SHA. NO owner approval
   claimed — parent re-gates before owner delivery.
+
+## LANDED + VERIFIED + CLEARED (second successor, 2026-11-11 ~17:35 CT)
+- MAIN: PR #11, merge 99cbcc4f, branch cut001r-render-v2 (from main 7d5c0509,
+  commit 42880403). 6/6 files read back from main SHA-IDENTICAL: mp4
+  1,142,909 B dcae615e…, contact-sheet-48.png 4,836,408 B e341d790…,
+  drawing-count-card.png 92,807 B 1ca8632d…, drawing-count-card.txt 929 B
+  6b89be07…, cut001r_render_v2.py 34,420 B 1cad610f…, CHECKPOINT.md 19,549 B
+  cd8dccc7… — path episodes/ep01/cut001r-tammy-puppet/render-v2/.
+- RELEASE cut001r-render-v2: 3/3 assets pull-back hash-verified (downloaded
+  + sha256 matched local): cut001r-frames-96f-v2.zip 119,494,492 B
+  10e1f222…; cut001r-v2-support.zip 75,130,529 B b1d1f21c… (48 drawings +
+  v2 pieces + gate proofs + scripts/logs); cut001r-v2-lane-material.zip
+  4,894,320 B 09e2fa2a… (source-figure crops + v1-kit copies + V4 sheet).
+- CLEAN-AS-YOU-GO (owner order 17:08 CT): cleared local outputs-v2/,
+  both zips, pieces-v2/, verify-v2/, out/, measure grids, horde jobs/logs,
+  extract/assemble scripts, src figures, zooms, v1-kit copies, readback/,
+  pullback/, __pycache__/, 0-byte files — ~375 MB freed. Logged to
+  ~/workspace/agent-ops/disk-cleanup-log.md. KEPT: this CHECKPOINT.md only
+  (identical copy verified on main).
+- DONE. Parent re-gates before owner delivery. No owner approval claimed.
