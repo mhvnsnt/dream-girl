@@ -767,3 +767,9 @@ Showcase rebuilt as v5 (designs/cast-showcase-v5.png) on the corrected cutouts. 
 
 ## JANAE V3 REDOS (2026-11-10 21:55 CT)
 Owner rejected the v2 redos (painted Grok style, generic face — not anime, not the lock). V3 redraws in the locked sheet's anime style + locked face/figure: 4 DONE + parent-verified against the lock — aw0qP (GIR close-up, face dead-on), IyGmh (off-shoulder/jeans), hWwik (full body heart ribbons; nit: claw-long nails on left hand), FXUqe (nightcap; waist a notch slimmer than lock). 3 BLOCKED on the built-in generator — 5crk0, oortX, PusoE — routed to the Phase-2 photo-driven pipeline. Full log: designs/generated-art/NOTES.md.
+
+## SHOWCASE v6 — bottom completions (2026-11-10 22:15 CT)
+Owner, on v5: "fix how Boochie is at his feet at the bottom, fix Tammy at the bottom, fix Terico at the right side still." Findings + fixes:
+- TERICO: stray masthead-swirl curls floated above his head in his cutout (remnant the earlier 3% shave missed). Removed every non-body alpha component — head zone verified clean. His right hand was already restored in the audit round.
+- TAMMY + BOOCHIE: NO sheet version draws their lower legs (checked all six Tammy sheets + both Boochie figures at full size). At the owner's direction their poster figures were COMPLETED with new art in the sheet's own ink style, figures otherwise kept pixel-faithful: Tammy — full legs + black platform boots (designs/tammy-figure-fullbody-v1.png; her v4 sheet cutout remains the cover's figure of record); Boochie — black sneakers under his cuffs, and the redraw also cured his shredded see-through pants (new cutout-boochie.png).
+- Showcase v6: designs/cast-showcase-v6.png — all 7 figures complete head-to-feet, EP.1 badge moved off Boochie's right shoe.
