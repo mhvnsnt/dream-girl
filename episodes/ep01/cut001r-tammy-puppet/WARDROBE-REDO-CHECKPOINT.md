@@ -78,6 +78,30 @@ recorded job IDs / job files (jobs-batch1/2/3, jobs-props) in a later attempt. P
 S7 + S8 Kontext head plates PASSED (panels/head-s7-bob.png, panels/head-s8-velma.png); hair-recolor method
 verified (assets/test-hair-*.png, head-s9-crimson.png, head-s6-platinum.png); assembler + compositor written.
 
+## S8 VELMA — BUILT + LANDED (designs/tammy-wardrobe8-velma-v1.png, 2048x1400)
+Route: built-in generation, image-conditioned on settei chassis + velma photos + quad V3 (the Sheets 10-13
+route). FRONT took 2 attempts: #1 had claw-like hands (rejected), #2 PASS (natural hands, long coffin nails).
+TQ / SIDE / BACK: PASS first attempt each — same woman, exact Velma kit in every view (orange turtleneck,
+red pleated skirt, orange knee socks, dark-red Mary Janes, brown bob + bangs, black square glasses).
+Skin measured on front: thigh (186,122,89)/(170,101,84), hand (193,126,92) — warm brown family, no whitewash.
+Panels: 01 = Kontext Velma head plate (passed earlier) + bald plates from the owner base-body sheet (bare
+ears); 02 = bob front plate (from the gated front view) + back hair mass (from the gated back view);
+03 = turtleneck / skirt / knee socks / Mary Janes / glasses / hand, all extracted from the gated views.
+Residuals (disclosed): hairline sliver of the neighbouring head at the 3/4 bald plate's left edge; sub-2px
+red hem slivers at the turtleneck piece's bottom corners; bald plates are the base-body sheet's blank-face
+plates (by design — rigging bases).
+
+## S7 FISHNET + S6 WITCH — NOT COMPLETED THIS ATTEMPT (route portfolio closed)
+Every route was attempted and is recorded: Horde (the proven uncensored likeness route) submitted all S7/S6
+views, then hit HTTP 429 HARD STOP before retrieval — job IDs preserved in the route log for a later attempt;
+built-in generation is refusal-walled for this content class (S9 front edit refusal is the recorded evidence);
+Kontext redraws full figures (3 recorded failures: S9 x2, S8 x1) and cannot hold a turnaround view; Qwen
+ZeroGPU quota exhausted. Panels already staged for both: S7 head plate PASSED (panels/head-s7-bob.png in lane
+workspace), S6 platinum head recolor verified (assets/head-s6-platinum.png), props jobs submitted pre-429
+(IDs logged). Resume point: retrieve/re-run the logged Horde job files (jobs-batch1.json, jobs-batch2-s6.json,
+jobs-props.json) when Horde access resets, gate per the checkpoint standards (S6 addendum evidence rule),
+then assemble with assemble.py (configs to write from cfg-s8.json pattern).
+
 ## Gate log (per view: verdict + comparison basis)
 S9 FRONT (chassis = settei dress figure):
 - Kontext #1 (seed 4242): FAIL — output reframed/cropped at mid-thigh; invented black lace panty + straps;
