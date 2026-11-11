@@ -16,3 +16,8 @@ Likeness of record: settei pair (tammy-outfit2-*-settei-OWNER-20261111) + rig ki
 
 ## Progress
 - [x] 2026-11-11 ~09:16 CT — checkpoint created. Next: read refs + format sheets with own eyes.
+- [x] Format studied: wardrobe2 (turnaround FRONT/3/4/SIDE/BACK + dashed guides; 01 bald base heads w/ marks: winged liner, inner-highlight, under-eye dot, brow dots, septum+nostril piercings, bare ears; 02 hair layers on ghost heads; 03 deconstructed body + garment pieces + separated hands) + rig kit (phoneme mouths, eye states, 3 hair systems incl. CRIMSON FRINGE — direct ref for sheet 9; note rig-kit base heads wrongly show hoops — banned in outputs).
+- [x] All 8 refs studied own-eyes. Look sheets written into prompts below.
+
+## Route 1 — Gemini connector (one attempt per look) — DONE, DEAD
+- All four looks (velma/witch/fishnet/redhair): `request failed: HTTP Error 403: Forbidden` (gemini_edit.py, gemini-2.5-flash-image, credential attached via surrogate). Consistent with the 2026-11-10 key revocation. Route closed; per law, moving to route 2 without stalling.
