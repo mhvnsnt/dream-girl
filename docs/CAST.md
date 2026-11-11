@@ -1215,3 +1215,9 @@ does NOT merge them:
   2026-10-05 wear + post are directly sourced above).
 - Forehead rose tattoo on either identity: NOT FOUND — see the
   warning in section D.
+
+## TAMMY BATCH RANKING — BLONDE-2023 d45 TOP LIKENESS (owner, 2026-11-11 11:59 CT)
+On crop-blonde-2023__d45__wai.webp (hearted at 11:58): 'This one looks so much like her — it's number 2 favorite or 3, but it's number 1 or 2 in likeness to her.' => Filed TOP-TIER: likeness rank #1-or-#2 of the batch (with blue-1 d45), favorite rank #2-or-#3 (his range, recorded as stated — not forced to one number). Forefront-tier under the FOREFRONT LIKENESS RULE.
+
+## PORTRAIT VERDICT — TAMMY BLONDE-2023 d52 COMPARATIVE ONLY (owner, 2026-11-11 11:59 CT)
+On crop-blonde-2023__d52__wai.webp: 'The other one is way better.' Comparative verdict only — no acceptance given; the d45 is the pair's likeness of record and the d52 is NOT a production likeness unless the owner later says otherwise.
