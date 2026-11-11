@@ -1377,3 +1377,6 @@ Refining the anchor above: 'She doesn't always have the nails in all of them, bu
 
 ## JANAE NAIL VARIETY IN SHEETS — OWNER NOTICED + APPROVED (owner, 2026-11-11 12:45 CT)
 'I see she does have different style nails of various lengths in all ur sheets as well.' => The variety across the production sheets is owner-approved; the nail-sheet lane catalogs her real page styles AND keeps the sheet variety as her style range.
+
+## JANAE NAIL SHEET v1 — BUILT (2026-11-11, owner order 12:38 CT)
+designs/janae-nailsheet-v1.jpg (569,512 B, main merge eb68f245): her real nail styles as swappable character parts, in the wardrobe-sheet format. 8 styles, ALL evidenced, none invented. WORN BY HER: 01 Chrome Swirl Stiletto XL (her profile photo; same design as her 'Back Scratchers' set), 02 GIR Junk Nails XL square (her GIR photo), 03 Natural Bare (mirror + workshop/buckle photos). HER BIG FAT NAILZ SETS (from her label's Instagram @bigfatnailz catalog): 04 Lava Lamp (Jul 2025), 05 Soul Eater (Feb 2026), 06 Y2K Cyber (May 2025), 07 Short Duck Grillz (May 2025), 08 Summer Bloom (Jul 2025). Puffcon photo excluded (subject is FreakyT, not Janae). NO owner verdict yet — he gates it per-file in the main chat.
