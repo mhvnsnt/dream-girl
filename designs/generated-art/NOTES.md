@@ -23,3 +23,13 @@ All Janae generations so far (including the five Invader Zim / Puff Con / green-
 - Output new versions labeled as v2-likeness-fixed.
 
 Files in this folder are the raw generations. Janae ones are outfit/vibe + style references only until likeness is corrected.
+
+## Janae Vanenburg II — v2-likeness-fixed redos (2026-11-10)
+Redone against the owner-locked likeness + figure reference (media-generation-janae-body-outfit-sheet-v1 + locked face close-up sheet): thick curvaceous figure held (large bust, defined waist, wide hips, thick thighs), face matched to the lock (winged liner, full glossy lips, hoops, nose piercing), deep warm brown skin not lightened, each piece's original outfit/pose/background preserved. These supersede the rejected originals (originals kept in place for reference):
+- janae-5crk0-v2-likeness-fixed.webp — supersedes 5crk0.jpg (GIR hat, green-black striped set, black bg, pink ribbons)
+- janae-FXUqe-v2-likeness-fixed.webp — supersedes FXUqe.jpg (striped top + nightcap, pink diary bg)
+- janae-IyGmh-v2-likeness-fixed.webp — supersedes IyGmh.jpg (black off-shoulder top + jeans, pink diary bg)
+- janae-aw0qP-v2-likeness-fixed.webp — supersedes aw0qP.jpg (GIR hat close-up portrait)
+- janae-hWwik-v2-likeness-fixed.webp — supersedes hWwik.jpg (full body stripes + GIR hat, black bg, heart ribbons)
+- janae-oortX-v2-likeness-fixed.webp — supersedes oortX.jpg (back view, striped set, cat-ear hat, pink diary bg)
+- PusoE.jpg (black lace romper) — redo still outstanding: the generation call errored out before producing output; needs a re-run.
