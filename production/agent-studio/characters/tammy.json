@@ -36,12 +36,13 @@
     "Plush bear ninja crossbody bag (Outfit 2)"
   ],
   "forefrontLikeness": [
-    "designs/bootstrap-phase2/altroute/crop-blue-1__d45__wai.webp (owner: #1 best of the portrait batch; branch bootstrap/tammy-phase2)",
-    "designs/bootstrap-phase2/altroute/crop-blonde-2023__d45__wai.webp (top-tier likeness, #1-or-#2)",
-    "designs/bootstrap-phase2/altroute/crop-face-source-closeup__d45__wai.webp (hero set: LOOKS MOST LIKE HER)",
-    "designs/bootstrap-phase2/altroute/crop-face-source-closeup__d52__wai.webp (hero set: COOLEST ANIME STYLE)",
-    "designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg (settei pair = canonical face+body translation proof)",
-    "designs/media-generation-tammy-character-sheet-v4-0-c9cc25d6-663c-4921-a8e5-e4211ec358e6.webp (SHEET OF RECORD V4)"
+    "designs/bootstrap-phase2/altroute/crop-blue-1__d45__wai.webp (owner: #1 best of the portrait batch; copied onto main from branch bootstrap/tammy-phase2 @ 562b397 so the path resolves — not part of the 881151f restore set)",
+    "designs/bootstrap-phase2/altroute/crop-blonde-2023__d45__wai.webp (top-tier likeness, #1-or-#2; same bootstrap copy)",
+    "designs/bootstrap-phase2/altroute/crop-face-source-closeup__d45__wai.webp (hero set: LOOKS MOST LIKE HER; same bootstrap copy)",
+    "designs/bootstrap-phase2/altroute/crop-face-source-closeup__d52__wai.webp (hero set: COOLEST ANIME STYLE; same bootstrap copy)",
+    "designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg (settei pair = canonical face+body translation proof; restored from 881151f^)",
+    "designs/media-generation-tammy-character-sheet-v4-0-c9cc25d6-663c-4921-a8e5-e4211ec358e6.webp (SHEET OF RECORD V4; restored from 881151f^)",
+    "designs/tammy-basebody-OWNER-20261111.jpg (BASE BODY OF RECORD; restored from 881151f^)"
   ],
   "likenessLanguages": [
     "Outfit 2 settei face = a MAIN likeness language for production/settei use",

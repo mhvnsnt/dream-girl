@@ -23,8 +23,9 @@
     "Vinyl records (his hobby)"
   ],
   "forefrontLikeness": [
-    "designs/ (Terico sheet v3 — OWNER LOCKED 2026-11-10 as his design base)",
-    "designs/ (Terico body + outfit sheet v1 — OWNER APPROVED 2026-11-10)"
+    "designs/work/showcase-20261110/src/terico-v3.webp (only file in the restore set whose name is terico-v3; this is a work extract used for the showcase, not confirmed as the full locked v3 character sheet — CAST locked 'Terico sheet v3' on 2026-11-10 11:03 CT but no full-sheet filename was ever committed; restored from 881151f^)",
+    "designs/media-generation-terico-body-outfit-sheet-v1-0-6fd46f75-bac9-4eba-85b8-b640a884027f.webp (Terico body + outfit sheet v1 — OWNER APPROVED 2026-11-10; restored from 881151f^)",
+    "designs/media-generation-terico-character-sheet-v2-0-c41a2df5-c6fe-4025-ba37-751292cf2976.webp (v2 character sheet, superseded by v3 per CAST; restored for completeness from 881151f^)"
   ],
   "likenessLanguages": [
     "Sheet v3 (locked design base)",

@@ -28,7 +28,8 @@
   ],
   "forefrontLikeness": [
     "cast-refs/dion-blackhart-1.jpg (BASE = reference standard)",
-    "designs/ (Dion body + outfit sheet v1 — OWNER APPROVED 2026-11-10; DEADBEAU corrected study v1 — OWNER APPROVED + LOCKED)"
+    "designs/media-generation-dion-character-sheet-v1-0-17e65836-d4e4-4041-ba7e-057d708143c1.webp (Dion character sheet v1 — OWNER APPROVED; restored from 881151f^)",
+    "MISSING_FILE — Dion body + outfit sheet v1 (CAST: OWNER APPROVED 2026-11-10) and DEADBEAU corrected study v1 (CAST: OWNER APPROVED + LOCKED 2026-11-10 16:12 CT) were described in docs/CAST.md but no filename for either was ever committed in this repo's history."
   ],
   "likenessLanguages": [
     "Sheet v1 face (approved; durag/base is the standard)"

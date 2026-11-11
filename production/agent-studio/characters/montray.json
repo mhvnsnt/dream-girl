@@ -24,8 +24,9 @@
     "Quickie Mart cap"
   ],
   "forefrontLikeness": [
-    "designs/ (Montray character sheet v1 — OWNER APPROVED 2026-11-10)",
-    "cast-refs/montray-brooks-fullbody-1.jpg"
+    "designs/media-generation-montray-character-sheet-v1-0-acb4ad4a-def5-42f1-a274-50e18bca7791.webp (Montray character sheet v1 — OWNER APPROVED 2026-11-10; restored from 881151f^)",
+    "cast-refs/montray-brooks-fullbody-1.jpg",
+    "MISSING_FILE — Montray face close-up v1 (CAST: GOOD/ACCEPTABLE, locked as close-up reference) and Montray body + outfit sheet v1 (CAST: presented 2026-11-10, owner verdict pending) were described in docs/CAST.md but no filename for either was ever committed in this repo's history."
   ],
   "likenessLanguages": [
     "Sheet v1 (approved)",
