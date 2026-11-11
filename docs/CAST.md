@@ -1344,3 +1344,6 @@ On janae-sheet-profile-v1.jpg: owner loves the sheer top (with bra and without),
 
 ## JANAE PUFFCON SHEET APPROVED (owner, 2026-11-11 12:33 CT, heart reaction)
 janae-sheet-puffcon-v1.jpg: APPROVED (heart) — the pink-wig/teal-polo/FREAKYT-belt sheet stays in Janae's set as built (the FreakyT-outfit question raised at delivery stands answered by the approval; the stage-performer identity correction in the research record is unaffected).
+
+## JANAE 'FREAKYT TWIN FIT' + TWINS EPISODE CONCEPT (owner, 2026-11-11 12:33 CT)
+On the puffcon sheet: 'I like this for her — FreakyT twin fit. She's not FreakyT, but it's good for her dressed like FreakyT — they can be twins or dressed like twins in an episode.' => The sheet stands as JANAE IN FREAKYT'S OUTFIT (twin fit), and the TWINS / dressed-alike episode concept with Janae + FreakyT is owner-approved story material.
