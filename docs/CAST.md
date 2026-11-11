@@ -872,3 +872,6 @@ All 9 Horde portraits ACCEPTED as show artwork / posters — 'good likenesses, g
 
 ## PHASE 2 PORTRAITS — OWNER RANKINGS, REFINED (2026-11-11 09:31 CT)
 All 9 SAVED/KEPT (already on branch bootstrap/tammy-phase2 + local files). Rankings in the order presented: TIED FOR TOP = face-source d52 and face-source d45 ('number one and number two... tied for the top ones'). BEST PINK = the middle pink (d45 as presented). LEAST LIKED = the middle blue (d45 as presented) — 'too Disney-like, too 3D hyperrealism, but it still looks anime... kind of okay because it kind of looks like her' — kept, ranked last. CURATION GUIDANCE: the face-source set leads the LoRA picks; denoise sweet spot is source-dependent (d45 won on pink, lost on blue); the Disney-drift blue is the quality floor for the grid, not a rejection.
+
+## PHASE 2 PORTRAITS — OWNER RANKINGS, FINAL REFINEMENT (2026-11-11 09:32 CT)
+Supersedes the 'most like her' attribution in the 09:28/09:31 entries. TOP ROW (face-source set) = the best set overall. Within it, as presented: #2 (d45) LOOKS MOST LIKE HER — the likeness champion; #3 (d60) = THE COOLEST ANIME; #1 (d52) stays top tier. BEST PINK reaffirmed: the second/middle one of the bottom pink row (d45 as presented). Least liked stands: middle blue (Disney/3D drift), kept. Curation: face d45 + d52 lead the LoRA set, d60 carried for style range.
