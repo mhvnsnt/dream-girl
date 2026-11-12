@@ -503,9 +503,10 @@ Base-body art is ANATOMICALLY COMPLETE and studied from the person's OWN photos 
 - ROLE: goth-catgirl fan-service, later-episode entrant (EP2/EP3), rival/foil to Tammy.
 - BODY: thick in all the right places — very large bust, narrow cinched waist, wide hips, thick thighs. Never slimmed. Deep warm brown skin, never lightened (skin-tone lock).
 - HAIR: voluminous curly black hair, past shoulders, bangs over her eyes — her silhouette. Eyes are NEVER drawn; hair over eyes is the design, a feature, not a defect.
-- FACE FOCUS: mouth + nose (owner 14:33 CT). Broad smile, white teeth, full lips, broad nose with rounded tip.
+- FACE FOCUS: mouth + nose (owner 14:33 CT). Broad smile, white teeth, full lips, broad nose with rounded tip. CORRECTION (owner 16:21 CT): the nose is BROAD and PROMINENT — draw it, never minimize it; the teeth are DEFINED white teeth in the smile (not a generic white shape); the lips are FULL and PLUMP, never thin.
 - FANGS — YAEBa (owner 15:21 CT, confirmed 15:24 CT): she has visible pointed canine fangs — vampire/cat/dog style, the anime yaeba (八重歯), the fang teeth that show even with the mouth closed. The fangs ARE her mouth focus: her smile always shows them. Binding in every head panel and every view where her mouth shows.
 - REEL LOOK (exactly as worn): black satin corset top, deep plunge, front lacing with eyelets; sheer black lace long bell sleeves with flared cuffs; short black pleated faux-leather mini skirt; sheer black thigh-high stockings; tall black lace-up platform knee-high boots; black spiked choker. NO cat ears (none observed). NO tattoos/piercings (none observed).
 - PERSONA: anime catgirl ("ohayo gozaimasu", "nya", "ara ara", cat-paw poses).
 - LIKENESS REFERENCES (owner-approved 2026-11-11): all three portraits — designs/valerie-portraits/valerie-portrait-1-front.jpg, valerie-portrait-2-closeup.jpg, valerie-portrait-3-catpaws.jpg.
 - SHEETS (in progress): bare-body base sheet first (anatomically complete), then the fully clothed reel-look sheet, then other outfit sheets collected from her actual public content.
+- BACK / ASS: VERY LARGE and ROUND (owner 16:21 CT) — her real back frame (cast-refs/zurihart-milk-reel-back.jpg) is the reference; the back view is measured off it, never slimmed or flattened.
