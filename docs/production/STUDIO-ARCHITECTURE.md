@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.5 — 2026-11-11 ~22:23 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.6 — 2026-11-11 ~22:25 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -63,6 +63,11 @@ light burst X-12 and the sketch-out transition into CUT 000B).**
 22:22 CT — each character gets a vignette in the intro that shows their
 canon; recorded in §10 + docs/CAST.md; built as their cuts come up in
 the fill-in order, CUT 000B cast first — do NOT build them all now).**
+**v2.6 adds the world-building + tone direction (owner direction 22:24
+CT — the world is full of side/background characters; slice of life +
+mischief (Yu Yu Hakusho early-Yusuke energy); powers/shonen eventually,
+NOT the point; tone is binding: drama + life + intimacy first,
+powers/shonen second). Recorded in §10 + docs/BIBLE.md.**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -581,6 +586,14 @@ Each character gets a vignette in the intro that shows their canon, from differe
 4. **Montray** — SKATEBOARDING, doing tricks: KICKFLIPS, hitting the HALF PIPE, an EGGPLANT (trick) on the half pipe, tricks across. Really drawn in, a LOT going on. On a PINK background — a PINK SKATE PARK — and he is BLACK AND WHITE skateboarding across it. Lots of movement and action.
 5. **Tammy** — appears EVERY NOW AND THEN, walking across, HOLDING HER STUFF CLOSE TO HER CHEST, looking NOT VERY SOCIABLE. A recurring quiet moment. (Canon: she is private, she watches people, she draws the people she watches, she never draws herself.)
 6. **General:** these moments give insight into all the different characters and their canon. Different perspectives, different angles, moving cameras, orbiting cameras. The style references (Aeon Flux, JoJo, Afro Samurai) still apply.
+
+### World-building + tone (owner direction 22:24 CT — the show's world and its tone; also in docs/BIBLE.md)
+
+1. **The world is full of characters:** we have named all the main characters. Now we fill in the WORLD with side characters and background characters — like background actors. Different races, different outfits, different jobs, school, college, different life scenarios. The city and the town have people in them. Study anime for how they build a lived-in world (background characters, crowd scenes, school/workplace life).
+2. **Slice of life + mischief:** we follow them around in general life — job stuff, school stuff, college stuff, just life. And mischief and shenanigans — Yu Yu Hakusho style (the early Yusuke delinquent/school-life energy, not the tournament arcs). The characters get into stuff, they mess around, they live.
+3. **Powers + shonen — eventually, NOT the point:** we incorporate some powers and shonen into it eventually (the Stands are already there — Quezada's blue/red light-bodies), but the show is NOT about the powers as much as it is about the DRAMA and the LIFE and the INTIMACY of the characters. The powers are a layer, not the subject. The subject is the people, their relationships, their lives.
+4. **Tone (binding):** drama + life + intimacy first. Powers/shonen second. The show is a diary-pink, Junji Ito-detail, Sanrio-bright world where the characters' inner lives matter most. The action scenes and the powers serve the characters, not the other way around.
+- The side/background characters are built as their scenes come up (do not build them all now — record the direction, then build them in order). The main cast comes first; the world fills in around them.
 
 ### Two-phase build (owner vision 22:14 CT)
 

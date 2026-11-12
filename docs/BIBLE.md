@@ -510,3 +510,16 @@ Base-body art is ANATOMICALLY COMPLETE and studied from the person's OWN photos 
 - LIKENESS REFERENCES (owner-approved 2026-11-11): all three portraits — designs/valerie-portraits/valerie-portrait-1-front.jpg, valerie-portrait-2-closeup.jpg, valerie-portrait-3-catpaws.jpg.
 - SHEETS (in progress): bare-body base sheet first (anatomically complete), then the fully clothed reel-look sheet, then other outfit sheets collected from her actual public content.
 - BACK / ASS: VERY LARGE and ROUND (owner 16:21 CT) — her real back frame (cast-refs/zurihart-milk-reel-back.jpg) is the reference; the back view is measured off it, never slimmed or flattened.
+## WORLD-BUILDING + TONE (owner direction 22:24 CT — the show's world and its tone; also in docs/production/STUDIO-ARCHITECTURE.md §10)
+
+### 1. THE WORLD IS FULL OF CHARACTERS
+We have named all the main characters. Now we fill in the WORLD with side characters and background characters — like background actors. Different races, different outfits, different jobs, school, college, different life scenarios. The city and the town have people in them. Study anime for how they build a lived-in world (background characters, crowd scenes, school/workplace life). The side/background characters are built as their scenes come up (do not build them all now — record the direction, then build them in order). The main cast comes first; the world fills in around them.
+
+### 2. SLICE OF LIFE + MISCHIEF
+We follow them around in general life — job stuff, school stuff, college stuff, just life. And mischief and shenanigans — Yu Yu Hakusho style (the early Yusuke delinquent/school-life energy, not the tournament arcs). The characters get into stuff, they mess around, they live.
+
+### 3. POWERS + SHONEN — EVENTUALLY, NOT THE POINT
+We incorporate some powers and shonen into it eventually (the Stands are already there — Quezada's blue/red light-bodies), but the show is NOT about the powers as much as it is about the DRAMA and the LIFE and the INTIMACY of the characters. The powers are a layer, not the subject. The subject is the people, their relationships, their lives.
+
+### 4. TONE (binding)
+Drama + life + intimacy first. Powers/shonen second. The show is a diary-pink, Junji Ito-detail, Sanrio-bright world where the characters' inner lives matter most. The action scenes and the powers serve the characters, not the other way around.
