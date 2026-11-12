@@ -1666,3 +1666,16 @@ Owner heart-reacted to designs/valerie-portraits/valerie-portrait-1-front.jpg (1
 "She needs fangs like vampire or dog canine teeth like a cat or dog or vampire tho." The anime term is YAEBa (八重歯) — the fang teeth that show even with the mouth closed. Binding design addition: her smile shows visible pointed canine fangs (vampire/cat/dog style) in every head panel and every view where her mouth shows. The fangs ARE her mouth focus (mouth + nose). Approved portraits stay as the likeness base — fangs are a design addition in the sheets, not a portrait redo.
 ## VALERIE — OWNER CORRECTION: NOSE / TEETH / LIPS / ASS (2026-11-11 16:21 CT)
 "A couple things u did not get right about her was the nose and teeth and probably how plump the lips are and u definitely didn't get her ass from the back." Four named fixes, binding in every view, head panel, and both sheets: (1) NOSE — broad, rounded tip, PROMINENT, never minimized/anime-tinied; (2) TEETH — broad smile with DEFINED white teeth + yaeba fangs, not a generic white smile-shape; (3) LIPS — full and plump, never thin; (4) ASS FROM THE BACK — very large and round per her real back frame (new ref cast-refs/zurihart-milk-reel-back.jpg, from his screenshots) — the back view is redone from that frame. New refs: 5 real reel screenshots + the 2 lane renders being corrected. A view that passed its gate without these fixes is not a pass.
+## TAMMY 3D RIG — CANON + OWNER NOTES (2026-11-11)
+- **Canon: "Tammy's v1 self-model, in-universe artwork."** `rig/tammy-3d/tammy_rig_v1.blend`
+  (the first 3D rig) is kept as-is and is canon in the show as Tammy's own early self-portrait
+  3D artwork (she's a fanart artist), which she later upgrades. Owner order, 2026-11-11.
+- The production character rig is **v2** (`rig/tammy-3d/tammy_rig_v2.blend`, PR #9 branch
+  `rig/tammy-3d-anime`), built to the V4 sheet of record and the base-body sheet of record
+  `designs/tammy-basebody-OWNER-20261111.jpg`.
+- **Owner confirmation, Nov 11, 2026: every cast member is an adult.** Dream Girl is a mature
+  show for adults (18+): fan service, some nudity and sexual themes, not explicit. Tammy Fudo
+  is 31. Every character gets an anatomically complete bare-body base under the clothing,
+  built from that character's base-body sheet, kept in its own clearly labelled collection that
+  is off by default, with clothing as swap layers over it and censor controls (steam / light
+  bar / shadow shroud) on the rig.

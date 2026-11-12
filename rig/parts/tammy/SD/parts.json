@@ -1,0 +1,31 @@
+{
+ "character": "tammy",
+ "view": "SD",
+ "source_sheet": "designs/tammy-outfit2-turnaround-settei-OWNER-20261111.jpg",
+ "source_sha256": "177512cc5219d58450bdd997009e401098f22e476d961dc9e7e24f42b7b465ea",
+ "view_box_sheet_px": [
+  1250,
+  95,
+  1470,
+  745
+ ],
+ "paper_rgb": [
+  222.0,
+  209.0,
+  208.0
+ ],
+ "full": {
+  "file": "TAMMY_SD_full.png",
+  "bbox_sheet_px": [
+   1263,
+   108,
+   1455,
+   726
+  ],
+  "sha256": "cb2414647bd557dd380caadd2f2ff69adedfe76a6c1e8b6c696f68d53f9fc6d5",
+  "figure_height_px": 618,
+  "figure_width_px": 192
+ },
+ "parts": [],
+ "status": "FULL-VIEW CUTOUT ONLY (part split for this view not specced yet)"
+}

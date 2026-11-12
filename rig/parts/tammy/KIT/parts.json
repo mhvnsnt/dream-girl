@@ -1,0 +1,268 @@
+{
+ "character": "tammy",
+ "view": "KIT",
+ "source_sheet": "designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg",
+ "note": "re-used, not re-cut: pieces extracted by episodes/ep01/cut001r-tammy-puppet/pieces-v2/build_kit.py",
+ "parts": [
+  {
+   "name": "brows",
+   "file": "TAMMY_KIT_brows.png",
+   "size_px": [
+    470,
+    105
+   ],
+   "pivot_local_px": [
+    235.0,
+    52.5
+   ],
+   "sha256": "5c6243600e4c74b8a4950f9017fb416a1a94a61784046828408dfd96ee183a32"
+  },
+  {
+   "name": "eyes_blink",
+   "file": "TAMMY_KIT_eyes_blink.png",
+   "size_px": [
+    150,
+    110
+   ],
+   "pivot_local_px": [
+    75.0,
+    55.0
+   ],
+   "sha256": "07778253a0019f3a4222341edb328d78951497467579f4cb7789c5e1257b4e74"
+  },
+  {
+   "name": "eyes_half",
+   "file": "TAMMY_KIT_eyes_half.png",
+   "size_px": [
+    245,
+    105
+   ],
+   "pivot_local_px": [
+    122.5,
+    52.5
+   ],
+   "sha256": "a148f542629c67a98ae34419394f4488a4796be517444a0c03ec1b0293c4bdff"
+  },
+  {
+   "name": "eyes_open",
+   "file": "TAMMY_KIT_eyes_open.png",
+   "size_px": [
+    150,
+    105
+   ],
+   "pivot_local_px": [
+    75.0,
+    52.5
+   ],
+   "sha256": "a15a66bfbdfc5288fc33c52441c66adadb0bfcdefdf357761d1fbad0225e0db1"
+  },
+  {
+   "name": "eyes_wink",
+   "file": "TAMMY_KIT_eyes_wink.png",
+   "size_px": [
+    175,
+    110
+   ],
+   "pivot_local_px": [
+    87.5,
+    55.0
+   ],
+   "sha256": "1060872141950e94cc348935afc4aa3ba08d3feef0ae718f190e6dd6e12386ba"
+  },
+  {
+   "name": "hair_back_cobalt",
+   "file": "TAMMY_KIT_hair_back_cobalt.png",
+   "size_px": [
+    200,
+    360
+   ],
+   "pivot_local_px": [
+    100.0,
+    180.0
+   ],
+   "sha256": "08a9c0628bccacea540834f589a99a93d4de6a3baacd9a838b32f6341b07717c"
+  },
+  {
+   "name": "hair_back_crimson",
+   "file": "TAMMY_KIT_hair_back_crimson.png",
+   "size_px": [
+    190,
+    360
+   ],
+   "pivot_local_px": [
+    95.0,
+    180.0
+   ],
+   "sha256": "609a0cc46e80f8c1ceefebf5f5135609471b421345dcaa4f3fb9f029f42ddde2"
+  },
+  {
+   "name": "hair_back_jet",
+   "file": "TAMMY_KIT_hair_back_jet.png",
+   "size_px": [
+    190,
+    360
+   ],
+   "pivot_local_px": [
+    95.0,
+    180.0
+   ],
+   "sha256": "f11aa9c9a867b74e8fce28e63a8c3feba4c035c702fb5be3bb495d408587467a"
+  },
+  {
+   "name": "hair_front_cobalt",
+   "file": "TAMMY_KIT_hair_front_cobalt.png",
+   "size_px": [
+    170,
+    190
+   ],
+   "pivot_local_px": [
+    85.0,
+    95.0
+   ],
+   "sha256": "844f7f8e7137dfb025c9e73dcc863c661c16dcc13155b2e0f724f6aee02b1aab"
+  },
+  {
+   "name": "hair_front_crimson",
+   "file": "TAMMY_KIT_hair_front_crimson.png",
+   "size_px": [
+    150,
+    190
+   ],
+   "pivot_local_px": [
+    75.0,
+    95.0
+   ],
+   "sha256": "3f623d7d7a3ef9126b408fe6c073d26f6cdfbee6ea49e2df1bb80dd033df24e6"
+  },
+  {
+   "name": "hair_front_jet",
+   "file": "TAMMY_KIT_hair_front_jet.png",
+   "size_px": [
+    150,
+    190
+   ],
+   "pivot_local_px": [
+    75.0,
+    95.0
+   ],
+   "sha256": "f364e5990b9708be88e3bc24c97fff779bc7f90a95989aefb353f5b2aa80c773"
+  },
+  {
+   "name": "head_front",
+   "file": "TAMMY_KIT_head_front.png",
+   "size_px": [
+    250,
+    370
+   ],
+   "pivot_local_px": [
+    125.0,
+    185.0
+   ],
+   "sha256": "2811f70fefbaa4790da223c9bc324db93ddfc64123f329270329e2d4a981fdfb"
+  },
+  {
+   "name": "head_front_bare",
+   "file": "TAMMY_KIT_head_front_bare.png",
+   "size_px": [
+    250,
+    370
+   ],
+   "pivot_local_px": [
+    125.0,
+    185.0
+   ],
+   "sha256": "159720829016c560d464e87f424c34ece640f8454e1eef3d2f612d4c7a88090f"
+  },
+  {
+   "name": "mouth_A",
+   "file": "TAMMY_KIT_mouth_A.png",
+   "size_px": [
+    85,
+    70
+   ],
+   "pivot_local_px": [
+    42.5,
+    35.0
+   ],
+   "sha256": "6820ff88cf5f6d31044c553bf88cb2e1f419321b4b5de72996ae04b0c491a1ae"
+  },
+  {
+   "name": "mouth_Closed",
+   "file": "TAMMY_KIT_mouth_Closed.png",
+   "size_px": [
+    90,
+    70
+   ],
+   "pivot_local_px": [
+    45.0,
+    35.0
+   ],
+   "sha256": "392711b530f01f3e712d93675c157b555abb2d5119dfa480561bfbbf8bcb9a76"
+  },
+  {
+   "name": "mouth_E",
+   "file": "TAMMY_KIT_mouth_E.png",
+   "size_px": [
+    85,
+    70
+   ],
+   "pivot_local_px": [
+    42.5,
+    35.0
+   ],
+   "sha256": "40584e0bbdad9084357076536288921f1f699ad677718a37f206c2ae6cddded9"
+  },
+  {
+   "name": "mouth_I",
+   "file": "TAMMY_KIT_mouth_I.png",
+   "size_px": [
+    85,
+    70
+   ],
+   "pivot_local_px": [
+    42.5,
+    35.0
+   ],
+   "sha256": "06ff244086f91f345dc7c142ccd97cee82c5d9027ebb7917cddf92fb366c2679"
+  },
+  {
+   "name": "mouth_O",
+   "file": "TAMMY_KIT_mouth_O.png",
+   "size_px": [
+    90,
+    70
+   ],
+   "pivot_local_px": [
+    45.0,
+    35.0
+   ],
+   "sha256": "adff16d773d0789a3dab9d1da407df6d7bd10403b735e05059bfc0747f19bc16"
+  },
+  {
+   "name": "mouth_Smirk",
+   "file": "TAMMY_KIT_mouth_Smirk.png",
+   "size_px": [
+    105,
+    70
+   ],
+   "pivot_local_px": [
+    52.5,
+    35.0
+   ],
+   "sha256": "fefeb49eac9f55845fdf1a0cea9c7bedb35a7b6260642b34e552fa5689fcd739"
+  },
+  {
+   "name": "mouth_U",
+   "file": "TAMMY_KIT_mouth_U.png",
+   "size_px": [
+    90,
+    70
+   ],
+   "pivot_local_px": [
+    45.0,
+    35.0
+   ],
+   "sha256": "b72d4d4ef8d7febcdf7c1c24bc38e63b1fe782ff9b4abcfc48f9d0bdee746769"
+  }
+ ]
+}

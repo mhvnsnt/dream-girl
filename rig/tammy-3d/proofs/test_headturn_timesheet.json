@@ -1,0 +1,344 @@
+{
+ "fps": 24,
+ "on": "twos",
+ "unique_drawings": 48,
+ "frames": 96,
+ "timeline": [
+  {
+   "frame": 1,
+   "hold": 2,
+   "yaw_deg": 35.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 3,
+   "hold": 2,
+   "yaw_deg": 35.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 5,
+   "hold": 2,
+   "yaw_deg": 35.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 7,
+   "hold": 2,
+   "yaw_deg": 35.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 9,
+   "hold": 2,
+   "yaw_deg": 35.0,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 11,
+   "hold": 2,
+   "yaw_deg": 34.99,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 13,
+   "hold": 2,
+   "yaw_deg": 34.79,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 15,
+   "hold": 2,
+   "yaw_deg": 34.31,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 17,
+   "hold": 2,
+   "yaw_deg": 33.57,
+   "mouth": "E",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 19,
+   "hold": 2,
+   "yaw_deg": 32.57,
+   "mouth": "E",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 21,
+   "hold": 2,
+   "yaw_deg": 31.32,
+   "mouth": "O",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 23,
+   "hold": 2,
+   "yaw_deg": 29.82,
+   "mouth": "O",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 25,
+   "hold": 2,
+   "yaw_deg": 28.09,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 27,
+   "hold": 2,
+   "yaw_deg": 26.14,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 29,
+   "hold": 2,
+   "yaw_deg": 23.99,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 31,
+   "hold": 2,
+   "yaw_deg": 21.65,
+   "mouth": "CLOSED",
+   "eyes": "HALF"
+  },
+  {
+   "frame": 33,
+   "hold": 2,
+   "yaw_deg": 19.14,
+   "mouth": "CLOSED",
+   "eyes": "CLOSED"
+  },
+  {
+   "frame": 35,
+   "hold": 2,
+   "yaw_deg": 16.49,
+   "mouth": "SMILE",
+   "eyes": "CLOSED"
+  },
+  {
+   "frame": 37,
+   "hold": 2,
+   "yaw_deg": 13.71,
+   "mouth": "SMILE",
+   "eyes": "HALF"
+  },
+  {
+   "frame": 39,
+   "hold": 2,
+   "yaw_deg": 10.82,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 41,
+   "hold": 2,
+   "yaw_deg": 7.84,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 43,
+   "hold": 2,
+   "yaw_deg": 4.81,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 45,
+   "hold": 2,
+   "yaw_deg": 1.74,
+   "mouth": "I",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 47,
+   "hold": 2,
+   "yaw_deg": -1.35,
+   "mouth": "I",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 49,
+   "hold": 2,
+   "yaw_deg": -4.42,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 51,
+   "hold": 2,
+   "yaw_deg": -7.47,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 53,
+   "hold": 2,
+   "yaw_deg": -10.45,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 55,
+   "hold": 2,
+   "yaw_deg": -13.35,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 57,
+   "hold": 2,
+   "yaw_deg": -16.15,
+   "mouth": "U",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 59,
+   "hold": 2,
+   "yaw_deg": -18.82,
+   "mouth": "U",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 61,
+   "hold": 2,
+   "yaw_deg": -21.34,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 63,
+   "hold": 2,
+   "yaw_deg": -23.7,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 65,
+   "hold": 2,
+   "yaw_deg": -25.88,
+   "mouth": "A",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 67,
+   "hold": 2,
+   "yaw_deg": -27.86,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 69,
+   "hold": 2,
+   "yaw_deg": -29.61,
+   "mouth": "CLOSED",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 71,
+   "hold": 2,
+   "yaw_deg": -31.14,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 73,
+   "hold": 2,
+   "yaw_deg": -32.43,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 75,
+   "hold": 2,
+   "yaw_deg": -33.46,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 77,
+   "hold": 2,
+   "yaw_deg": -34.24,
+   "mouth": "CLOSED",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 79,
+   "hold": 2,
+   "yaw_deg": -34.74,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 81,
+   "hold": 2,
+   "yaw_deg": -34.98,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 83,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "HAPPY"
+  },
+  {
+   "frame": 85,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 87,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 89,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 91,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 93,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  },
+  {
+   "frame": 95,
+   "hold": 2,
+   "yaw_deg": -35.0,
+   "mouth": "SMILE",
+   "eyes": "OPEN"
+  }
+ ]
+}

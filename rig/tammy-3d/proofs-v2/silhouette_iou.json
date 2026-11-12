@@ -1,0 +1,35 @@
+{
+ "note": "IoU of the orthographic rig silhouette vs the owner settei cutout scaled to the same height (hair top -> sole). 1.0 = identical outline.",
+ "views": {
+  "FR": {
+   "iou": 0.854,
+   "part_coverage_by_rig": {
+    "hair_front": 0.976,
+    "hair_back": 0.971,
+    "pelvis": 0.998,
+    "hand_R": 0.991,
+    "hand_L": 0.99,
+    "lowerarm_R": 0.997,
+    "lowerarm_L": 0.997,
+    "shin_R": 0.969,
+    "shin_L": 0.967,
+    "upperarm_R": 0.996,
+    "upperarm_L": 0.997,
+    "thigh_R": 0.991,
+    "thigh_L": 0.993,
+    "head": 0.999,
+    "neck": 1.0,
+    "torso": 0.997,
+    "foot_R": 0.98,
+    "foot_L": 0.981
+   },
+   "part_note": "fraction of each cut sheet part's pixels covered by the rig silhouette (1.0 = the 3D part fills the 2D part)"
+  },
+  "SD": {
+   "iou": 0.825
+  },
+  "BK": {
+   "iou": 0.864
+  }
+ }
+}

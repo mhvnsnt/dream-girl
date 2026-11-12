@@ -1,0 +1,137 @@
+{
+  "character": "Tammy Fudo (aka Worm Ugly) - Dream Girl",
+  "look": "V4 sheet of record: royal blue long hair + bangs, black off-shoulder cable-knit sweater dress, spiked choker + bat-wing heart choker",
+  "staging_height_m": 1.6,
+  "_height_note": "Height is BLANK on the V4 sheet (not canon). 1.60 m is a labelled STAGING scale only.",
+  "mpfb": {
+    "macro": {
+      "gender": 0.0,
+      "african": 1.0,
+      "asian": 0.0,
+      "caucasian": 0.0,
+      "age": 0.5,
+      "weight": 0.82,
+      "muscle": 0.3,
+      "cupsize": 0.95,
+      "firmness": 0.45,
+      "height": 0.4,
+      "proportions": 0.65
+    },
+    "targets": [
+      [
+        "hip/hip-scale-horiz-incr",
+        0.75
+      ],
+      [
+        "buttocks/buttocks-volume-incr",
+        1.0
+      ],
+      [
+        "legs/l-upperleg-fat-incr",
+        0.95
+      ],
+      [
+        "legs/r-upperleg-fat-incr",
+        0.95
+      ],
+      [
+        "stomach/stomach-pregnant-decr",
+        0.3
+      ],
+      [
+        "arms/measure-upperarm-length-incr",
+        0.6
+      ],
+      [
+        "arms/measure-lowerarm-length-incr",
+        0.6
+      ],
+      [
+        "hands/l-hand-scale-incr",
+        0.3
+      ],
+      [
+        "hands/r-hand-scale-incr",
+        0.3
+      ],
+      [
+        "torso/torso-scale-depth-incr",
+        0.35
+      ],
+      [
+        "torso/measure-bust-circ-incr",
+        0.45
+      ]
+    ],
+    "_targets_note": "arm length / hand / torso depth / bust / buttocks raised after the per-view silhouette check against the owner settei (rig/tammy-3d/proofs/ortho_silhouette_check.jpg)"
+  },
+  "head_scale": 1.16,
+  "colors_srgb": {
+    "skin_lit": [
+      0.665,
+      0.52,
+      0.452
+    ],
+    "skin_shadow": [
+      0.47,
+      0.34,
+      0.29
+    ],
+    "skin_deep": [
+      0.36,
+      0.24,
+      0.205
+    ],
+    "hair_lit": [
+      0.19,
+      0.3,
+      0.66
+    ],
+    "hair_shadow": [
+      0.1,
+      0.16,
+      0.4
+    ],
+    "hair_highlight": [
+      0.38,
+      0.506,
+      0.902
+    ],
+    "dress_lit": [
+      0.11,
+      0.102,
+      0.114
+    ],
+    "dress_shadow": [
+      0.047,
+      0.043,
+      0.055
+    ],
+    "metal_lit": [
+      0.82,
+      0.82,
+      0.86
+    ],
+    "metal_shadow": [
+      0.45,
+      0.45,
+      0.5
+    ],
+    "heart_pink": [
+      0.93,
+      0.6,
+      0.7
+    ],
+    "outline": [
+      0.1,
+      0.06,
+      0.07
+    ],
+    "blush": [
+      0.86,
+      0.42,
+      0.45
+    ],
+    "_sampled_from": "skin: V4 sheet forehead/neck/thigh average (lit) and upper-chest shade (shadow); dress: V4 dress; hair: V4 royal blue"
+  }
+}

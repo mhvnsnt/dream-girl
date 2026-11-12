@@ -1,0 +1,121 @@
+{
+  "units": "kit head px (250x370 owner head crop)",
+  "texels_per_px": 8.0,
+  "source": "v3 vector face art (tools/rig/v3/draw_face_v3.py), measured from the V4 sheet of record; mouths = owner kit (designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg), except CLOSED redrawn from the V4 lips by K05",
+  "eyes": {
+    "states": [
+      "OPEN",
+      "HALF",
+      "CLOSED",
+      "HAPPY",
+      "SURPRISED",
+      "WINK"
+    ],
+    "derived": [],
+    "cols": 3,
+    "rows": 2,
+    "cell_px": [
+      83.75,
+      60.0
+    ],
+    "centre_R_screen_left": [
+      80.0,
+      152.0
+    ],
+    "centre_L_screen_right": [
+      170.0,
+      152.0
+    ],
+    "iris": {
+      "radius_px": 15.5,
+      "centre_offset_px": [
+        -0.5,
+        -2.0
+      ],
+      "colour_srgb": [
+        0.42,
+        0.42,
+        0.46
+      ],
+      "derived": "vector iris: V4 glossy grey, limbal ring, pupil, two sparkles"
+    },
+    "iris_cell_px": 35.65,
+    "note": "all six eye states drawn as vector line work (v3); WINK = CLOSED on the screen-right eye"
+  },
+  "brows": {
+    "states": [
+      "NEUTRAL",
+      "CONFIDENT",
+      "RAISED"
+    ],
+    "cols": 3,
+    "rows": 1,
+    "cell_px": [
+      70.0,
+      30.0
+    ],
+    "centre_R_screen_left": [
+      76.0,
+      122.0
+    ],
+    "centre_L_screen_right": [
+      174.0,
+      122.0
+    ]
+  },
+  "mouths": {
+    "states": [
+      "CLOSED",
+      "A",
+      "E",
+      "I",
+      "O",
+      "U",
+      "SMILE"
+    ],
+    "cols": 4,
+    "rows": 2,
+    "cell_px": [
+      70.0,
+      40.0
+    ],
+    "centre": [
+      125.0,
+      229.0
+    ],
+    "rhubarb": {
+      "A": "CLOSED",
+      "B": "I",
+      "C": "E",
+      "D": "A",
+      "E": "O",
+      "F": "U",
+      "G": "I",
+      "H": "E",
+      "X": "CLOSED"
+    },
+    "rhubarb_stand_ins": {
+      "G": "F/V has no owner drawing yet -> I (teeth on lip read)",
+      "H": "L has no owner drawing yet -> E"
+    }
+  },
+  "nose": {
+    "box_px": [
+      98,
+      172,
+      152,
+      214
+    ],
+    "note": "owner kit nose drawing incl. septum ring + nostril stud, skin keyed out"
+  },
+  "marks": {
+    "box_px": [
+      0,
+      0,
+      250,
+      370
+    ],
+    "contents": "blush (cheeks + nose bridge), cross tattoo + face gems on her RIGHT (screen-left) per V4 sheet",
+    "note": "vector shapes placed by reading the V4 sheet; not copied pixels"
+  }
+}
