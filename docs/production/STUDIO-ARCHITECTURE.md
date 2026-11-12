@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.6 — 2026-11-11 ~22:00 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.7 — 2026-11-11 ~22:02 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -19,6 +19,8 @@ first couple for CUT 000A, owner confirms movement, then couples of 2–3).**
 the show now; authored art carries it) + the delivery fix (report each
 couple the moment it is gated, no batching) + the stale-clone lesson
 (lanes fetch origin / use the real panels).**
+**v1.7 adds the rotation-frames fix (owner correction 22:01 CT — the
+L-07 → L-08 180-degree turn needs 3–4 rotation inbetweens, no jumps).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -440,6 +442,13 @@ This generated frame-by-frame work is how we BUILD the show now, but the end goa
 
 The intro's blue↔pink alternating nails are ACCEPTED, even fun. The owner's words: do not trip about it during the intro — it can be fun that the nails are changing color non-canonically and inconsistently, because it is happening consistently in a PATTERN (blue to pink to blue to pink), so it is kind of cool. **Do NOT "fix" them, do NOT regenerate frames to correct the nails, do NOT slow the work to enforce nail consistency in the intro.** The lane's "acceptable drift" note is superseded by this: it is not drift, it is the pattern. The general consistency gate (skin tone, rings, likeness) still stands for the rest of the show and for other details — but the intro nail alternation is a feature now, not a failure.
 
+### Rotation frames — no 180-degree jumps (owner correction 22:01 CT)
+
+The L-07 → L-08 jump is too abrupt. In L-07 the book is OPEN and FACING TOWARDS her (pages, handwriting visible). In L-08/L-09 the book is FACING AWAY (back cover, pages fanned up). The book flipped 180 degrees with NO transition showing HOW it got from the front to the back — it just jumps, and it looks weird. **A 180-degree turn with no inbetweens is a jump, not animation. Do not skip the rotation.**
+- **Fix:** add 3–4 rotation inbetweens between L-07 and L-08 (R-01–R-04): front-facing open book → turning (pages edge-on, spine turning, ~90 degrees) → back cover coming into view → back-facing fanned book (L-08). Each one a different angle in the turn, so the rotation reads as a smooth turn, not a teleport.
+- **Delivery:** report the rotation frames a couple at a time (R-01/R-02 first, then R-03/R-04) as soon as they are gated, so the owner confirms the turn reads. Then continue (L-08 → L-09 → the settle).
+- **Standing rule this establishes:** any turn, flip, or 180-degree change of facing gets its own inbetween set showing the turn step by step. A jump cut between two facings is a defect, not a stylistic choice.
+
 ### Stale-clone lesson (21:57 CT — CUT 000A lane)
 
 The CUT 000A lane's local clone (`~/workspace/dream-girl/`) was STALE and never fetched, so it claimed "NO storyboard/panels dir on origin/main" and generated its own P-001/P-002 keys from text + the V4 sheet — while all 31 panels ARE on main (verified via the GitHub API 21:42 CT). **Standing rule: every lane fetches origin (or pulls via the GitHub API) BEFORE claiming a file or branch does not exist, and uses the REAL panels on main as the keys/likeness anchors — never a regenerated key as the anchor.** A regenerated key that drifts from the real panel is a likeness failure. (Drift found 21:58 CT by own-eyes: the lane's hero key + L-01/L-02 are full-colour diary-book illustrations; the real P-001 is a minimal B&W manga hands-only card. L-01–L-03 stand as owner-confirmed; the real-panel anchor + the konte nail lock apply from the next cuts onward, and continuity within a confirmed cut is not broken retroactively.)
@@ -450,7 +459,7 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 ### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT): owner confirmed L-01/L-02/L-03 movement — keep going, couples flowing (L-04/L-05/L-06 next, then settle + page-flip S-01–S-12, draw-on + sparkle), each couple reported the moment it is gated. L-01–L-03 stand as confirmed; continuity within CUT 000A is kept (same look/nails as L-01–L-03); the real-panel anchor applies from 000B onward. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT): owner confirmed L-01–L-09 movement (L-01–L-03 cover lifting, L-04–L-06 cover swinging open, L-07–L-09 diary open flat, pages fanning up). **Rotation frames R-01–R-04 OWED between L-07 and L-08** (the 180-degree turn, no jumps) — report them a couple at a time as gated, then continue (L-08 → L-09 → the settle, draw-on + sparkle). Each couple reported the moment it is gated. L-01–L-09 stand as confirmed; continuity within CUT 000A is kept; the real-panel anchor applies from 000B onward. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
 - **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
