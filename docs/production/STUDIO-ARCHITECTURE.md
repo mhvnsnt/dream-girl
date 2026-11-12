@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.0 — 2026-11-11 ~22:10 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.1 — 2026-11-11 ~22:14 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -38,6 +38,14 @@ spot-color / selective-color throughout the intro: full-color character
 on a monochrome/pink world, or monochrome character on a full-color
 world; anchors still hold) + L-08 v2 landed (22:08 CT, resume point now
 the settle S-01–S-12).**
+**v2.1 adds the anime FPS + consistency research (owner order 22:11 CT
+— grounded in real production data; full doc at
+docs/production/ANIME-FPS-AND-CONSISTENCY.md) + the thumb-stroke fix
+(owner correction 22:12 CT — T-01/T-02/T-03 inserted after S-10; the
+fix is SPACING, not just count) + the owner vision (22:14 CT — sketch
+draw-on is show language; two-phase build; self-directed learning +
+proactive work as a standing instruction). The pipeline is unchanged —
+the research improves it, it does not replace or restart it.**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -494,6 +502,30 @@ The intro gets selective-color / spot-color scenes throughout (classic anime tec
 - The anchors still hold: it always comes back to pastel pink + B&W manga, and it ends on the title card (CUT 000F, P-012).
 - Apply the selective-color treatment to the cast scenes (CUT 000B) and the Tammy zoom-in (P-002) when those are built — e.g. Quezada in full canon color against a B&W manga background, or B&W Quezada against a pink/full-color background. The lane picks the treatment per cut and notes it in the timesheet. The likeness standard still stands — selective color changes the palette treatment only, never the likeness.
 
+### Anime FPS + consistency — real production research (owner order 22:11 CT; full doc: docs/production/ANIME-FPS-AND-CONSISTENCY.md)
+
+**FPS (grounded):** playback is always 24 fps; the question per cut is how long each drawing is held. On ones (24 drawings/sec) = highlight cuts / sakuga peaks only. On twos (12/sec) = **the default for the large majority of a TV episode** (dialogue, walks, ordinary motion). On threes (8/sec) = slower/calmer/lower-priority cuts, mixed with holds + camera moves on the BG layer. A standard TV episode is ~3,000–4,000 drawings (300–400 cuts; Victory Gundam production interview: ~3,500, took 4,000+, one episode 6,000 and the director was scolded). Ghibli: dialogue 8–12 fps, action full 24; Ponyo ~170,000 drawings for 101 min. Tezuka's limited animation (Astro Boy 1963) is the origin of threes — it is the form, not a defect. **Our rule:** the Opening runs on twos by default; threes only for a labelled slow beat; ones only for FX + action peaks. The timesheet + contact sheet state the twos/threes/ones **per beat**.
+
+**Action timing (grounded, not guessed — the full table is in the doc):** blink quick ~4f / casual 7f (1 open, 1 inbetween, 2 closed, 2 inbetween, 1 open) / with hold 8–12f; head turn 10–16f (slow ~24f; front→profile 16f total, 5 drawings, usually with a head drop + blink); eye dart 2–3f; quick reach 6–10f; walk step 12f (24-frame cycle, 12 drawings on twos — Richard Williams "walk on twelve"; fast 8f/step, stroll 16f, slow 24f); anticipation 4f the other way; impact 2–4f; facial take 5+3+2f; settle 10–20+f (hold at least 12f after an action settles). **Spacing is the point:** timing is how long an action takes; spacing is where the positions fall inside it. A drawing that does not move the figure a readable distance from the previous drawing is a hold, not an inbetween.
+
+**Consistency (the real system, wired into ours):** settei (model sheets — front/side/back/3/4, proportions, expression sheet, colour codes) = **our approved sheets + portraits** (binding likeness standard); sakkan (animation director correction, yellow/blue paper) = **our own-eyes gate**, now a named three-check pass (likeness / movement / palette) instead of an ad-hoc look; sousakkan (correction of the correction) = the owner's correction loop (named replacement/insertion in the frame map, never a silent re-do); genga = our real panels on main; douga = our generated inbetweens; taimu shīto (timing sheet) = our TIMESHEET (per-beat rate + grounded frame budget per action); exposure sheet = our FRAME-MAP. **No beat without a stated rate. No action without a researched frame count.**
+
+**Thumb-stroke fix — first application (owner correction 22:12 CT):** the thumb barely moved across S-07/S-08/S-09/S-10. The grounded analogue (small deliberate hand motion) is 12–24 frames total; the current stroke (S-03→S-10) is 16 frames — inside the range. **The problem is SPACING, not duration.** T-01/T-02/T-03 (inserted after S-10, between S-10 and S-11) extend the stroke by 6 frames (to ~22 total) AND each moves the thumb roughly 1/3 of the remaining page edge further along, so the travel is visible. Each T frame must show a visibly different thumb position or it is redrawn, not passed.
+
+**Constraint (owner's words):** improve it going forward, get better and better, WITHOUT fucking up the pipeline we got going on. The pipeline (built-in gen → grids → split cells → own-eyes gate → couple-at-a-time delivery → frame map) STAYS. No new tool that breaks the flow. No restart.
+
+### Sketch draw-on is show language (owner vision 22:14 CT)
+
+The owner likes how the P-002 scene comes in like a sketch (D-01 faint outline → D-02 figure → D-03 full room). That sketch draw-on is now part of the SHOW'S VISUAL LANGUAGE. Use it wherever a scene/panel is introduced — the drawing appearing as a sketch that fills in is a signature move, not a one-off. Record it in the per-cut notes: every scene/panel introduction gets a draw-on beat (faint outline → figure → full scene), in the same style as the P-002 draw-on (D-01–D-04). The draw-on is a transition device, not a placeholder — it is how the show introduces its world.
+
+### Two-phase build (owner vision 22:14 CT)
+
+We keep making the show THIS WAY (generated frame-by-frame, the current pipeline) UNTIL the pipeline is good enough to make the show with Blender + the actual drawings + everything (the real authored pipeline: Grease Pencil, the Tammy rig, the puppet rigs, the tutorial method). The generated frames are the way we build the show NOW; the Blender/authored pipeline is the way we build it when it is ready. Do not abandon the current pipeline early. Do not rush the Blender pipeline before it is good enough. Both feed the same show. (This restates the long-term vision from 21:59 CT — the generated work builds the show now, the authored layer is the real art that will carry it.)
+
+### Self-directed learning + proactive work — STANDING INSTRUCTION (owner direction 22:14 CT, to the parent)
+
+The parent (studio coordinator) is to get good enough that it is actually USING everything it learned from the research + the YouTube videos, and to go learn things ON ITS OWN when the owner is not using it — so it gets better on its own and works on the show on its own even when not told. The owner should not have to steer it all the time. In practice: (a) keep studying (anime FPS, consistency, the video methods, new tools) in the background and apply what is learned to the show without being told; (b) keep the lanes moving and the frames flowing to him without waiting for him to ask; (c) bring him finished, gated work (frames, clips, docs) rather than questions and process talk. **The goal: he checks in and the show has moved forward on its own.** This is a standing instruction, recorded here and in the coordinator's operating notes.
+
 ### Anime-OP research — first pass (owner direction 22:08 CT; research, not copying)
 
 Started slowly, 2026-11-11 22:08 CT. Our intro stays our language (diary/pink, Junji Ito detail, Sanrio brightness), informed by how the best OPs work. Sources: mkanime.ai (how to make an anime opening), getziztu.com (anime opening template), arcloop.ai (OP/ED prompt guide), animepapa.com (color theory; detective OPs; hidden truths in OPs), catzye.com (the OP as a ninety-second masterclass in the grammar of motion).
@@ -527,7 +559,7 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 ### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT, L-08 replacement 22:05 CT, likeness standard 22:08 CT, selective-color 22:09 CT): owner confirmed L-01–L-12 movement. **L-08 v2 (3/4 front, 694,016 B) LANDED + SHOWN with L-10/L-11/L-12 (22:08 CT). Resume point is now the settle S-01–S-12** (pages settling, thumb stroking, sparkle), then the draw-on + sparkle (P-002 v2 + draw-on under the likeness standard — tiny Tammy based on the approved V4 sheet/portraits). R-01/R-02/R-03 STAGED (lane-gated 22:03 CT, awaiting owner). Selective-color treatment applies to CUT 000B + P-002 when built (lane picks the treatment per cut, notes it in the timesheet). Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT, L-08 replacement 22:05 CT, likeness standard 22:08 CT, selective-color 22:09 CT, FPS/consistency research 22:11 CT, thumb-stroke fix 22:12 CT): owner confirmed L-01–L-12 movement. **L-08 v2 (3/4 front, 694,016 B) LANDED + SHOWN with L-10/L-11/L-12 (22:08 CT). P-002 hero v2 + draw-on D-01–D-04 (new D-02) + settle S-01–S-03 lane-gated 22:10 CT, staged to branch cuts/cut000a-douga (commit 8d02d42d, 26 files, read-back verified). Usable 37/176.** Lane 163ed75f completed 22:10 CT; **successor lane spawned 22:13 CT** — first job T-01/T-02/T-03 (thumb stroke, inserted after S-10, between S-10 and S-11; spacing fix, each frame a visibly different thumb position), then settle S-04–S-12 (individual strip-gates, S-04 is the no-hands empty spread), then FX X-01–X-12 + twinkles, then ffmpeg assembly. The successor also applies the FPS/consistency findings to the timesheet + contact sheet (twos/threes/ones per beat; grounded frame budgets per action). Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
 - **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
