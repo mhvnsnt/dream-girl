@@ -157,6 +157,45 @@ refuses) = Tammy Consistent Character from S7 v4 + EP1 storyboard
 panel P-017; Test C = CLI OAuth + plan/credits/model list. OpenArt is
 NOT dead — it is alive on his phone. Record the outcome when his
 phone run lands.
+**UPDATE 21:03 CT — OWNER CORRECTION, TEST A WAS DUMB:** Nano Banana
+Pro is 40 credits = the ENTIRE free trial (40 one-time credits) for
+ONE head image, and the Valerie head is already covered by
+Lightning/Gemini. The credits go on the SHOW: the art and prompt for
+the Intro and scenes. **PACKAGE BUILT 21:05 CT** at
+`~/workspace/_openart-intro-scenes-20261111/OPENART-INTRO-SCENES.md`
+(16,918 B): exact art refs (Tammy V4 sheet, EP1 cover, existing panels
+as style refs), style prompts (intro = B&W manga over moving pink;
+scenes = full colour diary-pink, Junji Ito detail, Tokyo
+Ghoul/Psycho-Pass shadow), the full Intro (CUT 000A–000F, P-001–P-012,
+all exist on main) + all 26 MISSING scene panels (Act 1 P-017–P-033,
+Act 2 P-034–P-038, P-040, P-045–P-047) with per-panel prompts verbatim
+from episodes/ep01/storyboard-e-konte-v1.md. Credit guidance: GPT
+Image 2 at 5 credits per panel (8 panels on the trial), NEVER Nano
+Banana Pro. The ANIMATED intro (One-Click Story / Director) and
+Consistent Character lock are PAID features, not on the free trial —
+owner call, no card without his say.
+**UPDATE 21:04 CT — CLOUD BROWSER DEFINITIVELY DEAD:** task aed3a4d4
+FAILED. The owner took over the browser himself (02:59–03:00 UTC) and
+clicked the checkbox — it FAILED too. One more varied attempt failed
+identically. Total ~29 attempts across both browser tasks. OpenArt
+works on the owner's phone ONLY. The paused task is closed.
+**UPDATE 21:08 CT — OWNER USING OPENART ON PHONE (start/end frame
+video):** he is making a start-to-end-frame video; the model does not
+know which character is who. Start frame = TAMMY FUDO close-up
+(black-hair focus mode, septum ring, spiked choker, lying against a
+wall of anime posters; "Demy Kodo" clip). End frame = the EP1 cast
+poster. Character map for the end frame: front centre blue hair +
+black off-shoulder knit + tablet = TAMMY; top left dreads + pointing +
+blue/red spectral bodies = QUEZADA; left durag + black tank + chain +
+black mouth drip = OZZIE; middle shirtless dreads flying = MONTRAY;
+bottom afro + glasses + dragon jacket + katana = BOOCHIE; top right
+heavyset beard plaid = TERICO; middle right long black hair + black
+zip-up + hoop earrings = JANAE. KEY DISAMBIGUATION: the black-haired
+woman in the START frame is TAMMY (black-hair focus mode) — she
+becomes the BLUE-haired woman in front in the END frame. The OTHER
+black-haired woman in the end frame (middle right) is JANAE, a
+different person. Parent gave him the identity-mapped prompt. Record
+the video outcome when it lands.
 
 ### 4e. Tutorial-follow method — extended to ALL character models (owner order 20:26 CT)
 The Shonzo + Kumo Blender tutorials, followed step by step IN ORDER,
