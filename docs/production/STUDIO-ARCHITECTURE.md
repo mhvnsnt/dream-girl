@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.1 — 2026-11-11 ~22:14 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.2 — 2026-11-11 ~22:16 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -46,6 +46,10 @@ fix is SPACING, not just count) + the owner vision (22:14 CT — sketch
 draw-on is show language; two-phase build; self-directed learning +
 proactive work as a standing instruction). The pipeline is unchanged —
 the research improves it, it does not replace or restart it.**
+**v2.2 adds the manga-anime transition language (owner direction 22:15
+CT — sketch-in/sketch-out is the core scene transition, with rotating
+variations; the diary/sketch/manga grammar is what makes the show feel
+like a manga and an anime at the same time).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -517,6 +521,18 @@ The intro gets selective-color / spot-color scenes throughout (classic anime tec
 ### Sketch draw-on is show language (owner vision 22:14 CT)
 
 The owner likes how the P-002 scene comes in like a sketch (D-01 faint outline → D-02 figure → D-03 full room). That sketch draw-on is now part of the SHOW'S VISUAL LANGUAGE. Use it wherever a scene/panel is introduced — the drawing appearing as a sketch that fills in is a signature move, not a one-off. Record it in the per-cut notes: every scene/panel introduction gets a draw-on beat (faint outline → figure → full scene), in the same style as the P-002 draw-on (D-01–D-04). The draw-on is a transition device, not a placeholder — it is how the show introduces its world.
+
+### Manga-anime transition language (owner direction 22:15 CT — signature show device)
+
+The scene-transition language — what makes the show feel like a manga AND an anime at the same time:
+- **Core transition (every scene change):** sketch it out — fade OUT from full anime INTO a sketch (the outgoing scene becomes a sketch), then sketch it BACK IN (the sketch becomes the incoming scene). Full anime → sketch → full anime. That is the core transition.
+- **Variations (rotate them, do not use the same one every time):**
+  a. Pop up an actual full-color image on a white screen (e.g. a belt-buckle image in full color, a character item, a prop) and then fade back into the next scene.
+  b. Little stars and symbols (sparkles, hearts, the diary doodles) as the transition element.
+  c. The show logo — the name of the show in Japanese with the logo next to it — as a transition card.
+  d. Other variations in the same family (a diary page, a manga panel border, a torn diary edge).
+- The transition is part of the SHOW'S LANGUAGE, not a generic fade. Every scene change uses one of these. The diary/sketch/manga grammar is what makes the show feel like a manga and an anime at the same time.
+- **First instance (already in CUT 000A):** the sketch-in/sketch-out transition into and out of the P-002 panel — the diary page becoming the Tammy scene (the panel draws itself in via D-01–D-04, and it will sketch back out into the next cut). The CUT 000A assembly uses it. The lane notes the transition choice per cut in the timesheet.
 
 ### Two-phase build (owner vision 22:14 CT)
 
