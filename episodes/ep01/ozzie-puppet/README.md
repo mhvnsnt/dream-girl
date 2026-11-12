@@ -139,3 +139,68 @@ through the wig, DB reads as DEADBEAU). They are NOT landed yet:
 - Per the Quezada v8 precedent (a core rendering defect holds the blend),
   BK/BW/DB are HELD for the fix lane rather than landed with the gaps
   disclosed. TQ lands now because it passes clean.
+
+## BACK + #BEAUWAY + #DEADBEAU — LANDED (2026-11-12, after the elbow fix)
+- `pieces/` — 61 new PNGs (10,305,094 B total incl. FRONT+TQ already there):
+  BK 10 (HEADBASE, TORSO, LEG_L/R, BOOT_L/R, UPPERARM_L/R, FOREARM_L/R),
+  BW 7 (WIG_FRONT/BACK, HAT_FRONT/BACK, TORSO + NEW BW_FOREARM_L/R),
+  DB 44 (full set + EYES x8 + BROWS x3 + MOUTHS NEUTRAL x11 + HAPPY x12,
+  tint-matched to DEADBEAU skin).
+- Blends (Tammy-pattern, 16-bone OzzieArmature, all images relative):
+  `DG_OZZIE_BACK.blend` (102,879 B, 10 planes), `DG_OZZIE_BEAUWAY.blend`
+  (151,005 B, 47 planes — 5 BW overlays + FRONT base), `DG_OZZIE_DEADBEAU.blend`
+  (147,288 B, 44 planes).
+- `proofs/bk/` (stand + elbow_bend), `proofs/bw/` (stand + elbow_bend +
+  3 swaps + swaps-face sheet), `proofs/db/` (stand + elbow_bend + 3 swaps +
+  swaps-face sheet).
+- COORDINATOR EYE-GATE (own verify_views.py run + own-eyes): joints at TRUE
+  pivots — BK elbowL 0=0, elbowR 0=0; BW 0=0, 0=0; DB 0=0, 0=0 — ALL
+  NO-GAP. BW swaps AT-LOCATION (eyes_happy 1,824 px dist 42; mouth_laugh
+  1,269 px dist 36; brows_raised 170 px dist 41); DB swaps AT-LOCATION
+  (eyes_happy 2,484 px dist 38; mouth_laugh 1,468 px dist 35; brows_raised
+  338 px dist 33). All three bends are genuinely INWARD now (hands tucked
+  at the hips — viewed own-eyes). All three stands re-verified coherent
+  after the rebuilds. BW brows_raised dist 42 is near the 45 threshold but
+  the face zoom shows the brows higher — accepted, disclosed.
+
+### The W2 Y-offset bug (the real root cause — NOT overlap)
+The BK/BW elbow gaps were NOT an overlap problem: the prescribed forearm
+move (ty 830→800) changed NOTHING (BK re-tested 0→112, identical). The true
+cause was in `build_views_blends.py`: bone heads were mapped with
+`y=(CH-y)/1000`, but the plane is centred at world (0,0) = canvas
+(415.5, 994.5), so every bone head sat 994.5 canvas px ABOVE its intended
+pivot — the 40° bend rotated the forearm about a point ~995 px above the
+elbow and flung the forearms off-frame (vertex diag: elbow point (130,840)
+→ (−509,606) in the bend). The "forearms tucked behind the torso" read was
+wrong; the arms "ended at the elbows" because the forearms had left the
+frame. TQ "passing" (0→3) was torso occlusion, not a sound joint. FIX:
+`W2` now returns `(CH/2 − y)/1000` (view builds only; FRONT's separate
+script untouched). Verified at vertex level: elbowL head is now
+(−0.2855, 0.1545) = canvas (130, 840), and the elbow point stays at
+(130, 839.4) under a −40° bend. The ty800/ty750 forearm moves are now
+somewhat redundant but were kept (deeper overlap, stands verified coherent).
+The bend-direction sign rule was also inverted AGAIN by the broken pivot:
+true rule is elbowL −40, elbowR +40 = inward (standard layout); BK
+mirrored is the opposite.
+
+### ⚠️ TQ + FRONT bend proofs are OUTWARD FLINGS (held for a fix lane)
+TQ's landed `proofs/tq/pose-tq-elbow_bend.png` (03:38, called "inward") and
+FRONT's `proofs/` elbow_bend were both rendered with the BROKEN W2 pivot —
+they show forearms flung off-frame, not tucked inward, and their joint-test
+numbers (TQ 0→3/0→4, FRONT ~30px) are VOID (measured on broken renders).
+The TQ/FRONT STANDS and swaps are unaffected (identity pose / hide drivers)
+and stand as landed. A follow-on lane rebuilds the TQ + FRONT blends with
+the W2 fix, re-renders stands (must verify unchanged) + bends (inward),
+re-tests at the TRUE pivots, and updates the two proof files on main.
+
+### Residuals (BK/BW/DB)
+BK: head/torso junction line; ankle chains on the leg comps (minor
+deviation, not canon); straight seam across the shoulders (same class as
+FRONT flare line). BW: hat crown clipped by the frame edge (forced);
+durag knot shows through the wig back's center part; faint vertical
+wig-strand lines cross the face; pink waist-side triangles (same as DB).
+DB: small pink triangles at the waist sides (torso 620 wide vs legs 450);
+knee stitched scars (addition — canon scars are cheek + neckline only);
+upper arms held slightly out (zombie A-pose-ish, acceptable). BW/DB
+forearm image counts (48/45) vs mesh (47/44) = one duplicate image
+datablock each (cosmetic, same class as Terico's VINYL .001).
