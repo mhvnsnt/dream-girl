@@ -25,17 +25,33 @@
 - FRAME BOOKKEEPING (22:02 CT): the map is the single source of truth. Resume
   after the rotation is confirmed = L-10. Do NOT re-show L-01–L-09 unless the
   owner asks. Do NOT skip past the resume point. Do NOT lose the insertion.
+- LIKENESS STANDARD (22:08 CT, binding): every character traces to the APPROVED
+  portraits + APPROVED images + good clip art + good sheets. Nothing off-model,
+  nothing from an unapproved source. P-002's tiny Tammy is based on the V4 sheet
+  + approved Tammy portraits (RARE GLIMPSE composition) and gated own-eyes
+  against the V4 sheet. P-002 hero v1 already REJECTED (invented stalker text).
+- SELECTIVE-COLOR SCENES (22:09 CT): intro gets spot/selective color throughout.
+  (a) background ALL PINK or ALL B&W, CHARACTER full canon colorway. (b) CHARACTER
+  all B&W, BACKGROUND full canon colors or pink. Plus non-canon color changes.
+  Always back to pastel pink + B&W manga; ends on the title card (CUT 000F,
+  P-012). LANE PICKS: P-002 = type (a) — Tammy full canon color (royal-blue
+  hair, brown skin) vs the B&W manga room; hero v2 already matches. CUT 000B =
+  type (a) — Quezada full canon color vs B&W manga background (blue + red
+  spectral shapes stay full color). Palette only — never likeness.
+- RESUME UPDATE (22:09 CT): L-08 v2 + L-10/L-11/L-12 SHOWN. Resume point is
+  now the settle S-01–S-12.
 
 ## COUPLES (map positions, frames, status)
 | Couple | Drawings (map #) | Frames | Movement | Status |
 |---|---|---|---|---|
 | 1 | L-01 (#1), L-02 (#2), L-03 (#3) | f1–6 | Fingers rest → curl under cover → cover lifts. | SHOWN — owner-confirmed 21:59 CT |
 | 2 | L-04 (#4), L-05 (#5), L-06 (#6) | f7–12 | Cover swings open; handwritten page revealed. | SHOWN — owner-confirmed 21:59 CT |
-| 3 | L-07 (#7), L-08 (#11), L-09 (#12) | f13–14, f21–24 | L-07 front open flat; L-08 back fanned (rotation sits between them — see below). | L-07/L-09 SHOWN — owner-confirmed 21:59 CT; L-08 REPLACED 22:05 CT (see below) |
+| 3 | L-07 (#7), L-08 (#11), L-09 (#12) | f13–14, f21–24 | L-07 front open flat; L-08 back fanned (rotation sits between them — see below). | L-07/L-09 SHOWN — owner-confirmed 21:59 CT; L-08 REPLACED 22:05 CT, new 3/4 front v2 SHOWN 22:08 CT |
 | R-1 | R-01 (#8), R-02 (#9) | f15–18 | Turn begins: front tilting away → mid-turn ~90°, spine edge-on. | STAGED — lane-gated, awaiting owner |
 | R-2 | R-03 (#10) | f19–20 | Turn nearly complete: back cover coming into view, pages fanning. | STAGED — lane-gated, awaiting owner |
-| 4 | L-10 (#13), L-11 (#14), L-12 (#15) | f25–30 | Lift closes: fan → open spread, hands settle. NOTE: L-11→L-12 is a settle (small thumb move only). | NOT YET SHOWN — lane-gated, local only |
-| 5 | S-01 (#16), S-02 (#17), S-03 (#18) | f31–36 | Settle: pages flutter → page drops → thumb strokes edge. | NOT YET SHOWN — lane-gated, local only |
+| 4 | L-10 (#13), L-11 (#14), L-12 (#15) | f25–30 | Lift closes: fan → open spread, hands settle. NOTE: L-11→L-12 is a settle (small thumb move only). | SHOWN 22:08 CT (with L-08 v2) |
+| 5 | S-01 (#16), S-02 (#17), S-03 (#18) | f31–36 | Settle: pages flutter → page drops → thumb strokes edge. | STAGED 22:10 CT — lane-gated, awaiting owner |
+| P-002 | P-002 hero v2 + D-01, D-02 (redrawn), D-03, D-04 | zoom-in beat (after settle) | Handwriting resolves into the desk panel; pen draws it line by line, pencil → line → ink. | STAGED 22:10 CT — lane-gated vs V4 sheet, awaiting owner |
 
 ## ROTATION GATE (lane own-eyes, 22:03 CT)
 - R-01: front open spread, book tilted, pages starting to angle away — small first
@@ -63,6 +79,35 @@
   old kept as `cells/lift/L-08-OLD-REPLACED.jpg` (71,366 B); variant A unused as
   `cells/lift/L-08-v2-A-UNUSED.jpg` (610,340 B). Branch path unchanged:
   `episodes/ep01/storyboard/douga/000A/000A-L08-f021-022.jpg` (same slot, map #11).
+
+## P-002 + DRAW-ON GATE (likeness standard 22:08 CT, lane own-eyes vs V4 sheet, 22:10 CT)
+- P-002 HERO v2: PASS. Tiny Tammy = V4 RARE GLIMPSE (long royal-blue hair from
+  behind, black off-shoulder knit, warm brown skin, tablet + stylus, plushie
+  shelves, posters, galaxy projector, night window). Caption verbatim
+  bottom-right; left page illegible scribble + doodles, no invented text.
+  Selective-color type (a): Tammy full canon color vs the B&W manga room.
+  File: drawings/media-generation-cut000a-p002-hero-v2-0-d0203289-15c8-4bbc-98d3-c36e9f971f17.jpg (934,698 B).
+- D-01: PASS (faint pencil desk/tablet outline — correct first draw-on stage).
+- D-02 (OLD): FAIL — stray floating hair mass, figure's hair short/bob not V4.
+  REDRAWN 22:10 CT (conditioned on V4 + D-03 + D-01): PASS — long hair
+  CONNECTED to head flowing down her back, off-shoulder knit, arm to tablet
+  with stylus, faint pencil only, no room detail yet. New file:
+  cells/drawon/D-02.jpg (247,688 B, sha256 2d5853a1…); old kept as
+  cells/drawon/D-02-OLD-REJECTED.jpg (63,787 B).
+- D-03: PASS (clean line art: long hair, off-shoulder knit, tablet, plushies,
+  posters, HK flip phone — V4 Tammy). D-04: PASS (inked + screentone, night
+  window, galaxy projector — V4 Tammy, correct final stage).
+- D-05–D-08 EXCLUDED (hair drifted black vs the blue-haired hero).
+
+## SETTLE GATE — S-01/S-02/S-03 (lane own-eyes, 22:10 CT)
+- S-01: PASS — pages fluttering up, hands holding book, blue nail L thumb /
+  pink R thumb, stacked rings, warm brown skin, star doodles, pink wash bg.
+- S-02: PASS — right page dropping/flattening vs S-01, left page settled.
+  Real movement (page angle changed, flutter reduced).
+- S-03: PASS — pages flat open, thumb stroking right page edge (thumb-stroke
+  beat), nails pink both (accepted intro pattern), heart doodle. Real
+  movement from S-02. Files: S-01.jpg 88,695 B; S-02.jpg 87,376 B;
+  S-03.jpg 80,504 B.
 
 ## COUNTS
 - Usable 26/176 + 3 rotation = 29/176 for CUT 000A (§7: 144 char + 32 FX).
