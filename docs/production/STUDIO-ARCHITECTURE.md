@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1 — 2026-11-11 ~20:10 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.4 — 2026-11-11 ~21:47 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -10,6 +10,8 @@ licence + source are logged honestly next to each item, but no gap is left
 open on licence grounds. This is a private repo; tools are pulled in and
 made to work. Nothing here is claimed without its proof (see
 `docs/production/STUDIO-TOOLCHAIN.md` for the DCC proof table).
+**v1.4 adds §10 — the production method (storyboard = full drawing set,
+owner order 21:44 + 21:46 CT) + §4f (Wan 2.2 FLF2V status).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -241,7 +243,7 @@ hair (lane e4d55645, spawned 20:26 CT); Nightwolf braid + hair chains
 ## 7. Next 3 gaps (priority order, with the tool to pull in for each)
 
 1. **Image-edit route for bare-body work** — pull in **Leonardo API** (pay-as-you-go, $5 starting credit; FLUX.1 Kontext + Nano Banana via API) or **fal.ai** (Flux Kontext Pro $0.04/img). Needs an API key via Secure Vault (parent-side). If both refuse the bare-body content, the route is a free GPU (Lightning/SageMaker) running Qwen-Image-Edit — Lane B's result decides.
-2. **Douga volume (CUT 101 v4, ~148 drawings)** — the method is proven (built-in gen, likeness-only, eye-gated per drawing). It is a volume lane, not a new tool: spawn the douga lane with the same brief as the genga lane (each douga its own generated drawing, same gate, never interpolate/slide).
+2. **Douga volume — the fill-in order (owner order 21:46 CT)** — the method is proven (built-in gen, likeness-only, eye-gated per drawing). It is a volume lane, not a new tool. **Fill-in starts at CUT 000A** ("The diary opens", 176 fresh: 144 char + 32 FX), then 000B → 000C → 000D → 000E → 000F → 001R → Act 1 → Act 2 → Act 3 (§10). CUT 101 is the quality bar; its ~148 douga are QUEUED after Opening + 001R. CUT 000A douga lane RUNNING (spawned 21:47 CT). Missing panels (26: Act 1 17, Act 2 9) are owed as part of this — same built-in, likeness-only method. Episode total: 6,192 fresh drawings (5,286 char + 906 FX).
 3. **Natron compositing proof + Harmony activation** — Natron: finish the download + smoke test (toolchain lane owns it; do not duplicate). Harmony: owner activates his Toon Boom licence; then the Harmony lane proves a hand-drawn cut through it.
 
 ## 8. Environment notes (2026-11-11)
@@ -348,3 +350,61 @@ DIRECTLY on the good flat sheets + 2D pieces + real reference images /
 portraits. No rig/view from memory or by eye alone. The tutorial-follow
 method and the overlay law work together: the tutorial gives the
 modeling steps, the overlay gives the likeness check at every step.
+
+## 10. Production method — storyboard = full drawing set (owner order 21:44 + 21:46 CT)
+
+**This is the show's core animation standard. It OUTRANKS the video-pipeline work.** The open-source video pipeline (Wan 2.2 FLF2V, §4f) is a separate tool for clips/intro — it does NOT replace this drawn method.
+
+The owner's words (21:44 CT): the Quezada storyboard (CUT 101, P-016) is probably one of the best ones. Look at ALL the full storyboards. Make each scene in each clip of each storyboard better. Fill in the in-between scenes so it is drawings per second. Piece them together like an actual show. For every drawing needed per second, do it in the storyboard for each scene, so every frame is in the storyboard. Fill in all the in-between frames until we have all the scenes for the anime. Play it at actual industry-standard FPS and drawings per second. Then upgrade from there.
+
+### The method (binding)
+
+- **The storyboard IS the full drawing set.** It is not just keyframes. Every frame needed per second is drawn as part of the storyboard for that scene.
+- **Playback 24 fps.** Drawings per second: **on twos = 12/sec** (the standard), **on threes = 8/sec** (slow/easy), **on ones = 24/sec** (action peaks only). This is the konte's own timing law (`episodes/ep01/storyboard-e-konte-v1.md` §0.2, §7, §8 — it has the exact per-cut drawing counts; use those, do not invent counts).
+- **Layers stack:** character + background plates + FX each carry their own drawings, so a busy second holds drawings from several layers at once — that is how a cut reaches the 40–80 drawings/second *feel* of real anime without any single layer running on ones throughout. Every cut ships with its drawing count stated layer by layer (§7) so the count is checkable.
+- **BANNED as episode content:** a still image held 3+ seconds with only pan/zoom/lighting/music; slides with no drawings; anything with no real movement. A hold is legal only when it is a *drawn* pose hold inside a cut whose other layers are still moving (breath, hair, BG drift, FX) — and the hold length is stated in the timesheet.
+- **Pipeline per cut:** storyboard panel(s) → genga keys → douga inbetweens (each its own generated drawing from the neighbouring keys, same method, same eye-gate — NO interpolation, NO sliding, NO hold-with-camera-move, NO RIFE as a drawing substitute) → assemble in Blender/Grease Pencil or the cut builder → gate by own eyes against the panel + keys.
+- **The v3 3D-proxy video is NOT the look and NOT the method** (blocky mannequin proxy — passes MOTION, not TV-anime finish). A video looks like the storyboard only when every frame IS a drawing in that style.
+
+### Quality bar
+
+**Quezada CUT 101 (P-016 + the v4 genga keys K1–K8 on branch `cuts/cut101-v4`, HEAD f38957e4).** It is the best one. Every other scene is brought up to that bar. CUT 101 needs ~156 unique drawings (8 keys + ~148 douga: ~72 point-extend twos + breath-hold keys + 48 Stand-forming threes + 24 notice twos). The CUT 101 douga lane was spawned then stood down (21:46 CT) — CUT 101 is the bar, not the first scene; its douga is QUEUED after the Opening + CUT 001R.
+
+### Fill-in order (owner order 21:46 CT — start at the FIRST scene, fill in order)
+
+**CUT 000A first**, then 000B, 000C, 000D, 000E, 000F, 001R, then Act 1 (101–112), Act 2 (201–212), Act 3 (301–310). For each scene: improve the scene, fill in ALL inbetween frames so the scene has its full drawings-per-second set, assemble, gate by own-eyes.
+
+### Per-scene inventory (konte §7 numbers; full file: `~/workspace/_storyboard-all-20261111/DRAWINGS-PER-SCENE.md`)
+
+Panels are SEPARATE images (one JPG per panel on main, `episodes/ep01/storyboard/panels/{opening,cut001r,act1,act2,act3}/P-XXX.jpg`). They were GENERATED with the built-in image generator conditioned on the official character sheets as LIKENESS-ONLY references (the sheet tells the generator what the character looks like; it does not copy the sheet). The Act 3 round-2 panels went 7/7 this way after the Horde route went 0/7. They were NOT hand-drawn and NOT made with Horde. The built-in route is the one that worked — it is the generation method for the missing panels too.
+
+| Block | Cuts | Panels have/total | Char | FX | Total fresh |
+|---|---|---|---|---|---|
+| Opening | 000A–000F | 12/12 | 612 | 230 | 842 |
+| CUT 001R | 001R | 3/3 | 48 | 32 | 80 |
+| Act 1 | 101–112 | 1/18 (P-016 only) | 2,140 | 264 | 2,404 |
+| Act 2 | 201–212 | 5/14 (P-039, P-041–P-044) | 1,754 | 228 | 1,982 |
+| Act 3 | 301–310 | 10/10 | 732 | 152 | 884 |
+| **EP1 TOTAL** | **41 cuts** | **31/57** | **5,286** | **906** | **6,192** |
+
+Missing panels: 26 (Act 1: 17, Act 2: 9). A scene cannot be filled in until its panels exist — the missing panels are owed as part of this work (same built-in, likeness-only method). BG plates: ~22 unique painted locations, reused across cuts (78 plate instances).
+
+Per-cut detail (Char / FX / Total fresh; panels have):
+- Opening: 000A "The diary opens" 12s, 2/2 (P-001, P-002), 144/32/176 — **FILL-IN STARTS HERE**; 000B "The cast, as manga" 15s, 3/3, 180/40/220; 000C "The schemer and the host" 15s, 2/2, 180/30/210; 000D "Her room, her world" 18s, 2/2, 36/48/84; 000E "Colour bleeds in" 18s, 2/2, 72/48/120; 000F "Title card" 12s, 1/1, 0/32/32.
+- 001R "Tammy, the blink" 4s, 3/3, 48/32/80.
+- Act 1: 101 Quezada mirror 20s, 1/2, 200/40/240; 102 Montray bowl 20s, 0/2, 220/20/240; 103 Terico shop 18s, 0/1, 180/12/192; 104 Boochie scheme 22s, 0/2, 220/20/240; 105 Ozzie daylight 20s, 0/1, 180/12/192; 106 Diary page 18s, 0/1, 60/24/84; 107 Quezada red one 22s, 0/2, 240/48/288; 108 Kids draw her 20s, 0/2, 160/16/176; 109 Boochie night 18s, 0/1, 160/16/176; 110 Terico song 22s, 0/2, 200/16/216; 111 Ozzie poster 20s, 0/1, 200/16/216; 112 Phone screen 20s, 0/1, 120/24/144.
+- Act 2: 201 Somebody saw 18s, 0/1, 160/24/184; 202 Board remembers 20s, 0/1, 160/16/176; 203 Terico refining 15s, 0/1, 120/16/136; 204 Plan changes 18s, 0/1, 160/12/172; 205 Ozzie #BEAUWAY 20s, 1/2 (P-039), 220/24/244; 206 Stand answers 15s, 0/1, 140/16/156; 207 Diary writes itself 18s, 1/1 (P-041), 24/48/72; 208 Montray rides 20s, 2/2 (P-042, P-043), 220/16/236; 209 Boochie sells story 15s, 1/1 (P-044), 130/12/142; 210 Terico sings 18s, 0/1, 160/8/168; 211 #DEADBEAU stirs 15s, 0/1, 140/12/152; 212 Window opens 18s, 0/1, 120/24/144.
+- Act 3: 301 Page travels 12s, 1/1, 96/16/112; 302 Quezada draws back 12s, 1/1, 110/12/122; 303 Montray door 10s, 1/1, 80/8/88; 304–310 per konte §7 (see DRAWINGS-PER-SCENE.md for the full Act 3 rows).
+
+Episode timing totals (§8): 41 cuts, 11:00 (660 s), 15,840 frames @24fps. Average fresh-drawings rate: 6,192 ÷ 660 s ≈ 9.4 fresh drawings/second across all layers (the average is low because diary-page, title, ED, and preview cuts are intentionally quiet; performance cuts run 12/s character + 8/s FX = 20/s across layers, and action peaks run on ones in their beat only).
+
+### Lane status (2026-11-11 21:47 CT)
+
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT): fills in CUT 000A (176 fresh: 144 char + 32 FX), assembles the 12s clip, gates vs P-001/P-002 + the CUT 101 bar. Workdir `~/workspace/_cut000a-douga-20261111/`.
+- **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
+- VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
+
+### 4f. Wan 2.2 FLF2V video pipeline (separate tool for clips/intro — does NOT replace §10)
+
+Wan 2.2 (Alibaba, Apache 2.0, open weights) first-last-frame image-to-video. Space `multimodalart/wan-2-2-first-last-frame` (HF ZeroGPU, `/generate_video`: start + end image, prompt, duration max 5.1s, steps 8, seed 42). Starter frames prepped (832×1152, matching res): start = Tammy close-up `1000183458_0_dgja.jpg`, end = EP1 cast poster `1000183422_1_irme.png`. Prompt + negative + run script in `~/workspace/_wan-video-20261111/`.
+**Status (21:44 CT): PAUSED — the drawn method (§10) outranks it. Proof still OWED: a real clip from his starter frames, gated by own eyes.** Routes all blocked at last check: HF Spaces ZeroGPU anonymous quota exhausted (confirmed, incl. a fork-Space test that timed out — ambiguous, not a quota error); Lightning auth dead (403); Kaggle GPU quota exhausted (30h/week); Colab blocked (GPU limits, needs browser); SageMaker blocked (needs owner's address/phone); Modal blocked (no token); Replicate/fal blocked (no tokens). Unlock: an HF token (free account, no card) via Secure Vault (parent-side), or wait for the ZeroGPU anonymous quota to reset and retry. Workdir `~/workspace/_wan-video-20261111/` (CHECKPOINT.md has the full route log).
