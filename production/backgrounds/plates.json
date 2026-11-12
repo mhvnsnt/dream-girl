@@ -1,0 +1,338 @@
+{
+ "000D": {
+  "bg": "production/backgrounds/plates/ep01/000D/EP01_000D_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/000D/EP01_000D_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/000D/EP01_000D_preview.jpg",
+  "size": [
+   3840,
+   1080
+  ],
+  "location": "tammy_room",
+  "tod": "interior_morning",
+  "camera": "CAM_000D_PAN_WIDE",
+  "bg_method": "2D_PAN+BOOK",
+  "camera_move": "18 s lateral PAN across the room; FG garland BOOK faster than BG (\u5bc6\u7740\u30de\u30eb\u30c1)",
+  "post": "manga_bw",
+  "label": "BLENDER_PLATE"
+ },
+ "000E": {
+  "bg": "production/backgrounds/plates/ep01/000E/EP01_000E_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/000E/EP01_000E_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "tammy_room",
+  "tod": "interior_morning",
+  "camera": "CAM_000E_DESK_BACK",
+  "bg_method": "2D_FIX",
+  "camera_move": "MS from behind, slow push-in (T.U ~10%) -> 110% overscan",
+  "post": "manga_bw",
+  "label": "BLENDER_PLATE"
+ },
+ "001R": {
+  "bg": "production/backgrounds/plates/ep01/001R/EP01_001R_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/001R/EP01_001R_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/001R/EP01_001R_preview.jpg",
+  "size": [
+   2304,
+   1296
+  ],
+  "location": "tammy_room",
+  "tod": "interior_morning",
+  "camera": "CAM_001R_MS",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "truck-in 4% + drift 2% L; BG-1 (BG) slower than BG-2 (BOOK) - 120% overscan per e-konte 2.1",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "101": {
+  "bg": "production/backgrounds/plates/ep01/101/EP01_101_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/101/EP01_101_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/101/EP01_101_preview.jpg",
+  "size": [
+   2560,
+   1440
+  ],
+  "location": "quezada_room",
+  "tod": "morning",
+  "camera": "CAM_101_MS_MIRROR",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "MS slow push-in on mirror; FG bed/pouch BOOK",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "102A": {
+  "bg": "production/backgrounds/plates/ep01/102A/EP01_102A_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/102A/EP01_102A_preview.jpg",
+  "size": [
+   3840,
+   1080
+  ],
+  "location": "skate_park",
+  "tod": "morning",
+  "camera": "CAM_102A_PAN_WIDE",
+  "bg_method": "2D_PAN",
+  "camera_move": "Wide->MS tracking pan right as he steps on (pan paper 2x)",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "102B": {
+  "bg": "production/backgrounds/plates/ep01/102B/EP01_102B_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/102B/EP01_102B_preview.jpg",
+  "size": [
+   1920,
+   2160
+  ],
+  "location": "skate_park",
+  "tod": "morning",
+  "camera": "CAM_102B_LOW_TILT",
+  "bg_method": "2D_PAN",
+  "camera_move": "low angle at bowl lip: PAN up f1-240 / down f241-480 (tall plate)",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "103": {
+  "bg": "production/backgrounds/plates/ep01/103/EP01_103_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/103/EP01_103_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/103/EP01_103_preview.jpg",
+  "size": [
+   2400,
+   1080
+  ],
+  "location": "record_shop",
+  "tod": "day",
+  "camera": "CAM_103_MS_DRIFT",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "MS slow drift left; record-crate BOOK parallax vs shelves",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "104": {
+  "bg": "production/backgrounds/plates/ep01/104/EP01_104_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/104/EP01_104_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/104/EP01_104_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "town_street",
+  "tod": "day",
+  "camera": "CAM_104_MS_DUTCH",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "MS dutch 5 deg, slow push-in; parked-car BOOK",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "105": {
+  "bg": "production/backgrounds/plates/ep01/105/EP01_105_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/105/EP01_105_preview.jpg",
+  "size": [
+   2400,
+   1080
+  ],
+  "location": "town_street",
+  "tod": "day",
+  "camera": "CAM_105_MS_WALL",
+  "bg_method": "2D_FIX",
+  "camera_move": "MS eye-level, slow drift right (slide on wide plate)",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "106": {
+  "bg": "production/backgrounds/plates/ep01/106/EP01_106_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/106/EP01_106_preview.jpg",
+  "size": [
+   1920,
+   1080
+  ],
+  "location": "diary_space",
+  "tod": "-",
+  "camera": "DIARY_PAPER",
+  "bg_method": "2D_PAINTED",
+  "camera_move": "CU on page, locked - the paper moves, not the camera",
+  "post": "colour",
+  "label": "PROCEDURAL_2D_PLATE"
+ },
+ "107": {
+  "bg": "production/backgrounds/plates/ep01/107/EP01_107_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/107/EP01_107_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/107/EP01_107_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "alley_rooftop",
+  "tod": "golden",
+  "camera": "CAM_107_ROOF_LOW",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "Wide->MS low angle; rooftop AC/pipe BOOK; clouds on SKY layer",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "108": {
+  "bg": "production/backgrounds/plates/ep01/108/EP01_108_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/108/EP01_108_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "skate_park",
+  "tod": "late_afternoon",
+  "camera": "CAM_108_HIGH_DOWN",
+  "bg_method": "2D_FIX",
+  "camera_move": "MS high angle down at sketchbook, slow push-in",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "109": {
+  "bg": "production/backgrounds/plates/ep01/109/EP01_109_BG_v002.png",
+  "book": "production/backgrounds/plates/ep01/109/EP01_109_BOOK_v002.png",
+  "preview": "production/backgrounds/plates/ep01/109/EP01_109_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "town_street",
+  "tod": "dark_pole",
+  "camera": "CAM_109_LOW_LAMP",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "MS low angle, slow push-in, darkness closes in; car BOOK",
+  "post": "dark_pole",
+  "label": "BLENDER_PLATE"
+ },
+ "110": {
+  "bg": "production/backgrounds/plates/ep01/110/EP01_110_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/110/EP01_110_preview.jpg",
+  "size": [
+   2400,
+   1080
+  ],
+  "location": "record_shop",
+  "tod": "evening",
+  "camera": "CAM_110_STAGE_DRIFT",
+  "bg_method": "2D_FIX",
+  "camera_move": "MS drift right (slide on 2400-wide plate); audience parallax is the character/crowd layer, not BG",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "111": {
+  "bg": "production/backgrounds/plates/ep01/111/EP01_111_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/111/EP01_111_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "town_street",
+  "tod": "evening",
+  "camera": "CAM_111_MS_POSTER",
+  "bg_method": "2D_FIX",
+  "camera_move": "MS eye-level push-in on double-take",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "112": {
+  "bg": "production/backgrounds/plates/ep01/112/EP01_112_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/112/EP01_112_preview.jpg",
+  "size": [
+   1920,
+   1620
+  ],
+  "location": "town_street",
+  "tod": "night",
+  "camera": "CAM_112_PHONE_TILT",
+  "bg_method": "2D_PAN",
+  "camera_move": "CU phone, BG street defocused; tilt up f289-432 (tall plate)",
+  "post": "defocus",
+  "label": "BLENDER_PLATE"
+ },
+ "SC02-EST": {
+  "bg": "production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/SC02-EST/EP01_SC02-EST_preview.jpg",
+  "size": [
+   2400,
+   1080
+  ],
+  "location": "quickie_mart",
+  "tod": "morning",
+  "camera": "CAM_SC02_EST_WIDE",
+  "bg_method": "2D_PAN",
+  "camera_move": "establishing, slow pan; script Part 1 Sc.2",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "SC02-LOT": {
+  "bg": "production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/SC02-LOT/EP01_SC02-LOT_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "quickie_mart",
+  "tod": "morning",
+  "camera": "CAM_SC02_LOT_MS",
+  "bg_method": "2D_FIX",
+  "camera_move": "lot / curb ramp lesson MS",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "SC03-BOWL": {
+  "bg": "production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/SC03-BOWL/EP01_SC03-BOWL_preview.jpg",
+  "size": [
+   2400,
+   1080
+  ],
+  "location": "skate_park",
+  "tod": "late_afternoon",
+  "camera": "CAM_SC03_BOWL_WIDE",
+  "bg_method": "3D_REQUIRED",
+  "camera_move": "trick run: camera follows rider round the bowl (orbit/travel) -> full 3D toon BG; this plate is the layout still",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ },
+ "SC04-ALLEY": {
+  "bg": "production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/SC04-ALLEY/EP01_SC04-ALLEY_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "alley_rooftop",
+  "tod": "dark_pole",
+  "camera": "CAM_SC04_ALLEY_MOUTH",
+  "bg_method": "2.5D_MULTIPLANE",
+  "camera_move": "alley mouth, heckler; red light-body erupts (FX layer)",
+  "post": "dark_pole",
+  "label": "BLENDER_PLATE"
+ },
+ "SC05A-DOOR": {
+  "bg": "production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_BG_v002.png",
+  "book": null,
+  "preview": "production/backgrounds/plates/ep01/SC05A-DOOR/EP01_SC05A-DOOR_preview.jpg",
+  "size": [
+   2112,
+   1188
+  ],
+  "location": "town_street",
+  "tod": "late_afternoon",
+  "camera": "CAM_SC05A_DOORWAY",
+  "bg_method": "2D_FIX",
+  "camera_move": "Ozzie at his doorway watching the alley",
+  "post": "colour",
+  "label": "BLENDER_PLATE"
+ }
+}

@@ -96,3 +96,28 @@ re-implement a parallel rig or BG system on a cut branch.
 - `docs/production/AGENT-STUDIO.md`
 - `docs/production/EPISODE-PRODUCTION-CHECKLIST.md`
 - `episodes/ep01/PRODUCTION-PLAN.md` — EP1 cut order
+
+## 6. Look library — lighting, environment, grade, LUT, HDRI, NPR (REQUIRED path)
+
+Owner rule (t25u / t26u, 2026-11-11): do not hand-build looks from zero. Every lane (BG, cuts, rig, comp,
+Muse and any other agent) uses **one** look library, pinned with licence + provenance, with the Dream Girl
+presets layered on top. Do not add a second LUT folder, HDRI cache or grade script anywhere else; extend this one.
+
+| Need | Use this (path) | Base layer (ready-made, pinned) | Dream Girl layer |
+|---|---|---|---|
+| HDRI / environment light | `production/backgrounds/library/hdri/*.hdr` | Poly Haven CC0 1k: spruit_sunrise, kloofendal_48d_partly_cloudy_puresky, venice_sunset, satara_night | per-TOD mapping + tint toward the art-board sky, sun hot-spot clamped (`tools/bg/anime_lib.py::world_sky`) |
+| Surface detail textures | `production/backgrounds/library/textures/*_diff_1k.jpg` | Poly Haven CC0: wood_floor, painted_plaster_wall, plastered_wall_04, concrete_floor_worn_001, asphalt_02, red_brick_03, concrete_wall_008, corrugated_iron_02 | `anime_lib.TEXMAP`: value-only detail under the painted base colour, then Kuwahara brushwork |
+| LUTs / colour grade | base: `production/backgrounds/library/luts/lut-33-*.cube`; **use**: `production/backgrounds/library/dg/DG_<tod>.cube` | owner's approved 33³ pack from `mhvnsnt/cape-jones@16b8188` (`cape-jones-rig/showcase/luts-33-upgraded`) | `DG_<tod>.cube` = Dream Girl 撮影 grade + mapped base LUT at the pinned mix (`tools/bg/lut.py`). Portable: Blender, Resolve, AE, `ffmpeg -vf lut3d=DG_day.cube` |
+| NPR brushwork (painted BG look) | Blender built-in **Kuwahara (Anisotropic)** compositor node, set up by `tools/bg/_blender_build.py::paint_compositor` | Blender 5.2 LTS (pinned in this repo) | size scales with plate px; BOOK RGBA layers use the box-Kuwahara in `tools/bg/post.py` |
+| Toon characters in a painted BG (hybrid) | `tools/comp/build_hybrid_shot.py` | — | cel ramp + inverted hull + contact shadow, BG camera-projected (2.5D) |
+| Integration QC (char vs plate) | `tools/comp/vendor/finish_gate/` | owner's `mhvnsnt/finish-gate@247a41f` `integration_grade.py`, `shadow_match.py` | run automatically by `build_hybrid_shot.py` → `*_integration_report.json` (advisory, owner judges) |
+
+Pins and hashes: `tools/bg/library.json` (what), `production/backgrounds/library/LIBRARY_MANIFEST.json`
+(sha256, source URL / commit, licence, authors). Re-fetch + verify + re-bake the DG LUTs:
+
+```bash
+python3 tools/bg/fetch_library.py            # downloads anything missing (Poly Haven md5-checked, cape-jones via gh), writes manifest, bakes dg/*.cube
+python3 tools/bg/fetch_library.py --verify   # re-hash only
+```
+
+Full write-up (what was pulled, from where, why, and what was looked at and NOT pulled): `docs/production/LOOK-LIBRARY.md`.

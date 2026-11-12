@@ -1,0 +1,32 @@
+{
+ "_doc": "DREAM GIRL look library pins (HDRI / PBR texture / LUT). Fetch + verify: python3 tools/bg/fetch_library.py. Files are vendored under production/backgrounds/library/; sha256 recorded in LIBRARY_MANIFEST.json. Base layer = ready-made assets; the Dream Girl layer (presets, per-TOD baked LUTs, material map) sits on top in tools/bg/anime_lib.py + production/backgrounds/library/dg/.",
+ "hdri": {
+  "spruit_sunrise":   {"res": "1k", "tods": ["morning", "interior_morning"]},
+  "kloofendal_48d_partly_cloudy_puresky": {"res": "1k", "tods": ["day", "late_afternoon"]},
+  "venice_sunset":    {"res": "1k", "tods": ["golden", "evening"]},
+  "satara_night":     {"res": "1k", "tods": ["night", "interior_night", "dark_pole"]}
+ },
+ "textures": {
+  "wood_floor":              {"res": "1k", "use": "plank floors (rooms)", "scale_m": 1.6},
+  "painted_plaster_wall":    {"res": "1k", "use": "interior walls", "scale_m": 2.0},
+  "plastered_wall_04":       {"res": "1k", "use": "ceilings / exterior plaster", "scale_m": 2.5},
+  "concrete_floor_worn_001": {"res": "1k", "use": "skate park deck / sidewalks / bowl", "scale_m": 3.0},
+  "asphalt_02":              {"res": "1k", "use": "roads / parking lot", "scale_m": 3.0},
+  "red_brick_03":            {"res": "1k", "use": "brick walls (alley, shop)", "scale_m": 1.8},
+  "concrete_wall_008":       {"res": "1k", "use": "building walls / parapets", "scale_m": 3.0},
+  "corrugated_iron_02":      {"res": "1k", "use": "roller shutters / sheds", "scale_m": 1.5}
+ },
+ "luts": {
+  "_source": {"repo": "mhvnsnt/cape-jones", "path": "cape-jones-rig/showcase/luts-33-upgraded", "commit": "16b8188d3b5087b20d5f1fa6d6d8ede6b8de7d33",
+              "license": "owner's own work (mhvnsnt), approved by owner 2026-10-31 per lut-approval-checklist.json; reused in Dream Girl with owner direction t25u/t26u",
+              "format": "Adobe/Resolve .cube, LUT_3D_SIZE 33"},
+  "lut-33-natural-window-light": {"tods": ["interior_morning"], "mix": 0.45},
+  "lut-33-daylight":       {"tods": ["morning", "day"], "mix": 0.40},
+  "lut-33-warm-sunset":    {"tods": ["late_afternoon"], "mix": 0.40},
+  "lut-33-golden-hour":    {"tods": ["golden"], "mix": 0.30},
+  "lut-33-sunset-rooftop": {"tods": ["evening"], "mix": 0.35},
+  "lut-33-night-city":     {"tods": ["night"], "mix": 0.50},
+  "lut-33-purple-neon":    {"tods": ["interior_night"], "mix": 0.35},
+  "lut-33-stormy-night":   {"tods": ["dark_pole"], "mix": 0.40}
+ }
+}

@@ -25,3 +25,14 @@ Same location, new plates: `bg-room-v2.png`, `mid-shaft-v2.png`,
 `tools/cuts/pipeline_v2/paint_room_v2.py`. v1 plates are unchanged so
 existing cuts keep their lookup. The backgrounds workstream can adopt
 the v2 set as the location default when ready.
+
+## BG-lane adoption (branch `bg/ep01-locations`)
+
+The backgrounds workstream adopted this location: v1/v2 files above are kept byte-identical. Its painted set
+rebuilds the same layout (window left, typographic/occult posters + candle shelf, chains on a hook, tall mirror
+back-right, bed + pouch FG) as a lit 3D set, `tools/bg/sets.py::quezada_room`, rendered with the v002 TV-BG look:
+
+- `bg-room-paint-v002.png` (2560×1440, BG) and `fg-bed-paint-v002.png` (RGBA BOOK) = copies of
+  `production/backgrounds/plates/ep01/101/EP01_101_{BG,BOOK}_v002.png`. Rebuild: `python3 tools/bg/render_plates.py 101`.
+- Same 2560×1440 canvas as v1/v2. The light shaft is baked into the BG, and the contact shadow belongs to the
+  cut. NOT AI_PLATE. This is now the location default; cuts may keep using v2 until they re-time.
