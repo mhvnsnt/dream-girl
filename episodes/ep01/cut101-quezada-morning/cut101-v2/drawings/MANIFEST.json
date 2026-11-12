@@ -1,0 +1,17 @@
+{
+  "canvas": [
+    992,
+    2480
+  ],
+  "pad": 128,
+  "scale": 2,
+  "counts": {
+    "quezada_genga": 7,
+    "quezada_douga": 97,
+    "stand_genga": 4,
+    "stand_douga": 44,
+    "total_unique": 152
+  },
+  "pipeline": "V2-cut101-v2",
+  "source": "designs/cutout-quezada.png + design sheet (clean ink, not thresholded)"
+}

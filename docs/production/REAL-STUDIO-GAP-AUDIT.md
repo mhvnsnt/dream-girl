@@ -1,5 +1,34 @@
 # DREAM GIRL — REAL ANIME STUDIO PIPELINE: GAP AUDIT
 
+> **Addendum (2026-11-11, ~2:30 PM CST, DreamBot wiring).** The body of this
+> audit was taken against `main` @ `fd8190a` and is **stale** in several
+> places. Leaving the original text intact as a historical snapshot; this
+> box is the current correction:
+>
+> - **Script / storyboard / series composition are no longer MISSING.**
+>   `episodes/ep01/script-part1-v1.md`, `script-part2-v1.md`,
+>   `script-draft-v1.md`, `storyboard-e-konte-v1.md` (text e-konte, not
+>   drawn manga pages), and `SERIES-COMPOSITION.md` landed in `355f56c`.
+>   EP1 is three parts (~32:20). Part 2 still has no e-konte. Part 3 has
+>   no separate script (it is the storyboard Acts 1–3).
+> - **Locked design sheets were deleted in `881151f` and restored in PR #5**
+>   (`0512a59`). See `docs/production/RESTORE-881151F.md`. Some CAST-locked
+>   assets (Janae profile forefront portrait, Dion body+outfit and DEADBEAU
+>   study, Montray close-up and body+outfit, full Terico v3 sheet) still
+>   have no filename in git history.
+> - **Agent-studio graph** now reads those real EP1 files (no more dangling
+>   `episodes/ep01/script/ep01-….md` path). Stages still record handoffs;
+>   they do not themselves draw frames. Smoke test + character/voice
+>   validators run from a fresh clone via `./setup_toolchain.sh` and CI.
+> - **CUT 001 draft** is still the disowned 6 s single-piece clip; CUT 001R
+>   pieces exist, a finished production cut does not (yet).
+> - **Voices:** 8 profiles PASS, 8/8 reference clips still MISSING.
+> - **Toolchain on this box (2026-11-11 PM):** Blender 5.2.0 LTS at
+>   `/workspace/dcc/blender-5.2.0-linux-x64/blender` (not 5.2.3/5.2.4).
+>   ffmpeg 7.1.5 (not 8.1.2). Toon Boom Harmony not installed. Krita /
+>   Tahoma2D / Rhubarb not preinstalled; pins live in `./setup_toolchain.sh`.
+
+
 **Audit date:** 2026-11-11 (PM CT)
 **Audited source:** fresh scratch clone at `/home/hatch/workspace/_deepwire-20261111/repo`
 (`mhvnsnt/dream-girl`, main @ `fd8190a` — merge of agent-studio wiring)

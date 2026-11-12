@@ -1,0 +1,16 @@
+# MiniMax H3 Image w4a8 set — GitHub release models-minimax-h3-w4a8-v1
+# Source: https://github.com/mhvnsnt/dream-girl/releases/tag/models-minimax-h3-w4a8-v1
+# Upstream (content-addressed): Hugging Face Comfy-Org/MiniMax-H3-Image
+# These sha256 values are the GitHub release asset digests as of 2026-11-11.
+# Reassemble with models/REASSEMBLE.sh. Combined (cat'ed) weights have no
+# published combined sha256 in the release; this manifest verifies each piece.
+
+# name  size_bytes  sha256
+minimax_h3_image_vae_fp16.safetensors  1168505312  d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af
+minimax_h3_image_pruned_w4a8.safetensors.part00  1900000000  4bd09752d5d950dd5947532c4e9b3b385d7f2838e92a81e8cdc21677eebc2db2
+minimax_h3_image_pruned_w4a8.safetensors.part01  1900000000  c0806a2e6e3ace62ffd7bc36a688e8e978a54b78f128c6c39799d5ae5b7326df
+minimax_h3_image_pruned_w4a8.safetensors.part02  1900000000  d4498022f8eb29cfec064cda1b061c910bdc310f539ba004d4a76f9a0c002145
+minimax_h3_image_pruned_w4a8.safetensors.part03  1900000000  30c5471981e78199b24d7a13028f986d9b76cda57d8628824682131fec44521b
+minimax_h3_image_pruned_w4a8.safetensors.part04  1900000000  9f5cc5dc66cc6001c179263e4917951218fbf1a37c9b5f62c11341470cd10f9c
+minimax_h3_image_pruned_w4a8.safetensors.part05  1900000000  a86ab4a0f126e047b236c90370e4b3f3f53112d015847ec657fdcc9d04b1ac3b
+minimax_h3_image_pruned_w4a8.safetensors.part06  1149794530  14618291f04be126f94a963a75ecdc93c37bc367958c36d005dcf46fed0402cf
