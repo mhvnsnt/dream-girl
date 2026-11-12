@@ -1,0 +1,736 @@
+{
+ "lane": "montray-2d",
+ "character": "Montray Brooks",
+ "owner_order": "2026-11-12 15:13 CT \u2014 bare body + clothing as separate pieces + outfit sheets",
+ "branch": "basebody/montray-2d",
+ "status": "staged, NO merge (owner judges first)",
+ "blocked": {
+  "true_bare_turnaround_Tpose": {
+   "status": "BLOCKED",
+   "reason": "media.generate_image refused the bare-body T-pose turnaround 2026-11-12 ~21:40 CT: typed server error, kind integrity_check_failed. Do NOT repeat/reword/bypass (developer direction + coordinator precedent: Tammy/Janae hit the same refusal 2026-11-11). No approved bare art exists for back/side views, legs, feet, or lower body. Awaits a route that opens.",
+   "delivered_instead": "bare torso/arms/hands cut from APPROVED shirtless action art (action-pose 3/4, NOT a T-pose base) + full clothing sets + outfit sheets."
+  }
+ },
+ "views": {
+  "ACTION-3/4": {
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "note": "bare torso/arms/hands + cargo pants + shoes, action pose"
+  },
+  "FR": {
+   "source": "v01 puppet FRONT figure (jumpsuit T-pose)",
+   "note": "everyday outfit + head features; overlay = computed edge trace"
+  }
+ },
+ "pieces_bare_action": {
+  "DG_MONTRAY_BARE_TORSO_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_TORSO_ACTION.png",
+   "crop_px": [
+    280,
+    275,
+    585,
+    485
+   ],
+   "size_px": [
+    305,
+    210
+   ],
+   "bytes": 113370,
+   "sha256_16": "5c72ecf884f1fd0c",
+   "opaque_px": 56777,
+   "transparent_px": 7273,
+   "opaque_frac": 0.886,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_ARM_U_R_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_U_R_ACTION.png",
+   "crop_px": [
+    150,
+    260,
+    330,
+    405
+   ],
+   "size_px": [
+    180,
+    145
+   ],
+   "bytes": 46090,
+   "sha256_16": "faebb40d843f386a",
+   "opaque_px": 20231,
+   "transparent_px": 5869,
+   "opaque_frac": 0.775,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_ARM_F_R_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_F_R_ACTION.png",
+   "crop_px": [
+    15,
+    345,
+    230,
+    455
+   ],
+   "size_px": [
+    215,
+    110
+   ],
+   "bytes": 28027,
+   "sha256_16": "4d2af91c0b4b97a7",
+   "opaque_px": 10394,
+   "transparent_px": 13256,
+   "opaque_frac": 0.439,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_HAND_R_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_HAND_R_ACTION.png",
+   "crop_px": [
+    55,
+    445,
+    165,
+    545
+   ],
+   "size_px": [
+    110,
+    100
+   ],
+   "bytes": 16297,
+   "sha256_16": "8b8cec38c360c225",
+   "opaque_px": 6456,
+   "transparent_px": 4544,
+   "opaque_frac": 0.587,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_ARM_U_L_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_U_L_ACTION.png",
+   "crop_px": [
+    560,
+    240,
+    730,
+    385
+   ],
+   "size_px": [
+    170,
+    145
+   ],
+   "bytes": 39787,
+   "sha256_16": "3cee1bce32de97a2",
+   "opaque_px": 15720,
+   "transparent_px": 8930,
+   "opaque_frac": 0.638,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_ARM_F_L_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_F_L_ACTION.png",
+   "crop_px": [
+    690,
+    280,
+    895,
+    375
+   ],
+   "size_px": [
+    205,
+    95
+   ],
+   "bytes": 22711,
+   "sha256_16": "529c3686ab058b29",
+   "opaque_px": 7209,
+   "transparent_px": 12266,
+   "opaque_frac": 0.37,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_BARE_HAND_L_ACTION": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_HAND_L_ACTION.png",
+   "crop_px": [
+    740,
+    335,
+    895,
+    450
+   ],
+   "size_px": [
+    155,
+    115
+   ],
+   "bytes": 25473,
+   "sha256_16": "e71f8ed1bc086619",
+   "opaque_px": 8391,
+   "transparent_px": 9434,
+   "opaque_frac": 0.471,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_PANTS_CARGO_ACTION_L": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_PANTS_CARGO_ACTION_L.png",
+   "crop_px": [
+    215,
+    460,
+    455,
+    855
+   ],
+   "size_px": [
+    240,
+    395
+   ],
+   "bytes": 123175,
+   "sha256_16": "b16104ace67fe88a",
+   "opaque_px": 78082,
+   "transparent_px": 16718,
+   "opaque_frac": 0.824,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_PANTS_CARGO_ACTION_R": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_PANTS_CARGO_ACTION_R.png",
+   "crop_px": [
+    445,
+    460,
+    705,
+    745
+   ],
+   "size_px": [
+    260,
+    285
+   ],
+   "bytes": 82177,
+   "sha256_16": "812c184a0c16f40b",
+   "opaque_px": 60027,
+   "transparent_px": 14073,
+   "opaque_frac": 0.81,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_SHOE_ACTION_L": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_SHOE_ACTION_L.png",
+   "crop_px": [
+    250,
+    845,
+    450,
+    1000
+   ],
+   "size_px": [
+    200,
+    155
+   ],
+   "bytes": 54821,
+   "sha256_16": "00ee857a8fda0817",
+   "opaque_px": 30998,
+   "transparent_px": 2,
+   "opaque_frac": 1.0,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  },
+  "DG_MONTRAY_SHOE_ACTION_R": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_SHOE_ACTION_R.png",
+   "crop_px": [
+    550,
+    700,
+    700,
+    825
+   ],
+   "size_px": [
+    150,
+    125
+   ],
+   "bytes": 32288,
+   "sha256_16": "5ae3200b1d4f0176",
+   "opaque_px": 17870,
+   "transparent_px": 880,
+   "opaque_frac": 0.953,
+   "source": "cutout-montray.png (approved shirtless action art)",
+   "view": "ACTION-3/4",
+   "state": "bare-action-derived, NOT T-pose"
+  }
+ },
+ "pieces_clothing_everyday": {
+  "DG_MONTRAY_FRONT_BODYCOMP.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_BODYCOMP.png",
+   "bytes": 148890,
+   "sha256_16": "c0476a59de41e980",
+   "size_px": [
+    234,
+    312
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_ARM_U_L.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_ARM_U_L.png",
+   "bytes": 40406,
+   "sha256_16": "5d5c2a32d9764b11",
+   "size_px": [
+    90,
+    198
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_ARM_U_R.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_ARM_U_R.png",
+   "bytes": 40190,
+   "sha256_16": "b127c2686a28c77d",
+   "size_px": [
+    91,
+    199
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_ARM_F_L.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_ARM_F_L.png",
+   "bytes": 30769,
+   "sha256_16": "938ece5e7f90324a",
+   "size_px": [
+    74,
+    207
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_ARM_F_R.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_ARM_F_R.png",
+   "bytes": 30115,
+   "sha256_16": "057efc0ae4542633",
+   "size_px": [
+    75,
+    211
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_LEG_THIGH_L.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_LEG_THIGH_L.png",
+   "bytes": 40128,
+   "sha256_16": "3c66673c3c5c8792",
+   "size_px": [
+    123,
+    172
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_LEG_THIGH_R.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_LEG_THIGH_R.png",
+   "bytes": 41302,
+   "sha256_16": "a914b8645c264d95",
+   "size_px": [
+    133,
+    172
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_LEG_SHIN_L.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_LEG_SHIN_L.png",
+   "bytes": 43281,
+   "sha256_16": "92218310b1c6dadb",
+   "size_px": [
+    113,
+    198
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_LEG_SHIN_R.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_LEG_SHIN_R.png",
+   "bytes": 39131,
+   "sha256_16": "54b4dcbe559d89ce",
+   "size_px": [
+    117,
+    199
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_FRONT_CHAINS.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_FRONT_CHAINS.png",
+   "bytes": 18267,
+   "sha256_16": "406dfc3caaeb9ced",
+   "size_px": [
+    94,
+    99
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_DETAIL_CAP.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_DETAIL_CAP.png",
+   "bytes": 19959,
+   "sha256_16": "97e3a8e468b498e2",
+   "size_px": [
+    133,
+    84
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_DETAIL_SHOE.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_DETAIL_SHOE.png",
+   "bytes": 27308,
+   "sha256_16": "272b4c23deaab0df",
+   "size_px": [
+    159,
+    92
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_PROP_SKATEBOARD.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_PROP_SKATEBOARD.png",
+   "bytes": 54437,
+   "sha256_16": "4ed4c31126bd7793",
+   "size_px": [
+    255,
+    111
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  },
+  "DG_MONTRAY_PROP_SKATEBOARD_PINK.png": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/clothing/everyday/DG_MONTRAY_PROP_SKATEBOARD_PINK.png",
+   "bytes": 72838,
+   "sha256_16": "73d91d154abd2b41",
+   "size_px": [
+    209,
+    153
+   ],
+   "mode": "RGBA",
+   "source": "v01 puppet PR #22"
+  }
+ },
+ "pieces_head_reused_from_v01": {
+  "DG_MONTRAY_FRONT_HEADCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HEADCOMP.png",
+   "kind": "head",
+   "note": "Quickie Mart cap + dreads + beard; eyes/brows/mouth erased + inpainted with same-drawing skin/beard; cut below beard; neck seam hidden by NECK_COVER",
+   "bytes": 67313,
+   "sha256_16": "8cb7c599de0afee7"
+  },
+  "DG_MONTRAY_FRONT_HAIR_BACK": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_BACK.png",
+   "kind": "hair",
+   "note": "dread mass behind the neck/jaw",
+   "bytes": 5031,
+   "sha256_16": "e16b4e7746e15f50"
+  },
+  "DG_MONTRAY_FRONT_HAIR_SIDE_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_SIDE_L.png",
+   "kind": "hair",
+   "note": "dread curtain beside the face",
+   "bytes": 6965,
+   "sha256_16": "a1bc5e7a80b2ffa6"
+  },
+  "DG_MONTRAY_FRONT_HAIR_SIDE_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_SIDE_R.png",
+   "kind": "hair",
+   "note": "dread curtain beside the face",
+   "bytes": 9685,
+   "sha256_16": "d4006a988fa25bd8"
+  },
+  "DG_MONTRAY_FRONT_NECK_COVER": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_NECK_COVER.png",
+   "kind": "head",
+   "note": "HIDE_NECK utility piece: skin patch over the head/torso seam",
+   "bytes": 5076,
+   "sha256_16": "62618dc5f28d5bfd"
+  },
+  "DG_MONTRAY_FRONT_EYES_OPEN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_OPEN_R.png",
+   "kind": "eye",
+   "note": "open eye",
+   "bytes": 2591,
+   "sha256_16": "00ebcdecc9966fc4"
+  },
+  "DG_MONTRAY_FRONT_EYES_OPEN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_OPEN_L.png",
+   "kind": "eye",
+   "note": "open eye",
+   "bytes": 2356,
+   "sha256_16": "2b2eb014c378a204"
+  },
+  "DG_MONTRAY_FRONT_EYES_HALF_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HALF_R.png",
+   "kind": "eye",
+   "note": "half-lidded: lid lowered over top 45% of the eye's dark mass",
+   "bytes": 1616,
+   "sha256_16": "038b086a5d24c0d7"
+  },
+  "DG_MONTRAY_FRONT_EYES_CLOSED_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_CLOSED_R.png",
+   "kind": "eye",
+   "note": "blink/closed: lower lash arc only",
+   "bytes": 1610,
+   "sha256_16": "cc8ce9479e843976"
+  },
+  "DG_MONTRAY_FRONT_EYES_HALF_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HALF_L.png",
+   "kind": "eye",
+   "note": "half-lidded: lid lowered over top 45% of the eye's dark mass",
+   "bytes": 1484,
+   "sha256_16": "78701afd1a07ba7f"
+  },
+  "DG_MONTRAY_FRONT_EYES_CLOSED_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_CLOSED_L.png",
+   "kind": "eye",
+   "note": "blink/closed: lower lash arc only",
+   "bytes": 1514,
+   "sha256_16": "9555b963f6fb3d3a"
+  },
+  "DG_MONTRAY_FRONT_EYES_HAPPY_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HAPPY_R.png",
+   "kind": "eye",
+   "note": "happy closed-arc eyes ^^",
+   "bytes": 2489,
+   "sha256_16": "1cae6cae49f9189c"
+  },
+  "DG_MONTRAY_FRONT_EYES_HAPPY_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HAPPY_L.png",
+   "kind": "eye",
+   "note": "happy closed-arc eyes ^^",
+   "bytes": 2588,
+   "sha256_16": "93b1e42ade2fb9a2"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_01_REST": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_01_REST.png",
+   "kind": "mouth",
+   "note": "Blair frame 1 (REST)",
+   "bytes": 1237,
+   "sha256_16": "02d0592d52af21d2"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_02_BMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_02_BMP.png",
+   "kind": "mouth",
+   "note": "Blair frame 2 (BMP)",
+   "bytes": 357,
+   "sha256_16": "da61d8de9cf6e9d2"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_03_PM": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_03_PM.png",
+   "kind": "mouth",
+   "note": "Blair frame 3 (PM)",
+   "bytes": 787,
+   "sha256_16": "16bff8e0073f779e"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_04_NSTD": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_04_NSTD.png",
+   "kind": "mouth",
+   "note": "Blair frame 4 (NSTD)",
+   "bytes": 182,
+   "sha256_16": "5b4d3400ab5a2af7"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_05_FV": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_05_FV.png",
+   "kind": "mouth",
+   "note": "Blair frame 5 (FV)",
+   "bytes": 644,
+   "sha256_16": "904b004807facc8b"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_06_O1": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_06_O1.png",
+   "kind": "mouth",
+   "note": "Blair frame 6 (O1)",
+   "bytes": 2133,
+   "sha256_16": "ac138b81b6d50acb"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_07_O2": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_07_O2.png",
+   "kind": "mouth",
+   "note": "Blair frame 7 (O2)",
+   "bytes": 2209,
+   "sha256_16": "e947c9608fc15176"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_08_UWQ": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_08_UWQ.png",
+   "kind": "mouth",
+   "note": "Blair frame 8 (UWQ)",
+   "bytes": 2902,
+   "sha256_16": "4263ac8c882c4435"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_09_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_09_L.png",
+   "kind": "mouth",
+   "note": "Blair frame 9 (L)",
+   "bytes": 1631,
+   "sha256_16": "cc8eca9d0155c4fa"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_10_SMILE": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_10_SMILE.png",
+   "kind": "mouth",
+   "note": "Blair frame 10 (SMILE)",
+   "bytes": 194,
+   "sha256_16": "c5a56042669ba21a"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_11_BIGGRIN": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_11_BIGGRIN.png",
+   "kind": "mouth",
+   "note": "Blair frame 11 (BIGGRIN)",
+   "bytes": 1631,
+   "sha256_16": "cc8eca9d0155c4fa"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_12_LAUGHING": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_12_LAUGHING.png",
+   "kind": "mouth",
+   "note": "Blair frame 12 (LAUGHING)",
+   "bytes": 2209,
+   "sha256_16": "e947c9608fc15176"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_13_FOCUSED": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_13_FOCUSED.png",
+   "kind": "mouth",
+   "note": "Blair frame 13 (FOCUSED)",
+   "bytes": 357,
+   "sha256_16": "da61d8de9cf6e9d2"
+  },
+  "DG_MONTRAY_TQ_EYES_OPEN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_OPEN_L.png",
+   "kind": "eye",
+   "note": "open laughing eye",
+   "bytes": 1761,
+   "sha256_16": "383da93146172f13"
+  },
+  "DG_MONTRAY_TQ_EYES_HAPPY_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_HAPPY_L.png",
+   "kind": "eye",
+   "note": "happy eye = same laughing eye (it IS the happy state)",
+   "bytes": 1761,
+   "sha256_16": "383da93146172f13"
+  },
+  "DG_MONTRAY_TQ_EYES_OPEN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_OPEN_R.png",
+   "kind": "eye",
+   "note": "open laughing eye",
+   "bytes": 821,
+   "sha256_16": "8d9e4e734e0a65c7"
+  },
+  "DG_MONTRAY_TQ_EYES_HAPPY_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_HAPPY_R.png",
+   "kind": "eye",
+   "note": "happy eye = same laughing eye (it IS the happy state)",
+   "bytes": 821,
+   "sha256_16": "8d9e4e734e0a65c7"
+  },
+  "DG_MONTRAY_TQ_MOUTH_01_REST": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_01_REST.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 1 (REST)",
+   "bytes": 143,
+   "sha256_16": "0d0ab8b07108ba62"
+  },
+  "DG_MONTRAY_TQ_MOUTH_07_O2": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_07_O2.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 7 (O2)",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a"
+  },
+  "DG_MONTRAY_TQ_MOUTH_09_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_09_L.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 9 (L)",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a"
+  },
+  "DG_MONTRAY_TQ_MOUTH_10_SMILE": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_10_SMILE.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 10 (SMILE)",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a"
+  },
+  "DG_MONTRAY_TQ_MOUTH_11_BIGGRIN": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_11_BIGGRIN.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 11 (BIGGRIN)",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a"
+  },
+  "DG_MONTRAY_TQ_MOUTH_12_LAUGHING": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_12_LAUGHING.png",
+   "kind": "mouth",
+   "note": "TQ Blair frame 12 (LAUGHING)",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a"
+  }
+ },
+ "sheets": {
+  "everyday_teacher": {
+   "file": "designs/media-generation-montray-character-sheet-v1-*.webp (repo)",
+   "note": "EXISTS \u2014 sheet v1 teacher T-pose, white patched jumpsuit + Champions cap"
+  },
+  "shirtless_action": {
+   "file": "designs/cutout-montray.png (repo)",
+   "note": "EXISTS \u2014 shirtless + black cargo pants, bowl trick"
+  },
+  "relaxed_home": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/sheets/media-generation-montray-outfit-relaxed-v1-0-0e749159-b520-4a7d-8b54-5c7e351d7afc.webp",
+   "note": "NEW v1 \u2014 yellow headwrap, white tee, grey shorts, socks. GATE: PASS (see checkpoint)."
+  },
+  "swimwear_beach": {
+   "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/sheets/media-generation-montray-outfit-swimwear-v1-0-bad44673-25ac-40bf-a54d-ff99ca049d32.webp",
+   "note": "NEW v1 \u2014 swim trunks, bare torso, skateboard, beach. GATE: PASS with notes (3 chains not 2; watch on L wrist \u2014 owner judges)."
+  }
+ },
+ "seam_checks": {
+  "wrist_R_ARM_F/HAND": {
+   "overlap_region_px": [
+    55,
+    445,
+    165,
+    455
+   ],
+   "union_opaque_px": 683,
+   "both_opaque_px": 683
+  },
+  "wrist_L_ARM_F/HAND": {
+   "overlap_region_px": [
+    740,
+    335,
+    895,
+    375
+   ],
+   "union_opaque_px": 2741,
+   "both_opaque_px": 2741
+  },
+  "ankle_R_PANTS/SHOE": {
+   "overlap_region_px": [
+    550,
+    700,
+    700,
+    745
+   ],
+   "union_opaque_px": 6220,
+   "both_opaque_px": 6220
+  },
+  "ankle_L_PANTS/SHOE": {
+   "overlap_region_px": [
+    250,
+    845,
+    450,
+    855
+   ],
+   "union_opaque_px": 2000,
+   "both_opaque_px": 2000
+  }
+ },
+ "overlay": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/overlay/montray-front-overlay-v1.png",
+ "known_notes": [
+  "TORSO v2.1: gold chains drawn in the source art stay on the torso piece (same precedent as v01 BODYCOMP); separate FRONT_CHAINS piece also catalogued for the layered look.",
+  "SHOE pieces carry board/bowl context from the action art (shoes sit on the board, not on pink) \u2014 noted, not hidden.",
+  "ARM_U_R/ARM_U_L carry a thin dread strand crossing the arm in the source art \u2014 hair crossing, noted.",
+  "HEADCOMP (v01) has the Quickie Mart cap baked in (inherited v01 design, flagged); cap-less head assembles from HAIR pieces + NECK_COVER + FACE.",
+  "V1 cut pieces SUPERSEDED by v2.1 (CUT-REPORT-v1.json kept); v1 files not deleted per method.",
+  "No Blender work in this lane yet (memory ~2.2Gi avail): scaffold (setup script) + audit + pegs/hierarchy/pivots/draw order + full assembly check OWED when a memory window opens."
+ ]
+}

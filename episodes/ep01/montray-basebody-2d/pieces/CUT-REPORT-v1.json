@@ -1,0 +1,233 @@
+{
+ "DG_MONTRAY_BARE_TORSO_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_TORSO_ACTION.png",
+  "crop_px": [
+   265,
+   235,
+   585,
+   485
+  ],
+  "size_px": [
+   320,
+   250
+  ],
+  "bytes": 141098,
+  "sha256_16": "88e6cc66c8527cb0",
+  "opaque_px": 69817,
+  "transparent_px": 10183,
+  "opaque_frac": 0.873,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_ARM_U_R_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_U_R_ACTION.png",
+  "crop_px": [
+   150,
+   245,
+   330,
+   405
+  ],
+  "size_px": [
+   180,
+   160
+  ],
+  "bytes": 49523,
+  "sha256_16": "ce536cd5b3872efe",
+  "opaque_px": 20923,
+  "transparent_px": 7877,
+  "opaque_frac": 0.726,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_ARM_F_R_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_F_R_ACTION.png",
+  "crop_px": [
+   15,
+   345,
+   230,
+   530
+  ],
+  "size_px": [
+   215,
+   185
+  ],
+  "bytes": 46762,
+  "sha256_16": "6b48be7d1bcab6fe",
+  "opaque_px": 16314,
+  "transparent_px": 23461,
+  "opaque_frac": 0.41,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_HAND_R_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_HAND_R_ACTION.png",
+  "crop_px": [
+   30,
+   395,
+   140,
+   510
+  ],
+  "size_px": [
+   110,
+   115
+  ],
+  "bytes": 13663,
+  "sha256_16": "e05888f340cb7d9b",
+  "opaque_px": 5197,
+  "transparent_px": 7453,
+  "opaque_frac": 0.411,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_ARM_U_L_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_U_L_ACTION.png",
+  "crop_px": [
+   530,
+   235,
+   730,
+   385
+  ],
+  "size_px": [
+   200,
+   150
+  ],
+  "bytes": 50989,
+  "sha256_16": "bff94f701391aa09",
+  "opaque_px": 20917,
+  "transparent_px": 9083,
+  "opaque_frac": 0.697,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_ARM_F_L_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_ARM_F_L_ACTION.png",
+  "crop_px": [
+   690,
+   255,
+   895,
+   430
+  ],
+  "size_px": [
+   205,
+   175
+  ],
+  "bytes": 42022,
+  "sha256_16": "8f0ddf8b0f6afd9e",
+  "opaque_px": 12904,
+  "transparent_px": 22971,
+  "opaque_frac": 0.36,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_BARE_HAND_L_ACTION": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_BARE_HAND_L_ACTION.png",
+  "crop_px": [
+   770,
+   285,
+   895,
+   410
+  ],
+  "size_px": [
+   125,
+   125
+  ],
+  "bytes": 18722,
+  "sha256_16": "f5cb1c7abee0bc8c",
+  "opaque_px": 5158,
+  "transparent_px": 10467,
+  "opaque_frac": 0.33,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_PANTS_CARGO_ACTION_L": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_PANTS_CARGO_ACTION_L.png",
+  "crop_px": [
+   215,
+   445,
+   455,
+   860
+  ],
+  "size_px": [
+   240,
+   415
+  ],
+  "bytes": 130593,
+  "sha256_16": "1b5babb0b87c62cb",
+  "opaque_px": 81897,
+  "transparent_px": 17703,
+  "opaque_frac": 0.822,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_PANTS_CARGO_ACTION_R": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_PANTS_CARGO_ACTION_R.png",
+  "crop_px": [
+   445,
+   445,
+   705,
+   860
+  ],
+  "size_px": [
+   260,
+   415
+  ],
+  "bytes": 138222,
+  "sha256_16": "b932b180abdf7f84",
+  "opaque_px": 86925,
+  "transparent_px": 20975,
+  "opaque_frac": 0.806,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_SHOE_ACTION_L": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_SHOE_ACTION_L.png",
+  "crop_px": [
+   230,
+   820,
+   460,
+   925
+  ],
+  "size_px": [
+   230,
+   105
+  ],
+  "bytes": 35664,
+  "sha256_16": "4c6f00b91fe568e2",
+  "opaque_px": 24149,
+  "transparent_px": 1,
+  "opaque_frac": 1.0,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ },
+ "DG_MONTRAY_SHOE_ACTION_R": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/montray-2d/pieces/DG_MONTRAY_SHOE_ACTION_R.png",
+  "crop_px": [
+   545,
+   690,
+   705,
+   830
+  ],
+  "size_px": [
+   160,
+   140
+  ],
+  "bytes": 38097,
+  "sha256_16": "68ad2fc6fca53d87",
+  "opaque_px": 20656,
+  "transparent_px": 1744,
+  "opaque_frac": 0.922,
+  "source": "cutout-montray.png (approved shirtless action art)",
+  "view": "ACTION-3/4",
+  "state": "bare-action-derived, NOT T-pose"
+ }
+}
