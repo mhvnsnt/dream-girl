@@ -112,4 +112,38 @@ eye-fix lane owns the .blend right now — the views build follows once v8
 eye repair lands; do NOT build a second .blend in parallel.) The v7 blend is
 still HELD on the eye-swap defect (see Batch 3a above).
 
+## v8 eye fix — PROVEN, but the blend is STILL HELD (mouth box found, 2026-11-12)
+- `proofs/v8/` (7 files): v8_face_OPEN/HALF/CLOSED/HAPPY + v8_stand_OPEN/
+  CLOSED + mouth-box-on-chest_2x.png (coordinator diagnostic crop).
+- EYE FIX PROVEN (coordinator's own diffs, threshold 30): CLOSED vs OPEN
+  1,701 px, bbox x190-323, y189-218 — eye band only; HALF vs OPEN 122 px,
+  same band; HAPPY vs OPEN 1,769 px, same band; stand CLOSED vs OPEN 84 px
+  at the eye band only. Throat OPEN vs CLOSED pixel-identical (same sha256)
+  — zero white boxes. The eyes visibly change in every state; the throat is
+  clean. Root cause (eye lane, proven three ways): Batch 1's eye centers
+  (668,232)/(703,238) sat at the figure's NECK — the "iris" measured at
+  (690,238) is the throat-eye tattoo. True eyes L(650,137), R(712,137).
+  Fix: re-cropped true eye boxes with real alpha (the 8 eye PNGs were 100%
+  opaque), moved eye.L/eye.R parent bones, resized meshes 48x24. 43/43
+  images still relative; pouch driver intact; joint test stands.
+- **🚨 BUT THE BLEND IS STILL HELD — MOUTH BOX FOUND. All head pieces share
+  Batch 1's ~100px-low error. The coordinator's 2x neck/chest crop of
+  v8_face_OPEN (`proofs/v8/mouth-box-on-chest_2x.png`) shows a WHITE
+  RECTANGLE on the chest (over the tee print, below the collar) containing
+  the lips — the MOUTH_REST plane, opaque and ~100px too low (mouth y315 vs
+  true ~182). The mouth swap would change the chest box, not the lips on the
+  face (which are baked into HAIR_FRONT) — the same defect class as the
+  eyes. Per the eye lane's coordinate analysis, brows (y220/226 vs ~120),
+  ears (y245 vs ~150) and neck tattoo (y365 vs ~220) share the error and
+  MOUTH_REST + BROW_L/R PNGs are also fully opaque — NOT yet render-proven,
+  to be verified by the v9 lane. HEAD_BASE also carries leftover eye
+  fragments (its inpaint boxes were the wrong boxes too) and needs
+  re-inpainting from the true eye boxes.**
+- **v9 lane spawned: head realignment (mouth/brows/ears/neck-tattoo +
+  HEAD_BASE re-inpaint, same method as the eye fix, re-prove EVERY mouth and
+  brow state with diff bboxes at the mouth/brows) + TQ/BACK views build
+  (VIEW 1/2 + bone mapping + joint test + Blender pose proofs) in one lane,
+  from the local v8 blend. The v8 blend + v8 eye PNGs stay LOCAL until v9
+  lands — do not present v8 as the puppet.**
+
 ## No owner approval claimed. Owner verdicts the puppet himself.
