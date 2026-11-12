@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.9 — 2026-11-11 ~22:09 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.0 — 2026-11-11 ~22:10 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -33,6 +33,11 @@ likeness traces back to an approved portrait/sheet or it does not ship)
 colour shifts in the middle; always back; ends at CUT 000F/P-012 title
 card) + the anime-OP research first pass (OP grammar, mapped to our
 intro).**
+**v2.0 adds the selective-color scenes (owner direction 22:09 CT —
+spot-color / selective-color throughout the intro: full-color character
+on a monochrome/pink world, or monochrome character on a full-color
+world; anchors still hold) + L-08 v2 landed (22:08 CT, resume point now
+the settle S-01–S-12).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -480,6 +485,15 @@ Every character likeness in the intro must be tied to the APPROVED portraits + A
 Nothing in the intro goes against the universe language and theme laid out for it. The intro's visual language is: **B&W manga look + pastel pink as the two anchors.** There WILL be some non-canon color-changing scenes in the middle (a stylistic flourish — the colors shift), but it ALWAYS comes back to pastel pink + B&W manga. It ends with the end thing in the storyboard for the intro (**CUT 000F, P-012, the DREAM GIRL title card**). That structure is the intro's spine: **B&W manga → pastel pink → (non-canon color shifts) → back to pastel pink + B&W manga → title card.**
 - CUT 000A beats after the turn (konte): the turning is the FIRST part (f1–96, cover lifting + pages fanning). Then pages SETTLE (f97–192, flutter settles, thumb strokes the page edge f193–288, one sparkle crosses f200–240). Then ZOOM INTO the page: the handwriting RESOLVES into a B&W manga panel-within-the-page — tiny Tammy at her desk from behind, drawing on her tablet, poster/plushie room around her (the "RARE GLIMPSE" composition); a pen line draws the panel as we watch (draw-on, real frames); galaxy stars twinkle. Captions: "this is a diary about a girl nobody really knows" (P-001) / "she draws the people she watches. she never draws herself" (P-002). Then CUT 000B: the cast as manga (Quezada first, pointing, blue + red spectral shapes behind him).
 
+### Selective-color scenes — spot-color throughout the intro (owner direction 22:09 CT)
+
+The intro gets selective-color / spot-color scenes throughout (classic anime technique):
+- Some scenes: background + everything is ALL PINK or ALL BLACK-AND-WHITE, and the CHARACTER is in their FULL CANON COLORWAY (full-color character against a monochrome/pink world).
+- Other scenes: the CHARACTER is ALL BLACK-AND-WHITE and the BACKGROUND is full canon colors or pink (monochrome character against a full-color world).
+- Plus the non-canon color-changing scenes already noted. These run through the intro so it reads really anime, really high production quality.
+- The anchors still hold: it always comes back to pastel pink + B&W manga, and it ends on the title card (CUT 000F, P-012).
+- Apply the selective-color treatment to the cast scenes (CUT 000B) and the Tammy zoom-in (P-002) when those are built — e.g. Quezada in full canon color against a B&W manga background, or B&W Quezada against a pink/full-color background. The lane picks the treatment per cut and notes it in the timesheet. The likeness standard still stands — selective color changes the palette treatment only, never the likeness.
+
 ### Anime-OP research — first pass (owner direction 22:08 CT; research, not copying)
 
 Started slowly, 2026-11-11 22:08 CT. Our intro stays our language (diary/pink, Junji Ito detail, Sanrio brightness), informed by how the best OPs work. Sources: mkanime.ai (how to make an anime opening), getziztu.com (anime opening template), arcloop.ai (OP/ED prompt guide), animepapa.com (color theory; detective OPs; hidden truths in OPs), catzye.com (the OP as a ninety-second masterclass in the grammar of motion).
@@ -513,7 +527,7 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 ### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT, L-08 replacement 22:05 CT): owner confirmed L-01–L-09 movement. **R-01/R-02/R-03 STAGED (lane-gated 22:03 CT, awaiting owner). New L-08 (3/4 front view) OWED** — old L-08 replaced (spine dominated, read as pages). After the new L-08 is shown and confirmed, resume at L-10, L-11, L-12 (L-09 already shown and stays), then the settle S-01–S-12, draw-on + sparkle. Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT, L-08 replacement 22:05 CT, likeness standard 22:08 CT, selective-color 22:09 CT): owner confirmed L-01–L-12 movement. **L-08 v2 (3/4 front, 694,016 B) LANDED + SHOWN with L-10/L-11/L-12 (22:08 CT). Resume point is now the settle S-01–S-12** (pages settling, thumb stroking, sparkle), then the draw-on + sparkle (P-002 v2 + draw-on under the likeness standard — tiny Tammy based on the approved V4 sheet/portraits). R-01/R-02/R-03 STAGED (lane-gated 22:03 CT, awaiting owner). Selective-color treatment applies to CUT 000B + P-002 when built (lane picks the treatment per cut, notes it in the timesheet). Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
 - **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
