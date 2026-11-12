@@ -127,3 +127,43 @@ passed 21:56 UTC (curl 3/3 byte-whole); 12/12 Horde jobs harvested via curl.
   the 1.3x stretch. Parent re-gates before owner delivery.
 - File: witch1__d45__fullbody.webp, 208,422 B,
   SHA 42b1f2c9b47ab64fd6c470491fbb454dfd07eb28a75ea49cb16e93322d426c64.
+
+## Round 13 — FRESH GENERATION (2026-11-12 ~00:12-00:40 UTC)
+- Star fix DEAD (5 attempts, both routes exhausted). Root-cause correction:
+  the black star is ~275x290px, NOT 105px or 165px — the earlier "165px"
+  was the eroded blob / white inner star. All prior fixes only covered the
+  central bulk; the points were never covered. Parent call: fresh
+  generation, not another fix.
+- Method: Hassaku XL FULL-IMAGE img2img (box [0,0,832,1152]) from
+  flat-filled star-free sources (true measured boxes + skin median + 26px
+  diamond hint), no stars in the prompt or the image. 2 denoise variants
+  per stem (0.65 + 0.75, seeds 961301-961304). Face safety composite
+  (paste_face.py): the original face + cap + hair + choker pasted back over
+  the regen, seam y600 (d45) / y610 (d52) below the choker, feather 32 —
+  the face is the approved portrait's pixels, never redrawn.
+- Round 13a eye-gate: d45 075 FAIL (different character, bangs, arms
+  down). d45 065 PASS as a top (stars gone, chest clean at zoom — first
+  star-free chest clean at zoom with no patch artifacts; hands drifted:
+  splayed hand on chest + folded arm below, vs the original crossed
+  hands). d52 075 BEST POSE MATCH (arms crossed over the chest like the
+  original; clean chest). d52 065 PASS as a backup top (hands cupping the
+  bust from below).
+- d45 legs: refine2b (WAI, round 11c) already eye-gated usable — thick,
+  warm reddish-brown, dark diamond fishnet, black boots.
+- d52 legs: SKETCH13 from the fresh star-free top (notch=0). Hassaku
+  refine13 FAIL on assembly (legs narrow, dark background, flat boots).
+  WAI retry refine13w (seed 961306) PASS — legs thick, warm brown, front,
+  black platform boots; tone already matches the portrait (Lab shift ~0).
+  Assembly (assemble13_cap.py): gradient Lab match, feather 24, bg-key
+  (pale + dark backgrounds keyed to flat grey [128] — the dark key needed
+  a boots-mask fix: the dark background also satisfies the boots
+  condition, so the mask is restricted to the boot rows and max<28).
+- LANDED: fishnet-cap__d45__fullbody.webp (160,868 B, sha
+  39e61713...), fishnet-cap__d52__fullbody.webp (162,060 B, sha
+  9415ce09...).
+  Disclosed residuals (same class as witch1__d45): background seam —
+  portrait graffiti wall + black side bars end at y1152, flat grey below;
+  fishnet mesh scale step at the waist (portrait coarse, legs fine);
+  d45 hand pose drift (splayed hand + folded arm vs original crossed
+  hands); legs redder/darker than the belly, grading via Lab.
+- Delivered count: 12/12 full-bodies. Parent re-gates before owner delivery.
