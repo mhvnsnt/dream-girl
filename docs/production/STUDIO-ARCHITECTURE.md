@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.7 — 2026-11-11 ~22:02 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.8 — 2026-11-11 ~22:06 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -24,6 +24,9 @@ L-07 → L-08 180-degree turn needs 3 rotation inbetweens, no jumps) +
 the frame-bookkeeping rule (owner order 22:02 CT — the frame map is the
 single source of truth; insertions go exactly where told; resume from
 the latest frame after the inserted ones).**
+**v1.8 adds the L-08 replacement (owner correction 22:05 CT — old L-08's
+spine dominated and read as pages; regenerate as a 3/4 front view; then
+resume from L-10).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -452,6 +455,14 @@ The L-07 → L-08 jump is too abrupt. In L-07 the book is OPEN and FACING TOWARD
 - **Delivery:** report the rotation frames a couple at a time (R-01/R-02 first, then R-03) as soon as they are gated, so the owner confirms the turn reads. Then continue (L-08 → L-09 → the settle).
 - **Standing rule this establishes:** any turn, flip, or 180-degree change of facing gets its own inbetween set showing the turn step by step. A jump cut between two facings is a defect, not a stylistic choice.
 
+### L-08 replacement — 3/4 front view, spine must not read as pages (owner correction 22:05 CT)
+
+Old L-08 is weird and must be replaced. In it the SPINE of the book turns into where it looks like the pages of the book — the spine (a big pink vertical band dominating the centre, pages fanning up from it like a peacock tail) does not read as a turn of the book. It is confusing.
+- **Fix:** regenerate L-08 as a THREE-QUARTER (3/4) view — show the FRONT of the book (the cover/front side) at an angle, a little bit, and NOT show the back as much. The spine must NOT dominate and must NOT read as pages. A 3/4 front view is the correct turn angle here.
+- **Continuity:** keep the same style, the same hands, the same pink diary, the same bunny emblem — ONLY the ANGLE changes to 3/4 front. Replace the old L-08 in the sequence with the new 3/4 version (same slot, between R-03 and L-09). The old L-08 is kept on file for the record, not in the sequence.
+- **Resume:** once the new L-08 is gated and shown to the owner, the next NEW frames are L-10, L-11, L-12 (L-09 is already shown and stays as is). Do not re-show L-01–L-09 except the new L-08. Report the new L-08 as soon as it is gated, then report L-10/L-11/L-12 as a couple.
+- **Status:** R-01/R-02/R-03 are STAGED (lane-gated 22:03 CT, awaiting owner). The new L-08 is OWED. Recorded in the frame map (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`).
+
 ### Frame bookkeeping — the map is the single source of truth (owner order 22:02 CT)
 
 The coordinator keeps up with the math, the frames, where things go, and where we resume from — WITHOUT the owner correcting him. The frame map is written and is the single source of truth: `~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md` (the parent owns the map; the lane reports each couple against the map's play order).
@@ -471,7 +482,7 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 ### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT): owner confirmed L-01–L-09 movement (L-01–L-03 cover lifting, L-04–L-06 cover swinging open, L-07–L-09 diary open flat, pages fanning up). **Rotation frames R-01–R-03 OWED between L-07 and L-08** (exactly 3, the 180-degree turn, no jumps) — report them a couple at a time as gated (R-01/R-02, then R-03), then resume at L-10, L-11, L-12 (L-08/L-09 already shown — do not re-show unless asked), then the settle S-01–S-12, draw-on + sparkle. Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT, L-08 replacement 22:05 CT): owner confirmed L-01–L-09 movement. **R-01/R-02/R-03 STAGED (lane-gated 22:03 CT, awaiting owner). New L-08 (3/4 front view) OWED** — old L-08 replaced (spine dominated, read as pages). After the new L-08 is shown and confirmed, resume at L-10, L-11, L-12 (L-09 already shown and stays), then the settle S-01–S-12, draw-on + sparkle. Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
 - **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
