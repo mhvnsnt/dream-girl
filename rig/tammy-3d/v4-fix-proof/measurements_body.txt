@@ -1,0 +1,428 @@
+00:11.507  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+MEASURE === FIX : /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend ===
+MEASURE OBJ REF_BK_full MESH 4
+MEASURE OBJ REF_FR_foot_L MESH 4
+MEASURE OBJ REF_FR_foot_R MESH 4
+MEASURE OBJ REF_FR_full MESH 4
+MEASURE OBJ REF_FR_hair_back MESH 4
+MEASURE OBJ REF_FR_hair_front MESH 4
+MEASURE OBJ REF_FR_hand_L MESH 4
+MEASURE OBJ REF_FR_hand_R MESH 4
+MEASURE OBJ REF_FR_head MESH 4
+MEASURE OBJ REF_FR_lowerarm_L MESH 4
+MEASURE OBJ REF_FR_lowerarm_R MESH 4
+MEASURE OBJ REF_FR_neck MESH 4
+MEASURE OBJ REF_FR_pelvis MESH 4
+MEASURE OBJ REF_FR_shin_L MESH 4
+MEASURE OBJ REF_FR_shin_R MESH 4
+MEASURE OBJ REF_FR_thigh_L MESH 4
+MEASURE OBJ REF_FR_thigh_R MESH 4
+MEASURE OBJ REF_FR_torso MESH 4
+MEASURE OBJ REF_FR_upperarm_L MESH 4
+MEASURE OBJ REF_FR_upperarm_R MESH 4
+MEASURE OBJ REF_SD_full MESH 4
+MEASURE OBJ TAMMY_body MESH 11845
+MEASURE OBJ TAMMY_body_bare_regions__ADULT MESH 901
+MEASURE OBJ TAMMY_censor_lightbar_chest MESH 4
+MEASURE OBJ TAMMY_censor_lightbar_groin MESH 4
+MEASURE OBJ TAMMY_censor_lightbar_rear MESH 4
+MEASURE OBJ TAMMY_censor_shroud_chest MESH 77
+MEASURE OBJ TAMMY_censor_shroud_full_regions MESH 901
+MEASURE OBJ TAMMY_censor_shroud_groin MESH 77
+MEASURE OBJ TAMMY_censor_shroud_rear MESH 77
+MEASURE OBJ TAMMY_censor_steam_chest MESH 12
+MEASURE OBJ TAMMY_censor_steam_groin MESH 12
+MEASURE OBJ TAMMY_censor_steam_rear MESH 12
+MEASURE OBJ TAMMY_chest_cross_tattoos MESH 16
+MEASURE OBJ TAMMY_choker_heart MESH 41
+MEASURE OBJ TAMMY_chokers_black MESH 368
+MEASURE OBJ TAMMY_chokers_metal MESH 10244
+MEASURE OBJ TAMMY_collider_body MESH 12604
+MEASURE OBJ TAMMY_dress MESH 4170
+MEASURE OBJ TAMMY_earrings_V4_right MESH 40
+MEASURE OBJ TAMMY_hair MESH 14515
+MEASURE OBJ TAMMY_hair_normal_proxy MESH 1490
+MEASURE OBJ TAMMY_head_normal_proxy MESH 1490
+MEASURE OBJ TAMMY_nails_coffin MESH 800
+MEASURE OBJ TAMMY_rig ARMATURE 0
+MEASURE OBJ TAMMY_rings_silver MESH 576
+MEASURE OBJ TAMMY_wind EMPTY 0
+MEASURE OBJ v4_fill LIGHT 0
+MEASURE OBJ v4_key LIGHT 0
+MEASURE OBJ v4_rim LIGHT 0
+MEASURE OBJ WGT_box MESH 4
+MEASURE OBJ WGT_circle MESH 32
+MEASURE OBJ WGT_master MESH 48
+MEASURE ARMATURE TAMMY_rig
+MEASURE BONES n= 399 relevant: ['MCH_head_fwd', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R', 'head', 'lowerarm01.L', 'lowerarm01.R', 'lowerarm02.L', 'lowerarm02.R', 'lowerleg01.L', 'lowerleg01.R', 'lowerleg02.L', 'lowerleg02.R', 'metacarpal1.L', 'metacarpal1.R', 'metacarpal2.L', 'metacarpal2.R', 'metacarpal3.L', 'metacarpal3.R', 'metacarpal4.L', 'metacarpal4.R', 'neck01', 'neck02', 'neck03', 'pelvis.L', 'pelvis.R', 'shoulder01.L', 'shoulder01.R', 'spine01', 'spine02', 'spine03', 'spine04', 'spine05', 'upperarm01.L', 'upperarm01.R', 'upperarm02.L', 'upperarm02.R', 'upperleg01.L', 'upperleg01.R', 'upperleg02.L', 'upperleg02.R', 'wrist.L', 'wrist.R']
+MEASURE BODY bbox x -0.625 0.628 y -0.441 0.143 z 0.0 1.611
+MEASURE BODY height 1.611
+MEASURE HEAD verts 3700 x -0.177 0.2 width 0.378 z 1.311 1.611 height 0.301
+MEASURE HEADS-TALL body 5.36
+MEASURE JAW-CENSUS z1.3-1.36 n=243 y<-0.04:123 {'|x|<0.05': 158, '0.05-0.08': 61, '0.08-0.10': 14, '0.10-0.115': 8, '>0.115': 2}
+MEASURE JAW-CENSUS z1.34-1.42 n=521 y<-0.04:450 {'|x|<0.05': 415, '0.05-0.08': 106, '0.08-0.10': 0, '0.10-0.115': 0, '>0.115': 0}
+MEASURE JAW-CENSUS z1.38-1.48 n=1992 y<-0.04:1907 {'|x|<0.05': 1104, '0.05-0.08': 183, '0.08-0.10': 398, '0.10-0.115': 289, '>0.115': 18}
+MEASURE VGROUPS ['DG_normal_from_proxy', 'DG_outline_width', 'Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R', 'ears', 'finger1-1.L', 'finger1-1.R', 'finger1-2.L', 'finger1-2.R', 'finger1-3.L', 'finger1-3.R', 'finger2-1.L', 'finger2-1.R', 'finger2-2.L', 'finger2-2.R', 'finger2-3.L', 'finger2-3.R', 'finger3-1.L', 'finger3-1.R', 'finger3-2.L', 'finger3-2.R', 'finger3-3.L', 'finger3-3.R', 'finger4-1.L', 'finger4-1.R', 'finger4-2.L', 'finger4-2.R', 'finger4-3.L', 'finger4-3.R', 'finger5-1.L', 'finger5-1.R', 'finger5-2.L', 'finger5-2.R', 'finger5-3.L', 'finger5-3.R', 'fingernails', 'foot.L', 'foot.R', 'genitals', 'head', 'lips', 'lowerarm01.L', 'lowerarm01.R', 'lowerarm02.L', 'lowerarm02.R', 'lowerleg01.L', 'lowerleg01.R', 'lowerleg02.L', 'lowerleg02.R', 'metacarpal1.L', 'metacarpal1.R', 'metacarpal2.L', 'metacarpal2.R', 'metacarpal3.L']
+MEASURE BONE shoulder01.L head (0.079, -0.016, 1.3) tail (0.131, -0.014, 1.271) len 0.059
+MEASURE BONE shoulder01.R head (-0.079, -0.016, 1.3) tail (-0.131, -0.014, 1.271) len 0.059
+MEASURE BONE upperarm01.L head (0.089, -0.048, 1.206) tail (0.228, -0.036, 1.178) len 0.142
+MEASURE BONE upperarm02.L head (0.228, -0.036, 1.178) tail (0.392, 0.014, 1.016) len 0.236
+MEASURE BONE upperarm01.R head (-0.103, -0.048, 1.197) tail (-0.241, -0.033, 1.17) len 0.142
+MEASURE BONE upperarm02.R head (-0.241, -0.033, 1.17) tail (-0.4, 0.005, 1.006) len 0.231
+MEASURE BONE lowerarm01.L head (0.392, 0.014, 1.016) tail (0.449, -0.145, 0.961) len 0.178
+MEASURE BONE lowerarm02.L head (0.449, -0.145, 0.961) tail (0.514, -0.247, 0.907) len 0.132
+MEASURE BONE lowerarm01.R head (-0.4, 0.005, 1.006) tail (-0.459, -0.148, 0.949) len 0.174
+MEASURE BONE lowerarm02.R head (-0.459, -0.148, 0.949) tail (-0.523, -0.25, 0.89) len 0.134
+MEASURE BONE wrist.L head (0.514, -0.247, 0.907) tail (0.526, -0.284, 0.886) len 0.044
+MEASURE BONE wrist.R head (-0.523, -0.25, 0.89) tail (-0.534, -0.286, 0.871) len 0.042
+MEASURE BONE metacarpal1.L head (0.526, -0.284, 0.886) tail (0.541, -0.372, 0.844) len 0.099
+MEASURE BONE metacarpal2.L head (0.526, -0.284, 0.886) tail (0.568, -0.347, 0.839) len 0.089
+MEASURE BONE metacarpal3.L head (0.536, -0.271, 0.864) tail (0.584, -0.323, 0.837) len 0.076
+MEASURE BONE metacarpal4.L head (0.536, -0.271, 0.864) tail (0.588, -0.297, 0.83) len 0.067
+MEASURE BONE metacarpal1.R head (-0.534, -0.286, 0.871) tail (-0.547, -0.371, 0.834) len 0.093
+MEASURE BONE metacarpal2.R head (-0.534, -0.286, 0.871) tail (-0.575, -0.346, 0.834) len 0.082
+MEASURE BONE metacarpal3.R head (-0.544, -0.271, 0.853) tail (-0.588, -0.323, 0.831) len 0.072
+MEASURE BONE metacarpal4.R head (-0.544, -0.271, 0.853) tail (-0.591, -0.297, 0.824) len 0.061
+MEASURE BONE finger1-1.L head (0.515, -0.305, 0.895) tail (0.494, -0.335, 0.886) len 0.038
+MEASURE BONE finger1-2.L head (0.494, -0.335, 0.886) tail (0.481, -0.377, 0.868) len 0.048
+MEASURE BONE finger1-3.L head (0.481, -0.377, 0.868) tail (0.471, -0.402, 0.842) len 0.037
+MEASURE BONE finger2-1.L head (0.541, -0.372, 0.844) tail (0.546, -0.396, 0.825) len 0.031
+MEASURE BONE finger2-2.L head (0.546, -0.396, 0.825) tail (0.547, -0.416, 0.805) len 0.028
+MEASURE BONE finger2-3.L head (0.547, -0.416, 0.805) tail (0.545, -0.439, 0.782) len 0.033
+MEASURE BONE finger3-1.L head (0.568, -0.347, 0.839) tail (0.586, -0.37, 0.815) len 0.038
+MEASURE BONE finger3-2.L head (0.586, -0.37, 0.815) tail (0.596, -0.392, 0.794) len 0.032
+MEASURE BONE finger3-3.L head (0.596, -0.392, 0.794) tail (0.602, -0.411, 0.77) len 0.031
+MEASURE BONE finger4-1.L head (0.584, -0.323, 0.837) tail (0.603, -0.339, 0.814) len 0.034
+MEASURE BONE finger4-2.L head (0.603, -0.339, 0.814) tail (0.615, -0.354, 0.793) len 0.028
+MEASURE BONE finger4-3.L head (0.615, -0.354, 0.793) tail (0.622, -0.369, 0.767) len 0.031
+MEASURE BONE finger5-1.L head (0.588, -0.297, 0.83) tail (0.6, -0.305, 0.811) len 0.024
+MEASURE BONE finger5-2.L head (0.6, -0.305, 0.811) tail (0.606, -0.312, 0.797) len 0.017
+MEASURE BONE finger5-3.L head (0.606, -0.312, 0.797) tail (0.614, -0.321, 0.778) len 0.023
+MEASURE BONE finger1-1.R head (-0.523, -0.309, 0.879) tail (-0.502, -0.338, 0.869) len 0.037
+MEASURE BONE finger1-2.R head (-0.502, -0.338, 0.869) tail (-0.488, -0.376, 0.85) len 0.045
+MEASURE BONE finger1-3.R head (-0.488, -0.376, 0.85) tail (-0.477, -0.4, 0.826) len 0.036
+MEASURE BONE finger2-1.R head (-0.547, -0.371, 0.834) tail (-0.553, -0.396, 0.819) len 0.03
+MEASURE BONE finger2-2.R head (-0.553, -0.396, 0.819) tail (-0.554, -0.416, 0.801) len 0.027
+MEASURE BONE finger2-3.R head (-0.554, -0.416, 0.801) tail (-0.554, -0.439, 0.782) len 0.03
+MEASURE BONE finger3-1.R head (-0.575, -0.346, 0.834) tail (-0.59, -0.37, 0.811) len 0.036
+MEASURE BONE finger3-2.R head (-0.59, -0.37, 0.811) tail (-0.599, -0.392, 0.792) len 0.03
+MEASURE BONE finger3-3.R head (-0.599, -0.392, 0.792) tail (-0.6, -0.411, 0.768) len 0.031
+MEASURE BONE finger4-1.R head (-0.588, -0.323, 0.831) tail (-0.605, -0.339, 0.81) len 0.031
+MEASURE BONE finger4-2.R head (-0.605, -0.339, 0.81) tail (-0.614, -0.354, 0.791) len 0.027
+MEASURE BONE finger4-3.R head (-0.614, -0.354, 0.791) tail (-0.618, -0.369, 0.765) len 0.03
+MEASURE BONE finger5-1.R head (-0.591, -0.297, 0.824) tail (-0.602, -0.305, 0.808) len 0.022
+MEASURE BONE finger5-2.R head (-0.602, -0.305, 0.808) tail (-0.607, -0.312, 0.794) len 0.016
+MEASURE BONE finger5-3.R head (-0.607, -0.312, 0.794) tail (-0.612, -0.321, 0.776) len 0.021
+MEASURE BONE upperleg01.L head (0.127, -0.038, 0.764) tail (0.098, -0.058, 0.693) len 0.079
+MEASURE BONE upperleg02.L head (0.098, -0.058, 0.693) tail (0.12, -0.052, 0.43) len 0.264
+MEASURE BONE upperleg01.R head (-0.127, -0.038, 0.764) tail (-0.098, -0.058, 0.693) len 0.079
+MEASURE BONE upperleg02.R head (-0.098, -0.058, 0.693) tail (-0.12, -0.052, 0.43) len 0.264
+MEASURE BONE lowerleg01.L head (0.12, -0.052, 0.43) tail (0.139, -0.05, 0.24) len 0.191
+MEASURE BONE lowerleg02.L head (0.139, -0.05, 0.24) tail (0.135, -0.046, 0.069) len 0.171
+MEASURE BONE lowerleg01.R head (-0.12, -0.052, 0.43) tail (-0.139, -0.05, 0.24) len 0.191
+MEASURE BONE lowerleg02.R head (-0.139, -0.05, 0.24) tail (-0.135, -0.046, 0.069) len 0.171
+MEASURE BONE foot.L head (0.135, -0.046, 0.069) tail (0.137, -0.124, 0.042) len 0.082
+MEASURE BONE foot.R head (-0.135, -0.046, 0.069) tail (-0.137, -0.124, 0.042) len 0.082
+MEASURE BONE IK_foot.L head (0.135, -0.046, 0.069) tail (0.137, -0.124, 0.042) len 0.082
+MEASURE BONE IK_foot.R head (-0.135, -0.046, 0.069) tail (-0.137, -0.124, 0.042) len 0.082
+MEASURE BONE toe1-1.L head (0.117, -0.209, 0.026) tail (0.119, -0.238, 0.021) len 0.029
+MEASURE BONE toe1-2.L head (0.119, -0.238, 0.021) tail (0.122, -0.271, 0.016) len 0.033
+MEASURE BONE toe2-1.L head (0.135, -0.209, 0.024) tail (0.136, -0.233, 0.021) len 0.025
+MEASURE BONE toe2-2.L head (0.136, -0.233, 0.021) tail (0.137, -0.248, 0.018) len 0.015
+MEASURE BONE toe2-3.L head (0.137, -0.248, 0.018) tail (0.137, -0.269, 0.012) len 0.022
+MEASURE BONE toe3-1.L head (0.146, -0.206, 0.024) tail (0.149, -0.227, 0.021) len 0.021
+MEASURE BONE toe3-2.L head (0.149, -0.227, 0.021) tail (0.149, -0.242, 0.017) len 0.015
+MEASURE BONE toe3-3.L head (0.149, -0.242, 0.017) tail (0.149, -0.258, 0.013) len 0.017
+MEASURE BONE toe4-1.L head (0.158, -0.198, 0.024) tail (0.161, -0.216, 0.02) len 0.019
+MEASURE BONE toe4-2.L head (0.161, -0.216, 0.02) tail (0.161, -0.23, 0.019) len 0.014
+MEASURE BONE toe4-3.L head (0.161, -0.23, 0.019) tail (0.162, -0.241, 0.013) len 0.012
+MEASURE BONE toe5-1.L head (0.169, -0.186, 0.024) tail (0.17, -0.196, 0.022) len 0.011
+MEASURE BONE toe5-2.L head (0.17, -0.196, 0.022) tail (0.169, -0.206, 0.018) len 0.01
+MEASURE BONE toe5-3.L head (0.169, -0.206, 0.018) tail (0.17, -0.22, 0.014) len 0.014
+MEASURE BONE toe1-1.R head (-0.117, -0.209, 0.026) tail (-0.119, -0.238, 0.021) len 0.029
+MEASURE BONE toe1-2.R head (-0.119, -0.238, 0.021) tail (-0.122, -0.271, 0.016) len 0.033
+MEASURE BONE toe2-1.R head (-0.135, -0.209, 0.024) tail (-0.136, -0.233, 0.021) len 0.025
+MEASURE BONE toe2-2.R head (-0.136, -0.233, 0.021) tail (-0.137, -0.248, 0.018) len 0.015
+MEASURE BONE toe2-3.R head (-0.137, -0.248, 0.018) tail (-0.137, -0.269, 0.012) len 0.022
+MEASURE BONE toe3-1.R head (-0.146, -0.206, 0.024) tail (-0.149, -0.227, 0.021) len 0.021
+MEASURE BONE toe3-2.R head (-0.149, -0.227, 0.021) tail (-0.149, -0.242, 0.017) len 0.015
+MEASURE BONE toe3-3.R head (-0.149, -0.242, 0.017) tail (-0.149, -0.258, 0.013) len 0.017
+MEASURE BONE toe4-1.R head (-0.158, -0.198, 0.024) tail (-0.161, -0.216, 0.02) len 0.019
+MEASURE BONE toe4-2.R head (-0.161, -0.216, 0.02) tail (-0.161, -0.23, 0.019) len 0.014
+MEASURE BONE toe4-3.R head (-0.161, -0.23, 0.019) tail (-0.162, -0.241, 0.013) len 0.012
+MEASURE BONE toe5-1.R head (-0.169, -0.186, 0.024) tail (-0.17, -0.196, 0.022) len 0.011
+MEASURE BONE toe5-2.R head (-0.17, -0.196, 0.022) tail (-0.169, -0.206, 0.018) len 0.01
+MEASURE BONE toe5-3.R head (-0.169, -0.206, 0.018) tail (-0.17, -0.22, 0.014) len 0.014
+MEASURE BONE pelvis.L head (0.0, -0.042, 0.779) tail (0.127, -0.038, 0.764) len 0.128
+MEASURE BONE pelvis.R head (0.0, -0.042, 0.779) tail (-0.127, -0.038, 0.764) len 0.128
+MEASURE BONE spine05 head (0.0, -0.042, 0.779) tail (0.0, 0.016, 0.858) len 0.098
+MEASURE BONE spine04 head (0.0, 0.016, 0.858) tail (0.0, -0.012, 0.93) len 0.077
+MEASURE BONE spine03 head (0.0, -0.012, 0.93) tail (0.0, 0.032, 1.031) len 0.111
+MEASURE BONE spine02 head (0.0, 0.032, 1.031) tail (0.0, -0.028, 1.2) len 0.18
+MEASURE BONE spine01 head (0.0, -0.028, 1.2) tail (0.0, -0.016, 1.342) len 0.142
+MEASURE BONE neck01 head (0.0, -0.016, 1.342) tail (0.0, -0.076, 1.385) len 0.074
+MEASURE BONE neck02 head (0.0, -0.076, 1.385) tail (0.0, -0.065, 1.406) len 0.023
+MEASURE BONE neck03 head (0.0, -0.065, 1.406) tail (0.0, -0.117, 1.427) len 0.055
+MEASURE BONE head head (0.0, -0.117, 1.427) tail (0.0, -0.081, 1.608) len 0.185
+MEASURE BONE MCH_head_fwd head (0.0, -0.119, 1.474) tail (0.0, -0.219, 1.474) len 0.1
+MEASURE ARM L upper len 0.142 angle_from_down_deg 78.7 upper_max_radius 0.21 n 890 forearm len 0.178 forearm_max_radius 0.21 n 501
+MEASURE HAND L bone len 0.044 head (0.514, -0.247, 0.907) tail (0.526, -0.284, 0.886)
+MEASURE ARM R upper len 0.142 angle_from_down_deg 78.7 upper_max_radius 0.21 n 890 forearm len 0.178 forearm_max_radius 0.21 n 501
+MEASURE HAND R bone len 0.042 head (-0.523, -0.25, 0.89) tail (-0.534, -0.286, 0.871)
+MEASURE TORSO-DBG waist-ALLX z=0.98 n=136 xrange (-0.485, 0.492)
+MEASURE TORSO-DBG hips-ALLX z=0.82 n=1374 xrange (-0.614, 0.614)
+MEASURE TORSO bust z=1.15 n=197 width 0.59 depth 0.38
+MEASURE TORSO chest-top z=1.25 n=120 width 0.532 depth 0.319
+MEASURE TORSO thigh-top z=0.7 n=110 width 0.477 depth 0.311
+MEASURE DRESS TAMMY_dress verts 4170 z 0.659 1.291
+MEASURE DRESS bust z=1.15 n=698 width 0.578 depth 0.415
+MEASURE DRESS waist z=0.98 n=192 width 0.39 depth 0.303
+MEASURE DRESS hips z=0.82 n=192 width 0.572 depth 0.379
+MEASURE DRESS hem n 64 z range 0.659 0.659
+MEASURE HANDVG finger1-1.L n 101 x 0.479 0.554 y -0.36 -0.256 z 0.845 0.92
+MEASURE HANDVG finger1-1.R n 101 x -0.562 -0.489 y -0.362 -0.257 z 0.833 0.903
+MEASURE HANDVG finger1-2.L n 185 x 0.47 0.541 y -0.398 -0.284 z 0.841 0.913
+MEASURE HANDVG finger1-2.R n 185 x -0.549 -0.477 y -0.396 -0.288 z 0.825 0.896
+MEASURE HANDVG finger1-3.L n 136 x 0.467 0.497 y -0.406 -0.358 z 0.838 0.878
+MEASURE HANDVG finger1-3.R n 136 x -0.504 -0.473 y -0.404 -0.358 z 0.822 0.86
+MEASURE HANDVG finger2-1.L n 202 x 0.51 0.58 y -0.411 -0.299 z 0.799 0.862
+MEASURE HANDVG finger2-1.R n 202 x -0.586 -0.518 y -0.411 -0.299 z 0.793 0.853
+MEASURE HANDVG finger2-2.L n 210 x 0.518 0.556 y -0.433 -0.37 z 0.784 0.837
+MEASURE HANDVG finger2-2.R n 210 x -0.563 -0.523 y -0.433 -0.37 z 0.783 0.829
+MEASURE HANDVG finger2-3.L n 157 x 0.521 0.557 y -0.441 -0.396 z 0.779 0.817
+MEASURE HANDVG finger2-3.R n 157 x -0.565 -0.528 y -0.441 -0.396 z 0.78 0.812
+MEASURE HANDVG finger3-1.L n 238 x -0.527 0.597 y -0.387 -0.315 z 0.793 0.862
+MEASURE HANDVG finger3-1.R n 232 x -0.599 -0.521 y -0.387 -0.315 z 0.793 0.853
+MEASURE HANDVG finger3-2.L n 205 x 0.549 0.606 y -0.41 -0.348 z 0.779 0.831
+MEASURE HANDVG finger3-2.R n 205 x -0.606 -0.556 y -0.41 -0.348 z 0.778 0.826
+MEASURE HANDVG finger3-3.L n 158 x 0.572 0.608 y -0.415 -0.375 z 0.771 0.804
+MEASURE HANDVG finger3-3.R n 158 x -0.607 -0.579 y -0.415 -0.375 z 0.769 0.802
+MEASURE HANDVG finger4-1.L n 237 x 0.53 0.614 y -0.356 -0.291 z 0.797 0.855
+MEASURE HANDVG finger4-1.R n 237 x -0.614 -0.536 y -0.356 -0.29 z 0.794 0.846
+MEASURE HANDVG finger4-2.L n 186 x 0.572 0.624 y -0.369 -0.322 z 0.778 0.828
+MEASURE HANDVG finger4-2.R n 186 x -0.622 -0.577 y -0.369 -0.322 z 0.776 0.822
+MEASURE HANDVG finger4-3.L n 153 x 0.594 0.628 y -0.398 -0.338 z 0.767 0.805
+MEASURE HANDVG finger4-3.R n 153 x -0.625 -0.595 y -0.398 -0.338 z 0.765 0.802
+MEASURE HANDVG finger5-1.L n 244 x 0.544 0.613 y -0.327 -0.277 z 0.779 0.848
+MEASURE HANDVG finger5-1.R n 244 x -0.612 -0.551 y -0.326 -0.277 z 0.777 0.843
+MEASURE HANDVG finger5-2.L n 201 x 0.576 0.614 y -0.322 -0.291 z 0.785 0.825
+MEASURE HANDVG finger5-2.R n 201 x -0.614 -0.581 y -0.323 -0.292 z 0.783 0.82
+MEASURE HANDVG finger5-3.L n 206 x 0.585 0.617 y -0.325 -0.293 z 0.776 0.814
+MEASURE HANDVG finger5-3.R n 206 x -0.615 -0.589 y -0.325 -0.293 z 0.774 0.81
+MEASURE HANDVG fingernails n 168 x -0.624 0.628 y -0.441 -0.315 z 0.767 0.857
+00:32.795  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/refs/tammy_rig_v4.blend"
+MEASURE === V4-SOURCE : /home/hatch/workspace/_tammy-rig-v4-fix-20261112/refs/tammy_rig_v4.blend ===
+MEASURE OBJ REF_BK_full MESH 4
+MEASURE OBJ REF_FR_foot_L MESH 4
+MEASURE OBJ REF_FR_foot_R MESH 4
+MEASURE OBJ REF_FR_full MESH 4
+MEASURE OBJ REF_FR_hair_back MESH 4
+MEASURE OBJ REF_FR_hair_front MESH 4
+MEASURE OBJ REF_FR_hand_L MESH 4
+MEASURE OBJ REF_FR_hand_R MESH 4
+MEASURE OBJ REF_FR_head MESH 4
+MEASURE OBJ REF_FR_lowerarm_L MESH 4
+MEASURE OBJ REF_FR_lowerarm_R MESH 4
+MEASURE OBJ REF_FR_neck MESH 4
+MEASURE OBJ REF_FR_pelvis MESH 4
+MEASURE OBJ REF_FR_shin_L MESH 4
+MEASURE OBJ REF_FR_shin_R MESH 4
+MEASURE OBJ REF_FR_thigh_L MESH 4
+MEASURE OBJ REF_FR_thigh_R MESH 4
+MEASURE OBJ REF_FR_torso MESH 4
+MEASURE OBJ REF_FR_upperarm_L MESH 4
+MEASURE OBJ REF_FR_upperarm_R MESH 4
+MEASURE OBJ REF_SD_full MESH 4
+MEASURE OBJ TAMMY_body MESH 11845
+MEASURE OBJ TAMMY_body_bare_regions__ADULT MESH 901
+MEASURE OBJ TAMMY_censor_lightbar_chest MESH 4
+MEASURE OBJ TAMMY_censor_lightbar_groin MESH 4
+MEASURE OBJ TAMMY_censor_lightbar_rear MESH 4
+MEASURE OBJ TAMMY_censor_shroud_chest MESH 77
+MEASURE OBJ TAMMY_censor_shroud_full_regions MESH 901
+MEASURE OBJ TAMMY_censor_shroud_groin MESH 77
+MEASURE OBJ TAMMY_censor_shroud_rear MESH 77
+MEASURE OBJ TAMMY_censor_steam_chest MESH 12
+MEASURE OBJ TAMMY_censor_steam_groin MESH 12
+MEASURE OBJ TAMMY_censor_steam_rear MESH 12
+MEASURE OBJ TAMMY_chest_cross_tattoos MESH 16
+MEASURE OBJ TAMMY_choker_heart MESH 41
+MEASURE OBJ TAMMY_chokers_black MESH 368
+MEASURE OBJ TAMMY_chokers_metal MESH 10244
+MEASURE OBJ TAMMY_collider_body MESH 12604
+MEASURE OBJ TAMMY_dress MESH 4170
+MEASURE OBJ TAMMY_earrings_V4_right MESH 40
+MEASURE OBJ TAMMY_hair MESH 14515
+MEASURE OBJ TAMMY_hair_normal_proxy MESH 1490
+MEASURE OBJ TAMMY_head_normal_proxy MESH 1490
+MEASURE OBJ TAMMY_nails_coffin MESH 800
+MEASURE OBJ TAMMY_rig ARMATURE 0
+MEASURE OBJ TAMMY_rings_silver MESH 576
+MEASURE OBJ TAMMY_wind EMPTY 0
+MEASURE OBJ v4_fill LIGHT 0
+MEASURE OBJ v4_key LIGHT 0
+MEASURE OBJ v4_rim LIGHT 0
+MEASURE OBJ WGT_box MESH 4
+MEASURE OBJ WGT_circle MESH 32
+MEASURE OBJ WGT_master MESH 48
+MEASURE ARMATURE TAMMY_rig
+MEASURE BONES n= 399 relevant: ['MCH_head_fwd', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R', 'head', 'lowerarm01.L', 'lowerarm01.R', 'lowerarm02.L', 'lowerarm02.R', 'lowerleg01.L', 'lowerleg01.R', 'lowerleg02.L', 'lowerleg02.R', 'metacarpal1.L', 'metacarpal1.R', 'metacarpal2.L', 'metacarpal2.R', 'metacarpal3.L', 'metacarpal3.R', 'metacarpal4.L', 'metacarpal4.R', 'neck01', 'neck02', 'neck03', 'pelvis.L', 'pelvis.R', 'shoulder01.L', 'shoulder01.R', 'spine01', 'spine02', 'spine03', 'spine04', 'spine05', 'upperarm01.L', 'upperarm01.R', 'upperarm02.L', 'upperarm02.R', 'upperleg01.L', 'upperleg01.R', 'upperleg02.L', 'upperleg02.R', 'wrist.L', 'wrist.R']
+MEASURE BODY bbox x -0.625 0.628 y -0.441 0.143 z 0.0 1.611
+MEASURE BODY height 1.611
+MEASURE HEAD verts 3700 x -0.177 0.2 width 0.378 z 1.301 1.611 height 0.31
+MEASURE HEADS-TALL body 5.19
+MEASURE JAW-CENSUS z1.3-1.36 n=243 y<-0.04:123 {'|x|<0.05': 158, '0.05-0.08': 61, '0.08-0.10': 14, '0.10-0.115': 8, '>0.115': 2}
+MEASURE JAW-CENSUS z1.34-1.42 n=505 y<-0.04:445 {'|x|<0.05': 404, '0.05-0.08': 101, '0.08-0.10': 0, '0.10-0.115': 0, '>0.115': 0}
+MEASURE JAW-CENSUS z1.38-1.48 n=1992 y<-0.04:1907 {'|x|<0.05': 1131, '0.05-0.08': 206, '0.08-0.10': 531, '0.10-0.115': 123, '>0.115': 1}
+MEASURE VGROUPS ['DG_normal_from_proxy', 'DG_outline_width', 'Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R', 'ears', 'finger1-1.L', 'finger1-1.R', 'finger1-2.L', 'finger1-2.R', 'finger1-3.L', 'finger1-3.R', 'finger2-1.L', 'finger2-1.R', 'finger2-2.L', 'finger2-2.R', 'finger2-3.L', 'finger2-3.R', 'finger3-1.L', 'finger3-1.R', 'finger3-2.L', 'finger3-2.R', 'finger3-3.L', 'finger3-3.R', 'finger4-1.L', 'finger4-1.R', 'finger4-2.L', 'finger4-2.R', 'finger4-3.L', 'finger4-3.R', 'finger5-1.L', 'finger5-1.R', 'finger5-2.L', 'finger5-2.R', 'finger5-3.L', 'finger5-3.R', 'fingernails', 'foot.L', 'foot.R', 'genitals', 'head', 'lips', 'lowerarm01.L', 'lowerarm01.R', 'lowerarm02.L', 'lowerarm02.R', 'lowerleg01.L', 'lowerleg01.R', 'lowerleg02.L', 'lowerleg02.R', 'metacarpal1.L', 'metacarpal1.R', 'metacarpal2.L', 'metacarpal2.R', 'metacarpal3.L']
+MEASURE BONE shoulder01.L head (0.079, -0.016, 1.3) tail (0.131, -0.014, 1.271) len 0.059
+MEASURE BONE shoulder01.R head (-0.079, -0.016, 1.3) tail (-0.131, -0.014, 1.271) len 0.059
+MEASURE BONE upperarm01.L head (0.089, -0.048, 1.206) tail (0.228, -0.036, 1.178) len 0.142
+MEASURE BONE upperarm02.L head (0.228, -0.036, 1.178) tail (0.392, 0.014, 1.016) len 0.236
+MEASURE BONE upperarm01.R head (-0.103, -0.048, 1.197) tail (-0.241, -0.033, 1.17) len 0.142
+MEASURE BONE upperarm02.R head (-0.241, -0.033, 1.17) tail (-0.4, 0.005, 1.006) len 0.231
+MEASURE BONE lowerarm01.L head (0.392, 0.014, 1.016) tail (0.449, -0.145, 0.961) len 0.178
+MEASURE BONE lowerarm02.L head (0.449, -0.145, 0.961) tail (0.514, -0.247, 0.907) len 0.132
+MEASURE BONE lowerarm01.R head (-0.4, 0.005, 1.006) tail (-0.459, -0.148, 0.949) len 0.174
+MEASURE BONE lowerarm02.R head (-0.459, -0.148, 0.949) tail (-0.523, -0.25, 0.89) len 0.134
+MEASURE BONE wrist.L head (0.514, -0.247, 0.907) tail (0.526, -0.284, 0.886) len 0.044
+MEASURE BONE wrist.R head (-0.523, -0.25, 0.89) tail (-0.534, -0.286, 0.871) len 0.042
+MEASURE BONE metacarpal1.L head (0.526, -0.284, 0.886) tail (0.541, -0.372, 0.844) len 0.099
+MEASURE BONE metacarpal2.L head (0.526, -0.284, 0.886) tail (0.568, -0.347, 0.839) len 0.089
+MEASURE BONE metacarpal3.L head (0.536, -0.271, 0.864) tail (0.584, -0.323, 0.837) len 0.076
+MEASURE BONE metacarpal4.L head (0.536, -0.271, 0.864) tail (0.588, -0.297, 0.83) len 0.067
+MEASURE BONE metacarpal1.R head (-0.534, -0.286, 0.871) tail (-0.547, -0.371, 0.834) len 0.093
+MEASURE BONE metacarpal2.R head (-0.534, -0.286, 0.871) tail (-0.575, -0.346, 0.834) len 0.082
+MEASURE BONE metacarpal3.R head (-0.544, -0.271, 0.853) tail (-0.588, -0.323, 0.831) len 0.072
+MEASURE BONE metacarpal4.R head (-0.544, -0.271, 0.853) tail (-0.591, -0.297, 0.824) len 0.061
+MEASURE BONE finger1-1.L head (0.515, -0.305, 0.895) tail (0.494, -0.335, 0.886) len 0.038
+MEASURE BONE finger1-2.L head (0.494, -0.335, 0.886) tail (0.481, -0.377, 0.868) len 0.048
+MEASURE BONE finger1-3.L head (0.481, -0.377, 0.868) tail (0.471, -0.402, 0.842) len 0.037
+MEASURE BONE finger2-1.L head (0.541, -0.372, 0.844) tail (0.546, -0.396, 0.825) len 0.031
+MEASURE BONE finger2-2.L head (0.546, -0.396, 0.825) tail (0.547, -0.416, 0.805) len 0.028
+MEASURE BONE finger2-3.L head (0.547, -0.416, 0.805) tail (0.545, -0.439, 0.782) len 0.033
+MEASURE BONE finger3-1.L head (0.568, -0.347, 0.839) tail (0.586, -0.37, 0.815) len 0.038
+MEASURE BONE finger3-2.L head (0.586, -0.37, 0.815) tail (0.596, -0.392, 0.794) len 0.032
+MEASURE BONE finger3-3.L head (0.596, -0.392, 0.794) tail (0.602, -0.411, 0.77) len 0.031
+MEASURE BONE finger4-1.L head (0.584, -0.323, 0.837) tail (0.603, -0.339, 0.814) len 0.034
+MEASURE BONE finger4-2.L head (0.603, -0.339, 0.814) tail (0.615, -0.354, 0.793) len 0.028
+MEASURE BONE finger4-3.L head (0.615, -0.354, 0.793) tail (0.622, -0.369, 0.767) len 0.031
+MEASURE BONE finger5-1.L head (0.588, -0.297, 0.83) tail (0.6, -0.305, 0.811) len 0.024
+MEASURE BONE finger5-2.L head (0.6, -0.305, 0.811) tail (0.606, -0.312, 0.797) len 0.017
+MEASURE BONE finger5-3.L head (0.606, -0.312, 0.797) tail (0.614, -0.321, 0.778) len 0.023
+MEASURE BONE finger1-1.R head (-0.523, -0.309, 0.879) tail (-0.502, -0.338, 0.869) len 0.037
+MEASURE BONE finger1-2.R head (-0.502, -0.338, 0.869) tail (-0.488, -0.376, 0.85) len 0.045
+MEASURE BONE finger1-3.R head (-0.488, -0.376, 0.85) tail (-0.477, -0.4, 0.826) len 0.036
+MEASURE BONE finger2-1.R head (-0.547, -0.371, 0.834) tail (-0.553, -0.396, 0.819) len 0.03
+MEASURE BONE finger2-2.R head (-0.553, -0.396, 0.819) tail (-0.554, -0.416, 0.801) len 0.027
+MEASURE BONE finger2-3.R head (-0.554, -0.416, 0.801) tail (-0.554, -0.439, 0.782) len 0.03
+MEASURE BONE finger3-1.R head (-0.575, -0.346, 0.834) tail (-0.59, -0.37, 0.811) len 0.036
+MEASURE BONE finger3-2.R head (-0.59, -0.37, 0.811) tail (-0.599, -0.392, 0.792) len 0.03
+MEASURE BONE finger3-3.R head (-0.599, -0.392, 0.792) tail (-0.6, -0.411, 0.768) len 0.031
+MEASURE BONE finger4-1.R head (-0.588, -0.323, 0.831) tail (-0.605, -0.339, 0.81) len 0.031
+MEASURE BONE finger4-2.R head (-0.605, -0.339, 0.81) tail (-0.614, -0.354, 0.791) len 0.027
+MEASURE BONE finger4-3.R head (-0.614, -0.354, 0.791) tail (-0.618, -0.369, 0.765) len 0.03
+MEASURE BONE finger5-1.R head (-0.591, -0.297, 0.824) tail (-0.602, -0.305, 0.808) len 0.022
+MEASURE BONE finger5-2.R head (-0.602, -0.305, 0.808) tail (-0.607, -0.312, 0.794) len 0.016
+MEASURE BONE finger5-3.R head (-0.607, -0.312, 0.794) tail (-0.612, -0.321, 0.776) len 0.021
+MEASURE BONE upperleg01.L head (0.127, -0.038, 0.764) tail (0.098, -0.058, 0.693) len 0.079
+MEASURE BONE upperleg02.L head (0.098, -0.058, 0.693) tail (0.12, -0.052, 0.43) len 0.264
+MEASURE BONE upperleg01.R head (-0.127, -0.038, 0.764) tail (-0.098, -0.058, 0.693) len 0.079
+MEASURE BONE upperleg02.R head (-0.098, -0.058, 0.693) tail (-0.12, -0.052, 0.43) len 0.264
+MEASURE BONE lowerleg01.L head (0.12, -0.052, 0.43) tail (0.139, -0.05, 0.24) len 0.191
+MEASURE BONE lowerleg02.L head (0.139, -0.05, 0.24) tail (0.135, -0.046, 0.069) len 0.171
+MEASURE BONE lowerleg01.R head (-0.12, -0.052, 0.43) tail (-0.139, -0.05, 0.24) len 0.191
+MEASURE BONE lowerleg02.R head (-0.139, -0.05, 0.24) tail (-0.135, -0.046, 0.069) len 0.171
+MEASURE BONE foot.L head (0.135, -0.046, 0.069) tail (0.137, -0.124, 0.042) len 0.082
+MEASURE BONE foot.R head (-0.135, -0.046, 0.069) tail (-0.137, -0.124, 0.042) len 0.082
+MEASURE BONE IK_foot.L head (0.135, -0.046, 0.069) tail (0.137, -0.124, 0.042) len 0.082
+MEASURE BONE IK_foot.R head (-0.135, -0.046, 0.069) tail (-0.137, -0.124, 0.042) len 0.082
+MEASURE BONE toe1-1.L head (0.117, -0.209, 0.026) tail (0.119, -0.238, 0.021) len 0.029
+MEASURE BONE toe1-2.L head (0.119, -0.238, 0.021) tail (0.122, -0.271, 0.016) len 0.033
+MEASURE BONE toe2-1.L head (0.135, -0.209, 0.024) tail (0.136, -0.233, 0.021) len 0.025
+MEASURE BONE toe2-2.L head (0.136, -0.233, 0.021) tail (0.137, -0.248, 0.018) len 0.015
+MEASURE BONE toe2-3.L head (0.137, -0.248, 0.018) tail (0.137, -0.269, 0.012) len 0.022
+MEASURE BONE toe3-1.L head (0.146, -0.206, 0.024) tail (0.149, -0.227, 0.021) len 0.021
+MEASURE BONE toe3-2.L head (0.149, -0.227, 0.021) tail (0.149, -0.242, 0.017) len 0.015
+MEASURE BONE toe3-3.L head (0.149, -0.242, 0.017) tail (0.149, -0.258, 0.013) len 0.017
+MEASURE BONE toe4-1.L head (0.158, -0.198, 0.024) tail (0.161, -0.216, 0.02) len 0.019
+MEASURE BONE toe4-2.L head (0.161, -0.216, 0.02) tail (0.161, -0.23, 0.019) len 0.014
+MEASURE BONE toe4-3.L head (0.161, -0.23, 0.019) tail (0.162, -0.241, 0.013) len 0.012
+MEASURE BONE toe5-1.L head (0.169, -0.186, 0.024) tail (0.17, -0.196, 0.022) len 0.011
+MEASURE BONE toe5-2.L head (0.17, -0.196, 0.022) tail (0.169, -0.206, 0.018) len 0.01
+MEASURE BONE toe5-3.L head (0.169, -0.206, 0.018) tail (0.17, -0.22, 0.014) len 0.014
+MEASURE BONE toe1-1.R head (-0.117, -0.209, 0.026) tail (-0.119, -0.238, 0.021) len 0.029
+MEASURE BONE toe1-2.R head (-0.119, -0.238, 0.021) tail (-0.122, -0.271, 0.016) len 0.033
+MEASURE BONE toe2-1.R head (-0.135, -0.209, 0.024) tail (-0.136, -0.233, 0.021) len 0.025
+MEASURE BONE toe2-2.R head (-0.136, -0.233, 0.021) tail (-0.137, -0.248, 0.018) len 0.015
+MEASURE BONE toe2-3.R head (-0.137, -0.248, 0.018) tail (-0.137, -0.269, 0.012) len 0.022
+MEASURE BONE toe3-1.R head (-0.146, -0.206, 0.024) tail (-0.149, -0.227, 0.021) len 0.021
+MEASURE BONE toe3-2.R head (-0.149, -0.227, 0.021) tail (-0.149, -0.242, 0.017) len 0.015
+MEASURE BONE toe3-3.R head (-0.149, -0.242, 0.017) tail (-0.149, -0.258, 0.013) len 0.017
+MEASURE BONE toe4-1.R head (-0.158, -0.198, 0.024) tail (-0.161, -0.216, 0.02) len 0.019
+MEASURE BONE toe4-2.R head (-0.161, -0.216, 0.02) tail (-0.161, -0.23, 0.019) len 0.014
+MEASURE BONE toe4-3.R head (-0.161, -0.23, 0.019) tail (-0.162, -0.241, 0.013) len 0.012
+MEASURE BONE toe5-1.R head (-0.169, -0.186, 0.024) tail (-0.17, -0.196, 0.022) len 0.011
+MEASURE BONE toe5-2.R head (-0.17, -0.196, 0.022) tail (-0.169, -0.206, 0.018) len 0.01
+MEASURE BONE toe5-3.R head (-0.169, -0.206, 0.018) tail (-0.17, -0.22, 0.014) len 0.014
+MEASURE BONE pelvis.L head (0.0, -0.042, 0.779) tail (0.127, -0.038, 0.764) len 0.128
+MEASURE BONE pelvis.R head (0.0, -0.042, 0.779) tail (-0.127, -0.038, 0.764) len 0.128
+MEASURE BONE spine05 head (0.0, -0.042, 0.779) tail (0.0, 0.016, 0.858) len 0.098
+MEASURE BONE spine04 head (0.0, 0.016, 0.858) tail (0.0, -0.012, 0.93) len 0.077
+MEASURE BONE spine03 head (0.0, -0.012, 0.93) tail (0.0, 0.032, 1.031) len 0.111
+MEASURE BONE spine02 head (0.0, 0.032, 1.031) tail (0.0, -0.028, 1.2) len 0.18
+MEASURE BONE spine01 head (0.0, -0.028, 1.2) tail (0.0, -0.016, 1.342) len 0.142
+MEASURE BONE neck01 head (0.0, -0.016, 1.342) tail (0.0, -0.076, 1.385) len 0.074
+MEASURE BONE neck02 head (0.0, -0.076, 1.385) tail (0.0, -0.065, 1.406) len 0.023
+MEASURE BONE neck03 head (0.0, -0.065, 1.406) tail (0.0, -0.117, 1.427) len 0.055
+MEASURE BONE head head (0.0, -0.117, 1.427) tail (0.0, -0.081, 1.608) len 0.185
+MEASURE BONE MCH_head_fwd head (0.0, -0.119, 1.474) tail (0.0, -0.219, 1.474) len 0.1
+MEASURE ARM L upper len 0.142 angle_from_down_deg 78.7 upper_max_radius 0.21 n 892 forearm len 0.178 forearm_max_radius 0.21 n 501
+MEASURE HAND L bone len 0.044 head (0.514, -0.247, 0.907) tail (0.526, -0.284, 0.886)
+MEASURE ARM R upper len 0.142 angle_from_down_deg 78.7 upper_max_radius 0.21 n 892 forearm len 0.178 forearm_max_radius 0.21 n 501
+MEASURE HAND R bone len 0.042 head (-0.523, -0.25, 0.89) tail (-0.534, -0.286, 0.871)
+MEASURE TORSO-DBG waist-ALLX z=0.98 n=136 xrange (-0.485, 0.492)
+MEASURE TORSO-DBG hips-ALLX z=0.82 n=1374 xrange (-0.614, 0.614)
+MEASURE TORSO bust z=1.15 n=197 width 0.59 depth 0.38
+MEASURE TORSO chest-top z=1.25 n=120 width 0.532 depth 0.319
+MEASURE TORSO thigh-top z=0.7 n=110 width 0.477 depth 0.311
+MEASURE DRESS TAMMY_dress verts 4170 z 0.659 1.291
+MEASURE DRESS bust z=1.15 n=698 width 0.578 depth 0.415
+MEASURE DRESS waist z=0.98 n=192 width 0.39 depth 0.303
+MEASURE DRESS hips z=0.82 n=192 width 0.572 depth 0.379
+MEASURE DRESS hem n 64 z range 0.659 0.659
+MEASURE HANDVG finger1-1.L n 101 x 0.479 0.554 y -0.36 -0.256 z 0.845 0.92
+MEASURE HANDVG finger1-1.R n 101 x -0.562 -0.489 y -0.362 -0.257 z 0.833 0.903
+MEASURE HANDVG finger1-2.L n 185 x 0.47 0.541 y -0.398 -0.284 z 0.841 0.913
+MEASURE HANDVG finger1-2.R n 185 x -0.549 -0.477 y -0.396 -0.288 z 0.825 0.896
+MEASURE HANDVG finger1-3.L n 136 x 0.467 0.497 y -0.406 -0.358 z 0.838 0.878
+MEASURE HANDVG finger1-3.R n 136 x -0.504 -0.473 y -0.404 -0.358 z 0.822 0.86
+MEASURE HANDVG finger2-1.L n 202 x 0.51 0.58 y -0.411 -0.299 z 0.799 0.862
+MEASURE HANDVG finger2-1.R n 202 x -0.586 -0.518 y -0.411 -0.299 z 0.793 0.853
+MEASURE HANDVG finger2-2.L n 210 x 0.518 0.556 y -0.433 -0.37 z 0.784 0.837
+MEASURE HANDVG finger2-2.R n 210 x -0.563 -0.523 y -0.433 -0.37 z 0.783 0.829
+MEASURE HANDVG finger2-3.L n 157 x 0.521 0.557 y -0.441 -0.396 z 0.779 0.817
+MEASURE HANDVG finger2-3.R n 157 x -0.565 -0.528 y -0.441 -0.396 z 0.78 0.812
+MEASURE HANDVG finger3-1.L n 238 x -0.527 0.597 y -0.387 -0.315 z 0.793 0.862
+MEASURE HANDVG finger3-1.R n 232 x -0.599 -0.521 y -0.387 -0.315 z 0.793 0.853
+MEASURE HANDVG finger3-2.L n 205 x 0.549 0.606 y -0.41 -0.348 z 0.779 0.831
+MEASURE HANDVG finger3-2.R n 205 x -0.606 -0.556 y -0.41 -0.348 z 0.778 0.826
+MEASURE HANDVG finger3-3.L n 158 x 0.572 0.608 y -0.415 -0.375 z 0.771 0.804
+MEASURE HANDVG finger3-3.R n 158 x -0.607 -0.579 y -0.415 -0.375 z 0.769 0.802
+MEASURE HANDVG finger4-1.L n 237 x 0.53 0.614 y -0.356 -0.291 z 0.797 0.855
+MEASURE HANDVG finger4-1.R n 237 x -0.614 -0.536 y -0.356 -0.29 z 0.794 0.846
+MEASURE HANDVG finger4-2.L n 186 x 0.572 0.624 y -0.369 -0.322 z 0.778 0.828
+MEASURE HANDVG finger4-2.R n 186 x -0.622 -0.577 y -0.369 -0.322 z 0.776 0.822
+MEASURE HANDVG finger4-3.L n 153 x 0.594 0.628 y -0.398 -0.338 z 0.767 0.805
+MEASURE HANDVG finger4-3.R n 153 x -0.625 -0.595 y -0.398 -0.338 z 0.765 0.802
+MEASURE HANDVG finger5-1.L n 244 x 0.544 0.613 y -0.327 -0.277 z 0.779 0.848
+MEASURE HANDVG finger5-1.R n 244 x -0.612 -0.551 y -0.326 -0.277 z 0.777 0.843
+MEASURE HANDVG finger5-2.L n 201 x 0.576 0.614 y -0.322 -0.291 z 0.785 0.825
+MEASURE HANDVG finger5-2.R n 201 x -0.614 -0.581 y -0.323 -0.292 z 0.783 0.82
+MEASURE HANDVG finger5-3.L n 206 x 0.585 0.617 y -0.325 -0.293 z 0.776 0.814
+MEASURE HANDVG finger5-3.R n 206 x -0.615 -0.589 y -0.325 -0.293 z 0.774 0.81
+MEASURE HANDVG fingernails n 168 x -0.624 0.628 y -0.441 -0.315 z 0.767 0.857
+MEASURE DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

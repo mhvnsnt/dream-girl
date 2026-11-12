@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/scripts/modules/addon_utils.py", line 458, in enable
+    mod = importlib.import_module(module_name)
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/python/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1023, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/.config/blender/5.2/scripts/addons/guided_tweening.py", line 42, in <module>
+    _SHADER = gpu.shader.from_builtin("UNIFORM_COLOR")
+SystemError: GPU functions for drawing requires the gpu module to be initialized. See gpu.init.
+00:02.281  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+PURGE BEFORE objects 63 meshes 56 images 44 materials 38 armatures 3
+PURGE deleting objects: ['TAMMY_collider_body.001', 'TAMMY_collider_body.002', 'TAMMY_wind.001', 'TAMMY_wind.002', 'WGT_box.001', 'WGT_box.002', 'WGT_circle.001', 'WGT_circle.002', 'WGT_master.001', 'WGT_master.002']
+Info: Deleted 30 data-block(s)
+PURGE purge pass 0: {'FINISHED'}
+PURGE AFTER objects 53 meshes 48 images 30 materials 34 armatures 1
+PURGE leftover .001/.002 datablocks: ['base.001']
+Info: Saved "tammy_rig_v4_fix.blend"
+PURGE SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend
+PURGE DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

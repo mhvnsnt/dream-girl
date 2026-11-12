@@ -1,0 +1,51 @@
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/scripts/modules/addon_utils.py", line 458, in enable
+    mod = importlib.import_module(module_name)
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/python/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1023, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/hatch/.config/blender/5.2/scripts/addons/guided_tweening.py", line 42, in <module>
+    _SHADER = gpu.shader.from_builtin("UNIFORM_COLOR")
+SystemError: GPU functions for drawing requires the gpu module to be initialized. See gpu.init.
+00:01.721  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+SIDEX === CURRENT : /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend ===
+SIDEX DRESS-CUFF L n=113 radial min 0.029 median 0.071 max 0.150 (arm wrist radius 0.065 — cuff below that = CLIP)
+SIDEX DRESS-CUFF R n=115 radial min 0.029 median 0.073 max 0.149 (arm wrist radius 0.065 — cuff below that = CLIP)
+SIDEX STEAM vert0 (-0.423, -0.294, 0.902)
+SIDEX STEAM vert1 (0.16, -0.294, 0.902)
+SIDEX STEAM vert2 (0.16, -0.294, 1.309)
+SIDEX STEAM vert3 (-0.423, -0.294, 1.309)
+SIDEX STEAM vert4 (-0.291, -0.298, 0.922)
+SIDEX STEAM vert5 (0.291, -0.298, 0.922)
+SIDEX STEAM vert6 (0.291, -0.298, 1.329)
+SIDEX STEAM vert7 (-0.291, -0.298, 1.329)
+SIDEX STEAM vert8 (-0.16, -0.302, 0.902)
+SIDEX STEAM vert9 (0.423, -0.302, 0.902)
+SIDEX STEAM vert10 (0.423, -0.302, 1.309)
+SIDEX STEAM vert11 (-0.16, -0.302, 1.309)
+00:09.731  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend1"
+SIDEX === BACKUP-pre-hand-fix : /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend1 ===
+SIDEX DRESS-CUFF L n=113 radial min 0.022 median 0.053 max 0.150 (arm wrist radius 0.065 — cuff below that = CLIP)
+SIDEX DRESS-CUFF R n=115 radial min 0.022 median 0.054 max 0.149 (arm wrist radius 0.065 — cuff below that = CLIP)
+SIDEX STEAM vert0 (-0.448, -0.283, 0.899)
+SIDEX STEAM vert1 (0.16, -0.294, 0.902)
+SIDEX STEAM vert2 (0.16, -0.294, 1.309)
+SIDEX STEAM vert3 (-0.423, -0.294, 1.309)
+SIDEX STEAM vert4 (-0.291, -0.298, 0.922)
+SIDEX STEAM vert5 (0.291, -0.298, 0.922)
+SIDEX STEAM vert6 (0.291, -0.298, 1.329)
+SIDEX STEAM vert7 (-0.291, -0.298, 1.329)
+SIDEX STEAM vert8 (-0.16, -0.302, 0.902)
+SIDEX STEAM vert9 (0.446, -0.288, 0.903)
+SIDEX STEAM vert10 (0.423, -0.302, 1.309)
+SIDEX STEAM vert11 (-0.16, -0.302, 1.309)
+SIDEX DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
