@@ -523,3 +523,154 @@ We incorporate some powers and shonen into it eventually (the Stands are already
 
 ### 4. TONE (binding)
 Drama + life + intimacy first. Powers/shonen second. The show is a diary-pink, Junji Ito-detail, Sanrio-bright world where the characters' inner lives matter most. The action scenes and the powers serve the characters, not the other way around.
+
+---
+
+## SERIES OVERVIEW (added 2026-11-12, Production pull-in Batch C — structure from Cape Jones SHOW-BIBLE.md §§1/6 + CANON-MASTER-SHOW.md; ALL content is Dream Girl's, from this bible + docs/CAST.md)
+
+### Logline
+
+**DRAFT — for owner approval in his own words (no logline is locked on main yet):**
+"A mystery girl everyone knows through her diary and her page — rarely seen, never
+quite reachable — anchors a pink diary world of friends living their lives, getting
+into mischief, and growing into powers they didn't ask for."
+
+### Format
+
+- **Episodes are full anime, 24 fps, character on twos (12 drawings per second).**
+  Storyboard first as a MANGA — storyboards look and feel like manga pages — then the
+  anime, which must feel like actual anime (Yu Yu Hakusho / Naruto / JoJo / Sailor Moon).
+  The manga theme carries into the anime only through the INTRO and TRANSITIONS; the
+  episodes themselves are full anime. (BIBLE.md, Production Order; Anime Production
+  Standard.)
+- **EP1 runtime locked at 11 minutes** (owner, 2026-11-11 13:31 CT — storyboard boards
+  11:00; the 22:00 script draft is trimmed/aligned to 11:00). **EP1 = two 11-minute
+  parts** (owner, 2026-11-11 13:33 CT): Part 1 = the boarded 11:00 (57 panels / 41
+  cuts / 6,192 drawings); Part 2 = the remaining ~11:00 of the script draft.
+  (docs/CAST.md.)
+- **Intro:** characters as BLACK-AND-WHITE MANGA drawings over moving PINK backgrounds;
+  the episode pulls into full color, with selective-colour scenes through the intro,
+  always back to pastel pink + B&W manga, ending on the DREAM GIRL title card
+  (CUT 000F, P-012). (See `docs/bible/COLOR-SYSTEM.md` §c.)
+- **Production method:** Blender + Grease Pencil 2D cutout puppet rigs (pieces cut from
+  the locked settei, rigged on bones with swap controls) plus hand-drawn genga/douga
+  where the motion needs it. Each cut gets owner approval before the next starts.
+  (docs/CAST.md, owner order 2026-11-11.)
+
+### Tone
+
+Diary-pink, Junji Ito-detail, Sanrio-bright. Drama + life + intimacy first; powers /
+shonen second. Slice of life + mischief (Yu Yu Hakusho early school-life energy, not
+tournament arcs). The world is a diary world — never cyberpunk, never future.
+(BIBLE.md, World-Building + Tone; Darkness & Lighting Language.)
+
+### Engine
+
+- **Two poles:** TAMMY (#1) appears PARASOCIALLY — glimpses, diary-pages,
+  posts-within-the-show; she is KNOWN ABOUT, never hanging out in scenes; that distance
+  IS the mystery. JANAE (#2) is the OPPOSITE POLE — present, loud, in scenes, with deep
+  material. Presence is NOT centrality: Tammy IS the main character and the intro is
+  centered around her even while she rarely appears.
+- **The world fills in:** side/background characters — different races, outfits, jobs,
+  school, college, city/town life — built as their scenes come up, main cast first.
+- **Powers eventually, not the point:** the Stands are already there (Quezada's blue/red
+  light-bodies), but the show is NOT about the powers as much as it is about the drama
+  and the life and the intimacy of the characters.
+
+### Cast (summary — full cast lives in docs/CAST.md)
+
+- **#1 Tammy Fudo aka "Worm Ugly"** — the inspiration; mystery lead, rare appearances.
+  Sheet of record V4 (v1 eyes / v2 nose+lips / v3 body).
+- **#2 Janae Vanenburg II** — enters ~episode 5; her hand-sculpted belt buckles are the
+  SECONDARY LANGUAGE. Foremost likeness anchor: profile d45 portrait.
+- **Quezada Christopher** — Stand user; blue + red spectral light-bodies.
+- **Dion Blackhart / Ozzie Blackheart** — #BEAUWAY (wigged) / #DEADBEAU (zombie); 5'6".
+- **Montray Brooks** — skateboarder. **Boochie Boo** — comedic-relief villain / secret
+  anti-hero. **Terico Vega** — comedy creator; heavy build, full beard, short fade.
+- **Valerie** (based on Zuri Hart) — goth-catgirl fan-service, later-episode entrant
+  (EP2/EP3), rival/foil to Tammy. Likeness art waits on the owner's own confirmation
+  she is real and of age.
+
+## CANON-RECORDING RULES (added 2026-11-12, Production pull-in Batch C)
+
+1. **Owner words only.** Canon is what the owner has stated, in his own words or by his
+   own ruling, recorded here or in `docs/CAST.md`. Do not invent canon beyond what is
+   written here. Anything not stated is an open owner decision, not a fact.
+2. **Everything decided lives here (or in CAST.md). Everything undecided lives in the
+   open-items / TBD lists — never filled in silently.** A script, sheet, or lane that
+   needs an undecided fact lists it as an open item; it does not guess it into being.
+3. **Current-version rule.** Every piece's CURRENT version is marked in its record, with
+   superseded versions named — never silently fallen back to. Examples of record:
+   Tammy sheet of record = V4; Janae forefront likeness anchor = profile d45 (v6 face
+   and other approved pieces stay as likeness languages under it). An upgrade lands as
+   a NEW file and does not erase the previous version.
+4. **Supersession is logged, not erased.** When a ruling changes a fact, the old fact
+   stays in the log below with its date and its replacement — so no lane ever re-adopts
+   a dead value.
+5. **Stats Law (owner, 2026-11-10 09:45 CT, amended 09:51 CT).** No made-up stats on any
+   sheet or doc. Height: use it if the person publishes it, research it if findable,
+   otherwise an ESTIMATE is allowed but must be LABELED as an estimate. Age: NEVER
+   guessed — researched if findable, otherwise left blank/unknown. If the real value
+   cannot be found, a sheet's generated figure MAY be adopted as the working number —
+   labeled ESTIMATE everywhere it appears, never stated as fact.
+6. **Likeness is locked at creation.** Face specs researched from multiple real refs,
+   filed in the roster, checked against every drawing. Skin-Tone Lock and Body Fidelity
+   (above) are binding in every rendering. Quezada's hand letters are logged UNREADABLE
+   where refs do not prove them — never invented.
+7. **This bible is the law on the two languages.** Primary (Diary) vs Secondary (Buckle)
+   is decided here, not per asset. If a shot could be read as either, it is PRIMARY
+   unless it is a small item/transition/logo.
+
+## SUPERSESSION LOG (added 2026-11-12 — the record of what changed, so dead values stay dead)
+
+- **2026-11-10 16:25 CT — Dion height:** 6'1" adopted estimate ("sounds realistic for
+  him — he may be taller") SUPERSEDED by **5'6"** — his real height, his own statement.
+  Perception language ("sometimes he seems really tall") is framing, never a canon
+  height change.
+- **2026-11-10 16:25 CT — Dion on-show name:** on-show name is **OZZIE BLACKHEART**;
+  "Dion" stays the production/reference name. **#BEAUWAY** (wigged) and **#DEADBEAU**
+  (zombie) are his forms / alter egos.
+- **2026-11-11 14:31 CT — Valerie name:** the character based on zurihart.milk / Zuri
+  Hart is named **Valerie** (supersedes ZURI / 'Milk').
+- **2026-11-10 — Terico drag removed:** Terico does NOT do a drag look — drag is removed
+  from his character. The drag images on his page are meme pictures of other people, not
+  photos of him. His real look: heavier build, full beard, short fade.
+- **2026-11-10 10:24 CT — Tammy sheet of record:** sheet of record = **V4** (v1 eyes /
+  v2 nose+lips / v3 body composite). v5/variant A parked unadopted.
+- **2026-11-11 — Janae #1 likeness:** **profile d45** is the #1 likeness of record
+  ("looks most like her of all her art and character sheets and is her best/favorite
+  one"). Supersedes the 'most like her' attributions in the CAST.md 09:28/09:31
+  entries. The v6 face (aw0qP) and other approved pieces stay as likeness languages
+  under it.
+- **2026-11-10 09:51 CT — Stats Law amendment:** the hard version (09:45 CT: no
+  generated figures at all) SUPERSEDED — generated figures MAY be adopted as working
+  numbers, labeled ESTIMATE everywhere, never stated as fact.
+- **2026-11-11 13:31/13:33 CT — EP1 runtime:** EP1 locked at **11 minutes** (storyboard
+  11:00; 22:00 script draft trimmed/aligned); EP1 = **two 11-minute parts** (Part 1
+  boarded, Part 2 = remaining ~11:00 of the draft).
+- **2026-11-10 16:21 CT — Valerie face correction:** nose broad with rounded tip and
+  PROMINENT (never minimized); teeth defined white + yaeba fangs; lips full and plump;
+  back/ass very large and round per her real back frame. Binding in every view.
+
+## TBD — OPEN ITEMS (added 2026-11-12 — undecided, never filled silently)
+
+- **Logline:** the Series Overview logline above is DRAFT — it needs the owner's own
+  words to lock.
+- **Layers beyond the two poles:** the owner is unfolding the vision piece by piece —
+  further layers (beyond Tammy/Janae presence poles) are still coming; log each as it
+  lands.
+- **Valerie likeness confirmation:** owner confirms real + of age through his own contact
+  before likeness art starts.
+- **Quezada hand letters:** exact letters partly unreadable in refs — logged UNREADABLE,
+  never invented; specific glyphs only where a ref proves them.
+- **Subtitle/intertitle discipline:** whether and when text appears on screen, and in
+  what colour — no subtitle law is locked on main yet.
+- **Palette TBDs** (`docs/bible/IDENTITY-KIT.md`): Janae profile d45 palette (file not
+  on main yet — branch `bootstrap/tammy-phase2`); Tammy red-hair-study hex; B&W manga
+  paper white; Quezada light-body hexes; Dion blood black hex.
+- **EP01 Part 2 storyboard:** Part 1 is boarded (57 panels / 41 cuts); Part 2's own
+  storyboard is the next board lane.
+- **Numeric lighting key values** (`docs/bible/LIGHTING-SYSTEM.md` §3): key/rim/fill
+  intensities per key, set by owner-approved lighting tests.
+- **EP01 colour scripts + lighting plots** (per-part): episode work, written when the
+  episodes are scripted — the formats live in `docs/bible/`.
