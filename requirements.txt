@@ -1,0 +1,5 @@
+# Dream Girl — repo root Python deps for validators and the agent-studio pipeline.
+# Voice rendering (Chatterbox + torch) stays in production/agent-studio/voices/requirements.txt
+# and is not required to run CI.
+langgraph>=0.2.0
+jsonschema>=4.0.0

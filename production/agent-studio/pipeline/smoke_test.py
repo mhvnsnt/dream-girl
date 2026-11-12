@@ -18,6 +18,9 @@ NOT YET BOARDED instead of inventing one; a third proves Part 3 records
 its board as the storyboard's Acts 1–3.
 """
 from langgraph.types import Command
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from graph import APP, STAGE_ORDER
 
 cfg = {"configurable": {"thread_id": "smoke-001"}}

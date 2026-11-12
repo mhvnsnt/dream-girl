@@ -1,0 +1,27 @@
+# Dream Girl studio DCC binaries — pin file
+# Format: <filename>  <size_bytes>  <sha256>
+# Official upstream URLs and GitHub release tag are in README.md and
+# docs/STUDIO-HANDBOOK.md. Restore with: toolchain/REASSEMBLE.sh --download
+#
+# Release tag: toolchain-dcc-v1
+# Repo: mhvnsnt/dream-girl
+#
+# Blender 5.2.0 LTS Linux x86_64 — official blender.org build
+#   URL: https://download.blender.org/release/Blender5.2/blender-5.2.0-linux-x64.tar.xz
+#   SHA published at: https://download.blender.org/release/Blender5.2/blender-5.2.0.sha256
+#   Build date 2026-07-14, commit fbe6228777e7, branch blender-v5.2-release
+#   Installed binary of record on the box: /workspace/dcc/blender-5.2.0-linux-x64/blender
+blender-5.2.0-linux-x64.tar.xz  384441228  96f6c181a30f4950607839dc84d42a354b250d8a0231b098b59b7bc69c351c48
+#
+# Tahoma2D 1.6.3 official Linux clang tarball
+#   URL: https://github.com/tahoma2d/tahoma2d/releases/download/v1.6.3/Tahoma2D-linux-clang.tar.gz
+Tahoma2D-linux-clang.tar.gz  328382822  6ca474922bfb86cf601b5c0e484461a5b7122000ced96a107a413abbb9cf1561
+#
+# Krita 6.0.4 official x86_64 AppImage (sha256 from download.kde.org, 2026-11-11)
+#   URL: https://download.kde.org/stable/krita/6.0.4/krita-6.0.4-x86_64.AppImage
+krita-6.0.4-x86_64.AppImage  385731064  4ec9a45892308134b0ff5410f30aa9e68ae58d0dae5fb122666cfd27dfd6de9f
+#
+# Rhubarb Lip Sync 1.14.0 Linux zip
+#   URL: https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+#   Upstream published no digest; sha256 was computed from that official zip (size 87225003).
+Rhubarb-Lip-Sync-1.14.0-Linux.zip  87225003  a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667
