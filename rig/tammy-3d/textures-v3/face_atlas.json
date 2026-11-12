@@ -1,7 +1,7 @@
 {
   "units": "kit head px (250x370 owner head crop)",
   "texels_per_px": 8.0,
-  "source": "v3 vector face art (tools/rig/v3/draw_face_v3.py), measured from the V4 sheet of record; mouths = owner kit (designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg)",
+  "source": "v3 vector face art (tools/rig/v3/draw_face_v3.py), measured from the V4 sheet of record; mouths = owner kit (designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg), except CLOSED redrawn from the V4 lips by K05",
   "eyes": {
     "states": [
       "OPEN",

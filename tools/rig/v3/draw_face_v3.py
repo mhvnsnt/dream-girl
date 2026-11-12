@@ -11,7 +11,9 @@ Design source (hand-measured, nothing generated): the V4 sheet of record face
 heavy black upper liner with an outer wing and lash tufts, lower lash line, crease, straight thick
 dark brows, small nose with a rounded highlighted tip + septum ring (CAST nose ruling), cheek blush
 hatching, cross tattoo + face gems on her RIGHT (screen-left). Mouths stay the OWNER's kit drawings
-(rig/tammy-3d/textures/mouths.png), copied unchanged.
+(rig/tammy-3d/textures/mouths.png), copied unchanged — except the CLOSED cell, vector-redrawn
+from the V4 lips by K05 (Kumo 15-vertex mouth: the kit's CLOSED art filled only ~48% of its
+cell, so it rendered as a thin flat line; V4's lips are full and plump).
 Layout = the v2 atlas convention (kit-head px; screen-left eye drawn, the other mirrored by the shader).
 
 Run: python3 tools/rig/v3/draw_face_v3.py   -> rig/tammy-3d/textures-v3/*.png + face_atlas.json
@@ -260,10 +262,13 @@ bl.ellipse(125, 178, 15, 6, fill=pink + (70,))                               # i
 bl.im = bl.im.filter(ImageFilter.GaussianBlur(6 * mk.k))
 bl.flat(pink)
 hl = bl.layer()
+# K14: the v3 hatch was 5 perfectly parallel lines (even 5.5 px spacing, identical lean) — it
+# read as printed rules, not V4's hand-drawn hatching. Jitter each line's spacing, lean and
+# length (deterministic table, same ink) so the blush reads hand-hatched.
 for cxx in (76, 174):
-    for j in range(5):
-        x0 = cxx - 12 + j * 5.5
-        hl.line(bez((x0, 189), (x0 + 1.4, 185), (x0 + 2.8, 181), (x0 + 4.2, 177), 12), lambda s: 0.25 + 0.85 * math.sin(math.pi * s), (196, 74, 92, 170))
+    for j, (_dx, _lean, _len) in enumerate(((-0.7, 1.1, 0.0), (0.9, 2.0, -1.5), (-0.4, 1.5, 0.5), (0.7, 1.2, -1.0), (-0.9, 1.8, 0.0))):
+        x0 = cxx - 12 + j * 5.5 + _dx
+        hl.line(bez((x0, 189), (x0 + _lean * 0.5, 185), (x0 + _lean, 181), (x0 + _lean * 1.5, 177 + _len), 12), lambda s: 0.25 + 0.85 * math.sin(math.pi * s), (196, 74, 92, 170))
 bl.im.alpha_composite(hl.im)
 mk.im.alpha_composite(bl.im)
 mk.at(0, 0)
@@ -275,13 +280,47 @@ for gx, gy, gr in ((45, 164, 2.5), (49, 174, 2.1), (62, 106, 2.3), (70, 100, 1.9
     mk.ellipse(gx - gr * 0.25, gy - gr * 0.3, gr * 0.38, gr * 0.3, fill=(255, 255, 255, 255))
 mk.save("marks.png")
 
-# ===================================================================== mouths: OWNER kit drawings, unchanged
+# ===================================================================== mouths: OWNER kit drawings, unchanged — except the
+# CLOSED cell (K05, Kumo 15-vertex mouth): vector-redrawn from the V4 lips. The kit's CLOSED art filled
+# only ~48% of its cell height, so it rendered as a thin flat orange line; V4's lips are full, plump
+# and warm. The other six states stay the OWNER's kit drawings, untouched.
 shutil.copy(os.path.join(SRC, "mouths.png"), os.path.join(OUT, "mouths.png"))
+_m = Image.open(os.path.join(OUT, "mouths.png")).convert("RGBA")
+_SS = 3
+_CW, _CH = 224, 128  # one atlas cell, texels
+_cell = Image.new("RGBA", (_CW * _SS, _CH * _SS), (0, 0, 0, 0))
+_cd = ImageDraw.Draw(_cell)
+_INK = (80, 30, 18, 255)        # lip outline (sampled from the kit mouths)
+_UP = (168, 105, 76, 255)       # upper lip, warm brown
+_LO = (184, 124, 90, 255)       # lower lip, lighter + warmer
+_SEAM = (66, 24, 14, 255)       # closed lip line
+_GLOSS = (216, 193, 187, 170)   # lower-lip gloss
+_seam = bez((28, 61), (70, 66), (154, 66), (196, 61), 48)                       # closed seam
+_up = np.concatenate([bez((28, 61), (55, 38), (88, 38), (112, 47), 32),         # cupid's bow, left
+                      bez((112, 47), (136, 38), (169, 38), (196, 61), 32)])     # cupid's bow, right
+_lo = np.concatenate([bez((28, 61), (55, 86), (85, 97), (112, 98), 32),         # lower lip, left
+                      bez((112, 98), (139, 97), (169, 86), (196, 61), 32)])     # lower lip, right
+_sil = np.concatenate([_up, _lo[::-1]])                                          # full lip silhouette
+_cd.polygon([(float(x * _SS), float(y * _SS)) for (x, y) in _sil], fill=_LO)
+_cd.polygon([(float(x * _SS), float(y * _SS)) for (x, y) in
+             np.concatenate([_up, _seam[::-1]])], fill=_UP)
+_cd.line([(float(x * _SS), float(y * _SS)) for (x, y) in _sil], fill=_INK, width=7, joint="curve")
+_cd.line([(float(x * _SS), float(y * _SS)) for (x, y) in _seam], fill=_SEAM, width=5, joint="curve")
+_gl = Image.new("RGBA", (_CW * _SS, _CH * _SS), (0, 0, 0, 0))
+_gd = ImageDraw.Draw(_gl)
+_gd.ellipse([86 * _SS, 76 * _SS, 138 * _SS, 90 * _SS], fill=_GLOSS)               # lower-lip gloss
+_gd.ellipse([92 * _SS, 44 * _SS, 108 * _SS, 50 * _SS], fill=(226, 205, 198, 110))  # upper-lip sheen
+_cell.alpha_composite(_gl.filter(ImageFilter.GaussianBlur(2 * _SS)))
+_cell = _cell.resize((_CW, _CH), Image.LANCZOS)
+_m.paste((0, 0, 0, 0), (0, 0, _CW, _CH))
+_m.alpha_composite(_cell, (0, 0))
+_m.save(os.path.join(OUT, "mouths.png"), optimize=True)
 
 A2 = json.loads(json.dumps(A))
 A2["texels_per_px"] = TX
 A2["source"] = ("v3 vector face art (tools/rig/v3/draw_face_v3.py), measured from the V4 sheet of record; "
-                "mouths = owner kit (designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg)")
+                "mouths = owner kit (designs/tammy-rigkit-baseheads-hair-OWNER-20261111.jpg), except CLOSED "
+                "redrawn from the V4 lips by K05")
 A2["eyes"]["iris"] = {"radius_px": IRIS_R, "centre_offset_px": list(IRIS_C), "colour_srgb": [0.42, 0.42, 0.46],
                       "derived": "vector iris: V4 glossy grey, limbal ring, pupil, two sparkles"}
 A2["eyes"]["iris_cell_px"] = IC

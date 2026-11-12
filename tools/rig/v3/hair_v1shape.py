@@ -52,7 +52,7 @@ def catmull(pts, n):
     return np.array(out)
 
 
-def strand_mesh(path, w0, w1, HC, depth=0.38, axis_ref=None, seg=8, taper_pow=1.0, tip=True):
+def strand_mesh(path, w0, w1, HC, depth=0.38, axis_ref=None, seg=12, taper_pow=1.0, tip=True):
     """v1 tube: flattened elliptic section along a path; width tapers w0 -> w1. Returns verts, faces, ring t"""
     path = np.asarray(path)
     n = len(path)
@@ -145,19 +145,26 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
     # ---- back drape (v1): 17 locks ear to ear around the back, straight down to the hips
     z_end_back = Z_HIP - 0.06
     for i, th in enumerate(np.linspace(math.radians(100), math.radians(260), 17)):
+        # K11 (Kumo split strands): the v1 ends all shared one height (z_end_back) and the
+        # 0.07 m tubes overlapped their ~0.044 m spacing, so the 17 locks fused into a flat
+        # curtain with a dead-straight bottom edge. Stagger the ends (longest at the centre
+        # back, +/-18 mm alternation so no two neighbours share an end), fan the locks
+        # slightly apart as they descend, and narrow the tubes so they read as separate strands.
+        z_end_i = z_end_back + 0.045 * math.cos((i - 8) / 8.0 * math.pi / 2) + (0.018 if i % 2 else -0.018)
+        fan_i = 1.0 + 0.04 * math.sin(i * 2.1)
         root = scalp(th, math.radians(45), 1.04)
         p1 = scalp(th, math.radians(-5), 1.14)
         sx = math.sin(th)
         pts = [root, p1]
         # v1 control heights + spreads; v3 hangs the sheet from the most protruding point below the
         # shoulder blades (shoulder blades -> butt: never dips into the waist and through the dress)
-        ctrl = ((Z_CHIN - 0.04, 0.85), (Z_SH, 1.0), (Z_BUST, 1.05), (Z_WAIST, 1.08), (z_end_back, 1.10))
+        ctrl = ((Z_CHIN - 0.04, 0.85), (Z_SH, 1.0), (Z_BUST, 1.05), (Z_WAIST, 1.08), (z_end_i, 1.10))
         zs = [c[0] for c in ctrl]
         sp = [c[1] for c in ctrl]
         y_prev = None
-        for zz in np.linspace(Z_CHIN - 0.04, z_end_back, 14):
+        for zz in np.linspace(Z_CHIN - 0.04, z_end_i, 14):
             spread = float(np.interp(-zz, [-z for z in zs], sp))
-            x = sx * SH_X * 1.25 * spread
+            x = sx * SH_X * 1.25 * spread * fan_i
             yb = None
             for dx in (0.0, -0.012, 0.012):
                 q = surf_y(x * 0.9 + dx, zz, False, None)
@@ -170,7 +177,7 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
                 y = max(y, y_prev - 0.006)          # eases toward the body by <= 6 mm per step (hangs, doesn't hug)
             y_prev = y
             pts.append(np.array([x, y, zz]))
-        locks.append(dict(kind="back", path=catmull(pts, 3), w0=0.07, w1=0.016, depth=0.32, axis_ref=None, tp=3.0))
+        locks.append(dict(kind="back", path=catmull(pts, 3), w0=0.05, w1=0.016, depth=0.32, axis_ref=None, tp=3.0))
     # ---- v3 clearance pass: every simulated lock's centre line ends >= (half thickness + 9 mm) outside the
     #      body / dress / chokers below the jaw, so the springs never START inside the collider (that start
     #      state is what made side locks explode). Nearest-point push, smoothed, 4 passes: shape kept.
@@ -196,6 +203,15 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
         for i in np.where(below)[0]:
             P[i] = push_out(P[i], r)
         lk["path"] = P
+    # K11 (second pass): alternate the back locks' depth by +/-4 mm below the chin, so
+    # adjacent tubes sit at different depths and read as separate strands instead of one
+    # fused sheet. The clearance pass leaves every lock >=14 mm outside the body, so a
+    # 4 mm shift never dips a lock into the collider (Wiggle bones carry +6 mm radius).
+    for _bi, _lk in enumerate([lk for lk in locks if lk["kind"] == "back"]):
+        _P = np.array(_lk["path"], float)
+        _m = _P[:, 2] < Z_CHIN - 0.01
+        _P[_m, 1] += 0.004 if _bi % 2 else -0.004
+        _lk["path"] = _P
     # ---- chain bones through each simulated lock's centre line (rest pose = the v1 drape)
     for o in bpy.context.view_layer.objects:
         o.select_set(o == arm)
@@ -224,7 +240,8 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
                          radius=round(lk["w0"] * lk["depth"] * 0.5 + 0.003, 4)))
     bpy.ops.object.mode_set(mode="OBJECT")
     # ---- meshes (exact v1 sections) + weights along each lock's arc length
-    verts, faces, wts, tag = [], [], [], []
+    verts, faces, wts, tag, strand = [], [], [], [], []
+    _bi = 0
     for lk in locks:
         vv, ff, rt = strand_mesh(lk["path"], lk["w0"], lk["w1"], HC, depth=lk["depth"], axis_ref=lk["axis_ref"], taper_pow=lk["tp"])
         off = len(verts)
@@ -232,6 +249,14 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
         faces += [tuple(i + off for i in f) for f in ff]
         tg = {"bang": 2.0, "front": 3.0, "back": 4.0}[lk["kind"]]
         tag += [tg] * len(vv)
+        if lk["kind"] == "back":
+            # K16: per-strand tonal step (0.86-1.0, deterministic hash per back lock) so
+            # adjacent tubes read as separate strands under the flat toon shading.
+            _sh = 0.86 + 0.14 * ((math.sin(_bi * 12.9898) * 43758.5453) % 1.0)
+            strand += [_sh] * len(vv)
+            _bi += 1
+        else:
+            strand += [1.0] * len(vv)
         if lk["kind"] == "bang":
             wts += [[("head", 1.0)]] * len(vv)
             continue
@@ -269,6 +294,7 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
     faces += [tuple(v.index + off for v in f.verts) for f in bmc.faces]
     wts += [[("head", 1.0)]] * len(bmc.verts)
     tag += [1.0] * len(bmc.verts)
+    strand += [1.0] * len(bmc.verts)
     bmc.free()
     me = bpy.data.meshes.new("TAMMY_hair")
     me.from_pydata(verts, [], faces)
@@ -286,6 +312,8 @@ def build_hair(arm, body, layout_objs, HC, HCc, HR, FACE, L, face_front_y, log=p
                 g.add([i], float(w), "REPLACE")
     ta = me.attributes.new("hair_tag", "FLOAT", "POINT")
     ta.data.foreach_set("value", np.array(tag, np.float32))
+    sa = me.attributes.new("hair_strand", "FLOAT", "POINT")
+    sa.data.foreach_set("value", np.array(strand, np.float32))
     nsim = sum(len(c["bones"]) - c["rigid"] for c in info)
     log("hair v3 (v1 shape): %d verts; 13 bangs + 6 front + 17 back locks; %d chains, %d sim bones" % (len(verts), len(info), nsim))
     return HAIR, info, np.array(tag), locks

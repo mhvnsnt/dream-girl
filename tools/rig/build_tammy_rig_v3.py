@@ -288,12 +288,17 @@ log("v2 sheet fit applied; head z %.3f-%.3f centre %s" % (zmin, zmax, HC.round(3
 _fc = (np.abs(V[:, 0] - HC[0]) < 0.012) & (V[:, 1] < HC[1]) & hmask
 _zc = float(V[_fc, 2].min())
 _ze = _zc + (zmax - _zc) * (268.0 - 152.0) / (268.0 - 22.0)          # kit eye line
-_wz = np.clip((_ze - V[:, 2]) / (_ze - _zc + 1e-6), 0, 1.2)
+# K06 (Kumo jaw connect + fill gap): the v3 taper (17% max, chin-only) left the face wide/heavy
+# front-on — S01 measured ~25-30% wider at the cheeks than V4, and the old taper never touched
+# the cheeks (weight 0 at the eye line). New: the taper now REACHES the cheeks (weight 0.4 at
+# the eye line -> ~8% narrower there) and runs to 26% at the chin, so the whole lower face
+# slims toward V4's soft-round-cheek / small-chin shape instead of just pinching the chin.
+_wz = np.clip(0.4 + 0.6 * (_ze - V[:, 2]) / (_ze - _zc + 1e-6), 0, 1.2)
 _front = np.clip((HC[1] + 0.03 - V[:, 1]) / 0.05, 0, 1)              # face + jaw sides, not the nape
 _wh = np.clip((W_HEAD - 0.5) / 0.45, 0, 1)
 _ear = (np.abs(V[:, 0] - HC[0]) > 0.056) & (V[:, 1] > HC[1] - 0.03) & (V[:, 2] > _zc + 0.015) & (V[:, 2] < _ze + 0.035)
 _keep_ear = 1.0 - _ear.astype(float)
-_k = (0.17 * np.clip(_wz, 0, 1) ** 1.25) * _front * _wh * _keep_ear
+_k = (0.26 * np.clip(_wz, 0, 1) ** 1.25) * _front * _wh * _keep_ear
 V[:, 0] = HC[0] + (V[:, 0] - HC[0]) * (1.0 - _k)
 # chin: a touch forward and rounder (no shelf), cheeks slightly fuller at the eye line
 _chin = np.exp(-(((V[:, 0] - HC[0]) / 0.02) ** 2 + ((V[:, 2] - _zc) / 0.018) ** 2)) * _wh * (V[:, 1] < HC[1])
@@ -814,8 +819,17 @@ def outline_material(name):
     mat = bpy.data.materials.new(name)
     nt = NT(mat)
     geo = nt.n("ShaderNodeNewGeometry")
+    # K18 (Kumo 9:37 sketchier outline): a fine noise wobble on the ink so the line reads
+    # hand-drawn, not a perfect digital stroke. The noise (object-space, scale 40) nudges the
+    # mix between a 0.7x and a 1.3x ink around the base colour — about +/-9% value, subtle.
+    noise = nt.n("ShaderNodeTexNoise", noise_dimensions="3D", in_Scale=40.0, in_Detail=2.0, in_Roughness=0.7)
+    nt.l(geo.outputs["Position"], noise.inputs["Vector"])
+    wob = nt.math("MULTIPLY", nt.math("SUBTRACT", noise.outputs["Fac"], 0.5), 0.30)
+    fac = nt.math("ADD", 0.5, wob)
+    ink = COL["outline"]
+    col = nt.mix(fac, nt.rgb(tuple(v * 0.7 for v in ink)), nt.rgb(tuple(min(1.0, v * 1.3) for v in ink)))
     em = nt.n("ShaderNodeEmission")
-    em.inputs["Color"].default_value = tuple(lin(COL["outline"])) + (1,)
+    nt.l(col, em.inputs["Color"])
     tr = nt.n("ShaderNodeBsdfTransparent")
     mx = nt.n("ShaderNodeMixShader")
     nt.l(geo.outputs["Backfacing"], mx.inputs[0])       # front faces of the hull = transparent
@@ -1654,6 +1668,24 @@ WIGGLE = HCH.load_wiggle(REPO)
 HV3.setup_wiggle(arm, HAIR_INFO, COLLIDERS, WIND)
 log("hair physics: Wiggle 2 on %d chains / %d bones, colliders %s, wind field %s"
     % (len(HAIR_INFO), sum(len(c["bones"]) for c in HAIR_INFO), [o.name for o in COLLIDERS.objects], WIND.name))
+# S07 (Shonzo stop-hair-deforming / hook): Wiggle sim state defaults to all-zero in a
+# fresh build (positions at the origin, zero matrix). The first frame change then tries
+# to invert that singular matrix in update_matrix and aborts the whole sim, every
+# frame — the hair can never follow the head. Initialise every chain bone to its rest
+# state (rigid roots already hook the chains to the skull) BEFORE saving, so the file
+# loads with a valid sim: positions at rest tail/head, zero velocity, rest matrix.
+WIGGLE.build_list()
+WIGGLE.reset_scene()
+# reset_scene only touches bones in the sim list — the rigid scalp roots
+# (wiggle_tail=False) are NOT listed, so their state stays all-zero. They never
+# simulate, but a zero matrix in the file is a landmine for any later step that
+# flips one to simulated. Reset EVERY hair bone to rest state, hook roots included.
+for _pb in arm.pose.bones:
+    if _pb.name.startswith("HAIR_"):
+        WIGGLE.reset_bone(_pb)
+bpy.context.scene.wiggle.lastframe = bpy.context.scene.frame_current
+log("hair physics: Wiggle state reset to rest (S07: %d chains initialised, no zero matrices)"
+    % len(HAIR_INFO))
 # garment corrective: the knit can never sink into the skin in a pose (after the armature)
 _sw = DRESS.modifiers.new("DG_fit_outside_body", "SHRINKWRAP")
 _sw.target = _cb                     # the hull-free collider proxy (the body's inverted-hull outline must not be a target)
@@ -1677,10 +1709,19 @@ dth.use_loop_data = True
 dth.data_types_loops = {"CUSTOM_NORMAL"}
 dth.loop_mapping = "POLYINTERP_NEAREST"
 dth.vertex_group = gH.name
+# S05 (Shonzo 23:31 stop-bumpy): subdivision rounds the hair tubes (the "rounder part on the
+# inside") — applied AFTER the Xrd normal transfer so the transferred normals stay smooth.
+_sdh = HAIR.modifiers.new("DG_hair_subdiv", "SUBSURF")
+_sdh.levels = 1
+_sdh.render_levels = 1
 theta_h = np.arctan2(HV[:, 0] - HCc[0], -(HV[:, 1] - HCc[1]))
 hz = (HV[:, 2] - HCc[2]) / HR[2]
-band_c = 0.50 + 0.035 * np.sin(theta_h * 15.0)
-hl = ((np.abs(hz - band_c) < 0.05) & (HV[:, 2] > Z_CHIN) & (np.abs(theta_h) < 2.4)).astype(np.float32)
+# K16 (Kumo hair gradient + highlights): the v1 band zigzagged 15x around the head with a hard
+# edge, reading as a plastic headband across the bangs. Now a slow 3-lobe undulation with a
+# soft squared falloff — a sheen, not a stripe.
+band_c = 0.50 + 0.02 * np.sin(theta_h * 3.0)
+_hl_d = np.abs(hz - band_c) / 0.09
+hl = (np.clip(1.0 - _hl_d, 0, 1) ** 2 * (HV[:, 2] > Z_CHIN) * (np.abs(theta_h) < 2.4)).astype(np.float32)
 hla = HAIR.data.color_attributes.new(name="hair_highlight", type="FLOAT_COLOR", domain="POINT")
 hla.data.foreach_set("color", np.repeat(hl, 4))
 
@@ -1700,6 +1741,11 @@ def add_hair_highlight(mat):
     src = em.inputs["Color"].links[0].from_socket
     nt = NT.__new__(NT)
     nt.t, nt.x = t, 0
+    # K16: per-strand tonal step (hair_strand attribute, 0.86-1.0 per back lock) so adjacent
+    # tubes read as separate strands instead of one flat sheet. mix(fac, src, black) with
+    # fac = 1 - shade scales src by the shade; shade 1.0 leaves the colour untouched.
+    st = nt.n("ShaderNodeAttribute", attribute_name="hair_strand", attribute_type="GEOMETRY")
+    src = nt.mix(nt.math("SUBTRACT", 1.0, st.outputs["Fac"]), src, nt.rgb((0, 0, 0)))
     at = nt.n("ShaderNodeAttribute", attribute_name="hair_highlight", attribute_type="GEOMETRY")
     col = nt.mix(at.outputs["Fac"], src, nt.rgb(COL["hair_highlight"]))
     t.links.new(col, em.inputs["Color"])
@@ -1747,13 +1793,15 @@ MAT_PINK = DGM.make("TAMMY_heart_gem_pink", "gem_pink", light=arm)
 MAT_BLACK = DGM.make("TAMMY_choker_leather_black", "leather_black", light=arm)
 MAT_INK = toon_material("TAMMY_tattoo_ink", (0.09, 0.08, 0.09), (0.05, 0.045, 0.05))
 MAT_NAIL = toon_extra("TAMMY_nails_nude_pink", (0.96, 0.78, 0.80), (0.82, 0.60, 0.66), None, None)
-for o, m, th in ((HAIR, MAT_HAIR, 0.0028), (DRESS, MAT_DRESS, 0.0025), (CHOKER, MAT_BLACK, 0.0012), (SPIKES, MAT_METAL, 0.0008),
+# K18 (Kumo 9:37): the K13 outline read ~2px, close to anti-aliasing. The big silhouettes get
+# +25% so the line reads as a clear cel outline; the small jewellery parts stay as-is.
+for o, m, th in ((HAIR, MAT_HAIR, 0.0035), (DRESS, MAT_DRESS, 0.0031), (CHOKER, MAT_BLACK, 0.0012), (SPIKES, MAT_METAL, 0.0008),
                  (HEART, MAT_PINK, 0.0008), (EARR, MAT_SILVER, 0.0005), (CHEST_INK, MAT_INK, 0.0),
                  (NAILS, MAT_NAIL, 0.0005), (RINGS, MAT_SILVER, 0.0004)):
     o.data.materials.append(m)
     if th > 0:
         add_outline(o, th)
-add_outline(body, 0.0024, 1)
+add_outline(body, 0.0030, 1)
 # v3: no inverted hull INSIDE the face (eye sockets / nose / lips are concave: the hull poked through as a
 # translucent skin film over the eyes). The face keeps its silhouette line at the cheeks/jaw only.
 _VO = vco(body)
