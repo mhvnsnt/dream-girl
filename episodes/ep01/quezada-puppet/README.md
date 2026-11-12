@@ -63,4 +63,53 @@ image-edit route next). FRONT_POUCH DONE — see Batch 3a below.
   (x204-291, y195-376) — FRONT otherwise untouched, Batch 1 joint test
   (worst gap 0 px, 18 checks) stands.
 
+## TQ + BACK pieces (2026-11-12) — LANDED
+- `pieces/tq/` (36 files, 1,524,493 B): 33 pieces — HAIR, HEAD_BASE,
+  EYES_OPEN/HALF/CLOSED/HAPPY + blink strip, BROW, EAR, MOUTH_REST
+  (extracted) + BMP/NS/FV/O1/O2/UW/L/A/SMILE (drawn in-style, labeled drawn —
+  FRONT precedent), NECK_TATTOO, TORSO, arms/hands/legs/boots L/R +
+  manifest.json + reassembly.png + reassembly_diff.txt.
+  Reassembly IoU **0.9566, 0 px missing** (+3 px dilation halo, same class
+  as FRONT's 0.9405).
+- `pieces/back/` (18 files, 1,770,915 B): 15 pieces — HAIR (main mass +
+  swept strand), HEAD_BASE (skin head, no face), TORSO, arms/hands/legs/
+  boots L/R + manifest.json + reassembly.png + reassembly_diff.txt.
+  Reassembly IoU **0.9642, 1 px missing**.
+- `sources/tq_builtin_e1.webp` (108,812 B) + `sources/back_builtin_e2.webp`
+  (156,042 B): the ACCEPTED bodies (image-edit route — see route note).
+  `proofs/tq-back/`: tq_proof_trio.png, back_proof_trio.png (accepted |
+  reassembly | diff — no red in either), tq_head_pieces.png (eye/mouth strip).
+- ROUTE (Horde exhausted 20 gens / 0 usable; do not re-burn): Qwen-Image-Edit
+  Space AppErrors server-side (3 attempts); prithivMLmods Qwen-Image-Edit-2511
+  hit the anonymous ZeroGPU quota wall (official Kontext + all running edit
+  Spaces are zero-a10g, rest PAUSED — HF-token auth is an owner decision, not
+  taken); Gemini connector 403 key dead (reconnect needs the owner). The
+  built-in `media.generate_image` edit route WORKED — both bodies in 3 calls.
+  (Also flagged: gemini_edit.py's sys.path insert points at a moved
+  templates/skill/bin — stale path, NOT edited, for the connector owner.)
+- **⚠️ TQ ANCHOR DEVIATION (disclosed, inherited from r6a): dreads are TIED
+  UP in a topknot/ponytail in the TQ body, NOT hanging in front of the face
+  over the eyes** (a few strands fall over the forehead; the bulk is tied).
+  The anchor says dreads ALWAYS hang over the eyes. Landed as-is with this
+  disclosed — owner verdicts.
+- Other residuals: TQ eye half-lidded looking down; tiny white marks on the
+  thigh-pouch flap; BACK ground-shadow wedge excluded at extraction (shadow
+  is not a body part); teal dread beads kept on BACK; HEAD_BASE inpaint
+  rectangles visible only when the head base is viewed alone (fully covered
+  by swap pieces in reassembly); TQ hanging-arm pieces are the visible sleeve
+  sliver + hand (arm ~90% occluded in TQ); BACK BOOT_R carries a ~15x20 px
+  left-shin sliver at its top-left corner (within the overlap logic); TQ
+  EYES_OPEN/MOUTH_REST carry dreadlock strips (covered by HAIR, pasted last).
+  The leg gap is diagonal (measured row runs — a vertical split cut through
+  the left boot in v1, IoU 0.8549, fixed by measurement). Segmentation note:
+  a dist-60 pinkness test eats pale skin (face/hand holes); flood-fill is the
+  correct method here.
+
+## Still owed
+.blend v8 build with TQ/BACK views (VIEW 1/2) + bone mapping from the
+manifests' placed coords, the joint test, and Blender pose proofs. (The
+eye-fix lane owns the .blend right now — the views build follows once v8
+eye repair lands; do NOT build a second .blend in parallel.) The v7 blend is
+still HELD on the eye-swap defect (see Batch 3a above).
+
 ## No owner approval claimed. Owner verdicts the puppet himself.
