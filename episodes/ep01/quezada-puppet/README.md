@@ -105,11 +105,116 @@ image-edit route next). FRONT_POUCH DONE — see Batch 3a below.
   a dist-60 pinkness test eats pale skin (face/hand holes); flood-fill is the
   correct method here.
 
-## Still owed
-.blend v8 build with TQ/BACK views (VIEW 1/2) + bone mapping from the
-manifests' placed coords, the joint test, and Blender pose proofs. (The
+## Still owed (superseded by v9 below — v8 build is DONE)
+~~.blend v8 build with TQ/BACK views (VIEW 1/2) + bone mapping from the
+manifests' placed coords, the joint test, and Blender pose proofs.~~ — done in v9. (The
 eye-fix lane owns the .blend right now — the views build follows once v8
 eye repair lands; do NOT build a second .blend in parallel.) The v7 blend is
 still HELD on the eye-swap defect (see Batch 3a above).
 
+## v8 eye fix — PROVEN, but the blend is STILL HELD (mouth box found, 2026-11-12)
+- `proofs/v8/` (7 files): v8_face_OPEN/HALF/CLOSED/HAPPY + v8_stand_OPEN/
+  CLOSED + mouth-box-on-chest_2x.png (coordinator diagnostic crop).
+- EYE FIX PROVEN (coordinator's own diffs, threshold 30): CLOSED vs OPEN
+  1,701 px, bbox x190-323, y189-218 — eye band only; HALF vs OPEN 122 px,
+  same band; HAPPY vs OPEN 1,769 px, same band; stand CLOSED vs OPEN 84 px
+  at the eye band only. Throat OPEN vs CLOSED pixel-identical (same sha256)
+  — zero white boxes. The eyes visibly change in every state; the throat is
+  clean. Root cause (eye lane, proven three ways): Batch 1's eye centers
+  (668,232)/(703,238) sat at the figure's NECK — the "iris" measured at
+  (690,238) is the throat-eye tattoo. True eyes L(650,137), R(712,137).
+  Fix: re-cropped true eye boxes with real alpha (the 8 eye PNGs were 100%
+  opaque), moved eye.L/eye.R parent bones, resized meshes 48x24. 43/43
+  images still relative; pouch driver intact; joint test stands.
+- **🚨 BUT THE BLEND IS STILL HELD — MOUTH BOX FOUND. All head pieces share
+  Batch 1's ~100px-low error. The coordinator's 2x neck/chest crop of
+  v8_face_OPEN (`proofs/v8/mouth-box-on-chest_2x.png`) shows a WHITE
+  RECTANGLE on the chest (over the tee print, below the collar) containing
+  the lips — the MOUTH_REST plane, opaque and ~100px too low (mouth y315 vs
+  true ~182). The mouth swap would change the chest box, not the lips on the
+  face (which are baked into HAIR_FRONT) — the same defect class as the
+  eyes. Per the eye lane's coordinate analysis, brows (y220/226 vs ~120),
+  ears (y245 vs ~150) and neck tattoo (y365 vs ~220) share the error and
+  MOUTH_REST + BROW_L/R PNGs are also fully opaque — NOT yet render-proven,
+  to be verified by the v9 lane. HEAD_BASE also carries leftover eye
+  fragments (its inpaint boxes were the wrong boxes too) and needs
+  re-inpainting from the true eye boxes.**
+- **v9 lane spawned: head realignment (mouth/brows/ears/neck-tattoo +
+  HEAD_BASE re-inpaint, same method as the eye fix, re-prove EVERY mouth and
+  brow state with diff bboxes at the mouth/brows) + TQ/BACK views build
+  (VIEW 1/2 + bone mapping + joint test + Blender pose proofs) in one lane,
+  from the local v8 blend. The v8 blend + v8 eye PNGs stay LOCAL until v9
+  lands — do not present v8 as the puppet.**
+
 ## No owner approval claimed. Owner verdicts the puppet himself.
+
+## v9 — HEAD REALIGNMENT + TQ/BACK VIEWS — LANDED (2026-11-12)
+`DG_QUEZADA_PUPPET.blend` v9 (274,275 B, md5 d1387d5533515cf96c17bbf51817085b):
+37 bones (template-v1 `DG_RIG`), 93 mesh objects, 90 images, all relative
+`//pieces/...` paths; pouch driver intact (2 drivers on
+DG_QUEZADA_FRONT_POUCH). The v8 blend is SUPERSEDED — v9 is the puppet.
+
+### Part 1 — head realignment (the mouth-box fix)
+Batch 1's study boxes were ~100px too low for EVERY head piece (same error
+class as the v8 eye fix). Re-cropped with real alpha (tight skin-key + 4px
+feather), moved parent bones + resized meshes, re-inpainted HEAD_BASE from the
+true eye boxes. New: MOUTH_REST 75x16 @ (641,176); 9 phonemes redrawn 91x32
+(A/BMP/FV/L/NS/O1/O2/SMILE/UW); BROW_L 51x13 / BROW_R 54x13; EAR_L/R 36x52;
+NECK_TATTOO moved to (642,200). Front manifest.json updated with the v9
+coords (44 pieces).
+
+### Part 2 — TQ/BACK views
+32 TQ + 15 BACK planes added, parented to the PUPPET root (identity,
+world-positioned from the view manifests' placed coords — the single bone
+set is FRONT-posed, so bone-parenting would displace the different-pose
+TQ/BACK bodies; same as FRONT FX + Ozzie static precedent). VIEW-gated
+(+EYES/MOUTH terms for TQ swaps). Placement err ≤0.0000. Visibility drivers
+verified on the evaluated depsgraph: VIEW 0 → 26 FRONT + 2 FX; VIEW 1 →
+20 TQ; VIEW 2 → 15 BACK; zero wrong-view planes.
+
+### Proofs — `proofs/v9/` (22 files, 512px)
+- 10 mouth states (ortho 0.35 true face fills), 4 eye states, 3 neck crops,
+  FRONT/TQ/BACK stands, TQ swap, BACK spin40.
+- COORDINATOR EYE-GATE (own diffs, threshold 30 — NOT the lane's numbers):
+  mouths vs REST — BMP 2,804 / NS 3,305 / FV 3,208 / O1 4,060 / O2 7,273 /
+  UW 4,281 / L 4,354 / A 7,369 / SMILE 2,800 px, ALL bbox x169–336, y364–433
+  = mouth band ONLY; bottom band y450–512 = 0 px in every state (the old
+  chest-box zone is clean). Eyes vs OPEN — HALF 718 / CLOSED 7,898 / HAPPY
+  7,899 px, ALL bbox x138–377, y269–321 = eye band only. EYES_OPEN vs
+  MOUTH_REST (same state) = 0 px. Neck REST vs O2 vs EYES_CLOSED =
+  pixel-identical (0 px) — **the v8 mouth box on the chest is GONE**.
+  Throat and chest clean in every state. FRONT v9 vs v8 stand diff: 109 px,
+  face only (the head realignment itself). TQ swap diff vs TQ stand: 195 px,
+  face only. Own-eyes: O2 mouth reads as an open mouth ON the face; CLOSED
+  eyes read as closed eyes ON the face; FRONT stand (pouch + both Stand FX)
+  matches v8; TQ stand coherent 3/4; BACK stand coherent.
+- Reassembly silhouette (alpha-aware warp, thr-10): TQ missing 0.44% /
+  extra 1.92% halo; BACK missing 0.35% / extra 1.68% — boundary-AA scale.
+  Joint test (art-overlap centroids): TQ worst 93%; BACK 10/12 at 100%.
+
+### Residuals — disclosed, not hidden
+- FV + L phoneme arcs dip slightly below the lip line (inherited Batch 1
+  drawn geometry) — reads fine, left as-is.
+- BACK shoulder_L joint disc 20%: thin hanging-arm sliver (~5px wide at
+  render scale); the 9x9 disc straddles it — reassembly shows the same
+  arrangement, render matches reassembly.
+- BACK hip_L has NO art overlap between TORSO and LEG_THIGH_L in the landed
+  pieces themselves (44.6 frame-px gap, L thigh tucks under THIGH_R's art) —
+  not a blend defect; render matches reassembly there.
+- **Coordinator eye-gate note: thin 1px grey hairline seams are visible on
+  the BACK torso in the stand render (T-shaped at the shoulder/center) —
+  background showing between adjacent BACK planes. FRONT and TQ stands are
+  clean. Quantified by the lane's reassembly missing 0.35%. Cosmetic.**
+- Render colours are EEVEE/AgX-washed vs the raw reassembly (pale skin
+  renders near the grey bg) — same pipeline as v8, not a v9 regression;
+  placement is proved by silhouette + joints + eyes, not raw RGB.
+- Brows/ears/neck are static planes (no driver states) — covered by their
+  visibility/correctness in all 14 face closeups + the face-only FRONT diff.
+- TQ dreads-tied-up deviation (from the TQ/BACK landing above) still stands.
+
+### Still owed (after v9)
+Nothing blocks the puppet: FRONT + TQ + BACK views are all rigged with
+proven swaps. Follow-ons, not blockers: TQ-body generative completion was
+already done via the image-edit route (the accepted bodies ARE the TQ/BACK
+pieces); a hand-traced BACK torso seam fix (the hairline seams above);
+proper BACK hip overlap if the owner wants the gap closed.
