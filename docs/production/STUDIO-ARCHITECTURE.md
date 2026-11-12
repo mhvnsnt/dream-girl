@@ -20,7 +20,10 @@ the show now; authored art carries it) + the delivery fix (report each
 couple the moment it is gated, no batching) + the stale-clone lesson
 (lanes fetch origin / use the real panels).**
 **v1.7 adds the rotation-frames fix (owner correction 22:01 CT — the
-L-07 → L-08 180-degree turn needs 3–4 rotation inbetweens, no jumps).**
+L-07 → L-08 180-degree turn needs 3 rotation inbetweens, no jumps) +
+the frame-bookkeeping rule (owner order 22:02 CT — the frame map is the
+single source of truth; insertions go exactly where told; resume from
+the latest frame after the inserted ones).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -445,9 +448,18 @@ The intro's blue↔pink alternating nails are ACCEPTED, even fun. The owner's wo
 ### Rotation frames — no 180-degree jumps (owner correction 22:01 CT)
 
 The L-07 → L-08 jump is too abrupt. In L-07 the book is OPEN and FACING TOWARDS her (pages, handwriting visible). In L-08/L-09 the book is FACING AWAY (back cover, pages fanned up). The book flipped 180 degrees with NO transition showing HOW it got from the front to the back — it just jumps, and it looks weird. **A 180-degree turn with no inbetweens is a jump, not animation. Do not skip the rotation.**
-- **Fix:** add 3–4 rotation inbetweens between L-07 and L-08 (R-01–R-04): front-facing open book → turning (pages edge-on, spine turning, ~90 degrees) → back cover coming into view → back-facing fanned book (L-08). Each one a different angle in the turn, so the rotation reads as a smooth turn, not a teleport.
-- **Delivery:** report the rotation frames a couple at a time (R-01/R-02 first, then R-03/R-04) as soon as they are gated, so the owner confirms the turn reads. Then continue (L-08 → L-09 → the settle).
+- **Fix:** add exactly 3 rotation inbetweens between L-07 and L-08 (R-01–R-03): front-facing open book → turning (pages edge-on, spine turning, ~90 degrees) → back cover coming into view → back-facing fanned book (L-08). Each one a different angle in the turn, so the rotation reads as a smooth turn, not a teleport.
+- **Delivery:** report the rotation frames a couple at a time (R-01/R-02 first, then R-03) as soon as they are gated, so the owner confirms the turn reads. Then continue (L-08 → L-09 → the settle).
 - **Standing rule this establishes:** any turn, flip, or 180-degree change of facing gets its own inbetween set showing the turn step by step. A jump cut between two facings is a defect, not a stylistic choice.
+
+### Frame bookkeeping — the map is the single source of truth (owner order 22:02 CT)
+
+The coordinator keeps up with the math, the frames, where things go, and where we resume from — WITHOUT the owner correcting him. The frame map is written and is the single source of truth: `~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md` (the parent owns the map; the lane reports each couple against the map's play order).
+- **Play order for the lift stretch:** L-01, L-02, L-03, L-04, L-05, L-06, L-07 (front, pages), then the 3 NEW rotation frames R-01, R-02, R-03 (inserted BETWEEN L-07 and L-08), then L-08 and L-09 (already shown), then L-10, L-11, L-12, then the settle S-01–S-12.
+- **Rule 1 — insertions go EXACTLY where told:** when the owner says "put frames in between X and Y," the frames go exactly there (R-01/R-02/R-03 sit between L-07 and L-08, nowhere else). The map is updated in place and the lane works from the map.
+- **Rule 2 — resume from the latest frame after the inserted ones:** after R-01/R-02/R-03 are shown and confirmed, the next NEW frames to show are L-10, L-11, L-12 (L-08 and L-09 are already shown — do not re-show them unless he asks, do not skip past them).
+- **Rule 3 — keep the counts straight:** lift = 12 cells + 3 rotation = 15 frames in the play order. Usable so far 26/176, rotation adds 3. Do not claim 176 individually generated frames.
+- **Rule 4 — if a lane ever loses the insertion point or the resume point, it stops and asks the parent — it does not guess.**
 
 ### Stale-clone lesson (21:57 CT — CUT 000A lane)
 
@@ -459,7 +471,7 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 ### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT): owner confirmed L-01–L-09 movement (L-01–L-03 cover lifting, L-04–L-06 cover swinging open, L-07–L-09 diary open flat, pages fanning up). **Rotation frames R-01–R-04 OWED between L-07 and L-08** (the 180-degree turn, no jumps) — report them a couple at a time as gated, then continue (L-08 → L-09 → the settle, draw-on + sparkle). Each couple reported the moment it is gated. L-01–L-09 stand as confirmed; continuity within CUT 000A is kept; the real-panel anchor applies from 000B onward. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT, rotation fix 22:01 CT, bookkeeping 22:02 CT): owner confirmed L-01–L-09 movement (L-01–L-03 cover lifting, L-04–L-06 cover swinging open, L-07–L-09 diary open flat, pages fanning up). **Rotation frames R-01–R-03 OWED between L-07 and L-08** (exactly 3, the 180-degree turn, no jumps) — report them a couple at a time as gated (R-01/R-02, then R-03), then resume at L-10, L-11, L-12 (L-08/L-09 already shown — do not re-show unless asked), then the settle S-01–S-12, draw-on + sparkle. Frame map is the single source of truth (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`); the lane reports each couple against the map's play order and stops + asks if it loses the insertion/resume point. Each couple reported the moment it is gated. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
 - **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
