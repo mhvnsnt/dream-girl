@@ -1,10 +1,161 @@
 {
+ "note": "hair = Wiggle 2 spring chains with one mesh collider (skinned, decimated body proxy; dress not a collider) + TAMMY_wind; penetration = hair-clump mesh vertices > 4 mm inside the skinned body collider proxy (decimated 0.25, so ~mm-level proxy error), per rendered frame",
  "turnaround_rest": {
-  "clumps_front": 189,
-  "clumps_back": 151,
-  "checked": 7679,
-  "visible_zone_front": 10,
+  "clumps_front": 278,
+  "clumps_back": 261,
+  "checked": 11507,
+  "visible_zone_front": 0,
   "visible_zone_back": 0,
-  "visible_zone_checked": 6045
+  "visible_zone_checked": 9111
+ },
+ "anim_max_hair_bone_rot_deg": 144.4597303798203,
+ "headturn_penetration_by_frame": {
+  "1": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9111
+  },
+  "9": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9111
+  },
+  "17": {
+   "clumps_front": 278,
+   "clumps_back": 282,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 22,
+   "visible_zone_checked": 9033
+  },
+  "25": {
+   "clumps_front": 319,
+   "clumps_back": 319,
+   "checked": 11507,
+   "visible_zone_front": 33,
+   "visible_zone_back": 58,
+   "visible_zone_checked": 8927
+  },
+  "33": {
+   "clumps_front": 331,
+   "clumps_back": 342,
+   "checked": 11507,
+   "visible_zone_front": 39,
+   "visible_zone_back": 82,
+   "visible_zone_checked": 8849
+  },
+  "41": {
+   "clumps_front": 289,
+   "clumps_back": 283,
+   "checked": 11507,
+   "visible_zone_front": 12,
+   "visible_zone_back": 23,
+   "visible_zone_checked": 9078
+  },
+  "49": {
+   "clumps_front": 281,
+   "clumps_back": 262,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9107
+  },
+  "57": {
+   "clumps_front": 336,
+   "clumps_back": 283,
+   "checked": 11507,
+   "visible_zone_front": 49,
+   "visible_zone_back": 22,
+   "visible_zone_checked": 9060
+  },
+  "65": {
+   "clumps_front": 318,
+   "clumps_back": 345,
+   "checked": 11507,
+   "visible_zone_front": 6,
+   "visible_zone_back": 83,
+   "visible_zone_checked": 9004
+  },
+  "73": {
+   "clumps_front": 281,
+   "clumps_back": 335,
+   "checked": 11507,
+   "visible_zone_front": 2,
+   "visible_zone_back": 73,
+   "visible_zone_checked": 9018
+  },
+  "81": {
+   "clumps_front": 344,
+   "clumps_back": 292,
+   "checked": 11507,
+   "visible_zone_front": 37,
+   "visible_zone_back": 31,
+   "visible_zone_checked": 9079
+  },
+  "89": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9111
+  }
+ },
+ "wind_max_hair_bone_rot_deg": 45.68032565961279,
+ "wind_penetration_by_frame": {
+  "1": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9111
+  },
+  "13": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9111
+  },
+  "25": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9110
+  },
+  "37": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9110
+  },
+  "49": {
+   "clumps_front": 280,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 3,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9110
+  },
+  "61": {
+   "clumps_front": 277,
+   "clumps_back": 261,
+   "checked": 11507,
+   "visible_zone_front": 0,
+   "visible_zone_back": 0,
+   "visible_zone_checked": 9110
+  }
  }
 }
