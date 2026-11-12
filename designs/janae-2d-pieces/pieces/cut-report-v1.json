@@ -1,0 +1,749 @@
+{
+ "janae-piece-head-base-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-head-base-front-v1.png",
+  "size": [
+   195,
+   140
+  ],
+  "bytes": 42907,
+  "sha256": "71cd1ec3e600",
+  "opaque_frac": 0.6105
+ },
+ "janae-piece-eye-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-eye-L-front-v1.png",
+  "size": [
+   40,
+   20
+  ],
+  "bytes": 2151,
+  "sha256": "3c59eda7bf68",
+  "opaque_frac": 0.4462
+ },
+ "janae-piece-eye-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-eye-R-front-v1.png",
+  "size": [
+   45,
+   20
+  ],
+  "bytes": 2443,
+  "sha256": "87daddfae5c1",
+  "opaque_frac": 0.43
+ },
+ "janae-piece-brow-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-brow-L-front-v1.png",
+  "size": [
+   40,
+   13
+  ],
+  "bytes": 938,
+  "sha256": "eeab3ac76e2b",
+  "opaque_frac": 0.2231
+ },
+ "janae-piece-brow-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-brow-R-front-v1.png",
+  "size": [
+   43,
+   13
+  ],
+  "bytes": 848,
+  "sha256": "fabf91f2c612",
+  "opaque_frac": 0.1825
+ },
+ "janae-piece-nose-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-nose-front-v1.png",
+  "size": [
+   30,
+   25
+  ],
+  "bytes": 1726,
+  "sha256": "c2cbda5cbe70",
+  "opaque_frac": 0.156
+ },
+ "janae-piece-mouth-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-mouth-front-v1.png",
+  "size": [
+   54,
+   28
+  ],
+  "bytes": 3399,
+  "sha256": "6e9971e1ba4d",
+  "opaque_frac": 0.1865
+ },
+ "janae-piece-ear-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-ear-L-front-v1.png",
+  "size": [
+   14,
+   45
+  ],
+  "bytes": 1713,
+  "sha256": "225f1811eced",
+  "opaque_frac": 0.6921
+ },
+ "janae-piece-ear-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-ear-R-front-v1.png",
+  "size": [
+   16,
+   45
+  ],
+  "bytes": 1817,
+  "sha256": "de9d4a7bfbf7",
+  "opaque_frac": 0.5583
+ },
+ "janae-piece-torso-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-torso-front-v1.png",
+  "size": [
+   265,
+   190
+  ],
+  "bytes": 89782,
+  "sha256": "c929389afa68",
+  "opaque_frac": 0.9142
+ },
+ "janae-piece-pelvis-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-pelvis-front-v1.png",
+  "size": [
+   255,
+   105
+  ],
+  "bytes": 37102,
+  "sha256": "0ab255dbef0c",
+  "opaque_frac": 0.9618
+ },
+ "janae-piece-upper-arm-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-upper-arm-L-front-v1.png",
+  "size": [
+   70,
+   135
+  ],
+  "bytes": 6991,
+  "sha256": "edfad5bc935c",
+  "opaque_frac": 0.2615
+ },
+ "janae-piece-forearm-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-forearm-L-front-v1.png",
+  "size": [
+   70,
+   90
+  ],
+  "bytes": 10837,
+  "sha256": "94ecb6191f2d",
+  "opaque_frac": 0.6438
+ },
+ "janae-piece-hand-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-hand-L-front-v1.png",
+  "size": [
+   73,
+   65
+  ],
+  "bytes": 9176,
+  "sha256": "18649e83aeee",
+  "opaque_frac": 0.6679
+ },
+ "janae-piece-upper-arm-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-upper-arm-R-front-v1.png",
+  "size": [
+   77,
+   135
+  ],
+  "bytes": 8702,
+  "sha256": "19eaaba0d405",
+  "opaque_frac": 0.3162
+ },
+ "janae-piece-forearm-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-forearm-R-front-v1.png",
+  "size": [
+   77,
+   90
+  ],
+  "bytes": 11968,
+  "sha256": "8af8e14fa4e8",
+  "opaque_frac": 0.6616
+ },
+ "janae-piece-hand-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-hand-R-front-v1.png",
+  "size": [
+   82,
+   65
+  ],
+  "bytes": 9868,
+  "sha256": "9eb3271bb7ce",
+  "opaque_frac": 0.7428
+ },
+ "janae-piece-thigh-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-thigh-L-front-v1.png",
+  "size": [
+   132,
+   130
+  ],
+  "bytes": 19665,
+  "sha256": "0b8c072bd3b1",
+  "opaque_frac": 0.8403
+ },
+ "janae-piece-thigh-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-thigh-R-front-v1.png",
+  "size": [
+   133,
+   130
+  ],
+  "bytes": 20210,
+  "sha256": "e6ad5e0674a9",
+  "opaque_frac": 0.8304
+ },
+ "janae-piece-shin-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-shin-L-front-v1.png",
+  "size": [
+   110,
+   160
+  ],
+  "bytes": 21467,
+  "sha256": "9daa4a20f830",
+  "opaque_frac": 0.623
+ },
+ "janae-piece-shin-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-shin-R-front-v1.png",
+  "size": [
+   110,
+   160
+  ],
+  "bytes": 20974,
+  "sha256": "0a2ac2d36ceb",
+  "opaque_frac": 0.6338
+ },
+ "janae-piece-foot-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-foot-L-front-v1.png",
+  "size": [
+   95,
+   60
+  ],
+  "bytes": 9606,
+  "sha256": "ea960d7a9ef8",
+  "opaque_frac": 0.6047
+ },
+ "janae-piece-foot-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-foot-R-front-v1.png",
+  "size": [
+   95,
+   60
+  ],
+  "bytes": 9976,
+  "sha256": "8472ab9b85b8",
+  "opaque_frac": 0.6105
+ },
+ "janae-piece-torso-front-panel03-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-torso-front-panel03-v1.png",
+  "size": [
+   221,
+   200
+  ],
+  "bytes": 69059,
+  "sha256": "d6acfd441ed4",
+  "opaque_frac": 0.6973
+ },
+ "janae-piece-pelvis-butt-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-pelvis-butt-back-v1.png",
+  "size": [
+   180,
+   130
+  ],
+  "bytes": 34019,
+  "sha256": "5853205c1da1",
+  "opaque_frac": 0.722
+ },
+ "janae-piece-hoop-earring-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-hoop-earring-v1.png",
+  "size": [
+   62,
+   130
+  ],
+  "bytes": 12155,
+  "sha256": "de20194e86cc",
+  "opaque_frac": 0.4107
+ },
+ "janae-piece-tattoo-sleeve-arm-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-tattoo-sleeve-arm-v1.png",
+  "size": [
+   42,
+   175
+  ],
+  "bytes": 18190,
+  "sha256": "3f4f17463cc1",
+  "opaque_frac": 0.6948
+ },
+ "janae-piece-thighs-shins-pair-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-thighs-shins-pair-v1.png",
+  "size": [
+   133,
+   185
+  ],
+  "bytes": 21090,
+  "sha256": "e4ec752c53a9",
+  "opaque_frac": 0.3878
+ },
+ "janae-piece-hands-stiletto-pair-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-hands-stiletto-pair-v1.png",
+  "size": [
+   157,
+   175
+  ],
+  "bytes": 28892,
+  "sha256": "94c0fc2db0da",
+  "opaque_frac": 0.3008
+ },
+ "janae-wig-black-straight-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-straight-front-v1.png",
+  "size": [
+   112,
+   245
+  ],
+  "bytes": 42682,
+  "sha256": "137ab814aa09",
+  "opaque_frac": 0.5327
+ },
+ "janae-wig-black-straight-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-straight-back-v1.png",
+  "size": [
+   110,
+   245
+  ],
+  "bytes": 39339,
+  "sha256": "97d7349d0591",
+  "opaque_frac": 0.5773
+ },
+ "janae-wig-black-straight-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-straight-tq-v1.png",
+  "size": [
+   89,
+   245
+  ],
+  "bytes": 35597,
+  "sha256": "23a65202e718",
+  "opaque_frac": 0.5359
+ },
+ "janae-wig-black-straight-side-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-straight-side-v1.png",
+  "size": [
+   84,
+   245
+  ],
+  "bytes": 32277,
+  "sha256": "e57a855651a3",
+  "opaque_frac": 0.4253
+ },
+ "janae-clothing-ziptop-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-ziptop-front-v1.png",
+  "size": [
+   249,
+   188
+  ],
+  "bytes": 67673,
+  "sha256": "ce6abf99dd93",
+  "opaque_frac": 0.9856
+ },
+ "janae-clothing-pants-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-pants-front-v1.png",
+  "size": [
+   224,
+   188
+  ],
+  "bytes": 39737,
+  "sha256": "4674c3a905f3",
+  "opaque_frac": 0.6643
+ },
+ "janae-clothing-boots-pair-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-boots-pair-v1.png",
+  "size": [
+   197,
+   188
+  ],
+  "bytes": 50778,
+  "sha256": "52e6f39f361c",
+  "opaque_frac": 0.6572
+ },
+ "janae-clothing-tattoo-sleeve-clothed-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-tattoo-sleeve-clothed-v1.png",
+  "size": [
+   78,
+   188
+  ],
+  "bytes": 25357,
+  "sha256": "486aef3d7cd2",
+  "opaque_frac": 0.8133
+ },
+ "janae-clothing-ziptop-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-ziptop-back-v1.png",
+  "size": [
+   240,
+   180
+  ],
+  "bytes": 70956,
+  "sha256": "b79ada8f8c3c",
+  "opaque_frac": 0.8994
+ },
+ "janae-clothing-pants-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-pants-back-v1.png",
+  "size": [
+   240,
+   285
+  ],
+  "bytes": 57864,
+  "sha256": "b38985cd5205",
+  "opaque_frac": 0.7611
+ },
+ "janae-wig-black-wavy-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-wavy-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 151520,
+  "sha256": "e0deaa24cc09",
+  "opaque_frac": 0.6422
+ },
+ "janae-wig-black-wavy-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-black-wavy-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 97670,
+  "sha256": "fa7967ac6708",
+  "opaque_frac": 0.7857
+ },
+ "janae-piece-head-base-front-clothed-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-head-base-front-clothed-v1.png",
+  "size": [
+   260,
+   140
+  ],
+  "bytes": 58320,
+  "sha256": "e998ee7dbc32",
+  "opaque_frac": 0.5302
+ },
+ "janae-clothing-sleeve-upper-arm-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-sleeve-upper-arm-L-front-v1.png",
+  "size": [
+   65,
+   160
+  ],
+  "bytes": 17156,
+  "sha256": "1b30ee935adc",
+  "opaque_frac": 0.5795
+ },
+ "janae-clothing-sleeve-upper-arm-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-sleeve-upper-arm-R-front-v1.png",
+  "size": [
+   65,
+   160
+  ],
+  "bytes": 16393,
+  "sha256": "9739715b9996",
+  "opaque_frac": 0.6234
+ },
+ "janae-clothing-tattoo-forearm-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-tattoo-forearm-R-front-v1.png",
+  "size": [
+   60,
+   100
+  ],
+  "bytes": 13660,
+  "sha256": "0f745a1efc60",
+  "opaque_frac": 0.9832
+ },
+ "janae-clothing-pants-figure-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-pants-figure-front-v1.png",
+  "size": [
+   280,
+   315
+  ],
+  "bytes": 91405,
+  "sha256": "89dcf4367710",
+  "opaque_frac": 0.7625
+ },
+ "janae-clothing-boots-figure-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-boots-figure-front-v1.png",
+  "size": [
+   165,
+   84
+  ],
+  "bytes": 22218,
+  "sha256": "ef2e656533ef",
+  "opaque_frac": 0.6014
+ },
+ "janae-clothing-pants-figure-tapered-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-pants-figure-tapered-v1.png",
+  "size": [
+   350,
+   315
+  ],
+  "bytes": 117794,
+  "sha256": "61f43acaf159",
+  "opaque_frac": 0.777
+ },
+ "janae-clothing-boot-L-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-boot-L-front-v1.png",
+  "size": [
+   110,
+   89
+  ],
+  "bytes": 15242,
+  "sha256": "4e130eb2ba47",
+  "opaque_frac": 0.6442
+ },
+ "janae-clothing-boot-R-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-boot-R-front-v1.png",
+  "size": [
+   110,
+   89
+  ],
+  "bytes": 15084,
+  "sha256": "9374704b7ad4",
+  "opaque_frac": 0.6408
+ },
+ "janae-wig-ginger-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-ginger-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 229250,
+  "sha256": "ce5dea0145ea",
+  "opaque_frac": 0.7324
+ },
+ "janae-wig-ginger-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-ginger-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 133554,
+  "sha256": "472f35e9ff01",
+  "opaque_frac": 0.8094
+ },
+ "janae-wig-puffcon-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-puffcon-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 153975,
+  "sha256": "b29a3ef35d46",
+  "opaque_frac": 0.6803
+ },
+ "janae-wig-puffcon-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-puffcon-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 120503,
+  "sha256": "1664758e8425",
+  "opaque_frac": 0.7666
+ },
+ "janae-wig-blue-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-blue-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 130315,
+  "sha256": "d9ca2b3a859b",
+  "opaque_frac": 0.4753
+ },
+ "janae-wig-blue-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-blue-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 96423,
+  "sha256": "f0af7aeda689",
+  "opaque_frac": 0.6952
+ },
+ "janae-wig-profile-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-profile-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 179524,
+  "sha256": "9cd47cda2b89",
+  "opaque_frac": 0.293
+ },
+ "janae-wig-profile-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-wig-profile-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 89899,
+  "sha256": "e596c36ba343",
+  "opaque_frac": 0.2958
+ },
+ "janae-prop-buckle-graffiti-durag-v1.jpg": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/props/janae-prop-buckle-graffiti-durag-v1.jpg",
+  "size": [
+   512,
+   512
+  ],
+  "bytes": 58311,
+  "sha256": "1cceac76399e",
+  "opaque_frac": 1.0,
+  "note": "photo-ref prop card (opaque); NOT a cutout piece \u2014 photo background retained"
+ },
+ "janae-prop-buckle-pinkcrown-v1.jpg": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/props/janae-prop-buckle-pinkcrown-v1.jpg",
+  "size": [
+   512,
+   512
+  ],
+  "bytes": 54047,
+  "sha256": "8a3321947445",
+  "opaque_frac": 1.0,
+  "note": "photo-ref prop card (opaque); NOT a cutout piece \u2014 photo background retained"
+ },
+ "janae-prop-buckle-pinkflowers-v1.jpg": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/props/janae-prop-buckle-pinkflowers-v1.jpg",
+  "size": [
+   512,
+   512
+  ],
+  "bytes": 70150,
+  "sha256": "1a5dc0f8f689",
+  "opaque_frac": 1.0,
+  "note": "photo-ref prop card (opaque); NOT a cutout piece \u2014 photo background retained"
+ },
+ "janae-prop-buckle-rihanna-v1.jpg": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/props/janae-prop-buckle-rihanna-v1.jpg",
+  "size": [
+   512,
+   512
+  ],
+  "bytes": 67161,
+  "sha256": "1a3ba3e89362",
+  "opaque_frac": 1.0,
+  "note": "photo-ref prop card (opaque); NOT a cutout piece \u2014 photo background retained"
+ },
+ "janae-prop-buckle-tiacorine-v1.jpg": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/props/janae-prop-buckle-tiacorine-v1.jpg",
+  "size": [
+   512,
+   512
+  ],
+  "bytes": 62896,
+  "sha256": "197d40b56acd",
+  "opaque_frac": 1.0,
+  "note": "photo-ref prop card (opaque); NOT a cutout piece \u2014 photo background retained"
+ },
+ "janae-clothing-star-belt-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/clothing/janae-clothing-star-belt-front-v1.png",
+  "size": [
+   240,
+   60
+  ],
+  "bytes": 27993,
+  "sha256": "c5cbed38c69c",
+  "opaque_frac": 0.9961
+ },
+ "janae-piece-head-base-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-head-base-tq-v1.png",
+  "size": [
+   160,
+   135
+  ],
+  "bytes": 30017,
+  "sha256": "f6ac7dcf073b",
+  "opaque_frac": 0.5757
+ },
+ "janae-piece-eye-L-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-eye-L-tq-v1.png",
+  "size": [
+   42,
+   18
+  ],
+  "bytes": 1940,
+  "sha256": "11b4196ea124",
+  "opaque_frac": 0.2937
+ },
+ "janae-piece-eye-R-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-eye-R-tq-v1.png",
+  "size": [
+   55,
+   18
+  ],
+  "bytes": 2168,
+  "sha256": "469e5a7b5588",
+  "opaque_frac": 0.2717
+ },
+ "janae-piece-brow-L-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-brow-L-tq-v1.png",
+  "size": [
+   35,
+   13
+  ],
+  "bytes": 627,
+  "sha256": "7283124e3244",
+  "opaque_frac": 0.0505
+ },
+ "janae-piece-brow-R-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-brow-R-tq-v1.png",
+  "size": [
+   50,
+   13
+  ],
+  "bytes": 859,
+  "sha256": "94460b2d508f",
+  "opaque_frac": 0.1385
+ },
+ "janae-piece-nose-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-nose-tq-v1.png",
+  "size": [
+   24,
+   26
+  ],
+  "bytes": 599,
+  "sha256": "9393ec59d45a",
+  "opaque_frac": 0.0
+ },
+ "janae-piece-mouth-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-mouth-tq-v1.png",
+  "size": [
+   52,
+   28
+  ],
+  "bytes": 2438,
+  "sha256": "3659b5b83c7d",
+  "opaque_frac": 0.1223
+ },
+ "janae-piece-ear-R-tq-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/janae-piece-ear-R-tq-v1.png",
+  "size": [
+   14,
+   40
+  ],
+  "bytes": 1711,
+  "sha256": "bb64f3038669",
+  "opaque_frac": 0.4214
+ },
+ "janae-hat-gir-front-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-hat-gir-front-v1.png",
+  "size": [
+   261,
+   380
+  ],
+  "bytes": 98854,
+  "sha256": "052a1f8d4155",
+  "opaque_frac": 0.2214,
+  "note": "GIR HAT headwear piece (Invader-Zim-style green hat), NOT a wig \u2014 the gir sheet Panel 02 is a hat panel; includes fishnet top at the bottom, rigger crops to head"
+ },
+ "janae-hat-gir-back-v1.png": {
+  "file": "/home/hatch/workspace/_cast-basebodies-20261112/janae-2d/pieces/hair/janae-hat-gir-back-v1.png",
+  "size": [
+   189,
+   380
+  ],
+  "bytes": 68330,
+  "sha256": "b605794906c0",
+  "opaque_frac": 0.2385,
+  "note": "GIR HAT headwear piece (Invader-Zim-style green hat), NOT a wig \u2014 the gir sheet Panel 02 is a hat panel; includes fishnet top at the bottom, rigger crops to head"
+ }
+}
