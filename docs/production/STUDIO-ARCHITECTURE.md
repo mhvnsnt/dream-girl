@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.3 — 2026-11-11 ~22:20 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.4 — 2026-11-11 ~22:21 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -55,6 +55,10 @@ brief 22:19 CT — B&W sketch-style action moments per character, moving/
 orbiting cameras, Aeon Flux / JoJo / Afro Samurai as style references;
 NOT rushed — they come after CUT 000A is complete and assembled, in
 the fill-in order).**
+**v2.4 adds the logo + emblem swirl (owner direction 22:20 CT — the
+next FX layer for CUT 000A: the bunny+heart logo + emblems/symbols
+populate and swirl with the sparkles, NO words yet, building to the
+light burst X-12 and the sketch-out transition into CUT 000B).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -554,6 +558,15 @@ B&W sketch-style action scenes, after the intro's CUT 000A is done and assembled
 **Style references (study, not copy):** Aeon Flux, JoJo's Bizarre Adventure style, Afro Samurai, and other anime intros that are really cool, stylized, and stylish. Study those for the camera work and the stylization (the posing, the angles, the graphic compositions). Our language stays diary/pink + Junji Ito detail + Sanrio brightness — informed by the best stylized intros.
 
 **Pace:** we do NOT have to do it all quickly. These are ideas for going forward. They come after the intro's CUT 000A is complete and assembled, in the fill-in order (CUT 000B cast first, then the action scenes as their cuts come up).
+
+### Logo + emblem swirl (owner direction 22:20 CT — the next FX layer for CUT 000A)
+
+The FX layer gets a logo + emblem swirl:
+- The LOGO (the bunny+heart mark) and little EMBLEMS/SYMBOLS (stars, hearts, the diary doodles, the small marks from the show's language) start appearing on screen WITH the sparkles.
+- They POPULATE and SWIRL around — drifting, circling, filling the frame — really nice, anime-like, dramatic, DREAMY.
+- **NO WORDS for the show yet** — no title text, no "dream girl" words. Just the logos and symbols. The words come later (the title card, CUT 000F).
+- This swirl is the FX layer that goes over the diary pages and the P-002 panel. It builds to the light burst (X-12) and then the scene transitions (sketch-out) into CUT 000B.
+- The lane builds this as a new FX set (**Y-01–Y-06**, the logo/emblem swirl cells) after the current X-01–X-12 set is complete. The emblems are drawn from the approved sources (the bunny+heart logo mark, the diary doodles, the star/heart motifs) — **no invented marks**. Recorded in the frame map (FRAME-MAP-000A.md); the cells are reported to the parent a couple at a time for the owner to confirm.
 
 ### Two-phase build (owner vision 22:14 CT)
 
