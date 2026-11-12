@@ -130,6 +130,22 @@ test PENDING — needs a browser task (parent).** Exact spec is in
 `docs/production/OPENART-PIPELINE.md` "First run" (Test A Valerie v3
 front-head edit; Test B Tammy clothed panel fallback; Test C CLI login).
 Nothing is claimed as tested that wasn't.
+**UPDATE 20:26 CT:** OpenArt sign-in is BLOCKED by Cloudflare Turnstile
+(8 failed attempts across browser tasks; a browser task is retrying with
+the owner's direction to do the sign-in click). The account already
+exists (owner made it with Google Sign In as fmmg.mars@gmail.com). Do
+not duplicate the browser work; record the outcome when it lands.
+
+### 4e. Tutorial-follow method — extended to ALL character models (owner order 20:26 CT)
+The Shonzo + Kumo Blender tutorials, followed step by step IN ORDER,
+render after every step, staged for the owner to see — with the
+LIKENESS always from OUR refs, never the tutorial's characters. Full
+transcripts secured (`~/workspace/_studio-build-20261111/transcripts/`,
+Tammy lane's copies). Recorded as the studio's character-modeling
+standard in §9. Applied to: Tammy rig hair/face redo (PR #9, lane
+3d0b826f — already on it, S01–S05 done); Janae v1.5 features + v1.6
+hair (lane e4d55645, spawned 20:26 CT); Nightwolf braid + hair chains
+(lane 00117366, spawned 20:26 CT). See §9 for the full step tables.
 
 ## 5. Proof log (this lane)
 
@@ -137,8 +153,10 @@ Nothing is claimed as tested that wasn't.
 |---|---|---|
 | OpenArt doc on main | VERIFIED — 20,930 B, matches the lane's staged size; header matches | `docs/production/OPENART-PIPELINE.md` (main, PR #47) |
 | Leonardo free tier + API | CONFIRMED by independent search — 150 Fast Tokens/day, Character Reference Low/Mid/High, Elements LoRA, REST API pay-as-you-go ($5 starting credit per sources); **free-tier generations are PUBLIC + non-commercial** | Search results 2026-11-11 (iimagined.ai, reviewramble.com, aidiscoverr.com) |
-| RIFE + RealESRGAN | _TBD — fill in when the run lands_ | `proofs/upscale/REPORT.md` (toolchain workdir) |
-| Delivery spec + cut tracker | _TBD — fill in on staging_ | PR + read-back |
+| RIFE + RealESRGAN | _TBD — proof in progress (venv-upscale: torch 2.9.0+cpu + torchvision 0.24.0 matching pair; basicsr + realesrgan installed; RealESRGAN weights 17.9 MB on disk; RIFE weights: GitHub v4.6 URL 404s, models are on Google Drive — Practical-RIFE 4.25 anime model is the target)_ | `proofs/upscale/REPORT.md` (toolchain workdir) |
+| Delivery spec + cut tracker | LANDED — PR #48, squash-merge d1914130, main tree 4,237 entries, pull-back sha256 match (delivery spec 3,505 B, cut tracker 4,393 B) | PR #48 |
+| Tutorial transcripts (Shonzo + Kumo) | SECURED — 649 + 98 lines, Tammy lane's copies reused (YouTube blocks this IP for fresh fetches) | `~/workspace/_studio-build-20261111/transcripts/` |
+| Janae v1 core | LANDED — PR #15, merge 966bb161bbd0, 15/15 payloads read back | `characters/janae-3d/janae_v1.blend` (main) |
 
 ## 6. How to run each stage (the one-line version)
 
@@ -173,3 +191,99 @@ Nothing is claimed as tested that wasn't.
 - Contents API base64 truncates for files ≥~1 MB — use `curl -sL -H "Authorization: Bearer $(gh auth token)" -H "Accept: application/vnd.github.raw" https://api.github.com/repos/mhvnsnt/dream-girl/contents/<path>?ref=<branch>` for pull-back.
 - Local git writes are blocked by EPERM — land via the GitHub API (in-memory gh flow: blobs API for >1 MB, Contents PUT for small files, full-repo-tree verification before every merge).
 - Main tree: 4,234 entries after PR #47 (OpenArt doc). Verify the count after every merge (PR #32 collapse lesson).
+
+## 9. Character-modeling standard — tutorial-follow method (owner order 20:26 CT)
+
+Owner confirmation 2026-11-11 20:26 CT: do all of that video stuff to
+CREATE the models in Blender AND to help UPGRADE the models already
+started, perfect them, following the steps — but creating the LIKENESSES
+for OUR characters. This is the studio's character-modeling standard.
+It applies to ALL 3D character models, not just Tammy.
+
+**The rule in one line:** the tutorial gives the METHOD; our refs give
+the LIKENESS. Never the tutorial's characters (Koharu, Yuki Suou).
+
+### The tutorials (sources)
+
+- **Shonzo** — https://youtu.be/HHCGrbeTWww — Blender anime-character
+  modeling, full transcript at `~/workspace/_studio-build-20261111/transcripts/shonzo-transcript.txt`
+  (649 lines; Tammy lane's copy — reuse, do not re-fetch, YouTube blocks
+  this IP).
+- **Kumo** — https://youtu.be/Zypg4G1UKtQ — Blender anime-character
+  modeling, full transcript at `~/workspace/_studio-build-20261111/transcripts/kumo-transcript.txt`
+  (98 lines; same source).
+
+### The method (binding)
+
+1. Follow the steps **in order**. Render **after every step**. Stage each
+   step's render so the owner can see it.
+2. Gate every render with your own eyes (full frame + zoom) against OUR
+   character's refs before calling it a pass. A step's known defect is
+   carried to the step that fixes it — it is never silently fixed
+   out of order and never hidden.
+3. Likeness always comes from OUR refs, never the tutorial's character.
+4. Blender modeling only. No hand-tooling (no PIL warps, no manual
+   painting), no AI Horde, no card.
+
+### Shonzo steps (S01–S08)
+
+| Step | Timestamp | What | The check |
+|---|---|---|---|
+| S01 | 13:00 | Reference + placeholder shape | Overlay vs our refs (head/face proportions) |
+| S02 | 15:09 | Mouth EARLY (anchor) | Mouth placement: centered, right height between nose and chin |
+| S03 | 16:34 | Nose | Nose reads; septum/nostril detail; "always a problem with nose" |
+| S04 | 19:45 | Extrude + Subdivide rounder-inside | Vertex-line audit: smooth line = good; hair tubes must be ROUND, not flat straps |
+| S05 | 23:31 | STOP-BUMPY | Hair seg 8->12 + Subdiv L1; tubes rounder (highlight ridge) |
+| S06 | 25:18 | Pivot control (Tab-x2) | Pivot center correct for jaw/face adjustments |
+| S07 | 31:01 | STOP-HAIR-DEFORMING / HOOK | Rigid-root hook anchors; head-turn proves no twist |
+| S08 | 39:25 | Face shape / flat frontal plane | Mouth-to-cheeks flatness + chin-to-side/back lines |
+
+### Kumo steps (K01–K18)
+
+| Step | Timestamp | What |
+|---|---|---|
+| K01 | 0:31 | Face extrude-following-shape (membrane curvature vs head sphere) |
+| K02 | 0:43 | 12-vertex eye circle (eye decal proportion) |
+| K03 | 0:54 | Sphere eyeball + face snapping (eye placement on membrane) |
+| K04 | 1:09 | Extrude eye + connect middle (eye bridge) |
+| K05 | 1:18 | Nose + 15-vertex mouth (mouth decal rework — FULLER lips) |
+| K06 | 1:35 | Jaw connect + fill gap (jaw taper reshape) |
+| K07 | 1:44 | Eye loop + smooth (eye surround) |
+| K08 | 1:50 | Forehead + Slide Relax (forehead/brow smoothing) |
+| K09 | 2:17 | Eye socket (socket depth via SDF shadow) |
+| K10 | 3:16 | Hair circle-curve volume (cap volume check) |
+| K11 | 3:22 | Strands convert/split/extrude + Subdiv (back-lock separation + Subdiv) |
+| K12 | 6:22 | Base colors (palette vs our refs) |
+| K13 | 6:51 | Solidify outline (outline check) |
+| K14 | 7:10 | Paint eyes/lashes (eye decal final) |
+| K15 | 7:59 | Shadows ear/neck (neck shadow) |
+| K16 | 8:32 | Hair gradient + highlights (highlight band fix: zigzag -> soft sheen) |
+| K17 | 8:54 | Shadows on clothes (dress shading) |
+| K18 | 9:37 | 2D finish: shader texture + sketchier outline |
+
+### The hair-defect class (why this method exists)
+
+Hair built as FLAT STRAPS or a solid CURTAIN reads dead and stiff.
+The Tammy lane proved it: front locks = flat blue ribbons with hard
+straight edges; back = solid dark-blue curtain, zero strand separation.
+The fix is the Shonzo/Kumo hair path — tubes/strands with Subdivide
+for the rounder-inside, strand separation (K11), and natural drape
+(S07 hook anchors). The same class covers Nightwolf's braid (stiff
+dark curves arcing out behind her left side).
+
+### Applications (where this standard is in force)
+
+| Character | Work | Lane | Status |
+|---|---|---|---|
+| Tammy | Rig hair/face redo, PR #9 (v3) | 3d0b826f (running) | S01–S05 DONE + gated; S06–S08 + K01–K18 in progress. Likeness: V4 sheet + portraits. |
+| Janae | v1.5 features + v1.6 hair | e4d55645 (spawned 20:26 CT) | v1 core LANDED (PR #15, merge 966bb161bbd0, 15/15 read back). Likeness: aw0qP v6 face of record + d45 portrait + locked body/outfit sheet. Head + neck ONE piece. |
+| Nightwolf | Braid + hair chains drape fix | 00117366 (spawned 20:26 CT) | Rerig LANDED (PR #1692, western-heart). Defect: braid/hair chains arc out in stiff dark curves behind her left side. Likeness: Tatanka-style, black gear white accents, 2 white war-paint lines per cheek. |
+| Any other 3D character model | Create or upgrade | — | This standard applies. Spawn the lane with the transcripts + the character's refs named in the brief. |
+
+### Grease Pencil overlay law (still binding, 2026-11-11 18:21 CT)
+
+Every 3D rig and turnaround is built with Grease Pencil overlays traced
+DIRECTLY on the good flat sheets + 2D pieces + real reference images /
+portraits. No rig/view from memory or by eye alone. The tutorial-follow
+method and the overlay law work together: the tutorial gives the
+modeling steps, the overlay gives the likeness check at every step.
