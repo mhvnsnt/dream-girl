@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.2 — 2026-11-11 ~22:16 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.3 — 2026-11-11 ~22:20 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -50,6 +50,11 @@ the research improves it, it does not replace or restart it.**
 CT — sketch-in/sketch-out is the core scene transition, with rotating
 variations; the diary/sketch/manga grammar is what makes the show feel
 like a manga and an anime at the same time).**
+**v2.3 adds the future action scenes + camera language (owner creative
+brief 22:19 CT — B&W sketch-style action moments per character, moving/
+orbiting cameras, Aeon Flux / JoJo / Afro Samurai as style references;
+NOT rushed — they come after CUT 000A is complete and assembled, in
+the fill-in order).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -533,6 +538,22 @@ The scene-transition language — what makes the show feel like a manga AND an a
   d. Other variations in the same family (a diary page, a manga panel border, a torn diary edge).
 - The transition is part of the SHOW'S LANGUAGE, not a generic fade. Every scene change uses one of these. The diary/sketch/manga grammar is what makes the show feel like a manga and an anime at the same time.
 - **First instance (already in CUT 000A):** the sketch-in/sketch-out transition into and out of the P-002 panel — the diary page becoming the Tammy scene (the panel draws itself in via D-01–D-04, and it will sketch back out into the next cut). The CUT 000A assembly uses it. The lane notes the transition choice per cut in the timesheet.
+
+### Future action scenes + camera language (owner creative brief 22:19 CT — ideas for going forward, NOT rushed)
+
+B&W sketch-style action scenes, after the intro's CUT 000A is done and assembled, in the fill-in order (CUT 000B cast first, then the action scenes as their cuts come up). The action scenes use the B&W sketch language (the sketch draw-on) + the selective-color treatment where it fits.
+
+**Per-character notes (each character gets a moment that shows who they are):**
+1. **Boochie Boo** — action scenes with his SWORD and his ROBE FLOWING. The robe moves, the sword is in play. B&W sketchings of him doing different things.
+2. **Ozzie (Dion / Deadbeau)** — a TRANSFORMATION sequence: from his DO-RAG form, slowly transforming into his HATTED/WIGGED form (#BEAUWAY), then slowly transforming into his ZOMBIE form (#DEADBEAU) — while the camera PANS AROUND him and ZOOMS IN. One continuous transformation with an orbiting camera.
+3. **Quezada** — the BLUE Stand appearing up, then the RED one appearing up. The spectral light-bodies manifesting behind him.
+4. **Other canon stuff** — other characters doing things that relate to their canon, from different perspectives and angles. Each character gets a moment that shows who they are (Montray skating, Terico's comedy beat, Janae's buckles, Tammy's diary/tablet — the lane picks the canon moment per character and notes it in the timesheet).
+
+**Camera language:** moving cameras, rotating/orbiting cameras, different crazy perspectives. Panning and zooming and effect scenes. Not static. The camera moves.
+
+**Style references (study, not copy):** Aeon Flux, JoJo's Bizarre Adventure style, Afro Samurai, and other anime intros that are really cool, stylized, and stylish. Study those for the camera work and the stylization (the posing, the angles, the graphic compositions). Our language stays diary/pink + Junji Ito detail + Sanrio brightness — informed by the best stylized intros.
+
+**Pace:** we do NOT have to do it all quickly. These are ideas for going forward. They come after the intro's CUT 000A is complete and assembled, in the fill-in order (CUT 000B cast first, then the action scenes as their cuts come up).
 
 ### Two-phase build (owner vision 22:14 CT)
 
