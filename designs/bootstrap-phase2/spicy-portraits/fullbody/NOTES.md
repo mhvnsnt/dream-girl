@@ -101,8 +101,29 @@ passed 21:56 UTC (curl 3/3 byte-whole); 12/12 Horde jobs harvested via curl.
   5e2a5a00...) — hard seam (feather 8), clean join, dark-brown background
   matches. Disclosed residuals: subtle thigh dash marks; labfix face ~1-2
   shades lighter than the body.
-- Delivered count: 9/12 full-bodies.
-- REMAINING (3): witch1__d45 (blocked — 3 strikes: rear, rear, front-but-
-  pink/thin); fishnet-cap__d45 + fishnet-cap__d52 (blocked on the star fix
-  — 5 attempts, see the 11d notes; cap-d45 legs usable from 2b, cap-d52
-  legs still owed and its sketch must be built from a star-free portrait).
+- Delivered count: 10/12 full-bodies.
+- REMAINING (2): fishnet-cap__d45 + fishnet-cap__d52 (blocked on the star fix
+  — root cause found round 12: the star is ~165px, not 105px; Hassaku
+  regen + tone match is the best available but its patch rectangles are
+  visible, so the cap pair is NOT landed; see the round-12 notes. Cap-d45
+  legs usable from 2b; cap-d52 legs still owed and its sketch must be built
+  from a star-free portrait).
+
+## witch1__d45 — LANDED (round 12, 2026-11-11 ~23:59 UTC)
+- Route: SKETCH4 (Hassaku XL, v3 sketch, denoise 0.6, seed 951203, neg adds
+  "grey mesh, silver mesh, grey legs") — legs front, warm brown, thick,
+  diamond fishnet, black boots. SKETCH3 (WAI) failed grey/silver legs;
+  Hassaku + the neg fixed the leg color. Harvester had died ~23:31 UTC;
+  the finished generation was fetched directly from Horde (R2 URL).
+- Assembly (fullbody6): gradient Lab tone match (legs shifted to the
+  portrait seam-zone tone at the seam, fading to natural shading below),
+  1.3x horizontal leg widening (legs 357px -> ~503px, matching the
+  portrait ~520px thigh span), feather 24, bg-key to mid-grey below the
+  seam, teal crotch patch + skin patch over the crotch smudge.
+- Disclosed residuals: fishnet mesh scale step at the seam (finer bodysuit
+  mesh above, coarser diamond mesh below — same class as witch1__d52);
+  tone grades light (thighs) to darker (calves), reads as natural shading;
+  small flat skin patch at the crotch (zoom-only); boots wide/chunky from
+  the 1.3x stretch. Parent re-gates before owner delivery.
+- File: witch1__d45__fullbody.webp, 208,422 B,
+  SHA 42b1f2c9b47ab64fd6c470491fbb454dfd07eb28a75ea49cb16e93322d426c64.
