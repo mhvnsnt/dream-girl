@@ -36,3 +36,7 @@ Mean abs frame-diff per 0.25s step (0–255 scale), 320x320 samples:
 
 ## STAGING
 Branch: cuts/quezada-shugorei-video-ramp. NOT merged — the owner judges the clip first. No PR opened.
+
+## OWNER GRADE (2026-11-12 ~17:10 CT — supersedes the lane's V2 grade)
+**FIRST OFFICIAL V4 CLIP.** The lane graded this V2; the owner graded it V4 — his grade stands. Use: eventually in an episode, or in an outro. Act 1 likeness = perfect; Act 3 drifted a little but he still likes it.
+**Defect he caught:** his beaded bracelet disappeared in the douga frames, then came back in the video as a spiked leather wristband. Per the NO UNMOTIVATED DRIFT rule, that is a defect, not canon — it becomes canon (e.g. part of his power) ONLY if he says so. **NO AI TELLS:** the audience must not be able to tell the show was made with AI; drifting accessories are AI-slop tells.
