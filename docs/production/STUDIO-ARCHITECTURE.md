@@ -135,6 +135,28 @@ Nothing is claimed as tested that wasn't.
 the owner's direction to do the sign-in click). The account already
 exists (owner made it with Google Sign In as fmmg.mars@gmail.com). Do
 not duplicate the browser work; record the outcome when it lands.
+**UPDATE 20:51 CT — OLD TASK CLOSED:** browser task 373ebf6e CLOSED
+(failed). The owner took over the browser himself and clicked through
+the login dialog — the check STILL failed, every sign-in button stayed
+disabled. ~20 failed attempts total. Conclusion: the browser/network
+itself is flagged by Cloudflare Turnstile, not the user.
+**UPDATE 20:53 CT — NEW TASK FAILED TOO:** browser task aed3a4d4
+(fresh window, clean profile, ad blockers off) ALSO FAILED — 7 more
+attempts, total ~27 across both tasks. Task PAUSED with the sign-in
+dialog open, asking the owner to take over and click the "Verify you
+are human" checkbox himself. If that fails, OpenArt in the cloud
+browser is definitively dead. Live routes for the same Valerie targets:
+Lightning open-source GPU lane (running), Leonardo.Ai free tier (150
+Fast Tokens/day), Gemini API retry ~08:00 CT Nov 12.
+**UPDATE 21:00 CT — OWNER CAN GET IN ON HIS PHONE:** the Turnstile
+check passes on his own device; only the cloud browser is flagged.
+The plan once in (parent gave him the exact steps): Test A = Nano
+Banana Pro one-turn edit on her real photo (1000183617_46_2c3c.jpg)
+with the qrgon prompt for the Valerie v3 front head; Test B (only if A
+refuses) = Tammy Consistent Character from S7 v4 + EP1 storyboard
+panel P-017; Test C = CLI OAuth + plan/credits/model list. OpenArt is
+NOT dead — it is alive on his phone. Record the outcome when his
+phone run lands.
 
 ### 4e. Tutorial-follow method — extended to ALL character models (owner order 20:26 CT)
 The Shonzo + Kumo Blender tutorials, followed step by step IN ORDER,
@@ -153,7 +175,7 @@ hair (lane e4d55645, spawned 20:26 CT); Nightwolf braid + hair chains
 |---|---|---|
 | OpenArt doc on main | VERIFIED — 20,930 B, matches the lane's staged size; header matches | `docs/production/OPENART-PIPELINE.md` (main, PR #47) |
 | Leonardo free tier + API | CONFIRMED by independent search — 150 Fast Tokens/day, Character Reference Low/Mid/High, Elements LoRA, REST API pay-as-you-go ($5 starting credit per sources); **free-tier generations are PUBLIC + non-commercial** | Search results 2026-11-11 (iimagined.ai, reviewramble.com, aidiscoverr.com) |
-| RIFE + RealESRGAN | _TBD — proof in progress (venv-upscale: torch 2.9.0+cpu + torchvision 0.24.0 matching pair; basicsr + realesrgan installed; RealESRGAN weights 17.9 MB on disk; RIFE weights: GitHub v4.6 URL 404s, models are on Google Drive — Practical-RIFE 4.25 anime model is the target)_ | `proofs/upscale/REPORT.md` (toolchain workdir) |
+| RIFE + RealESRGAN | **RIFE PASS (half-res CPU)** — Practical-RIFE 4.25 (anime-improved, Google Drive via gdown; the toolchain script's GitHub v4.6 URL is STALE, 404). Real CUT 101 v3 frames f96+f98 -> interpolated middle vs real f97: MSE=9.34, mean\|diff\|=0.96, frac>10=1.43% — own-eyes gate: visually indistinguishable. Full-res (1920x1080) OOMs on this 6GB VM — needs a GPU. **ESRGAN running** — direct RRDBNet (basicsr 1.3.3.3, anime_6B weights, 4.47M params) with tiling on the Tammy figure 940x2282 -> 4x. (Why direct: realesrgan 0.3.0 needs basicsr >= 1.4, only 1.3.3.3 on this PyPI; the git install stalled on a heavy build env.) Working env: `~/workspace/_studio-build-20261111/venv-upscale` (torch 2.9.0+cpu + torchvision 0.24.0+cpu, MATCHING pair — fixes the toolchain venv's torch 2.15.0 / tv 0.29.2 nms mismatch). | `proofs/upscale/REPORT.md` (toolchain workdir) + `~/workspace/_studio-build-20261111/rife_proof.py` + `esrgan_proof.py` |
 | Delivery spec + cut tracker | LANDED — PR #48, squash-merge d1914130, main tree 4,237 entries, pull-back sha256 match (delivery spec 3,505 B, cut tracker 4,393 B) | PR #48 |
 | Tutorial transcripts (Shonzo + Kumo) | SECURED — 649 + 98 lines, Tammy lane's copies reused (YouTube blocks this IP for fresh fetches) | `~/workspace/_studio-build-20261111/transcripts/` |
 | Janae v1 core | LANDED — PR #15, merge 966bb161bbd0, 15/15 payloads read back | `characters/janae-3d/janae_v1.blend` (main) |
