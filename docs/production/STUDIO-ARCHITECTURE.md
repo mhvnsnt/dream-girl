@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.5 — 2026-11-11 ~21:55 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.6 — 2026-11-11 ~22:00 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -15,6 +15,10 @@ owner order 21:44 + 21:46 CT) + §4f (Wan 2.2 FLF2V status).**
 **v1.5 adds the Opening expansion (owner order 21:52 CT — whole Opening,
 842 drawings / 830 inbetweens) + the delivery gate (owner order 21:54 CT —
 first couple for CUT 000A, owner confirms movement, then couples of 2–3).**
+**v1.6 adds the long-term vision (owner 21:59 CT — generated frames build
+the show now; authored art carries it) + the delivery fix (report each
+couple the moment it is gated, no batching) + the stale-clone lesson
+(lanes fetch origin / use the real panels).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -416,7 +420,7 @@ Per-cut detail (Char / FX / Total fresh; panels have):
 
 Episode timing totals (§8): 41 cuts, 11:00 (660 s), 15,840 frames @24fps. Average fresh-drawings rate: 6,192 ÷ 660 s ≈ 9.4 fresh drawings/second across all layers (the average is low because diary-page, title, ED, and preview cuts are intentionally quiet; performance cuts run 12/s character + 8/s FX = 20/s across layers, and action peaks run on ones in their beat only).
 
-### Delivery gate — first couple, owner confirms movement (owner order 21:54 CT)
+### Delivery gate — first couple, owner confirms movement (owner order 21:54 CT) + delivery fix (21:57 CT)
 
 **This gate controls how the inbetweens reach the owner. It is in addition to the accuracy + likeness gate, and the owner is the judge of movement.**
 
@@ -424,16 +428,30 @@ Episode timing totals (§8): 41 cuts, 11:00 (660 s), 15,840 frames @24fps. Avera
 - **Movement rule:** every drawing must be a DIFFERENT pose/position in the motion arc — real frame-to-frame movement. NOT the same drawing held for 4–5 seconds. NOT a slideshow. NOT bullshit. If a drawing does not move the figure from the previous drawing, it is not an inbetween, it is a hold, and it does not count.
 - **Enforce twos:** the konte timing is on twos (12 drawings/sec, a new drawing every 2 frames). A 4–5 second stretch of one drawing would be 48–60 frames of the same image — that is exactly what he is rejecting. A new drawing every 2 frames, each one moving.
 - **Procedure:** the lane generates the FIRST COUPLE for CUT 000A (2–3 inbetweens), reports them to the coordinator immediately with their paths + frames, and STOPS. The coordinator shows them to the owner a couple at a time and the owner confirms they are real movement. Only after he confirms do the lanes proceed — then continue in couples (2–3 at a time), each couple reported as gated. He flags any drawing that is not real movement; that drawing is redrawn, not passed.
+- **Delivery fix (owner complaint 21:57 CT — "this is already taking too long"):** the bottleneck is DELIVERY, not generation. Report each couple to the coordinator THE MOMENT it is generated + gated. Do NOT wait for a full scene, a full round, or an assembly. The coordinator shows the owner each couple immediately. The fast path is: generate grids → split → gate → report immediately. No batching. No waiting for assembly. (The CUT 000A lane generated 26 usable drawings in ~10 minutes and showed the owner nothing — that must never happen again.)
 - **Delivery path:** each gated inbetween is staged into the repo incrementally at `episodes/ep01/storyboard/douga/<cut>/` (e.g. `episodes/ep01/storyboard/douga/000A/`) so the owner can open it, and reported to the parent with its path + cut/frame so the parent can send it to the owner one by one. Do NOT hold drawings for a batch at the end.
+- **L-01/L-02/L-03 CONFIRMED (owner go-ahead 21:59 CT):** he confirmed the movement in the first couple ("Alright, good. Yeah, keep going.") and wants the animation to keep building — the diary opening, the pages flipping, scene by scene, frame by frame, into a real show. The next couple (L-04/L-05/L-06) follows, then the settle + page-flip (S-01–S-12) and the draw-on + sparkle. Couples keep flowing without a gap.
+
+### Long-term vision — generated now, authored art carries the show (owner 21:59 CT)
+
+This generated frame-by-frame work is how we BUILD the show now, but the end goal is real art, real drawings, real models, really authored by us — not just generated images. The authored layer (Blender/Grease Pencil, the Tammy rig, the puppet rigs, the tutorial method) is being built in tandem and is the real art that will carry the show. Both feed the same show. The full-stack pipeline stays wired into the repo. The generated frames are the build path; the authored art is the destination.
+
+### Intro nail alternation — ACCEPTED PATTERN, not a defect (owner decision 22:00 CT)
+
+The intro's blue↔pink alternating nails are ACCEPTED, even fun. The owner's words: do not trip about it during the intro — it can be fun that the nails are changing color non-canonically and inconsistently, because it is happening consistently in a PATTERN (blue to pink to blue to pink), so it is kind of cool. **Do NOT "fix" them, do NOT regenerate frames to correct the nails, do NOT slow the work to enforce nail consistency in the intro.** The lane's "acceptable drift" note is superseded by this: it is not drift, it is the pattern. The general consistency gate (skin tone, rings, likeness) still stands for the rest of the show and for other details — but the intro nail alternation is a feature now, not a failure.
+
+### Stale-clone lesson (21:57 CT — CUT 000A lane)
+
+The CUT 000A lane's local clone (`~/workspace/dream-girl/`) was STALE and never fetched, so it claimed "NO storyboard/panels dir on origin/main" and generated its own P-001/P-002 keys from text + the V4 sheet — while all 31 panels ARE on main (verified via the GitHub API 21:42 CT). **Standing rule: every lane fetches origin (or pulls via the GitHub API) BEFORE claiming a file or branch does not exist, and uses the REAL panels on main as the keys/likeness anchors — never a regenerated key as the anchor.** A regenerated key that drifts from the real panel is a likeness failure. (Drift found 21:58 CT by own-eyes: the lane's hero key + L-01/L-02 are full-colour diary-book illustrations; the real P-001 is a minimal B&W manga hands-only card. L-01–L-03 stand as owner-confirmed; the real-panel anchor + the konte nail lock apply from the next cuts onward, and continuity within a confirmed cut is not broken retroactively.)
 
 ### Opening expansion (owner order 21:52 CT)
 
 The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **842 drawings total, 830 inbetweens.** Per cut: 000A 176 (144 char + 32 FX, 174 inbetweens), 000B 220 (180 + 40), 000C 210 (180 + 30), 000D 84 (36 + 48), 000E 120 (72 + 48), 000F 32 (0 + 32). (The owner's "164" in his message mixes the levels — the correct inbetween counts are 174 for CUT 000A and 830 for the whole Opening.) The 2D + 3D tandem still holds — the 3D lanes keep working on the models in parallel.
 
-### Lane status (2026-11-11 21:55 CT)
+### Lane status (2026-11-11 22:00 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT): generates the FIRST COUPLE (2–3 inbetweens) for CUT 000A, reports them, and STOPS until the owner confirms movement; then continues in couples of 2–3 through the Opening in order. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
-- **CUT 000B–000F lanes QUEUED** (not spawned yet): the delivery gate means the first couple for CUT 000A must be owner-confirmed before the Opening scales up. Spawn per cut after the owner confirms the first couple.
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT, go-ahead 21:59 CT): owner confirmed L-01/L-02/L-03 movement — keep going, couples flowing (L-04/L-05/L-06 next, then settle + page-flip S-01–S-12, draw-on + sparkle), each couple reported the moment it is gated. L-01–L-03 stand as confirmed; continuity within CUT 000A is kept (same look/nails as L-01–L-03); the real-panel anchor applies from 000B onward. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000B–000F lanes QUEUED** (not spawned yet): spawn per cut after CUT 000A's couples are flowing steadily. Each anchors on the REAL panels from the start (fetch origin first — see the stale-clone lesson).
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
 
