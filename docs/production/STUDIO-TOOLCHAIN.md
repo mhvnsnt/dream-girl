@@ -53,9 +53,10 @@ the only word:
   Blender 4.2.3, is at `/workspace/oss/blender/blender-4.2.3-linux-x64/blender`.
   The 5.2.0 binary is the install of record for cuts on this box.
 - **ffmpeg** is `/usr/bin/ffmpeg` version **7.1.5** (Debian), not 8.1.2.
-- **Toon Boom Harmony** was not found on PATH, `/opt`, `/usr/local`,
-  `/home/box`, or `/workspace/dcc`. The repo has no `.xstage` files. Not
-  downloaded (proprietary).
+- **Toon Boom Harmony 27.1 Premium** (build 27.1.0.25756) is installed at
+  `/usr/local/ToonBoomAnimation/harmonyPremium_27.1` (2026-11-11) from this
+  repo's private release `toolchain-harmony-27.1-v1`. It needs an activated
+  Toon Boom license to run. See `docs/production/HARMONY-LINUX.md`.
 - **Krita, Tahoma2D, Rhubarb, Natron** were not preinstalled. Official pins
   (Tahoma2D 1.6.3 sha256 `6ca47492…`, Krita 6.0.4 sha256 `4ec9a458…`,
   Rhubarb 1.14.0 size 87,225,003) live in `./setup_toolchain.sh`. Pass

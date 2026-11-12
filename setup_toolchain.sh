@@ -9,6 +9,9 @@
 #   ./setup_toolchain.sh                 # discover + Python venv (CI default)
 #   ./setup_toolchain.sh --download-dcc  # also fetch Blender (if missing) / Tahoma2D / Krita / Rhubarb
 #   ./setup_toolchain.sh --dest DIR      # override .toolchain
+#   ./setup_toolchain.sh --harmony       # also restore + install Toon Boom Harmony 27.1
+#                                        # Premium from this repo's release (needs sudo;
+#                                        # see docs/production/HARMONY-LINUX.md)
 #
 # Preferred entry point for a fresh clone. tools/setup_toolchain.sh is an
 # earlier lane script that defaults to a box-local dest; this root script
@@ -20,12 +23,14 @@ REPO="$(cd "$(dirname "$0")" && pwd)"
 DEST="${DEST:-$REPO/.toolchain}"
 VENV="${VENV:-$REPO/.venv}"
 DOWNLOAD_DCC=0
+INSTALL_HARMONY=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --download-dcc) DOWNLOAD_DCC=1; shift;;
+    --harmony) INSTALL_HARMONY=1; shift;;
     --dest) DEST="$2"; shift 2;;
     --venv) VENV="$2"; shift 2;;
-    -h|--help) sed -n '2,16p' "$0"; exit 0;;
+    -h|--help) sed -n '2,19p' "$0"; exit 0;;
     *) echo "unknown arg: $1 (try --help)" >&2; exit 2;;
   esac
 done
@@ -144,12 +149,13 @@ set_path BLENDER_SHA "$BLENDER_SHA"
 set_path BLENDER_URL "$BLENDER_URL"
 set_path BLENDER_COMMIT "$BLENDER_COMMIT"
 
-# --- Toon Boom Harmony: search only (proprietary; we do not download it) ---
-echo "--- toon boom harmony (search only) ---"
+# --- Toon Boom Harmony: discover (install with --harmony; see below) ---
+echo "--- toon boom harmony (discover) ---"
 HARMONY="$(first_exe \
   "$(command -v HarmonyPremium 2>/dev/null || true)" \
   "$(command -v HarmonyArtist 2>/dev/null || true)" \
   "$(command -v Harmony 2>/dev/null || true)" \
+  /usr/local/ToonBoomAnimation/harmonyPremium_27.1/lnx86_64/bin/HarmonyPremium \
   /usr/local/ToonBoomProductionExperience*/full-200*/bin/Harmony* \
   /opt/ToonBoomProductionExperience*/full-200*/bin/Harmony* \
   )" || HARMONY=""
@@ -163,7 +169,7 @@ if [ -n "${HARMONY:-}" ]; then
   set_path HARMONY "$HARMONY"
 else
   echo "  NOT FOUND after search of PATH, /opt, /usr/local, /home/box, /workspace/dcc"
-  echo "  No Harmony project files (.xstage) are in this repo. Not downloaded (proprietary)."
+  echo "  Install it from this repo's private release: ./setup_toolchain.sh --harmony (docs/production/HARMONY-LINUX.md)"
   set_path HARMONY ""
 fi
 
@@ -225,6 +231,32 @@ if [ "$DOWNLOAD_DCC" -eq 1 ]; then
     "$TAHOMA_VER" "$TAHOMA_SHA" "$KRITA_VER" "$KRITA_SHA" "$RHUBARB_VER" "$RHUBARB_SIZE" "$RHUBARB_SHA" >> "$PATHS_ENV"
 else
   echo "--- skipping DCC download (pass --download-dcc to fetch Blender if missing, plus Tahoma2D/Krita/Rhubarb) ---"
+fi
+
+# --- Toon Boom Harmony 27.1 Premium (optional, proprietary) ------------------
+# Installer lives on this repo's private release toolchain-harmony-27.1-v1
+# (split .tgz parts + SHA256SUMS). Never re-download from Toon Boom.
+HARMONY_HOME_DEFAULT=/usr/local/ToonBoomAnimation/harmonyPremium_27.1
+if [ -x "$HARMONY_HOME_DEFAULT/lnx86_64/bin/HarmonyPremium" ]; then
+  set_path HARMONY_HOME "$HARMONY_HOME_DEFAULT"
+  set_path HARMONY_BIN "$HARMONY_HOME_DEFAULT/lnx86_64/bin/HarmonyPremium"
+elif [ "$INSTALL_HARMONY" -eq 1 ]; then
+  echo "--- installing Harmony via toolchain/harmony/install_harmony_linux.sh ---"
+  echo "    (Toon Boom requires the license holder to agree to the EULA; pass"
+  echo "     HARMONY_ACCEPT_EULA=1 only if the owner has agreed to it)"
+  h_args=(--low-disk)
+  [ "${HARMONY_ACCEPT_EULA:-0}" = "1" ] && h_args+=(--accept-eula)
+  if sudo "$REPO/toolchain/harmony/install_harmony_linux.sh" "${h_args[@]}"; then
+    set_path HARMONY_HOME "$HARMONY_HOME_DEFAULT"
+    set_path HARMONY_BIN "$HARMONY_HOME_DEFAULT/lnx86_64/bin/HarmonyPremium"
+  else
+    echo "WARN: Harmony install failed; see docs/production/HARMONY-LINUX.md"
+  fi
+else
+  echo "  HARMONY: not installed (optional; ./setup_toolchain.sh --harmony)"
+fi
+if [ "$INSTALL_HARMONY" -eq 1 ] && [ -x "$HARMONY_HOME_DEFAULT/lnx86_64/bin/HarmonyPremium" ]; then
+  "$REPO/toolchain/harmony/harmony_doctor.sh" || echo "WARN: harmony_doctor reported problems"
 fi
 
 echo

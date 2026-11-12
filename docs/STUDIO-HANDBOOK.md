@@ -23,6 +23,21 @@ on this box is Blender **5.2.0 LTS** (commit `fbe6228777e7`, build
 date 2026-07-14) at `/workspace/dcc/blender-5.2.0-linux-x64/blender`.
 Details: `toolchain/README.md`, `docs/production/STUDIO-TOOLCHAIN.md`.
 
+**Toon Boom Harmony 27.1 Premium (Linux) — required path for every agent,
+Muse included:** [docs/production/HARMONY-LINUX.md](production/HARMONY-LINUX.md).
+It is stored on this repo's private release `toolchain-harmony-27.1-v1`;
+never re-download it from Toon Boom and never claim Harmony can't run on
+Linux.
+
+```bash
+sudo toolchain/harmony/install_harmony_linux.sh --low-disk   # fetch + deps + install
+toolchain/harmony/harmony_doctor.sh --start-fnp               # must pass before you use it
+```
+
+Repo policy (owner, 2026-11-11): `mhvnsnt/dream-girl` stays private
+permanently as the full production stack. Proprietary software and full
+source stacks are allowed here; only the finished show is published.
+
 ## 1. Pipelines — which one, and where
 
 | Pipeline | Use it when | Lives here | One command |
