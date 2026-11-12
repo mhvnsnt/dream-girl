@@ -71,8 +71,14 @@ Status: STARTED 2026-11-12 ~15:23 CT
 ## ASSEMBLY CHECK — front PASS (see manifest). 3/4 owed (front-view cuts only).
 ## MediaPipe — UNAVAILABLE: installed mediapipe 1.1.0 has no `solutions` and no working `tasks.python.vision` import. Placement numbers stand on the grid-measured pivots in PIECE-MANIFEST.json (measured own-eyes from overlay grids), not MediaPipe.
 
+## STAGED — 2026-11-12 ~16:1x CT
+- Branch: basebody/freakyt-2d, commit 9356e9c50b746aafdefd94299f0b52f8e6682f2c, pushed to origin, NO merge, no PR opened.
+- Path: episodes/ep01/freakyt-basebody-2d/ (66 files, 7.2M) — Montray convention.
+- Read-back verified: 66 files on origin/basebody/freakyt-2d; sheet v1 byte-identical (sha256 0b349564…).
+- Working tree left back on industry-pullin; pre-existing uncommitted changes untouched (M production/agent-studio/SKILLS.md, ?? AGENTS.md, ?? skills/). Local industry-pullin is 5 commits behind origin/industry-pullin — pre-existing, NOT pulled (not this lane's call).
+
 ## Exact next step
-Stage to branch basebody/freakyt-2d in ~/workspace/dream-girl at episodes/ep01/freakyt-basebody-2d/ (Montray convention), commit + push, NO merge, switch working tree back to industry-pullin untouched; verify read-back from origin; report to parent coordinator.
+DONE — report to parent coordinator.
 
 ## STEP 1 — DONE (gate PASS, owner judges)
 ## STEP 2 — IN PROGRESS: bare-body T-pose sheet
