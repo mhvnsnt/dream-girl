@@ -1,0 +1,712 @@
+{
+ "character": "Terico Vega",
+ "design_base": "v3 LOCKED (designs/work/showcase-20261110/src/terico-v3.webp)",
+ "front_base": "designs/cutout-terico.png (v9 expansion of v3 main figure)",
+ "flags": [
+  "body-sheet front box prints approx 5'9 / ~220lb \u2014 generator-invented, NOT canon",
+  "cutout-terico-v2.png NOT used: different pose (hands clasped, tan/blue plaid) + near-zero solid alpha (depapering haze)",
+  "v9 cutout stands slightly straighter/wider than the v3 sheet pose (CAST v9 note) \u2014 disclosed, not hidden",
+  "no drag anywhere; full thick beard + short fade; skin never lightened; heavier build held",
+  "face strips RECUT 2026-11-11 ~23:20 UTC (continuation lane): old crops used wrong face-ref coords (front eyes claimed (485,405)/(620,405)); grid-measured true front eyes are (412,422)/(562,422), pair centre (487,422), span 150; mouth REST true centre (510,532). Old strips squeezed the eyes ~49px apart vs the 91px anchor span + a peach nose-bridge blotch; re-cut strips land on the v3 anchors (verified by PIL composite + v4 renders); see CHECKPOINT.md"
+ ],
+ "pieces": {
+  "DG_TERICO_FRONT_FULLFIGURE": {
+   "file": "DG_TERICO_FRONT_FULLFIGURE.png",
+   "size": 2016260,
+   "px": [
+    772,
+    1701
+   ],
+   "offset_in_full": [
+    0,
+    0
+   ],
+   "note": "cleaned source figure (halo snapped, shadow dropped) \u2014 reference only"
+  },
+  "DG_TERICO_FRONT_HEADCOMP": {
+   "file": "DG_TERICO_FRONT_HEADCOMP.png",
+   "size": 82089,
+   "px": [
+    227,
+    204
+   ],
+   "offset_in_full": [
+    274,
+    0
+   ],
+   "note": "head base, eyes+mouth painted out (skin/beard clone patches)"
+  },
+  "DG_TERICO_FRONT_BEARD": {
+   "file": "DG_TERICO_FRONT_BEARD.png",
+   "size": 18235,
+   "px": [
+    227,
+    48
+   ],
+   "offset_in_full": [
+    274,
+    156
+   ],
+   "note": "full beard, mouth window punched"
+  },
+  "DG_TERICO_FRONT_FADE": {
+   "file": "DG_TERICO_FRONT_FADE.png",
+   "size": 51075,
+   "px": [
+    219,
+    138
+   ],
+   "offset_in_full": [
+    279,
+    0
+   ],
+   "note": "short fade hair (crown + faded sides)"
+  },
+  "DG_TERICO_FRONT_BODYCOMP": {
+   "file": "DG_TERICO_FRONT_BODYCOMP.png",
+   "size": 418058,
+   "px": [
+    323,
+    731
+   ],
+   "offset_in_full": [
+    247,
+    204
+   ],
+   "note": "torso: plaid flannel open over black tee"
+  },
+  "DG_TERICO_FRONT_ARM_UPPER_L": {
+   "file": "DG_TERICO_FRONT_ARM_UPPER_L.png",
+   "size": 171326,
+   "px": [
+    254,
+    389
+   ],
+   "offset_in_full": [
+    16,
+    280
+   ],
+   "note": "left upper arm"
+  },
+  "DG_TERICO_FRONT_ARM_FORE_L": {
+   "file": "DG_TERICO_FRONT_ARM_FORE_L.png",
+   "size": 168330,
+   "px": [
+    270,
+    352
+   ],
+   "offset_in_full": [
+    0,
+    636
+   ],
+   "note": "left forearm"
+  },
+  "DG_TERICO_FRONT_HAND_L": {
+   "file": "DG_TERICO_FRONT_HAND_L.png",
+   "size": 16610,
+   "px": [
+    121,
+    132
+   ],
+   "offset_in_full": [
+    17,
+    958
+   ],
+   "note": "left hand"
+  },
+  "DG_TERICO_FRONT_ARM_UPPER_R": {
+   "file": "DG_TERICO_FRONT_ARM_UPPER_R.png",
+   "size": 139503,
+   "px": [
+    207,
+    369
+   ],
+   "offset_in_full": [
+    563,
+    277
+   ],
+   "note": "right upper arm"
+  },
+  "DG_TERICO_FRONT_ARM_FORE_R": {
+   "file": "DG_TERICO_FRONT_ARM_FORE_R.png",
+   "size": 146894,
+   "px": [
+    209,
+    321
+   ],
+   "offset_in_full": [
+    563,
+    614
+   ],
+   "note": "right forearm"
+  },
+  "DG_TERICO_FRONT_HAND_R": {
+   "file": "DG_TERICO_FRONT_HAND_R.png",
+   "size": 8637,
+   "px": [
+    161,
+    23
+   ],
+   "offset_in_full": [
+    570,
+    912
+   ],
+   "note": "right hand"
+  },
+  "DG_TERICO_FRONT_THIGH_L": {
+   "file": "DG_TERICO_FRONT_THIGH_L.png",
+   "size": 226802,
+   "px": [
+    281,
+    410
+   ],
+   "offset_in_full": [
+    141,
+    935
+   ],
+   "note": "left thigh (jeans)"
+  },
+  "DG_TERICO_FRONT_SHIN_L": {
+   "file": "DG_TERICO_FRONT_SHIN_L.png",
+   "size": 52943,
+   "px": [
+    182,
+    143
+   ],
+   "offset_in_full": [
+    194,
+    1316
+   ],
+   "note": "left shin (jeans)"
+  },
+  "DG_TERICO_FRONT_FOOT_L": {
+   "file": "DG_TERICO_FRONT_FOOT_L.png",
+   "size": 112548,
+   "px": [
+    215,
+    266
+   ],
+   "offset_in_full": [
+    159,
+    1435
+   ],
+   "note": "left foot/shoe (sneaker)"
+  },
+  "DG_TERICO_FRONT_THIGH_R": {
+   "file": "DG_TERICO_FRONT_THIGH_R.png",
+   "size": 179825,
+   "px": [
+    281,
+    392
+   ],
+   "offset_in_full": [
+    421,
+    935
+   ],
+   "note": "right thigh (jeans)"
+  },
+  "DG_TERICO_FRONT_SHIN_R": {
+   "file": "DG_TERICO_FRONT_SHIN_R.png",
+   "size": 56558,
+   "px": [
+    225,
+    148
+   ],
+   "offset_in_full": [
+    421,
+    1297
+   ],
+   "note": "right shin (jeans)"
+  },
+  "DG_TERICO_FRONT_FOOT_R": {
+   "file": "DG_TERICO_FRONT_FOOT_R.png",
+   "size": 107891,
+   "px": [
+    205,
+    281
+   ],
+   "offset_in_full": [
+    456,
+    1420
+   ],
+   "note": "right foot/shoe (sneaker)"
+  },
+  "DG_TERICO_FRONT_EYES_OPEN": {
+   "file": "DG_TERICO_FRONT_EYES_OPEN.png",
+   "size": 13539,
+   "px": [
+    119,
+    41
+   ],
+   "offset_in_full": [
+    323,
+    109
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (487,422) \u2014 eyes land on v3 anchors"
+  },
+  "DG_TERICO_FRONT_EYES_HALF": {
+   "file": "DG_TERICO_FRONT_EYES_HALF.png",
+   "size": 11311,
+   "px": [
+    119,
+    44
+   ],
+   "offset_in_full": [
+    323,
+    107
+   ],
+   "note": "real crop from terico-face-ref.webp, scaled to v3 head anchors"
+  },
+  "DG_TERICO_FRONT_EYES_CLOSED": {
+   "file": "DG_TERICO_FRONT_EYES_CLOSED.png",
+   "size": 18028,
+   "px": [
+    119,
+    67
+   ],
+   "offset_in_full": [
+    323,
+    96
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1010,855) \u2014 eyes land on v3 anchors"
+  },
+  "DG_TERICO_FRONT_EYES_HAPPY": {
+   "file": "DG_TERICO_FRONT_EYES_HAPPY.png",
+   "size": 17514,
+   "px": [
+    119,
+    67
+   ],
+   "offset_in_full": [
+    323,
+    96
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (700,860) \u2014 eyes land on v3 anchors"
+  },
+  "DG_TERICO_FRONT_MOUTH_REST": {
+   "file": "DG_TERICO_FRONT_MOUTH_REST.png",
+   "size": 4559,
+   "px": [
+    66,
+    24
+   ],
+   "offset_in_full": [
+    347,
+    166
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (510,532) \u2014 mouth lands on v3 anchor"
+  },
+  "DG_TERICO_FRONT_MOUTH_CLOSED": {
+   "file": "DG_TERICO_FRONT_MOUTH_CLOSED.png",
+   "size": 3983,
+   "px": [
+    66,
+    24
+   ],
+   "offset_in_full": [
+    347,
+    166
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1507,908) \u2014 mouth lands on v3 anchor"
+  },
+  "DG_TERICO_FRONT_MOUTH_SMILE": {
+   "file": "DG_TERICO_FRONT_MOUTH_SMILE.png",
+   "size": 4772,
+   "px": [
+    66,
+    26
+   ],
+   "offset_in_full": [
+    347,
+    165
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1280,900) \u2014 mouth lands on v3 anchor"
+  },
+  "DG_TERICO_FRONT_MOUTH_GRIN": {
+   "file": "DG_TERICO_FRONT_MOUTH_GRIN.png",
+   "size": 6015,
+   "px": [
+    66,
+    30
+   ],
+   "offset_in_full": [
+    347,
+    163
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (700,900) \u2014 mouth lands on v3 anchor"
+  },
+  "DG_TERICO_FRONT_MOUTH_LAUGH": {
+   "file": "DG_TERICO_FRONT_MOUTH_LAUGH.png",
+   "size": 5961,
+   "px": [
+    66,
+    30
+   ],
+   "offset_in_full": [
+    347,
+    163
+   ],
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1007,898) \u2014 mouth lands on v3 anchor"
+  },
+  "DG_TERICO_BACK_HEADCOMP": {
+   "file": "DG_TERICO_BACK_HEADCOMP.png",
+   "size": 9351,
+   "px": [
+    73,
+    61
+   ],
+   "offset_in_full": [
+    65,
+    0
+   ],
+   "note": "back of head: fade hair, no face (built, not flipped)"
+  },
+  "DG_TERICO_BACK_BODYCOMP": {
+   "file": "DG_TERICO_BACK_BODYCOMP.png",
+   "size": 98682,
+   "px": [
+    205,
+    220
+   ],
+   "offset_in_full": [
+    0,
+    43
+   ],
+   "note": "back torso: plaid flannel back \u2014 CORRECTED 2026-11-11 (was (0,80), stale trim offset; true seam neck_y=43, verified by PIL composite: 0 empty rows)"
+  },
+  "DG_TERICO_BACK_LEGS": {
+   "file": "DG_TERICO_BACK_LEGS.png",
+   "size": 62676,
+   "px": [
+    184,
+    207
+   ],
+   "offset_in_full": [
+    11,
+    237
+   ],
+   "note": "back legs (jeans) \u2014 CORRECTED 2026-11-11 (was (11,464), stale trim offset exceeding the 434-tall back frame; true seam waist_y=237, verified by PIL composite: 0 empty rows)"
+  },
+  "DG_TERICO_TQ_HEADCOMP": {
+   "file": "DG_TERICO_TQ_HEADCOMP.png",
+   "size": 174828,
+   "px": [
+    342,
+    253
+   ],
+   "offset_in_full": [
+    162,
+    0
+   ],
+   "note": "3/4 head base, eyes+mouth painted out"
+  },
+  "DG_TERICO_TQ_BEARD": {
+   "file": "DG_TERICO_TQ_BEARD.png",
+   "size": 39477,
+   "px": [
+    312,
+    52
+   ],
+   "offset_in_full": [
+    167,
+    201
+   ],
+   "note": "3/4 beard, mouth window punched"
+  },
+  "DG_TERICO_TQ_FADE": {
+   "file": "DG_TERICO_TQ_FADE.png",
+   "size": 110304,
+   "px": [
+    315,
+    171
+   ],
+   "offset_in_full": [
+    162,
+    0
+   ],
+   "note": "3/4 fade hair"
+  },
+  "DG_TERICO_TQ_EYES_OPEN": {
+   "file": "DG_TERICO_TQ_EYES_OPEN.png",
+   "size": 18321,
+   "px": [
+    180,
+    52
+   ],
+   "offset_in_full": [
+    0,
+    0
+   ],
+   "note": "real crop from face-ref 3/4 cell"
+  },
+  "DG_TERICO_TQ_MOUTH_NEUTRAL": {
+   "file": "DG_TERICO_TQ_MOUTH_NEUTRAL.png",
+   "size": 12629,
+   "px": [
+    140,
+    52
+   ],
+   "offset_in_full": [
+    0,
+    0
+   ],
+   "note": "real crop from face-ref 3/4 cell"
+  },
+  "DG_TERICO_FRONT_VINYL": {
+   "file": "DG_TERICO_FRONT_VINYL.png",
+   "size": 144316,
+   "px": [
+    285,
+    229
+   ],
+   "offset_in_full": [
+    0,
+    206
+   ],
+   "note": "vinyl record disc + gripping hands, re-cut as a circle from v3 Study 3 (bow tie cloned over with the disc's own vinyl; silver bar cut)"
+  },
+  "DG_TERICO_OUTFIT_FLANNEL": {
+   "file": "DG_TERICO_OUTFIT_FLANNEL.png",
+   "size": 162074,
+   "px": [
+    336,
+    282
+   ],
+   "offset_in_full": [
+    0,
+    68
+   ],
+   "note": "flat-lay gear drawing from approved body sheet"
+  },
+  "DG_TERICO_OUTFIT_TEE": {
+   "file": "DG_TERICO_OUTFIT_TEE.png",
+   "size": 55465,
+   "px": [
+    312,
+    150
+   ],
+   "offset_in_full": [
+    17,
+    74
+   ],
+   "note": "flat-lay gear drawing from approved body sheet"
+  },
+  "DG_TERICO_OUTFIT_JEANS": {
+   "file": "DG_TERICO_OUTFIT_JEANS.png",
+   "size": 58860,
+   "px": [
+    173,
+    153
+   ],
+   "offset_in_full": [
+    100,
+    71
+   ],
+   "note": "flat-lay gear drawing from approved body sheet"
+  },
+  "DG_TERICO_OUTFIT_SNEAKERS": {
+   "file": "DG_TERICO_OUTFIT_SNEAKERS.png",
+   "size": 73698,
+   "px": [
+    284,
+    136
+   ],
+   "offset_in_full": [
+    56,
+    82
+   ],
+   "note": "flat-lay gear drawing from approved body sheet"
+  },
+  "DG_TERICO_OUTFIT_INGOT": {
+   "file": "DG_TERICO_OUTFIT_INGOT.png",
+   "size": 65656,
+   "px": [
+    264,
+    139
+   ],
+   "offset_in_full": [
+    59,
+    77
+   ],
+   "note": "flat-lay gear drawing from approved body sheet"
+  }
+ },
+ "measurements": {
+  "front_px": {
+   "w": 772,
+   "h": 1701
+  },
+  "joints_px": {
+   "neck_y": 204,
+   "shoulder_y": 364,
+   "wrist_L_y": 971,
+   "elbow_L_y": 649,
+   "wrist_R_y": 925,
+   "elbow_R_y": 627,
+   "waist_y": 947,
+   "hip_y": 1062,
+   "knee_L_y": 1325,
+   "ankle_L_y": 1443,
+   "knee_R_y": 1307,
+   "ankle_R_y": 1429
+  },
+  "leg_gap_c": 421,
+  "front_head_anchors": {
+   "cx": 380,
+   "head_half_w": 113,
+   "eye_y": 129,
+   "eye_lx": 337,
+   "eye_rx": 428,
+   "eye_hw": 29,
+   "eye_hh": 9,
+   "mouth_y": 178,
+   "mouth_hw": 29,
+   "mouth_hh": 12,
+   "head_bbox": [
+    274,
+    0,
+    500,
+    203
+   ]
+  },
+  "back_px": {
+   "w": 205,
+   "h": 434,
+   "panel_offset": [
+    540,
+    110
+   ],
+   "trim_offset": [
+    87,
+    114
+   ]
+  },
+  "tq_head_px": {
+   "w": 504,
+   "h": 253,
+   "anchors": {
+    "cx": 255,
+    "head_half_w": 156,
+    "eye_y": 156,
+    "eye_lx": 221,
+    "eye_rx": 415,
+    "eye_hw": 99,
+    "eye_hh": 15,
+    "mouth_y": 190,
+    "mouth_hw": 40,
+    "mouth_hh": 15,
+    "head_bbox": [
+     164,
+     1,
+     476,
+     252
+    ]
+   },
+   "neck_y": 253
+  }
+ },
+ "seams": {
+  "back": {
+   "neck_y": 43,
+   "waist_y": 237
+  }
+ },
+ "gaps": [
+  "ARM/TORSO BOUNDARY (fused zone y~420-935): the arms hang against the torso with no background gap and the plaid defeats ink-line tracking, so the boundary follows the measured shoulder-gap column (held, updated only at real gaps). The arm piece may carry a strip of flannel in the mid-chest zone; rest-pose reassembly is exact (partition of the source), but large arm swings may show the strip moving with the arm. A hand-traced ink boundary would fix it.",
+  "ELBOW (proportional): straight-hanging sleeved arms have no width pinch at the elbow; elbow_y = shoulder + 47% of shoulder->wrist, checked against the visible sleeve crease (~y620).",
+  "TQ BODY: no 3/4 full-body source exists (face-ref is head-only; body sheet has front/back/side). Needs generative completion (Horde) \u2014 NOT attempted in this run; FRONT is the rig-ready view, BACK is body-complete."
+ ],
+ "mouth_phoneme_map": {
+  "1 REST": "DG_TERICO_FRONT_MOUTH_REST",
+  "2 B/M/P": "DG_TERICO_FRONT_MOUTH_CLOSED",
+  "3 P/M": "DG_TERICO_FRONT_MOUTH_CLOSED",
+  "4 N/S/T/D": "DG_TERICO_FRONT_MOUTH_GRIN (small open)",
+  "5 F/V": "DG_TERICO_FRONT_MOUTH_CLOSED (no teeth-over-lip source \u2014 GAP)",
+  "6 O1": "DG_TERICO_FRONT_MOUTH_LAUGH",
+  "7 O2": "DG_TERICO_FRONT_MOUTH_LAUGH",
+  "8 U/W/Q": "DG_TERICO_FRONT_MOUTH_CLOSED (no pucker source \u2014 GAP)",
+  "9 L": "DG_TERICO_FRONT_MOUTH_GRIN",
+  "10 SMILE": "DG_TERICO_FRONT_MOUTH_SMILE"
+ },
+ "eye_states": {
+  "0 OPEN": "DG_TERICO_FRONT_EYES_OPEN",
+  "1 HALF": "DG_TERICO_FRONT_EYES_HALF",
+  "2 CLOSED/BLINK": "DG_TERICO_FRONT_EYES_CLOSED",
+  "3 HAPPY": "DG_TERICO_FRONT_EYES_HAPPY"
+ },
+ "blink_cycle": [
+  "DG_TERICO_FRONT_EYES_OPEN",
+  "DG_TERICO_FRONT_EYES_HALF",
+  "DG_TERICO_FRONT_EYES_CLOSED",
+  "DG_TERICO_FRONT_EYES_HALF",
+  "DG_TERICO_FRONT_EYES_OPEN"
+ ],
+ "reassembly": {
+  "alpha_overlap": 0.9965048773473395,
+  "mean_abs_rgb_diff_solid": 0.8716946244239807
+ },
+ "blend_v4": {
+  "file": "DG_TERICO_PUPPET.blend",
+  "bytes": 158511,
+  "built": "2026-11-11 23:33 UTC",
+  "bones": 37,
+  "drivers": 96,
+  "piece_objects": 34,
+  "vinyl_disc_centre_px": [
+   509,
+   811
+  ],
+  "notes": "Combined V+S state drivers (first lane); grid-measured face strips (23:20 UTC); back view scaled to full-figure height + corrected offsets HEADCOMP (65,0) BODYCOMP (0,43) LEGS (11,237). v2/v3 superseded."
+ },
+ "proof_v4": {
+  "rendered": "2026-11-11 23:39-2026-11-12 00:01 UTC",
+  "frames": 18,
+  "size_px": 800,
+  "dir": "proofs/renders/",
+  "contact_sheet": "proofs/contact_sheet.png (1200x918, 205618 B)",
+  "verified": "pixel-diff vs turntable_1_front: eyes_0_OPEN = 0 (same state), mouth_01_REST = 0 (same state), mouth_06_O1 = mouth_07_O2 = 0 (both LAUGH, per phoneme map); eye swaps differ only in the eye band (x374-422 y152-178); mouth swaps differ only in the mouth band (x389-415 y177-187); poses differ ~58k px; turntables differ ~118-135k px. Face own-eyes: both eyes on anchors, no peach smear (bridge R-B 9 vs cheek 4 - source nose shading, not a blotch). Back own-eyes: full-size, contiguous, no gap/fragment.",
+  "turntable_3_side_BLANK": "turntable_3_side.png is pure grey (mean 194, std 0.41) - at exactly 90 deg the zero-thickness planes are edge-on to the camera, so a flat-plane puppet has no true side view. No side pieces were extracted (body sheet HAS a side view; extracting side pieces is follow-on work, same class as the TQ-body gap). The meaningful turntable is 0 (TQ head), 1 (front), 2 (40 deg foreshortened), 4 (back)."
+ },
+ "joint_test": {
+  "rendered": "2026-11-12 01:18-01:27 UTC",
+  "dir": "proofs/joint_test/",
+  "frames": 4,
+  "size_px": 400,
+  "diffpx_vs_unposed_front": {
+   "joint_arm45_L": 6943,
+   "joint_arm90_L": 9183,
+   "joint_leg45_L": 2675,
+   "joint_leg90_L": 2577
+  },
+  "verdict": "PASS with disclosed limits. Elbow/knee/shoulder: no hole or tear in any piece at 45 or 90 deg (14px seam overlap holds). Arm 45/90: upper arm raises in-plane, forearm bends, hand follows. Leg 45: shin foreshortens (X-rotation on flat planes); leg 90: shin+foot go edge-on and disappear from the front - flat-puppet limitation, not a seam failure; knee edge clean, thigh intact. SHOULDER WEDGE: lifting the arm reveals a background wedge at the armpit (the torso piece has no art under the arm - the column partition gives those pixels to the arm piece); small at 45 deg, larger at 90 deg. ARM/TORSO FLANNEL STRIP: visible along the arm's inner edge when it lifts (same known residual as in 'gaps').",
+  "joint_test_bug_found_and_fixed": "First joint-test run rendered 4x pixel-identical to the unposed frame: (1) the POSES_LIBRARY action re-evaluates on every render and stomps manual bone rotations, (2) leg_shin/leg_thigh use QUATERNION rotation mode so setting rotation_euler is a no-op. Fixed in scripts/joint_test.py: unlink the action for the test (blend never saved) + quaternion conversion for QUATERNION-mode bones. Re-run then produced 4 distinct renders."
+ },
+ "elapsed_s": 190.0,
+ "blend_v5": {
+  "file": "DG_TERICO_PUPPET.blend",
+  "bytes": 157824,
+  "md5": "e18e30a8a92ef3628f4efbb8c4cf66b4",
+  "built": "2026-11-12 01:37 UTC",
+  "bones": 37,
+  "drivers": 96,
+  "piece_objects": 34,
+  "notes": "v4 + relative-path fix ONLY (34/34 image paths //pieces/...; no art change). v4 (158,511 B, md5 c22e33e142955a1ce58e77481a3044cb) was NOT portable: bare relative paths resolved against Blender CWD. v5: 34/34 paths resolve from /tmp CWD; 2-frame verify render from /tmp CWD at 50%. Duplicate datablock DG_TERICO_FRONT_VINYL.png.001 remains (same file, cosmetic)."
+ },
+ "v5_verify": {
+  "run": "2026-11-12 01:37-01:40 UTC, from /tmp CWD, 50% res",
+  "frames": [
+   "turntable_1_front",
+   "eyes_3_HAPPY"
+  ],
+  "paths_resolve_from_tmp_cwd": "34/34",
+  "happy_vs_front_diffpx_400": 123,
+  "happy_diff_bbox_400": [
+   189,
+   79,
+   210,
+   87
+  ],
+  "v5_vs_v4_front_diffpx_400": 7817,
+  "v5_vs_v4_note": "Small deltas (mean mag 66.2, only 127 px >150) spread across the figure = PIL-downscale vs native-400px resampling, not an art change; only 34 filepath strings changed in the file."
+ }
+}
