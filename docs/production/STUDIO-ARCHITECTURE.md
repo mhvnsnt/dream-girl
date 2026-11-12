@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v2.4 — 2026-11-11 ~22:21 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v2.5 — 2026-11-11 ~22:23 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -59,6 +59,10 @@ the fill-in order).**
 next FX layer for CUT 000A: the bunny+heart logo + emblems/symbols
 populate and swirl with the sparkles, NO words yet, building to the
 light burst X-12 and the sketch-out transition into CUT 000B).**
+**v2.5 adds the character moments for the intro (owner creative brief
+22:22 CT — each character gets a vignette in the intro that shows their
+canon; recorded in §10 + docs/CAST.md; built as their cuts come up in
+the fill-in order, CUT 000B cast first — do NOT build them all now).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -567,6 +571,16 @@ The FX layer gets a logo + emblem swirl:
 - **NO WORDS for the show yet** — no title text, no "dream girl" words. Just the logos and symbols. The words come later (the title card, CUT 000F).
 - This swirl is the FX layer that goes over the diary pages and the P-002 panel. It builds to the light burst (X-12) and then the scene transitions (sketch-out) into CUT 000B.
 - The lane builds this as a new FX set (**Y-01–Y-06**, the logo/emblem swirl cells) after the current X-01–X-12 set is complete. The emblems are drawn from the approved sources (the bunny+heart logo mark, the diary doodles, the star/heart motifs) — **no invented marks**. Recorded in the frame map (FRAME-MAP-000A.md); the cells are reported to the parent a couple at a time for the owner to confirm.
+
+### Character moments for the intro (owner creative brief 22:22 CT — ideas for going forward, NOT rushed)
+
+Each character gets a vignette in the intro that shows their canon, from different perspectives and angles. Recorded in §10 + docs/CAST.md (per-character notes). Built as their cuts come up in the fill-in order (CUT 000B cast first, then the character vignettes). Do NOT build them all now — record them, then build them in order.
+1. **Terico** — lighthearted and wholesome. He is smiling, doing a COMEDIC SHRUG, the camera goes AROUND him and ZOOMS IN on him. Lighthearted, wholesome, funny. (Canon: comedy creator, heavy build, full beard, short fade, NO drag.)
+2. **Janae** — making the BELT BUCKLES, or doing the NAIL stuff. Then the NAILS and the BELT BUCKLES appear (as visual elements, in full color). (Canon: hand-sculpted glossy cartoon-face buckles + long stiletto nails.)
+3. **Valerie** — HINT at her, ONLY if her likeness is right (the approved portraits + the v3 heads, how we have been building it). SILHOUETTES of her WALKING ACROSS the screen, DOUBLE-O-SEVEN (James Bond) style — BLACK silhouettes on a PINK background, crazy and dramatic. A tease, not a full reveal. If the likeness is not right, she stays a silhouette only.
+4. **Montray** — SKATEBOARDING, doing tricks: KICKFLIPS, hitting the HALF PIPE, an EGGPLANT (trick) on the half pipe, tricks across. Really drawn in, a LOT going on. On a PINK background — a PINK SKATE PARK — and he is BLACK AND WHITE skateboarding across it. Lots of movement and action.
+5. **Tammy** — appears EVERY NOW AND THEN, walking across, HOLDING HER STUFF CLOSE TO HER CHEST, looking NOT VERY SOCIABLE. A recurring quiet moment. (Canon: she is private, she watches people, she draws the people she watches, she never draws herself.)
+6. **General:** these moments give insight into all the different characters and their canon. Different perspectives, different angles, moving cameras, orbiting cameras. The style references (Aeon Flux, JoJo, Afro Samurai) still apply.
 
 ### Two-phase build (owner vision 22:14 CT)
 
