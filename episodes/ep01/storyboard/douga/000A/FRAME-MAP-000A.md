@@ -91,9 +91,14 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Lane picks: P-002 = type (a) — Tammy full canon color vs B&W manga room (hero v2 already matches). CUT 000B = type (a) — Quezada full canon color vs B&W manga background (blue + red spectral shapes stay full color).
 - Likeness standard (22:08 CT) still stands: selective color changes palette only, never likeness. Every character traces to an approved portrait/sheet.
 
-## COUNTS UPDATE (22:22 CT)
-- Usable 63/176 + Y-01–Y-06 logo/emblem swirl (6) = 69/176. Do NOT claim 176 individually generated frames.
-- RESUME POINT: ffmpeg assembly v2 next (X + Y: X-01–X-11 ones → Y-01–Y-06 twos over the diary → draw-on → P-002 hero + twinkles → Y-05/Y-06 peak → X-12 burst held 6f → sketch-out → pink wash into CUT 000B).
+## COUNTS UPDATE (22:24 CT)
+- Usable 69/176. Do NOT claim 176 individually generated frames.
+- ASSEMBLY v2 STAGED: proof/cut000a-v2.mp4 (247f, 1280×1280, 24 fps, 10.29 s)
+  + 8 v2 keys + v2 contact sheet on branch cuts/cut000a-douga.
+- RESUME POINT: owner confirms the T stroke + Y swirl + v2 assembly. Then
+  CUT 000B (220 fresh), anchored on the real panels from the start,
+  selective-color type (a) for Quezada, with its own draw-on beat per
+  scene/panel introduction.
 
 ## LOGO + EMBLEM SWIRL (Y-01–Y-06) — owner direction 22:20 CT, the next FX layer
 - The LOGO (bunny+heart mark) + little EMBLEMS/SYMBOLS (stars, hearts, diary doodles, the small marks from the show's language) appear on screen WITH the sparkles. They POPULATE and SWIRL — drifting, circling, filling the frame — anime-like, dramatic, DREAMY.

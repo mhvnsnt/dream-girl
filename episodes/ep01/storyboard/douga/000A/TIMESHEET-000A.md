@@ -210,6 +210,28 @@
   frames (screen blend) at the sparkle beat. Twinkles A/B (P-002 plates)
   staged alongside.
 
+## ASSEMBLY v2 — X + Y (ffmpeg, lane own-eyes, 22:24 CT)
+- proof/cut000a-v2.mp4: 247 frames, 1280×1280, 24 fps, 10.29 s, 9,185,245 B,
+  sha256 011999da2c885c5230d81bc4386d73b34851c607f83359a2d179f49e4978d79f.
+  ffprobe-verified (247f, 24/1, 10.291667 s).
+- Play order: lift (twos, f1–30) → settle S-01–S-03 (f31–36) → S-04 HOLD 12f
+  (f37–48) → S-05–S-10 (f49–60) → T-01–T-03 (f61–66) → S-11/S-12 (f67–70) →
+  X-01–X-11 sparkles on ones (f71–81) → Y-01–Y-06 swirl on twos (f82–93) →
+  draw-on D-01–D-04 on threes, 12f each (f94–141) → P-002 hero 24f (f142–165)
+  → twinkle A 12f, twinkle B 12f (f166–189) → Y-05/Y-06 peak over the panel
+  moment (f190–193) → X-12 light burst held 6f (f194–199) → sketch-out
+  D-04–D-01, 6f each (f200–223) → pink-wash plate 24f into CUT 000B (f224–247).
+- Own-eyes keys verified in-clip: f65 T-03 thumb at the bottom edge (stroke
+  end reads); f93 Y-06 swirl peak over the diary; f197 X-12 full-frame
+  starburst (light-burst peak). Keys: proof/v2-key-f*.jpg (8 keys); contact
+  sheet proof/cut000a-v2-contact-sheet.jpg (2,560×1,280, 872,059 B).
+- v1 (proof/cut000a-v1.mp4, 226f, 9.42 s) superseded by v2 — kept on file as
+  the record, not staged.
+- HONEST RUNTIME NOTE: the konte says 12 s / 288 f, but this keyed assembly
+  runs 10.29 s — the §7 accounting (176 drawings) is not yet fully generated;
+  follow-up inbetween lanes extend it toward 12 s. The clip does NOT claim
+  176 individually generated frames (69 usable generated drawings).
+
 ## LOGO + EMBLEM SWIRL GATE — Y-01–Y-06 (owner direction 22:20 CT, lane own-eyes, 22:22 CT)
 - Y-01: PASS — sparse: one bunny+heart mark top-left, a few stars, moon
   bottom-right, one flower doodle. No words. File: Y-01.jpg 127,995 B
