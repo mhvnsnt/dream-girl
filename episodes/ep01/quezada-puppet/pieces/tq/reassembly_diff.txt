@@ -1,0 +1,1 @@
+IoU=0.9566 inter=499116 union=521756 fig_px=499116 got_px=521756
