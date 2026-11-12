@@ -27,7 +27,40 @@ occult eye print; stacked strapped pants + chains; platform boots. Stand
 light-bodies (BLUE calm + RED-PINK rage) are separate FX pieces, not body parts.
 
 ## Owed (Batch 2)
-TQ body, BACK body, FRONT_POUCH (crossbody pouch) — no source anywhere; Horde
-generative completion, lock-gated.
+TQ body, BACK body — Horde route EXHAUSTED (7 rounds, 20 generations, 0 usable
+bodies; closest: horde/tq_body_r6a.webp + back_body_r6.webp in the lane workdir,
+image-edit route next). FRONT_POUCH DONE — see Batch 3a below.
+
+## Batch 3a — FRONT_POUCH + .blend v7 proofs (2026-11-12)
+- `pieces/front/DG_QUEZADA_FRONT_POUCH.png` (46,501 B) + `manifest_pouch.json`
+  (583 B): diagonal strap + hip pouch (flap + metal clasp), sketch-conditioned
+  Horde generation, eye-verified on the FRONT figure and in the v7 renders.
+  Caveat: NO eye emblem is visible on the pouch (flap + clasp only).
+- `proofs/v7/` (10 files): stand_front_v7, stand_view1_nopouch (blank — correct,
+  VIEW 1 is the empty TQ view), eyes_2_CLOSED, face closeups OPEN/CLOSED,
+  pouch closeups, contact_sheet_v7. The 512px face closeups are the proof of
+  record for the owed Batch 1 face proof — and they EXPOSED A DEFECT (below).
+- **.blend v7 NOT LANDED — HELD. EYE-SWAP DEFECT (Batch 1, inherited by v7):**
+  the 512px closeups prove the eye swap does NOT change the eyes — OPEN vs
+  CLOSED eye crops are pixel-identical (same sha256). The ONLY change between
+  the two closeups is a 516-px patch at the THROAT (diff bbox x229-297,
+  y306-342): the CLOSED state renders two opaque white boxes bearing
+  closed-eye arcs ON THE THROAT; the OPEN state also shows a white box on the
+  throat (left side). Full-figure diff is 12 px at the chin/throat (y145-151),
+  not at the eyes. Batch 1's "numerically proven" eye swap was wrong — the
+  pixel diffs were real but at the throat, not the eyes; the 256px renders were
+  too blurry to see it. Blend inspection: eye-plane origins sit at eye height
+  (L (0.018, 1.532, -0.05), R (-0.034, 1.523, -0.05); neck tattoo at 1.334),
+  so the defect is in mesh geometry / UVs / material assignment, not object
+  placement. FIX LANE SPAWNED: repair the 8 eye planes, re-prove EVERY eye
+  state (OPEN/HALF/CLOSED/HAPPY) with 512px closeups each visibly changing
+  ONLY the eye band, preserve the pouch + the relative-path fix, deliver as v8.
+- v7's other fix is REAL and preserved for v8: all 43 image paths re-pathed to
+  relative `//pieces/front/*` (verified via bpy.data.images; landed v6 has the
+  same absolute-path latent defect; the .blend is Zstandard-compressed, so raw
+  grep finds no paths). Pouch driver proven: visible at VIEW 0, hidden at
+  VIEW 1. v6-vs-v7 stand diff is 1,845 px, all inside the strap+pouch bbox
+  (x204-291, y195-376) — FRONT otherwise untouched, Batch 1 joint test
+  (worst gap 0 px, 18 checks) stands.
 
 ## No owner approval claimed. Owner verdicts the puppet himself.
