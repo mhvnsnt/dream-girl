@@ -64,8 +64,11 @@ Script: build_sheets.py. Three sheets, 2048×1143, wardrobe-sheet format (assemb
 - sheets/tammy2d_outfit_home_croptee_v1.jpg (251,517 B, md5 d59b307aace4a8b2bc82775f4c8da5dd): HOME — BABY GIRL crop tee + curly fro (print tee, plain navy tee, briefs, fro front + back, gamecube prop).
 - sheets/tammy2d_outfit_everyday_gothicdress_v1.jpg (279,167 B, md5 54c38a072fddc6ed27653efec0b20733): EVERYDAY — gothic dress + cobalt blue (dress, skirt, blue bangs front + 3/4, choker s5, bear ninja bag).
 
-## Step 5 — Staging (IN PROGRESS)
-Stage the full workdir to branch basebody/tammy-2d in the dream-girl repo (from main), NO merge (owner judges first). Staging path in repo: production/tammy-2d/ (alongside production/agent-studio, production/backgrounds, production/comp). The shared working tree is on industry-pullin with uncommitted work — do NOT touch it; stage via a throwaway worktree from origin/main.
+## Step 5 — Staging (DONE ~22:25 CT)
+Staged the full workdir to branch basebody/tammy-2d in the dream-girl repo (from origin/main f16e32d), NO merge (owner judges first). Staging path in repo: production/tammy-2d/ (alongside production/agent-studio, production/backgrounds, production/comp). Worktree at ~/workspace/_cast-basebodies-20261112/tammy-2d-repo (sibling-lane convention) — the shared working tree (industry-pullin, uncommitted work) was NOT touched. First /tmp worktree attempt failed ("Could not reset index file to revision 'HEAD'") — branch was created but the checkout was incomplete; cleaned up and re-created on the workspace filesystem, which worked.
+- Commit: a94537a "Tammy 2D bare-body + clothing pieces (Harmony cutout set)", pushed to origin/basebody/tammy-2d.
+- VERIFIED from origin (read-back): 84 files under production/tammy-2d/; PIECE-MANIFEST.json md5 fd8c502b29ff06891f487a0fddc2fad7, beach sheet md5 e2d059bb9f0308f21be2d93c26948b63, fit-dress md5 26483c268dd57ff49990b55f7f9e0cee — all match local.
+- NEXT STEP: report to the parent coordinator; owner judges the set on the branch. Still OWED (not forced): true bare turnaround (FRONT/3-4/SIDE/BACK) — only when a genuinely open route exists; Blender GP overlay + scaffold deferred (memory).
 
 ## Artifacts
 - pieces/ — 24 PNGs + MANIFEST-pieces-v1.json (md5 e884c729f0fd4890f058ffc156107ed0). All binary alpha (semi=0).
