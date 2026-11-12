@@ -1,0 +1,10 @@
+key,frame,shot,beat,unique_drawings
+K1,1,MS,wake/rest,1
+K2,48,MS,arm rising (early),1
+K3,96,MS,mid-arc,1
+K4,144,MS,point end,1
+K5,216,MS,hold/breath,1
+K6,336,MS,Stand forming,1
+K7,456,CU,notice (P-017),1
+K8,480,CU,end CU (P-017),1
+TOTAL,480,,REAL unique drawings in v4,8
