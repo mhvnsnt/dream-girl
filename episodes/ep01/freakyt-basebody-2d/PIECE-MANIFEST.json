@@ -1,0 +1,696 @@
+{
+ "character": "FREAKYT (based on TiaCorine; see CAST.md identity-conflict note \u2014 character name of record in CAST.md is TISAKOREAN per owner's word; this lane builds as FREAKYT per its brief \u2014 owner call owed)",
+ "method": "Harmony Cutout Method (docs/production/HARMONY-CUTOUT-METHOD.md)",
+ "model_sheet": "sheets/freakyt-sheet-v1-turnaround.webp (1920x1280, front/3-4/side/back, PuffCon outfit, own-eyes gate PASS)",
+ "base_pose": "clean neutral pose (T-pose, arms out, facing forward) \u2014 front view of sheet v1; pieces cut FROM it, placed ON it",
+ "draw_order_rule": "higher draw_order = more in front. HAIR_FRONT (30) is in front of EYES (23). Eyes sit on the face, underneath the hair that hangs over them.",
+ "pieces": [
+  {
+   "name": "hair_front",
+   "file": "pieces/everyday/hair_front.png",
+   "draw_order": 30,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.587,
+   "size_px": [
+    306,
+    440
+   ],
+   "box_px": [
+    72,
+    0,
+    378,
+    440
+   ],
+   "note": "Bob + bangs + 2 low braids, IN FRONT of the eyes where hair hangs over them."
+  },
+  {
+   "name": "head_face",
+   "file": "pieces/everyday/head_face.png",
+   "draw_order": 20,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.773,
+   "size_px": [
+    198,
+    231
+   ],
+   "box_px": [
+    126,
+    22,
+    324,
+    253
+   ],
+   "note": "WARNING: features BAKED IN (eyes/mouth from sheet v1). Use as the full head; do NOT mount the separate eye/mouth pieces on it (double features). A clean head base is owed with the bare-body set."
+  },
+  {
+   "name": "eye_L",
+   "file": "pieces/features/eye_L.png",
+   "draw_order": 23,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.755,
+   "size_px": [
+    197,
+    189
+   ],
+   "box_px": [
+    95,
+    80,
+    292,
+    269
+   ],
+   "note": "SWAP piece for a future clean head base only \u2014 not mounted on head_face."
+  },
+  {
+   "name": "eye_R",
+   "file": "pieces/features/eye_R.png",
+   "draw_order": 23,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.736,
+   "size_px": [
+    186,
+    189
+   ],
+   "box_px": [
+    294,
+    80,
+    480,
+    269
+   ],
+   "note": "SWAP piece for a future clean head base only \u2014 not mounted on head_face."
+  },
+  {
+   "name": "nose",
+   "file": "pieces/features/nose.png",
+   "draw_order": 22,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.918,
+   "size_px": [
+    94,
+    70
+   ],
+   "box_px": [
+    247,
+    186,
+    341,
+    256
+   ],
+   "note": "SWAP piece (44x44 tight crop) for a future clean head base only."
+  },
+  {
+   "name": "mouth_closed",
+   "file": "pieces/features/mouth_closed.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.998,
+   "size_px": [
+    237,
+    225
+   ],
+   "box_px": [
+    96,
+    179,
+    333,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync CLOSED. One mouth at a time \u2014 never two."
+  },
+  {
+   "name": "mouth_A",
+   "file": "pieces/features/mouth_A.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.972,
+   "size_px": [
+    237,
+    234
+   ],
+   "box_px": [
+    96,
+    170,
+    333,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync A."
+  },
+  {
+   "name": "mouth_E",
+   "file": "pieces/features/mouth_E.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.874,
+   "size_px": [
+    237,
+    234
+   ],
+   "box_px": [
+    96,
+    170,
+    333,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync E."
+  },
+  {
+   "name": "mouth_I",
+   "file": "pieces/features/mouth_I.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.873,
+   "size_px": [
+    232,
+    234
+   ],
+   "box_px": [
+    93,
+    170,
+    325,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync I."
+  },
+  {
+   "name": "mouth_O",
+   "file": "pieces/features/mouth_O.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 1.0,
+   "size_px": [
+    233,
+    234
+   ],
+   "box_px": [
+    96,
+    170,
+    329,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync O."
+  },
+  {
+   "name": "mouth_U",
+   "file": "pieces/features/mouth_U.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 1.0,
+   "size_px": [
+    231,
+    234
+   ],
+   "box_px": [
+    96,
+    170,
+    327,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync U."
+  },
+  {
+   "name": "mouth_grillz",
+   "file": "pieces/features/mouth_grillz.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.976,
+   "size_px": [
+    229,
+    234
+   ],
+   "box_px": [
+    96,
+    170,
+    325,
+    404
+   ],
+   "note": "SWAP mouth, GRILLZ smile \u2014 jeweled grillz teeth."
+  },
+  {
+   "name": "mouth_F",
+   "file": "pieces/features/mouth_F.png",
+   "draw_order": 25,
+   "peg": "head",
+   "pivot": "neck",
+   "alpha_opaque": 0.873,
+   "size_px": [
+    232,
+    234
+   ],
+   "box_px": [
+    93,
+    170,
+    325,
+    404
+   ],
+   "note": "SWAP mouth, lip-sync F."
+  },
+  {
+   "name": "torso_polo",
+   "file": "pieces/everyday/torso_polo.png",
+   "draw_order": 10,
+   "peg": "spine",
+   "pivot": "pelvis",
+   "alpha_opaque": 0.716,
+   "size_px": [
+    279,
+    275
+   ],
+   "box_px": [
+    85,
+    242,
+    364,
+    517
+   ],
+   "note": "Everyday outfit of record (PuffCon): turquoise fitted polo."
+  },
+  {
+   "name": "arm_upper_L",
+   "file": "pieces/everyday/arm_upper_L.png",
+   "draw_order": 12,
+   "peg": "shoulder.L",
+   "pivot": "shoulder.L",
+   "alpha_opaque": 0.194,
+   "size_px": [
+    103,
+    198
+   ],
+   "box_px": [
+    0,
+    264,
+    103,
+    462
+   ]
+  },
+  {
+   "name": "forearm_L",
+   "file": "pieces/everyday/forearm_L.png",
+   "draw_order": 12,
+   "peg": "elbow.L",
+   "pivot": "elbow.L",
+   "alpha_opaque": 0.402,
+   "size_px": [
+    99,
+    121
+   ],
+   "box_px": [
+    0,
+    440,
+    99,
+    561
+   ],
+   "note": "Bare skin (tattooed) \u2014 shared across outfits."
+  },
+  {
+   "name": "hand_L",
+   "file": "pieces/everyday/hand_L.png",
+   "draw_order": 13,
+   "peg": "hand.L",
+   "pivot": "wrist.L",
+   "alpha_opaque": 0.31,
+   "size_px": [
+    90,
+    99
+   ],
+   "box_px": [
+    0,
+    528,
+    90,
+    627
+   ],
+   "note": "Bare skin, long dark stiletto nails."
+  },
+  {
+   "name": "arm_upper_R",
+   "file": "pieces/everyday/arm_upper_R.png",
+   "draw_order": 12,
+   "peg": "shoulder.R",
+   "pivot": "shoulder.R",
+   "alpha_opaque": 0.175,
+   "size_px": [
+    104,
+    198
+   ],
+   "box_px": [
+    346,
+    264,
+    450,
+    462
+   ]
+  },
+  {
+   "name": "forearm_R",
+   "file": "pieces/everyday/forearm_R.png",
+   "draw_order": 12,
+   "peg": "elbow.R",
+   "pivot": "elbow.R",
+   "alpha_opaque": 0.396,
+   "size_px": [
+    99,
+    121
+   ],
+   "box_px": [
+    351,
+    440,
+    450,
+    561
+   ],
+   "note": "Bare skin (tattooed) \u2014 shared across outfits."
+  },
+  {
+   "name": "hand_R",
+   "file": "pieces/everyday/hand_R.png",
+   "draw_order": 13,
+   "peg": "hand.R",
+   "pivot": "wrist.R",
+   "alpha_opaque": 0.31,
+   "size_px": [
+    90,
+    99
+   ],
+   "box_px": [
+    360,
+    528,
+    450,
+    627
+   ],
+   "note": "Bare skin, long dark stiletto nails."
+  },
+  {
+   "name": "belt_buckle",
+   "file": "pieces/everyday/belt_buckle.png",
+   "draw_order": 16,
+   "peg": "spine",
+   "pivot": "pelvis",
+   "alpha_opaque": 0.576,
+   "size_px": [
+    315,
+    88
+   ],
+   "box_px": [
+    67,
+    462,
+    382,
+    550
+   ],
+   "note": "PROP/clothing: white studded FREAKYT belt + Janae resin cartoon buckle. Separate piece, swappable \u2014 not baked into torso or jeans."
+  },
+  {
+   "name": "leg_L_jeans",
+   "file": "pieces/everyday/leg_L_jeans.png",
+   "draw_order": 14,
+   "peg": "thigh.L",
+   "pivot": "hip.L",
+   "alpha_opaque": 0.717,
+   "size_px": [
+    153,
+    429
+   ],
+   "box_px": [
+    72,
+    506,
+    225,
+    935
+   ],
+   "note": "Everyday: dark baggy jeans, left leg."
+  },
+  {
+   "name": "leg_R_jeans",
+   "file": "pieces/everyday/leg_R_jeans.png",
+   "draw_order": 14,
+   "peg": "thigh.R",
+   "pivot": "hip.R",
+   "alpha_opaque": 0.714,
+   "size_px": [
+    153,
+    429
+   ],
+   "box_px": [
+    225,
+    506,
+    378,
+    935
+   ],
+   "note": "Everyday: dark baggy jeans, right leg."
+  },
+  {
+   "name": "boot_L",
+   "file": "pieces/everyday/boot_L.png",
+   "draw_order": 15,
+   "peg": "foot.L",
+   "pivot": "ankle.L",
+   "alpha_opaque": 0.421,
+   "size_px": [
+    153,
+    176
+   ],
+   "box_px": [
+    72,
+    891,
+    225,
+    1067
+   ],
+   "note": "Tan boots."
+  },
+  {
+   "name": "boot_R",
+   "file": "pieces/everyday/boot_R.png",
+   "draw_order": 15,
+   "peg": "foot.R",
+   "pivot": "ankle.R",
+   "alpha_opaque": 0.421,
+   "size_px": [
+    153,
+    176
+   ],
+   "box_px": [
+    225,
+    891,
+    378,
+    1067
+   ],
+   "note": "Tan boots."
+  },
+  {
+   "name": "tee_oversized",
+   "file": "pieces/relaxed/tee_oversized.png",
+   "draw_order": 10,
+   "peg": "spine",
+   "pivot": "pelvis",
+   "alpha_opaque": 0.776,
+   "size_px": [
+    304,
+    347
+   ],
+   "box_px": [
+    71,
+    252,
+    375,
+    599
+   ],
+   "note": "Relaxed/home: oversized pink star-graphic tee."
+  },
+  {
+   "name": "shorts_sweat",
+   "file": "pieces/relaxed/shorts_sweat.png",
+   "draw_order": 14,
+   "peg": "thigh.L",
+   "pivot": "hip.L",
+   "alpha_opaque": 0.723,
+   "size_px": [
+    312,
+    206
+   ],
+   "box_px": [
+    67,
+    556,
+    379,
+    762
+   ],
+   "note": "Relaxed/home: grey sweat shorts."
+  },
+  {
+   "name": "leg_skin_L",
+   "file": "pieces/relaxed/leg_skin_L.png",
+   "draw_order": 14,
+   "peg": "thigh.L",
+   "pivot": "hip.L",
+   "alpha_opaque": 0.685,
+   "size_px": [
+    98,
+    163
+   ],
+   "box_px": [
+    89,
+    740,
+    187,
+    903
+   ],
+   "note": "Bare lower leg cut from the relaxed sheet (skin drawn there) \u2014 first bare-skin leg pieces; bare thighs/torso still owed with the bare body."
+  },
+  {
+   "name": "leg_skin_R",
+   "file": "pieces/relaxed/leg_skin_R.png",
+   "draw_order": 14,
+   "peg": "thigh.R",
+   "pivot": "hip.R",
+   "alpha_opaque": 0.69,
+   "size_px": [
+    98,
+    163
+   ],
+   "box_px": [
+    259,
+    740,
+    357,
+    903
+   ],
+   "note": "Bare lower leg cut from the relaxed sheet."
+  },
+  {
+   "name": "sock_L",
+   "file": "pieces/relaxed/sock_L.png",
+   "draw_order": 15,
+   "peg": "foot.L",
+   "pivot": "ankle.L",
+   "alpha_opaque": 0.57,
+   "size_px": [
+    89,
+    184
+   ],
+   "box_px": [
+    71,
+    871,
+    160,
+    1055
+   ],
+   "note": "Fluffy white crew sock."
+  },
+  {
+   "name": "sock_R",
+   "file": "pieces/relaxed/sock_R.png",
+   "draw_order": 15,
+   "peg": "foot.R",
+   "pivot": "ankle.R",
+   "alpha_opaque": 0.451,
+   "size_px": [
+    98,
+    184
+   ],
+   "box_px": [
+    277,
+    871,
+    375,
+    1055
+   ],
+   "note": "Fluffy white crew sock."
+  }
+ ],
+ "unused_pieces": [
+  {
+   "file": "pieces/features/brow_L.png",
+   "problem": "NOT CUT \u2014 in this style brows are thin strokes under the bangs; v1 fraction cut was pure hair. Eye pieces include the brow line. Dropped, not faked."
+  },
+  {
+   "file": "pieces/features/brow_R.png",
+   "problem": "NOT CUT \u2014 same as brow_L."
+  },
+  {
+   "file": "pieces/features/nose-v1.png",
+   "problem": "v1 fraction cut was a 94x70 strip mostly empty skin with eye corners; superseded by the 44x44 tight crop (nose.png)."
+  },
+  {
+   "file": "pieces/features/mouth_*-v1.png",
+   "problem": "v1 fraction cuts: O/U/grillz/F caught the nose, not the mouth. Superseded by detection-based v2 cuts."
+  },
+  {
+   "file": "pieces/everyday/*-v1.png",
+   "problem": "v1 fraction cuts (arm/hand boxes below the real hands, socks keyed out by threshold 22). Superseded by v2 measured cuts."
+  }
+ ],
+ "assembly_check": {
+  "compared_against": "model sheet / turnaround front view (sheets/freakyt-sheet-v1-turnaround.webp, front panel)",
+  "front_render": "assembly/assembly-front-v1.png",
+  "three_quarter_render": "",
+  "stand_render": "",
+  "result": "PASS (front only)",
+  "defects_found": [
+   "v1: forearm/hand boxes empty (fractions guessed wrong) + socks keyed out \u2014 FIXED in v2 by grid-measured fractions + per-sheet thresholds (everyday 22 / relaxed 16).",
+   "v1 composite: 1-2px frame-line sliver at the right edge of R arm pieces \u2014 FIXED by trimming 3px of alpha from arm_upper_R/forearm_R/hand_R, re-composited.",
+   "NOT CHECKED: 3/4 view assembly \u2014 pieces are front-view cuts only; 3/4 + side + back cuts are follow-up work."
+  ]
+ },
+ "pivots_px_front_panel_450x1104": {
+  "neck": [
+   225,
+   243
+  ],
+  "shoulder.L": [
+   75,
+   276
+  ],
+  "shoulder.R": [
+   375,
+   276
+  ],
+  "elbow.L": [
+   60,
+   442
+  ],
+  "elbow.R": [
+   390,
+   442
+  ],
+  "wrist.L": [
+   55,
+   552
+  ],
+  "wrist.R": [
+   395,
+   552
+  ],
+  "pelvis": [
+   225,
+   519
+  ],
+  "hip.L": [
+   150,
+   519
+  ],
+  "hip.R": [
+   300,
+   519
+  ],
+  "knee.L": [
+   140,
+   751
+  ],
+  "knee.R": [
+   310,
+   751
+  ],
+  "ankle.L": [
+   140,
+   905
+  ],
+  "ankle.R": [
+   310,
+   905
+  ]
+ },
+ "blender_scaffold": "OWED \u2014 no Blender binary on this VM (~/workspace/tools/blender/ deleted with the 2026-10-31 tools archive; pull-back needed). No .blend, no GP overlay object, no pegs built. Scaffold command ready: harmony_cutout_setup.py in ~/workspace/_harmony-cutout-method-20261112/scripts/ (run headless with xvfb-run once Blender is back). Overlay exists as 2D grid traces: overlay/grid-*.png.",
+ "owed": [
+  "Bare-body T-pose sheet (front/3-4/side/back) + bare-body pieces (torso, thighs, bare feet) \u2014 BLOCKED: Gemini 403 (credential, custom.google-gemini reconnect owed); built-in generator not re-attempted (same refused request as Janae 2026-11-11); AI Horde has no generation client on disk.",
+  "Less-clothes outfit sheet \u2014 media pipeline integrity_check_failed; not retried anywhere.",
+  "Swimwear outfit sheet \u2014 media pipeline integrity_check_failed; not retried anywhere.",
+  "3/4 + side + back piece cuts (front only in v1).",
+  "Blender scaffold (.blend + GP overlay + pegs + hierarchy) \u2014 no Blender binary."
+ ]
+}

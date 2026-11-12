@@ -1,0 +1,446 @@
+{
+ "everyday": [
+  {
+   "file": "pieces/everyday/hair_front.png",
+   "size": [
+    306,
+    440
+   ],
+   "alpha0": 44707,
+   "alpha255": 78991,
+   "alpha_mid": 10942,
+   "box_frac": [
+    0.16,
+    0.0,
+    0.84,
+    0.4
+   ],
+   "box_px": [
+    72,
+    0,
+    378,
+    440
+   ]
+  },
+  {
+   "file": "pieces/everyday/head_face.png",
+   "size": [
+    198,
+    231
+   ],
+   "alpha0": 6705,
+   "alpha255": 35333,
+   "alpha_mid": 3700,
+   "box_frac": [
+    0.28,
+    0.02,
+    0.72,
+    0.23
+   ],
+   "box_px": [
+    126,
+    22,
+    324,
+    253
+   ]
+  },
+  {
+   "file": "pieces/everyday/torso_polo.png",
+   "size": [
+    279,
+    275
+   ],
+   "alpha0": 13971,
+   "alpha255": 54956,
+   "alpha_mid": 7798,
+   "box_frac": [
+    0.19,
+    0.22,
+    0.81,
+    0.47
+   ],
+   "box_px": [
+    85,
+    242,
+    364,
+    517
+   ]
+  },
+  {
+   "file": "pieces/everyday/arm_upper_L.png",
+   "size": [
+    103,
+    198
+   ],
+   "alpha0": 15394,
+   "alpha255": 3958,
+   "alpha_mid": 1042,
+   "box_frac": [
+    0.0,
+    0.24,
+    0.23,
+    0.42
+   ],
+   "box_px": [
+    0,
+    264,
+    103,
+    462
+   ]
+  },
+  {
+   "file": "pieces/everyday/forearm_L.png",
+   "size": [
+    99,
+    121
+   ],
+   "alpha0": 5782,
+   "alpha255": 4813,
+   "alpha_mid": 1384,
+   "box_frac": [
+    0.0,
+    0.4,
+    0.22,
+    0.51
+   ],
+   "box_px": [
+    0,
+    440,
+    99,
+    561
+   ]
+  },
+  {
+   "file": "pieces/everyday/hand_L.png",
+   "size": [
+    90,
+    99
+   ],
+   "alpha0": 4638,
+   "alpha255": 2760,
+   "alpha_mid": 1512,
+   "box_frac": [
+    0.0,
+    0.48,
+    0.2,
+    0.57
+   ],
+   "box_px": [
+    0,
+    528,
+    90,
+    627
+   ]
+  },
+  {
+   "file": "pieces/everyday/arm_upper_R.png",
+   "size": [
+    104,
+    198
+   ],
+   "alpha0": 14887,
+   "alpha255": 3598,
+   "alpha_mid": 2107,
+   "box_frac": [
+    0.77,
+    0.24,
+    1.0,
+    0.42
+   ],
+   "box_px": [
+    346,
+    264,
+    450,
+    462
+   ]
+  },
+  {
+   "file": "pieces/everyday/forearm_R.png",
+   "size": [
+    99,
+    121
+   ],
+   "alpha0": 5231,
+   "alpha255": 4740,
+   "alpha_mid": 2008,
+   "box_frac": [
+    0.78,
+    0.4,
+    1.0,
+    0.51
+   ],
+   "box_px": [
+    351,
+    440,
+    450,
+    561
+   ]
+  },
+  {
+   "file": "pieces/everyday/hand_R.png",
+   "size": [
+    90,
+    99
+   ],
+   "alpha0": 4115,
+   "alpha255": 2765,
+   "alpha_mid": 2030,
+   "box_frac": [
+    0.8,
+    0.48,
+    1.0,
+    0.57
+   ],
+   "box_px": [
+    360,
+    528,
+    450,
+    627
+   ]
+  },
+  {
+   "file": "pieces/everyday/belt_buckle.png",
+   "size": [
+    315,
+    88
+   ],
+   "alpha0": 7436,
+   "alpha255": 15959,
+   "alpha_mid": 4325,
+   "box_frac": [
+    0.15,
+    0.42,
+    0.85,
+    0.5
+   ],
+   "box_px": [
+    67,
+    462,
+    382,
+    550
+   ]
+  },
+  {
+   "file": "pieces/everyday/leg_L_jeans.png",
+   "size": [
+    153,
+    429
+   ],
+   "alpha0": 13482,
+   "alpha255": 47080,
+   "alpha_mid": 5075,
+   "box_frac": [
+    0.16,
+    0.46,
+    0.5,
+    0.85
+   ],
+   "box_px": [
+    72,
+    506,
+    225,
+    935
+   ]
+  },
+  {
+   "file": "pieces/everyday/leg_R_jeans.png",
+   "size": [
+    153,
+    429
+   ],
+   "alpha0": 13852,
+   "alpha255": 46873,
+   "alpha_mid": 4912,
+   "box_frac": [
+    0.5,
+    0.46,
+    0.84,
+    0.85
+   ],
+   "box_px": [
+    225,
+    506,
+    378,
+    935
+   ]
+  },
+  {
+   "file": "pieces/everyday/boot_L.png",
+   "size": [
+    153,
+    176
+   ],
+   "alpha0": 12183,
+   "alpha255": 11344,
+   "alpha_mid": 3401,
+   "box_frac": [
+    0.16,
+    0.81,
+    0.5,
+    0.97
+   ],
+   "box_px": [
+    72,
+    891,
+    225,
+    1067
+   ]
+  },
+  {
+   "file": "pieces/everyday/boot_R.png",
+   "size": [
+    153,
+    176
+   ],
+   "alpha0": 12021,
+   "alpha255": 11339,
+   "alpha_mid": 3568,
+   "box_frac": [
+    0.5,
+    0.81,
+    0.84,
+    0.97
+   ],
+   "box_px": [
+    225,
+    891,
+    378,
+    1067
+   ]
+  }
+ ],
+ "relaxed": [
+  {
+   "file": "pieces/relaxed/tee_oversized.png",
+   "size": [
+    304,
+    347
+   ],
+   "alpha0": 14722,
+   "alpha255": 81847,
+   "alpha_mid": 8919,
+   "box_frac": [
+    0.16,
+    0.22,
+    0.84,
+    0.54
+   ],
+   "box_px": [
+    71,
+    252,
+    375,
+    599
+   ]
+  },
+  {
+   "file": "pieces/relaxed/shorts_sweat.png",
+   "size": [
+    312,
+    206
+   ],
+   "alpha0": 13569,
+   "alpha255": 46450,
+   "alpha_mid": 4253,
+   "box_frac": [
+    0.15,
+    0.5,
+    0.85,
+    0.69
+   ],
+   "box_px": [
+    67,
+    556,
+    379,
+    762
+   ]
+  },
+  {
+   "file": "pieces/relaxed/leg_skin_L.png",
+   "size": [
+    98,
+    163
+   ],
+   "alpha0": 2917,
+   "alpha255": 10942,
+   "alpha_mid": 2115,
+   "box_frac": [
+    0.2,
+    0.67,
+    0.42,
+    0.82
+   ],
+   "box_px": [
+    89,
+    740,
+    187,
+    903
+   ]
+  },
+  {
+   "file": "pieces/relaxed/leg_skin_R.png",
+   "size": [
+    98,
+    163
+   ],
+   "alpha0": 2893,
+   "alpha255": 11015,
+   "alpha_mid": 2066,
+   "box_frac": [
+    0.58,
+    0.67,
+    0.8,
+    0.82
+   ],
+   "box_px": [
+    259,
+    740,
+    357,
+    903
+   ]
+  },
+  {
+   "file": "pieces/relaxed/sock_L.png",
+   "size": [
+    89,
+    184
+   ],
+   "alpha0": 4433,
+   "alpha255": 9338,
+   "alpha_mid": 2605,
+   "box_frac": [
+    0.16,
+    0.79,
+    0.36,
+    0.96
+   ],
+   "box_px": [
+    71,
+    871,
+    160,
+    1055
+   ]
+  },
+  {
+   "file": "pieces/relaxed/sock_R.png",
+   "size": [
+    98,
+    184
+   ],
+   "alpha0": 4684,
+   "alpha255": 8126,
+   "alpha_mid": 5222,
+   "box_frac": [
+    0.62,
+    0.79,
+    0.84,
+    0.96
+   ],
+   "box_px": [
+    277,
+    871,
+    375,
+    1055
+   ]
+  }
+ ]
+}

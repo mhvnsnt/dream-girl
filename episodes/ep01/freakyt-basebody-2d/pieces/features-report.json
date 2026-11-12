@@ -1,0 +1,156 @@
+{
+ "eye_L": {
+  "file": "pieces/features/eye_L.png",
+  "size": [
+   197,
+   189
+  ],
+  "alpha255": 28100,
+  "box_px": [
+   95,
+   80,
+   292,
+   269
+  ]
+ },
+ "eye_R": {
+  "file": "pieces/features/eye_R.png",
+  "size": [
+   186,
+   189
+  ],
+  "alpha255": 25871,
+  "box_px": [
+   294,
+   80,
+   480,
+   269
+  ]
+ },
+ "nose": {
+  "file": "pieces/features/nose.png",
+  "size": [
+   94,
+   70
+  ],
+  "alpha255": 6042,
+  "box_px": [
+   247,
+   186,
+   341,
+   256
+  ]
+ },
+ "mouth_closed": {
+  "file": "pieces/features/mouth_closed.png",
+  "size": [
+   237,
+   225
+  ],
+  "alpha255": 53209,
+  "box_px": [
+   96,
+   179,
+   333,
+   404
+  ]
+ },
+ "mouth_A": {
+  "file": "pieces/features/mouth_A.png",
+  "size": [
+   237,
+   234
+  ],
+  "alpha255": 53893,
+  "box_px": [
+   96,
+   170,
+   333,
+   404
+  ]
+ },
+ "mouth_E": {
+  "file": "pieces/features/mouth_E.png",
+  "size": [
+   237,
+   234
+  ],
+  "alpha255": 48492,
+  "box_px": [
+   96,
+   170,
+   333,
+   404
+  ]
+ },
+ "mouth_I": {
+  "file": "pieces/features/mouth_I.png",
+  "size": [
+   232,
+   234
+  ],
+  "alpha255": 47419,
+  "box_px": [
+   93,
+   170,
+   325,
+   404
+  ]
+ },
+ "mouth_O": {
+  "file": "pieces/features/mouth_O.png",
+  "size": [
+   233,
+   234
+  ],
+  "alpha255": 54522,
+  "box_px": [
+   96,
+   170,
+   329,
+   404
+  ]
+ },
+ "mouth_U": {
+  "file": "pieces/features/mouth_U.png",
+  "size": [
+   231,
+   234
+  ],
+  "alpha255": 54054,
+  "box_px": [
+   96,
+   170,
+   327,
+   404
+  ]
+ },
+ "mouth_grillz": {
+  "file": "pieces/features/mouth_grillz.png",
+  "size": [
+   229,
+   234
+  ],
+  "alpha255": 52287,
+  "box_px": [
+   96,
+   170,
+   325,
+   404
+  ]
+ },
+ "mouth_F": {
+  "file": "pieces/features/mouth_F.png",
+  "size": [
+   232,
+   234
+  ],
+  "alpha255": 47398,
+  "box_px": [
+   93,
+   170,
+   325,
+   404
+  ]
+ }
+}
