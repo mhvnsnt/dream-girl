@@ -1,0 +1,439 @@
+{
+ "character": "Boochie Boo",
+ "lane": "boochie-2d",
+ "date": "2026-11-12",
+ "branch": "basebody/boochie-2d (NO merge - owner judges first)",
+ "current_pieces": {
+  "boochie_relaxed_shorts_back-v3.png": {
+   "file": "clothing/relaxed/boochie_relaxed_shorts_back-v3.png",
+   "size": [
+    191,
+    99
+   ],
+   "mode": "RGBA",
+   "bytes": 30208,
+   "sha256": "d97789fcd43b5d96",
+   "opaque_px": 16262,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_relaxed_shorts_front-v3.png": {
+   "file": "clothing/relaxed/boochie_relaxed_shorts_front-v3.png",
+   "size": [
+    247,
+    128
+   ],
+   "mode": "RGBA",
+   "bytes": 49604,
+   "sha256": "0d09569fb96c7b43",
+   "opaque_px": 26415,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_relaxed_slides_front-v3.png": {
+   "file": "clothing/relaxed/boochie_relaxed_slides_front-v3.png",
+   "size": [
+    462,
+    80
+   ],
+   "mode": "RGBA",
+   "bytes": 39660,
+   "sha256": "1bb0f906a59b98b7",
+   "opaque_px": 8863,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_relaxed_tee_back-v3.png": {
+   "file": "clothing/relaxed/boochie_relaxed_tee_back-v3.png",
+   "size": [
+    243,
+    276
+   ],
+   "mode": "RGBA",
+   "bytes": 97740,
+   "sha256": "5e40b3f9ed8267ef",
+   "opaque_px": 48088,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_relaxed_tee_front-v3.png": {
+   "file": "clothing/relaxed/boochie_relaxed_tee_front-v3.png",
+   "size": [
+    299,
+    337
+   ],
+   "mode": "RGBA",
+   "bytes": 156940,
+   "sha256": "e20ba91d73e3b549",
+   "opaque_px": 72421,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_swim_trunks_front-v3.png": {
+   "file": "clothing/swim/boochie_swim_trunks_front-v3.png",
+   "size": [
+    314,
+    214
+   ],
+   "mode": "RGBA",
+   "bytes": 139031,
+   "sha256": "6afb60bf3698e4e1",
+   "opaque_px": 38075,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  },
+  "boochie_swim_trunks_side-v3.png": {
+   "file": "clothing/swim/boochie_swim_trunks_side-v3.png",
+   "size": [
+    170,
+    219
+   ],
+   "mode": "RGBA",
+   "bytes": 78582,
+   "sha256": "cba981e8040086bf",
+   "opaque_px": 22377,
+   "alpha_extrema": [
+    0,
+    255
+   ]
+  }
+ },
+ "everyday_pieces": {
+  "DG_BOOCHIE_FRONT_JACKET_L_FRONT": {
+   "file": "clothing/everyday/dg_boochie_front_jacket_l_front-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    47,
+    271
+   ],
+   "offset": [
+    168,
+    275
+   ],
+   "opaque_px": 11924,
+   "sha256": "35a084193453dbe7",
+   "bytes": 25611
+  },
+  "DG_BOOCHIE_FRONT_JACKET_R_FRONT": {
+   "file": "clothing/everyday/dg_boochie_front_jacket_r_front-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    47,
+    271
+   ],
+   "offset": [
+    256,
+    275
+   ],
+   "opaque_px": 11653,
+   "sha256": "3bece98c866bb51c",
+   "bytes": 22794
+  },
+  "DG_BOOCHIE_FRONT_CHAINS": {
+   "file": "clothing/everyday/dg_boochie_front_chains-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_CHAINS.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    66,
+    82
+   ],
+   "offset": [
+    217,
+    209
+   ],
+   "opaque_px": 884,
+   "sha256": "dac97ddf497f94bc",
+   "bytes": 6123
+  },
+  "DG_BOOCHIE_FRONT_GLASSES": {
+   "file": "clothing/everyday/dg_boochie_front_glasses-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_GLASSES.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    99,
+    40
+   ],
+   "offset": [
+    192,
+    136
+   ],
+   "opaque_px": 1409,
+   "sha256": "9593b3ef21cca1a5",
+   "bytes": 9013
+  },
+  "DG_BOOCHIE_FRONT_SHOE_L": {
+   "file": "clothing/everyday/dg_boochie_front_shoe_l-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    107,
+    59
+   ],
+   "offset": [
+    82,
+    792
+   ],
+   "opaque_px": 5036,
+   "sha256": "3cce76f2ac4e0154",
+   "bytes": 14569
+  },
+  "DG_BOOCHIE_FRONT_SHOE_R": {
+   "file": "clothing/everyday/dg_boochie_front_shoe_r-v1.png",
+   "view": "FRONT",
+   "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    107,
+    59
+   ],
+   "offset": [
+    278,
+    792
+   ],
+   "opaque_px": 5074,
+   "sha256": "f04ea9b279e93f75",
+   "bytes": 14564
+  },
+  "DG_BOOCHIE_BACK_JACKET_L_FRONT": {
+   "file": "clothing/everyday/dg_boochie_back_jacket_l_front-v1.png",
+   "view": "BACK",
+   "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    47,
+    234
+   ],
+   "offset": [
+    160,
+    225
+   ],
+   "opaque_px": 10062,
+   "sha256": "13dfa0e77d54dde7",
+   "bytes": 27643
+  },
+  "DG_BOOCHIE_BACK_JACKET_R_FRONT": {
+   "file": "clothing/everyday/dg_boochie_back_jacket_r_front-v1.png",
+   "view": "BACK",
+   "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    47,
+    234
+   ],
+   "offset": [
+    248,
+    225
+   ],
+   "opaque_px": 10062,
+   "sha256": "e18e5f5bd907b02a",
+   "bytes": 29466
+  },
+  "DG_BOOCHIE_BACK_SHOE_L": {
+   "file": "clothing/everyday/dg_boochie_back_shoe_l-v1.png",
+   "view": "BACK",
+   "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    59,
+    51
+   ],
+   "offset": [
+    117,
+    646
+   ],
+   "opaque_px": 2674,
+   "sha256": "ef3a495fc67c06d8",
+   "bytes": 7624
+  },
+  "DG_BOOCHIE_BACK_SHOE_R": {
+   "file": "clothing/everyday/dg_boochie_back_shoe_r-v1.png",
+   "view": "BACK",
+   "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    73,
+    50
+   ],
+   "offset": [
+    270,
+    646
+   ],
+   "opaque_px": 3094,
+   "sha256": "39b48cbf3fa7bd00",
+   "bytes": 8988
+  },
+  "DG_BOOCHIE_TQ_JACKET_L_FRONT": {
+   "file": "clothing/everyday/dg_boochie_tq_jacket_l_front-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    88,
+    400
+   ],
+   "offset": [
+    242,
+    461
+   ],
+   "opaque_px": 29263,
+   "sha256": "d3c8ebde7f8ea296",
+   "bytes": 71654
+  },
+  "DG_BOOCHIE_TQ_JACKET_R_FRONT": {
+   "file": "clothing/everyday/dg_boochie_tq_jacket_r_front-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    131,
+    451
+   ],
+   "offset": [
+    700,
+    420
+   ],
+   "opaque_px": 48941,
+   "sha256": "fd3a8ed38ec4a44a",
+   "bytes": 126513
+  },
+  "DG_BOOCHIE_TQ_CHAINS": {
+   "file": "clothing/everyday/dg_boochie_tq_chains-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_CHAINS.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    66,
+    82
+   ],
+   "offset": [
+    454,
+    381
+   ],
+   "opaque_px": 884,
+   "sha256": "dac97ddf497f94bc",
+   "bytes": 6123
+  },
+  "DG_BOOCHIE_TQ_GLASSES": {
+   "file": "clothing/everyday/dg_boochie_tq_glasses-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_GLASSES.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    200,
+    65
+   ],
+   "offset": [
+    420,
+    210
+   ],
+   "opaque_px": 7508,
+   "sha256": "27ad8e88296dccb2",
+   "bytes": 9026
+  },
+  "DG_BOOCHIE_TQ_SHOE_L": {
+   "file": "clothing/everyday/dg_boochie_tq_shoe_l-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    194,
+    48
+   ],
+   "offset": [
+    150,
+    1720
+   ],
+   "opaque_px": 6109,
+   "sha256": "bbead372e9e15770",
+   "bytes": 14744
+  },
+  "DG_BOOCHIE_TQ_SHOE_R": {
+   "file": "clothing/everyday/dg_boochie_tq_shoe_r-v1.png",
+   "view": "TQ",
+   "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    169,
+    163
+   ],
+   "offset": [
+    992,
+    1740
+   ],
+   "opaque_px": 22434,
+   "sha256": "e69c2a06101963ff",
+   "bytes": 54793
+  },
+  "DG_BOOCHIE_KATANA_PROP": {
+   "file": "clothing/everyday/dg_boochie_katana_prop-v1.png",
+   "view": "KATANA",
+   "source": "episodes/ep01/boochie-puppet/pieces/KATANA/DG_BOOCHIE_KATANA_PROP.png (v3 puppet, merge 7d5c0509)",
+   "size": [
+    108,
+    95
+   ],
+   "offset": [
+    82,
+    39
+   ],
+   "opaque_px": 3530,
+   "sha256": "8f698ce60fdae720",
+   "bytes": 14059
+  }
+ },
+ "unused_pieces": {
+  "clothing/relaxed/*-v1.png + clothing/swim/*-v1.png": "superseded by v2 (legacy skin rule; limbs attached, no trims)",
+  "clothing/relaxed/*-v2.png + clothing/swim/*-v2.png": "superseded by v3 (k-means skin; shorts legs still attached)",
+  "clothing/swim/boochie_swim_trunks_front-v4.png": "BROKEN CUT - th-75 trim cut mid-pattern (189x80, opaque 5488); trunks lower half is mostly white clouds so strict-dark trim fails. Keep v3.",
+  "clothing/swim/boochie_swim_trunks_side-v4.png": "unreviewed duplicate of v3 (14px shorter); v3 stands.",
+  "clothing/*/*-v4.png (tee/shorts/slides)": "byte-identical to v3; v3 stands as the reviewed set."
+ },
+ "assembly": {
+  "boochie-v3-reassembled-front-v1.png": "PASS - coherent, matches v1 body sheet front. Minor: mohawk hard vertical cut on left edge.",
+  "boochie-v3-reassembled-back-v1.png": "PASS - coherent, matches v1 back view. Minor: thin vertical stray line above hair.",
+  "boochie-v3-reassembled-tq-v1.png": "FAIL - TQ eyes/mouth/brows land on the hair/cheek (~90-120px too high, ~60px too far right vs cutout-boochie.png); skin-tone backing rectangles visible; white occlusion over chin. NOT gated; needs Blender + DG_BOOCHIE_PUPPET.blend to resolve.",
+  "draw_order_back_to_front": [
+   "BODYCOMP",
+   "LEG",
+   "SHOE",
+   "ARM",
+   "HAND",
+   "NECK",
+   "HEAD_BASE",
+   "EAR",
+   "EYES_STD",
+   "BROW",
+   "MOUTH_01",
+   "GLASSES",
+   "JACKET",
+   "CHAINS",
+   "MOHAWK"
+  ],
+  "v3_manifest_sha256_note": "manifest truncated sha256 values do NOT reproduce from files on disk (all 112 differ); sizes + alpha + visual tiling verify. Recorded discrepancy, not treated as corruption."
+ },
+ "known_impurities": [
+  "Tee pieces (front/back v3) carry the forearms + hands at the sides: pale/highlight skin merges with white fabric in k-means (B&W manga skin is mostly uncolored paper + hatch). True separation needs a segmentation model (SAM) or the bare base.",
+  "Trunks pieces (front/side v3) carry forearms/hands at the sides and bare thighs below the hem (same pale-skin cause; width/th-75 trims fail: thighs are wide and the lower trunks pattern is mostly white clouds).",
+  "Tee front carries the layered chains + cross at the collar (accessory baked into the garment cut, minor).",
+  "Slides carry thin red ground-shadow streaks under each slide (minor).",
+  "Shorts front carries fingertip slivers at the top corners (hands at waist level, minor).",
+  "Generated sheets print HEIGHT: 6ft1in - generator-invented, NOT canon (same as v1 sheet). Never reproduce as canon.",
+  "Swimwear sheet torso reads slightly more muscular than the v1 slim/lean build (generator drift, minor)."
+ ],
+ "owed": [
+  "TRUE BARE TURNAROUND (front/3-4/side/back T-pose) - built-in generator refused (integrity_check_failed, 2026-11-12); NOT re-attempted per instruction. Only via a genuinely open route (owner Argon/Gemini run or future unblocked route).",
+  "Bare-body Harmony pieces (hands/forearms/biceps/torso/head/eyes/mouth/hair/ears/legs/feet) - owed on the bare base.",
+  "Shirtless-outside look (= bare torso piece) - owed with the bare base.",
+  "Everyday hoodie / cargo pants / crossbody pouch as SEPARATE pieces - v3 BODYCOMP bakes them into one composite; re-cut owed once the bare base exists.",
+  "Grease Pencil overlay FIRST + pegs + hierarchy + pivots + harmony_cutout_audit.py run - NO Blender on this VM (tools/ archived 2026-10-31); deferred to a Blender lane.",
+  "TQ view resolution (see assembly FAIL) - needs Blender + the .blend."
+ ],
+ "sheets": {
+  "boochie-outfit-everyday-v1.png": "composite of reassembled FRONT + BACK (v3 puppet). 1200x1080.",
+  "media-generation-boochie-outfit-relaxed-home-v1-*.webp": "generated relaxed/home sheet (front + back + tee/shorts/slides detail panels). 1920x1280.",
+  "media-generation-boochie-outfit-swimwear-v1-*.webp": "generated swimwear sheet (front + side + trunks detail panel). 1920x1280."
+ }
+}

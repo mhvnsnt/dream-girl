@@ -1,0 +1,274 @@
+{
+ "DG_BOOCHIE_FRONT_JACKET_L_FRONT": {
+  "file": "clothing/everyday/dg_boochie_front_jacket_l_front-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   47,
+   271
+  ],
+  "offset": [
+   168,
+   275
+  ],
+  "opaque_px": 11924,
+  "sha256": "35a084193453dbe7",
+  "bytes": 25611
+ },
+ "DG_BOOCHIE_FRONT_JACKET_R_FRONT": {
+  "file": "clothing/everyday/dg_boochie_front_jacket_r_front-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   47,
+   271
+  ],
+  "offset": [
+   256,
+   275
+  ],
+  "opaque_px": 11653,
+  "sha256": "3bece98c866bb51c",
+  "bytes": 22794
+ },
+ "DG_BOOCHIE_FRONT_CHAINS": {
+  "file": "clothing/everyday/dg_boochie_front_chains-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_CHAINS.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   66,
+   82
+  ],
+  "offset": [
+   217,
+   209
+  ],
+  "opaque_px": 884,
+  "sha256": "dac97ddf497f94bc",
+  "bytes": 6123
+ },
+ "DG_BOOCHIE_FRONT_GLASSES": {
+  "file": "clothing/everyday/dg_boochie_front_glasses-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_GLASSES.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   99,
+   40
+  ],
+  "offset": [
+   192,
+   136
+  ],
+  "opaque_px": 1409,
+  "sha256": "9593b3ef21cca1a5",
+  "bytes": 9013
+ },
+ "DG_BOOCHIE_FRONT_SHOE_L": {
+  "file": "clothing/everyday/dg_boochie_front_shoe_l-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   107,
+   59
+  ],
+  "offset": [
+   82,
+   792
+  ],
+  "opaque_px": 5036,
+  "sha256": "3cce76f2ac4e0154",
+  "bytes": 14569
+ },
+ "DG_BOOCHIE_FRONT_SHOE_R": {
+  "file": "clothing/everyday/dg_boochie_front_shoe_r-v1.png",
+  "view": "FRONT",
+  "source": "episodes/ep01/boochie-puppet/pieces/FRONT/DG_BOOCHIE_FRONT_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   107,
+   59
+  ],
+  "offset": [
+   278,
+   792
+  ],
+  "opaque_px": 5074,
+  "sha256": "f04ea9b279e93f75",
+  "bytes": 14564
+ },
+ "DG_BOOCHIE_BACK_JACKET_L_FRONT": {
+  "file": "clothing/everyday/dg_boochie_back_jacket_l_front-v1.png",
+  "view": "BACK",
+  "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   47,
+   234
+  ],
+  "offset": [
+   160,
+   225
+  ],
+  "opaque_px": 10062,
+  "sha256": "13dfa0e77d54dde7",
+  "bytes": 27643
+ },
+ "DG_BOOCHIE_BACK_JACKET_R_FRONT": {
+  "file": "clothing/everyday/dg_boochie_back_jacket_r_front-v1.png",
+  "view": "BACK",
+  "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   47,
+   234
+  ],
+  "offset": [
+   248,
+   225
+  ],
+  "opaque_px": 10062,
+  "sha256": "e18e5f5bd907b02a",
+  "bytes": 29466
+ },
+ "DG_BOOCHIE_BACK_SHOE_L": {
+  "file": "clothing/everyday/dg_boochie_back_shoe_l-v1.png",
+  "view": "BACK",
+  "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   59,
+   51
+  ],
+  "offset": [
+   117,
+   646
+  ],
+  "opaque_px": 2674,
+  "sha256": "ef3a495fc67c06d8",
+  "bytes": 7624
+ },
+ "DG_BOOCHIE_BACK_SHOE_R": {
+  "file": "clothing/everyday/dg_boochie_back_shoe_r-v1.png",
+  "view": "BACK",
+  "source": "episodes/ep01/boochie-puppet/pieces/BACK/DG_BOOCHIE_BACK_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   73,
+   50
+  ],
+  "offset": [
+   270,
+   646
+  ],
+  "opaque_px": 3094,
+  "sha256": "39b48cbf3fa7bd00",
+  "bytes": 8988
+ },
+ "DG_BOOCHIE_TQ_JACKET_L_FRONT": {
+  "file": "clothing/everyday/dg_boochie_tq_jacket_l_front-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_JACKET_L_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   88,
+   400
+  ],
+  "offset": [
+   242,
+   461
+  ],
+  "opaque_px": 29263,
+  "sha256": "d3c8ebde7f8ea296",
+  "bytes": 71654
+ },
+ "DG_BOOCHIE_TQ_JACKET_R_FRONT": {
+  "file": "clothing/everyday/dg_boochie_tq_jacket_r_front-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_JACKET_R_FRONT.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   131,
+   451
+  ],
+  "offset": [
+   700,
+   420
+  ],
+  "opaque_px": 48941,
+  "sha256": "fd3a8ed38ec4a44a",
+  "bytes": 126513
+ },
+ "DG_BOOCHIE_TQ_CHAINS": {
+  "file": "clothing/everyday/dg_boochie_tq_chains-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_CHAINS.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   66,
+   82
+  ],
+  "offset": [
+   454,
+   381
+  ],
+  "opaque_px": 884,
+  "sha256": "dac97ddf497f94bc",
+  "bytes": 6123
+ },
+ "DG_BOOCHIE_TQ_GLASSES": {
+  "file": "clothing/everyday/dg_boochie_tq_glasses-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_GLASSES.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   200,
+   65
+  ],
+  "offset": [
+   420,
+   210
+  ],
+  "opaque_px": 7508,
+  "sha256": "27ad8e88296dccb2",
+  "bytes": 9026
+ },
+ "DG_BOOCHIE_TQ_SHOE_L": {
+  "file": "clothing/everyday/dg_boochie_tq_shoe_l-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_SHOE_L.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   194,
+   48
+  ],
+  "offset": [
+   150,
+   1720
+  ],
+  "opaque_px": 6109,
+  "sha256": "bbead372e9e15770",
+  "bytes": 14744
+ },
+ "DG_BOOCHIE_TQ_SHOE_R": {
+  "file": "clothing/everyday/dg_boochie_tq_shoe_r-v1.png",
+  "view": "TQ",
+  "source": "episodes/ep01/boochie-puppet/pieces/TQ/DG_BOOCHIE_TQ_SHOE_R.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   169,
+   163
+  ],
+  "offset": [
+   992,
+   1740
+  ],
+  "opaque_px": 22434,
+  "sha256": "e69c2a06101963ff",
+  "bytes": 54793
+ },
+ "DG_BOOCHIE_KATANA_PROP": {
+  "file": "clothing/everyday/dg_boochie_katana_prop-v1.png",
+  "view": "KATANA",
+  "source": "episodes/ep01/boochie-puppet/pieces/KATANA/DG_BOOCHIE_KATANA_PROP.png (v3 puppet, merge 7d5c0509)",
+  "size": [
+   108,
+   95
+  ],
+  "offset": [
+   82,
+   39
+  ],
+  "opaque_px": 3530,
+  "sha256": "8f698ce60fdae720",
+  "bytes": 14059
+ }
+}
