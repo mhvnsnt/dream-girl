@@ -1,0 +1,25 @@
+bib v2: side-arc px to erase: 0, faint-arc px: 0, total 0
+AFTER dark px outside skin span y428-502: 123 (want ~0; choker tips live here too, eye-check the zoom)
+DRY RUN — no file written.
+v6: removing 0 px from the two stud boxes
+AFTER silver in dangle L: 0 R: 0 (want 0)
+wrote fixed/pieces/DG_TAMMY_FRONT_HEADBASE.png
+bib v2: side-arc px to erase: 0, faint-arc px: 0, total 0
+AFTER dark px outside skin span y428-502: 123 (want ~0; choker tips live here too, eye-check the zoom)
+wrote fixed/pieces/DG_TAMMY_FRONT_NECKCHOKER.png
+prep done: 18 pieces; BG+FX built
+rendered 48 character drawings (in memory)
+rendered 96 composite frames (in memory)
+frame0 centre chest (410,700): (30, 30, 30) (want dress black ~30,30,30)
+frame0 face cheek (410,300): (194, 125, 92) (want skin ~200,140,110)
+frame0 boot sole (300,2200): (21, 21, 19) (want boot black ~30)
+drawing0 alpha px: 857260 of 2145080
+--- CUT 001R RENDER REPORT ---
+ note: bib v2 applied in-memory to NECKCHOKER (orphan arcs removed)
+ note: O1 HEADBASE v6: fixed file saved
+ note: NECKCHOKER bib v2: fixed file saved
+ drawings: 48 -> /home/hatch/workspace/_deepwire-cut001r-20261111/outputs/drawings/
+ frames: 96 -> /home/hatch/workspace/_deepwire-cut001r-20261111/outputs/frames/
+ contact sheet: /home/hatch/workspace/_deepwire-cut001r-20261111/outputs/contact-sheet-48.png (4896604 B)
+ count card: /home/hatch/workspace/_deepwire-cut001r-20261111/outputs/drawing-count-card.png + .txt
+ mp4: /home/hatch/workspace/_deepwire-cut001r-20261111/outputs/cut001r-tammy-idle-96f.mp4 — ffmpeg H.264 (1300279 B); validate: boxes=['ftyp', 'moov', 'free', 'mdat'] size=1300279

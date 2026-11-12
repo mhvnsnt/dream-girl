@@ -1,0 +1,50 @@
+{
+  "id": "freakyt",
+  "name": "FreakyT (character based on TiaCorine)",
+  "onShowName": "FREAKYT",
+  "productionName": "Filed during research as 'Tisakorean' (owner's interim rendering) — FREAKYT is the name of record (owner, 2026-11-11 12:03 CT)",
+  "productionNumber": null,
+  "role": "Supporting character — a real supporter of Janae's: bought her custom belt buckles, wore the 'FREAKYT' buckle on stage at PuffCon, promotes her. Cast from the PuffCon photo after the owner identified her (2026-11-11).",
+  "anchors": [
+    "PuffCon look: bright pink bob with bangs falling into two low braids",
+    "Turquoise fitted polo, dark baggy jeans, tan boots",
+    "White studded FREAKYT belt carrying JANAE'S resin buckle (the buckle is Janae's art — secondary language worn as a prop)",
+    "Jeweled grillz",
+    "Extensive dark tattoo work on her upper arm"
+  ],
+  "driftZone": [
+    "Hair color changes constantly in her real photos (e.g. red high ponytail, 2023) — hair is a variable, captioned per look"
+  ],
+  "faceSpec": [
+    "NOT an anchor: the forehead ROSE tattoo seen in one generated portrait is UNVERIFIED (absent from the real PuffCon photo and a clear 2023 photo) — presumed model invention; never draw it as canon"
+  ],
+  "skinLock": "Match her real photos — the two generated PuffCon portraits rendered her skin DARKER than the real stage photo; the photos govern.",
+  "bodyLock": "From her real photos only; no sheet built yet — do not invent a build spec beyond the photo record.",
+  "signatureItems": [
+    "FREAKYT belt buckle (Janae-made)",
+    "Grillz"
+  ],
+  "forefrontLikeness": [
+    "cast-refs/tisakorean-puffcon-stage.jpg (real stage photo — primary look source)",
+    "cast-refs/tisakorean-brooklyn-2023.jpg (real photo, CC BY 3.0)"
+  ],
+  "likenessLanguages": [
+    "MISSING_FILE — two Horde portraits were described as living under puffcon filenames in designs/bootstrap-phase2/janae-portraits/ and later reclassified as FREAKYT, not Janae (2026-11-11). Those puffcon-named files are not in the 881151f^ restore set and are not on branch bootstrap/tammy-phase2 (that folder only has janae-vanenburg-ginger__d45redo{1,2,3}__wai.webp). Do not invent replacements. Existing real refs: cast-refs/tisakorean-puffcon-stage.jpg, cast-refs/tisakorean-brooklyn-2023.jpg."
+  ],
+  "canonRules": [
+    "NAME: the character is FREAKYT in all art, sheets, and credits. 'Tisakorean' survives only as the interim research filing name.",
+    "IDENTITY HONESTY: the exact name 'TisaKorean' belongs publicly to a different person (a male Houston rapper) with NO found connection to Janae/PuffCon — the dossier keeps the conflict visible; the character is based on the woman in the PuffCon photo (publicly identified, incl. by Janae's own post, as TiaCorine).",
+    "Janae connection is evidence-based: Janae's own 2026-10-05 post celebrates her wearing the custom FREAKYT buckle Janae made at PuffCon."
+  ],
+  "voiceNotes": "Rapper/songwriter ('anime trap' is her own self-description in the research dossier).",
+  "stats": {
+    "age": 33,
+    "ageBasis": "Researched (dossier): born June 10, 1993",
+    "height": null,
+    "heightBasis": "Published values CONFLICT (5'4\" vs 5'6\") — neither adopted per Stats Law"
+  },
+  "status": "New character 2026-11-11 — research dossier filed; no design sheet yet; the twins episode with Janae is approved concept material.",
+  "sourceRefs": [
+    "docs/CAST.md (TISAKOREAN — RESEARCH dossier; CHARACTER NAME OF RECORD — FREAKYT; JANAE 'FREAKYT TWIN FIT' entry)"
+  ]
+}

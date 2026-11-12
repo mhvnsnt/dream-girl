@@ -1,0 +1,50 @@
+{
+  "id": "boochie",
+  "name": "Boochie Boo",
+  "onShowName": "Boochie Boo",
+  "productionName": null,
+  "productionNumber": null,
+  "role": "Comedic-relief villain, secretly an anti-hero: Team Rocket-style schemer who hangs with heroes or villains depending on opportunity — loyalty = the angle, heart = good. Recipe: Afro Samurai silhouette x Sharp (confirmed real-world reference) slick-pimp talk x Eddy schemer comedy x yakuza-anime flash.",
+  "anchors": [
+    "Real look (from his photo, boochie-boo-1.jpg): light-brown skin; tall dark curly MOHAWK with shaved sides; clear-frame glasses; light mustache + chin scruff; slim build/face",
+    "Cross earrings + chains",
+    "The comedy/scheming read is part of his identity (close-up v1 = DEFAULT likeness, owner approved 2026-11-10)"
+  ],
+  "driftZone": [
+    "BIBLE's provisional anchor said 'tall afro' — the photo record (mohawk) governs the drawn look until his full-body ref lands; treat afro as superseded-by-photo, flagged honestly"
+  ],
+  "faceSpec": [
+    "Close-up v1 locked as DEFAULT likeness"
+  ],
+  "skinLock": "Light-brown, as in his photo.",
+  "bodyLock": "Slim build/face. NO full-body photo exists anywhere on his profile (confirmed by re-check) — full-body design is the sheet's own samurai-flash design until he sends one; he owes a full-body photo.",
+  "signatureItems": [
+    "Black hoodie",
+    "Clear-frame glasses",
+    "Cross earrings",
+    "Chains + cross pendant"
+  ],
+  "forefrontLikeness": [
+    "designs/media-generation-boochie-character-sheet-v1-0-64d2a305-9985-4727-8fea-4cccb074c89e.webp (Boochie character sheet v1 — closest recovered file to the locked close-up v1; a separately named close-up sheet was never committed in repo history; restored from 881151f^)",
+    "designs/media-generation-boochie-body-outfit-sheet-v1-0-3da3ab61-d885-422e-a7e2-50b79218619a.webp (Boochie body + outfit sheet v1 — OWNER APPROVED 2026-11-10; restored from 881151f^)"
+  ],
+  "likenessLanguages": [
+    "Close-up v1 (default)"
+  ],
+  "canonRules": [
+    "Anti-hero rule: he can show up on either side of an episode and steal the scene; never written as a pure villain.",
+    "His sheet prints 'HEIGHT: 6'1\"' — generator-invented, NOT canon (Stats Law)."
+  ],
+  "voiceNotes": "Slick, smooth-talking schemer energy (Sharp x Eddy).",
+  "stats": {
+    "age": null,
+    "ageBasis": "Not researched — blank per Stats Law",
+    "height": null,
+    "heightBasis": "Not published — the sheet's printed 6'1\" is generator-invented and void"
+  },
+  "status": "Design-locked from ONE portrait (close-up v1 default + body/outfit v1 approved). Full-body photo still owed by Boochie; owner alt-contact reply is the owner's action (he is locked out of Messenger).",
+  "sourceRefs": [
+    "docs/BIBLE.md (provisional anchor list)",
+    "docs/CAST.md (character direction + refined recipe, census: no full-body photo)"
+  ]
+}
