@@ -563,6 +563,22 @@ The intro gets selective-color / spot-color scenes throughout (classic anime tec
 
 The owner likes how the P-002 scene comes in like a sketch (D-01 faint outline → D-02 figure → D-03 full room). That sketch draw-on is now part of the SHOW'S VISUAL LANGUAGE. Use it wherever a scene/panel is introduced — the drawing appearing as a sketch that fills in is a signature move, not a one-off. Record it in the per-cut notes: every scene/panel introduction gets a draw-on beat (faint outline → figure → full scene), in the same style as the P-002 draw-on (D-01–D-04). The draw-on is a transition device, not a placeholder — it is how the show introduces its world.
 
+### Sketchbook-to-real transition (owner direction 09:18 CT, corrected 09:20 CT — universe language #6, NOT "the" universe language)
+
+One universe language among several — never framed as THE language. The Dream Girl language set (per the bible): (1) PRIMARY — the Diary (the show itself); (2) SECONDARY — the Buckle Art (world dressing only); (3) TERTIARY — the Sketchbook (sketchbook characters come to life, speak to Tammy, then cut back — also §6c of `REAL-DRAWINGS-AND-LIKENESS-LAW.md`); (4) DARKNESS & LIGHTING LANGUAGE (underlying theme / universal visual language); (5) PERCEPTION LANGUAGE (height reads — framing/presence, never a canon height change); (6) SKETCHBOOK-TO-REAL TRANSITION (this subsection — builds on the sketchbook language). Standing principle: universe languages and techniques are built PER SHOW and PER BIBLE and PER UNIVERSE — each show keeps its OWN identity and its own language set; where shows converge they stay within their own universe and languages; languages are never flattened into one.
+
+**What it is:** in a realization scene, a gasping moment, a shock moment, the world goes SKETCHBOOK for a while — choppy flipbook movement, 12 fps, sketchy, invisible — the camera orbits around the character in sketchbook fashion while the world is sketched/invisible/sketchy — then it sketches into them being full color and animated like real anime, real movement, and then back to being a sketch, and then back to real movement (the CUT 000C v1 rhythm the owner named: manga → flip book → sketch → sketchbook drawing → real anime → real movement → back to sketch → back to real movement).
+
+**Technical spec — the fps/dps ramp:**
+- **Phase 1 SKETCHBOOK:** 12 dps (twos), B&W manga, rough sketch line + line boil, backgrounds dissolved to hatching/white emptiness, camera orbiting.
+- **Phase 2 RAMP:** 12 → 24 → 40/48+ dps; color bleeds back (B&W → pastel pink → full canon color), line cleans up, world solidifies.
+- **Phase 3 REAL:** full anime (V4 standard, ones, 24+ dps), full color, real movement.
+- **Phase 4 RETURN:** back to sketch, then back to real movement (CUT 000C rhythm).
+
+**Precedents (researched, not copied):** Mob Psycho 100 (percentage meter — 50% borders thin/vanish, 80% backgrounds dissolve to hatching/white, 100% storm of jagged strokes; the meter measures FEELING not strength; rougher line art as feelings surge — Miyo Sato paint-on-glass); Spider-Verse (Miles on TWOS 12 fps while Spider-People on ONES 24 fps — jittery, out of sync; LEAP OF FAITH = moves at the same fluid pace as the world — FPS = character arc; Gwen's watercolor world changes like a mood ring keyed to emotion); FLCL (manga pages), Madoka (collage witch labyrinths), Tokyo Ghoul (watercolor dissociation), Yuasa (watercolor + scratchy sketches + 3D for mental disarray).
+
+**Demo owed:** a sketchbook-to-real clip — Tammy realization/gasp beat, sketch orbit at 12 dps → ramp → full-color 48 dps → back to sketch → real movement. Spec in `docs/production/INDUSTRY-PIPELINE.md` §9.5. Not yet built — do not claim it as done.
+
 ### Manga-anime transition language (owner direction 22:15 CT — signature show device)
 
 The scene-transition language — what makes the show feel like a manga AND an anime at the same time:
