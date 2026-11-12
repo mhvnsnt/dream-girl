@@ -91,9 +91,18 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Lane picks: P-002 = type (a) — Tammy full canon color vs B&W manga room (hero v2 already matches). CUT 000B = type (a) — Quezada full canon color vs B&W manga background (blue + red spectral shapes stay full color).
 - Likeness standard (22:08 CT) still stands: selective color changes palette only, never likeness. Every character traces to an approved portrait/sheet.
 
-## COUNTS UPDATE (22:18 CT)
-- Usable 40/176 + settle S-04–S-12 (9) + FX X-01–X-12 (12) + twinkles A/B (2) = 63/176. Do NOT claim 176 individually generated frames.
-- RESUME POINT: ffmpeg assembly next (P-002 sketches in via D-01–D-04, sketches back out into the next cut; S-04 plate held 12f; sparkle FX on ones).
+## COUNTS UPDATE (22:22 CT)
+- Usable 63/176 + Y-01–Y-06 logo/emblem swirl (6) = 69/176. Do NOT claim 176 individually generated frames.
+- RESUME POINT: ffmpeg assembly v2 next (X + Y: X-01–X-11 ones → Y-01–Y-06 twos over the diary → draw-on → P-002 hero + twinkles → Y-05/Y-06 peak → X-12 burst held 6f → sketch-out → pink wash into CUT 000B).
+
+## LOGO + EMBLEM SWIRL (Y-01–Y-06) — owner direction 22:20 CT, the next FX layer
+- The LOGO (bunny+heart mark) + little EMBLEMS/SYMBOLS (stars, hearts, diary doodles, the small marks from the show's language) appear on screen WITH the sparkles. They POPULATE and SWIRL — drifting, circling, filling the frame — anime-like, dramatic, DREAMY.
+- **NO WORDS for the show yet** — no title text, no "dream girl" words. Just logos and symbols. The words come later (title card, CUT 000F).
+- The swirl is the FX layer over the diary pages + the P-002 panel. It builds to the light burst (X-12) and then the scene transitions (sketch-out) into CUT 000B.
+- **Y-01–Y-06 (logo/emblem swirl cells)** — built AFTER the X-01–X-12 set is complete (X set lane-gated 22:18 CT). Emblems drawn from APPROVED sources only (bunny+heart logo mark, diary doodles, star/heart motifs) — **no invented marks**. Each Y cell a different swirl stage (more logos/emblems populating + circling per cell). Reported to the parent a couple at a time for the owner to confirm. Then ffmpeg assembly (X + Y over the settle/draw-on frames).
+- GATE (lane own-eyes, 22:22 CT) — ALL 6 PASS, staged: Y-01 sparse (one bunny top-left, few stars, moon, one flower); Y-02 more emblems circling; Y-03 loose spiral around the pages; Y-04 big vortex over the left page; Y-05 dense swirl ring; Y-06 fullest swirl, frame nearly filled with circling bunny+heart marks, stars, hearts, moons, flowers. Every mark traces to an approved source (bunny+heart logo mark, diary doodles, star/heart/moon/flower motifs) — no invented marks, no words anywhere. Grid source: drawings/media-generation-cut000a-logo-emblem-swirl-y01-0-4befc0e7-0be7-4679-9330-27ba1f656be2.webp (864,282 B). Cells 640×640: Y-01 127,995 B; Y-02 134,277 B; Y-03 147,442 B; Y-04 155,389 B; Y-05 163,423 B; Y-06 176,265 B.
+- ASSEMBLY v2 PLACEMENT: X-01–X-11 (ones) → Y-01–Y-06 (twos) over the diary → draw-on → P-002 hero + twinkles → Y-05/Y-06 peak over the panel moment → X-12 light burst held 6f → sketch-out D-04–D-01 → pink wash into CUT 000B.
+- Counts: Y adds 6 FX cells. Usable 63/176 + Y-01–Y-06 (6) = 69/176 when the Y set lands. Do NOT claim 176 individually generated frames.
 
 ## FX (X-01–X-12 + twinkles A/B) — lane-gated 22:18 CT
 - Sparkle grid (4x3, pink wash) split into cells/fx/X-01–X-12: each cell a different sparkle position/intensity (X-01 small top-left, X-02 mid, X-03 big burst, X-04 tiny top-right, X-05 big cross, X-06 tiny bottom, X-07 big center, X-08 two sparkles, X-09 near-blank, X-10 two sparkles, X-11 mid, X-12 huge burst). All 12 distinct — PASS as FX plates, ON ONES. Full pink-wash plates (not transparent overlays) — the assembly blends them over the settle frames (screen blend) at the sparkle beat.

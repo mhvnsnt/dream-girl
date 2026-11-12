@@ -210,6 +210,31 @@
   frames (screen blend) at the sparkle beat. Twinkles A/B (P-002 plates)
   staged alongside.
 
+## LOGO + EMBLEM SWIRL GATE — Y-01–Y-06 (owner direction 22:20 CT, lane own-eyes, 22:22 CT)
+- Y-01: PASS — sparse: one bunny+heart mark top-left, a few stars, moon
+  bottom-right, one flower doodle. No words. File: Y-01.jpg 127,995 B
+  (sha256 ac8f88cc23ef98136bd569aa5ee80642e3d16c0c5a069dd2c20e944a8c013c23).
+- Y-02: PASS — more emblems (bunny, moon, hearts, flowers, stars) circling
+  the frame. Clear step up from Y-01. File: Y-02.jpg 134,277 B.
+- Y-03: PASS — loose spiral of swirl lines circling the book, bunnies top,
+  hearts, moons. Clear step up from Y-02. File: Y-03.jpg 147,442 B.
+- Y-04: PASS — big spiral vortex over the left page, bunnies/hearts/stars
+  swirling, denser. File: Y-04.jpg 155,389 B.
+- Y-05: PASS — dense swirl ring around the book, many bunnies/hearts/moons/
+  stars. Denser than Y-04. File: Y-05.jpg 163,423 B.
+- Y-06: PASS — fullest swirl, frame nearly filled with circling bunny+heart
+  marks, stars, hearts, moons, flowers + swirl lines. The dreamy peak.
+  File: Y-06.jpg 176,265 B (sha256 e4d7a8a2debf55a211a4fd2047bca35482d3a5021a1e7afeb4f6fcdbc786a9a8).
+- EMBLEM PROVENANCE (likeness standard): every mark traces to an approved
+  source — the bunny+heart logo mark, the diary doodles, the star/heart/moon/
+  flower motifs. NO invented marks. NO words anywhere (only illegible diary
+  handwriting). Grid source: drawings/media-generation-cut000a-logo-emblem-
+  swirl-y01-0-4befc0e7-0be7-4679-9330-27ba1f656be2.webp (864,282 B).
+- ASSEMBLY v2 PLACEMENT: X-01–X-11 (ones) → Y-01–Y-06 (twos) over the diary
+  → draw-on → P-002 hero + twinkles → Y-05/Y-06 peak over the panel moment
+  → X-12 light burst held 6f → sketch-out D-04–D-01 → pink wash into CUT 000B.
+  Swirl FX play on TWOS (like the settle); sparkle FX stay on ONES.
+
 ## SETTLE GATE — S-01/S-02/S-03 (lane own-eyes, 22:10 CT)
 - S-01: PASS — pages fluttering up, hands holding book, blue nail L thumb /
   pink R thumb, stacked rings, warm brown skin, star doodles, pink wash bg.
@@ -221,17 +246,16 @@
   S-03.jpg 80,504 B.
 
 ## COUNTS
-- Usable 40/176 + settle S-04–S-12 (9) + FX X-01–X-12 (12) + twinkles A/B (2)
-  = 63/176 for CUT 000A (§7: 144 char + 32 FX). Do NOT claim 176 individually
-  generated frames.
+- Usable 63/176 + Y-01–Y-06 logo/emblem swirl (6) = 69/176 for CUT 000A
+  (§7: 144 char + 32 FX). Do NOT claim 176 individually generated frames.
 - Staged on branch `cuts/cut000a-douga` after this delivery: L-01–L-09 + R-01–R-03
   (12 drawings) + FRAME-MAP-000A.md + this TIMESHEET-000A.md + P-002 hero v2 +
-  D-01–D-04 + S-01–S-12 + T-01–T-03 + X-01–X-12 + twinkles A/B.
+  D-01–D-04 + S-01–S-12 + T-01–T-03 + X-01–X-12 + twinkles A/B + Y-01–Y-06.
 - Local cell inventory: lift 12, rotation 3 (+1 retired), settle 12, thumb 3
   (+1 old-hold), draw-on 8 (D-01–D-04 usable; D-05–D-08 excluded — black-hair
-  drift), FX 12, twinkles 2, heroes/plates 5.
-- RESUME POINT: ffmpeg assembly next (P-002 sketches in via D-01–D-04,
-  sketches back out into the next cut; S-04 plate held 12f; sparkle FX on
-  ones). Next scene after CUT 000A: CUT 000B (220 fresh), anchored on the
-  real panels from the start, selective-color type (a) for Quezada, with its
-  own draw-on beat per scene/panel introduction.
+  drift), FX 12 (X) + 6 (Y), twinkles 2, heroes/plates 5.
+- RESUME POINT: ffmpeg assembly v2 next (X + Y per the Y gate placement
+  above; S-04 plate held 12f; sparkle FX on ones, swirl FX on twos). Next
+  scene after CUT 000A: CUT 000B (220 fresh), anchored on the real panels
+  from the start, selective-color type (a) for Quezada, with its own draw-on
+  beat per scene/panel introduction.
