@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.4 — 2026-11-11 ~21:47 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.5 — 2026-11-11 ~21:55 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -12,6 +12,9 @@ made to work. Nothing here is claimed without its proof (see
 `docs/production/STUDIO-TOOLCHAIN.md` for the DCC proof table).
 **v1.4 adds §10 — the production method (storyboard = full drawing set,
 owner order 21:44 + 21:46 CT) + §4f (Wan 2.2 FLF2V status).**
+**v1.5 adds the Opening expansion (owner order 21:52 CT — whole Opening,
+842 drawings / 830 inbetweens) + the delivery gate (owner order 21:54 CT —
+first couple for CUT 000A, owner confirms movement, then couples of 2–3).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -243,7 +246,7 @@ hair (lane e4d55645, spawned 20:26 CT); Nightwolf braid + hair chains
 ## 7. Next 3 gaps (priority order, with the tool to pull in for each)
 
 1. **Image-edit route for bare-body work** — pull in **Leonardo API** (pay-as-you-go, $5 starting credit; FLUX.1 Kontext + Nano Banana via API) or **fal.ai** (Flux Kontext Pro $0.04/img). Needs an API key via Secure Vault (parent-side). If both refuse the bare-body content, the route is a free GPU (Lightning/SageMaker) running Qwen-Image-Edit — Lane B's result decides.
-2. **Douga volume — the fill-in order (owner order 21:46 CT)** — the method is proven (built-in gen, likeness-only, eye-gated per drawing). It is a volume lane, not a new tool. **Fill-in starts at CUT 000A** ("The diary opens", 176 fresh: 144 char + 32 FX), then 000B → 000C → 000D → 000E → 000F → 001R → Act 1 → Act 2 → Act 3 (§10). CUT 101 is the quality bar; its ~148 douga are QUEUED after Opening + 001R. CUT 000A douga lane RUNNING (spawned 21:47 CT). Missing panels (26: Act 1 17, Act 2 9) are owed as part of this — same built-in, likeness-only method. Episode total: 6,192 fresh drawings (5,286 char + 906 FX).
+2. **Douga volume — the fill-in order (owner order 21:46 CT) + Opening expansion (21:52 CT) + delivery gate (21:54 CT)** — the method is proven (built-in gen, likeness-only, eye-gated per drawing). It is a volume lane, not a new tool. **Fill-in covers the WHOLE OPENING first** (000A–000F, 842 fresh: 830 inbetweens), in order, then 001R → Act 1 → Act 2 → Act 3 (§10). CUT 101 is the quality bar; its ~148 douga are QUEUED after Opening + 001R. CUT 000A douga lane RUNNING (spawned 21:47 CT) — it generates the FIRST COUPLE (2–3 inbetweens) for CUT 000A, reports them, and STOPS until the owner confirms they are real movement; then continues in couples of 2–3. Missing panels (26: Act 1 17, Act 2 9) are owed as part of this — same built-in, likeness-only method. Episode total: 6,192 fresh drawings (5,286 char + 906 FX).
 3. **Natron compositing proof + Harmony activation** — Natron: finish the download + smoke test (toolchain lane owns it; do not duplicate). Harmony: owner activates his Toon Boom licence; then the Harmony lane proves a hand-drawn cut through it.
 
 ## 8. Environment notes (2026-11-11)
@@ -351,6 +354,21 @@ portraits. No rig/view from memory or by eye alone. The tutorial-follow
 method and the overlay law work together: the tutorial gives the
 modeling steps, the overlay gives the likeness check at every step.
 
+### 3D no-restart rule (owner order 21:55 CT)
+
+Do NOT start the 3D work over from the start. Start from the CONFIRMED
+Tammy rig v3 base — the confirmed hair, the confirmed model state, where
+the lane had gotten to (K01–K16 steps applied and gated,
+`tammy_rig_v3.blend`). Layer the video details + other research ON TOP of
+what is already built to make it better, while working. Improve the
+confirmed base; do not replace it; do not rebuild from zero. The tutorial
+method (render after every step, own-eyes gate,
+`designs/tutorial-steps/`) still stands. The video tutorial doc is on main:
+`docs/production/VIDEO-TUTORIAL-METHODS.md` (PR #54, merge fd3bcd08,
+24,300 B, read-back byte-identical) — all 5 videos (Shonzo, Kumo, Picaut,
+hair, Shinkai), the owner's tutorial method, all 4 wire-ups,
+costs/licences, and the 2D+3D tandem status.
+
 ## 10. Production method — storyboard = full drawing set (owner order 21:44 + 21:46 CT)
 
 **This is the show's core animation standard. It OUTRANKS the video-pipeline work.** The open-source video pipeline (Wan 2.2 FLF2V, §4f) is a separate tool for clips/intro — it does NOT replace this drawn method.
@@ -398,9 +416,24 @@ Per-cut detail (Char / FX / Total fresh; panels have):
 
 Episode timing totals (§8): 41 cuts, 11:00 (660 s), 15,840 frames @24fps. Average fresh-drawings rate: 6,192 ÷ 660 s ≈ 9.4 fresh drawings/second across all layers (the average is low because diary-page, title, ED, and preview cuts are intentionally quiet; performance cuts run 12/s character + 8/s FX = 20/s across layers, and action peaks run on ones in their beat only).
 
-### Lane status (2026-11-11 21:47 CT)
+### Delivery gate — first couple, owner confirms movement (owner order 21:54 CT)
 
-- **CUT 000A douga lane RUNNING** (spawned 21:47 CT): fills in CUT 000A (176 fresh: 144 char + 32 FX), assembles the 12s clip, gates vs P-001/P-002 + the CUT 101 bar. Workdir `~/workspace/_cut000a-douga-20261111/`.
+**This gate controls how the inbetweens reach the owner. It is in addition to the accuracy + likeness gate, and the owner is the judge of movement.**
+
+- Show the inbetweens INDIVIDUALLY, A COUPLE AT A TIME (2–3 per delivery), so he can confirm each one is ACTUAL MOVEMENT.
+- **Movement rule:** every drawing must be a DIFFERENT pose/position in the motion arc — real frame-to-frame movement. NOT the same drawing held for 4–5 seconds. NOT a slideshow. NOT bullshit. If a drawing does not move the figure from the previous drawing, it is not an inbetween, it is a hold, and it does not count.
+- **Enforce twos:** the konte timing is on twos (12 drawings/sec, a new drawing every 2 frames). A 4–5 second stretch of one drawing would be 48–60 frames of the same image — that is exactly what he is rejecting. A new drawing every 2 frames, each one moving.
+- **Procedure:** the lane generates the FIRST COUPLE for CUT 000A (2–3 inbetweens), reports them to the coordinator immediately with their paths + frames, and STOPS. The coordinator shows them to the owner a couple at a time and the owner confirms they are real movement. Only after he confirms do the lanes proceed — then continue in couples (2–3 at a time), each couple reported as gated. He flags any drawing that is not real movement; that drawing is redrawn, not passed.
+- **Delivery path:** each gated inbetween is staged into the repo incrementally at `episodes/ep01/storyboard/douga/<cut>/` (e.g. `episodes/ep01/storyboard/douga/000A/`) so the owner can open it, and reported to the parent with its path + cut/frame so the parent can send it to the owner one by one. Do NOT hold drawings for a batch at the end.
+
+### Opening expansion (owner order 21:52 CT)
+
+The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **842 drawings total, 830 inbetweens.** Per cut: 000A 176 (144 char + 32 FX, 174 inbetweens), 000B 220 (180 + 40), 000C 210 (180 + 30), 000D 84 (36 + 48), 000E 120 (72 + 48), 000F 32 (0 + 32). (The owner's "164" in his message mixes the levels — the correct inbetween counts are 174 for CUT 000A and 830 for the whole Opening.) The 2D + 3D tandem still holds — the 3D lanes keep working on the models in parallel.
+
+### Lane status (2026-11-11 21:55 CT)
+
+- **CUT 000A douga lane RUNNING** (spawned 21:47 CT, scope expanded to the whole Opening 21:52 CT, delivery gate applied 21:54 CT): generates the FIRST COUPLE (2–3 inbetweens) for CUT 000A, reports them, and STOPS until the owner confirms movement; then continues in couples of 2–3 through the Opening in order. Workdir `~/workspace/_cut000a-douga-20261111/`. Douga staged at `episodes/ep01/storyboard/douga/<cut>/`.
+- **CUT 000B–000F lanes QUEUED** (not spawned yet): the delivery gate means the first couple for CUT 000A must be owner-confirmed before the Opening scales up. Spawn per cut after the owner confirms the first couple.
 - **CUT 101 douga QUEUED** (after Opening + 001R): 8 genga keys exist on `cuts/cut101-v4`; ~148 douga owed. Lane spawned 21:44 CT then stood down + closed 21:47 CT on the owner's fill-in order — re-spawn when its turn comes.
 - VOX-QUEZADA ("…you're early.") + VOX-DIARY are OWED by the voice-weights lane, not the douga lanes. Visual clips assemble now; voice tracks are laid in when the voice lane delivers them.
 
