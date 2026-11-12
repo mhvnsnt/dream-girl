@@ -55,7 +55,7 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Consistency gate (other details): skin tone, rings, likeness hold per
   frame; the parent gates before showing. The owner does not police it.
 
-## SETTLE SEQUENCE (map #16–27, f31–54) — lane update 22:10 CT
+## SETTLE SEQUENCE (map #16–25 + #29–30, f31–50 + f57–60) — lane update 22:10 CT, T-insertion 22:16 CT (T-01–T-03 sit at #26–28 between S-10 and S-11)
 16. S-01 (f31–32) — pages fluttering up, hands holding book. STAGED — lane-gated 22:10 CT, awaiting owner.
 17. S-02 (f33–34) — right page dropping/flattening, left page settled. STAGED — lane-gated 22:10 CT, awaiting owner.
 18. S-03 (f35–36) — pages flat open, thumb stroking right page edge. STAGED — lane-gated 22:10 CT, awaiting owner.
@@ -66,8 +66,16 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 23. S-08 (f45–46) — NOT YET SHOWN — needs individual strip-gate.
 24. S-09 (f47–48) — NOT YET SHOWN — needs individual strip-gate.
 25. S-10 (f49–50) — NOT YET SHOWN — needs individual strip-gate.
-26. S-11 (f51–52) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate.
-27. S-12 (f53–54) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate.
+26. S-11 (f57–58) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate. NOTE: thumb is back at the TOP of the right page here — after T-03 ends at the bottom edge, S-11 reads as the thumb having lifted and returned to the top for the sparkle beat (a reset, flagged for the parent/owner; no extra frame added unless the owner asks).
+27. S-12 (f59–60) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate.
+
+## THUMB-STROKE EXTENSION (map #26–28, f51–56) — OWNER CORRECTION 22:12 CT, lane update 22:16 CT
+- The thumb barely moved across S-07/S-08/S-09/S-10 (tip stayed ~(0.61, 0.30)). Fix: 3 new frames T-01/T-02/T-03 inserted AFTER S-10, BETWEEN S-10 and S-11, each moving the thumb ~1/3 of the remaining page edge further down. Stroke extends by 6 frames (S-03→S-10 was 16f; now ~22f total). Cut extends 288f → 294f (12.25 s).
+- 26. T-01 (f51–52) — right thumb strokes down to ~1/3 down the right page (tip ~(0.58, 0.40)). STAGED — lane-gated 22:16 CT, awaiting owner.
+- 27. T-02 (f53–54) — right thumb ~2/3 down the right page (tip ~(0.62, 0.52)). STAGED — lane-gated 22:16 CT, awaiting owner.
+- 28. T-03 (f55–56) — right thumb near the BOTTOM edge of the right page (tip ~(0.68, 0.68)). STAGED — lane-gated 22:16 CT, awaiting owner. v1 REJECTED (tip ~(0.62, 0.53), a hold of T-02 — kept as T-03-OLD-HOLD.jpg); v2 redrawn conditioned on T-02, PASS. NOTE: v2 framing is slightly closer/rotated vs T-02 (disclosed drift, same class as settle-grid drift); the thumb travel is the gated element and it reads clearly.
+- Movement gate (owner 22:12 CT): S-10 (0.30) → T-01 (0.40) → T-02 (0.52) → T-03 (0.68) — each step a visibly different thumb position down the page. No holds.
+- S-11/S-12 renumbered to map #29/#30 (f57–60) by this insertion.
 
 ## P-002 ZOOM-IN (handwriting resolves into the desk panel; pen draw-on) — lane update 22:10 CT
 - P-002 HERO v2 — STAGED — lane-gated 22:10 CT vs the V4 sheet (likeness standard 22:08 CT): tiny Tammy = V4 RARE GLIMPSE (blue hair from behind, black off-shoulder knit, tablet, plushies, posters, galaxy projector, night window); caption verbatim bottom-right; left page illegible scribble + doodles. Selective-color type (a): Tammy full canon color against the B&W manga room (22:09 CT).
@@ -83,6 +91,10 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Lane picks: P-002 = type (a) — Tammy full canon color vs B&W manga room (hero v2 already matches). CUT 000B = type (a) — Quezada full canon color vs B&W manga background (blue + red spectral shapes stay full color).
 - Likeness standard (22:08 CT) still stands: selective color changes palette only, never likeness. Every character traces to an approved portrait/sheet.
 
-## COUNTS UPDATE (22:10 CT)
-- Usable 26/176 + 3 rotation = 29/176, + P-002 hero v2 (1) + draw-on D-01–D-04 (4) + settle S-01–S-03 (3) = 37/176. Do NOT claim 176 individually generated frames.
-- RESUME POINT: settle S-04–S-12 next, a couple at a time.
+## COUNTS UPDATE (22:16 CT)
+- Usable 37/176 + 3 thumb-stroke frames (T-01/T-02/T-03) = 40/176. Do NOT claim 176 individually generated frames.
+- RESUME POINT: settle S-04–S-12 next, a couple at a time (S-04 = no-hands empty spread / BG plate moment).
+
+## SHOW LANGUAGE — OWNER DIRECTIONS (22:14 + 22:15 CT, binding from here on)
+- SKETCH DRAW-ON IS SHOW LANGUAGE (22:14 CT): the P-002 draw-on (D-01 faint outline → D-02 figure → D-03 full room) is the reference pattern for every scene/panel introduction from now on. CUT 000B gives each scene/panel introduction its own draw-on beat in the same style. The draw-on is a transition device, not a placeholder. Likeness standard still stands.
+- MANGA-ANIME TRANSITION LANGUAGE (22:15 CT, signature show device): CORE transition at EVERY scene change — sketch it out (full anime → sketch) then sketch it back in (sketch → full anime). VARIATIONS (rotate): (a) full-color image on a white screen (belt-buckle, character item, prop) then fade back in; (b) little stars/symbols (sparkles, hearts, diary doodles); (c) show logo — show name in Japanese with the logo — as a transition card; (d) same family (diary page, manga panel border, torn diary edge). FIRST INSTANCE in CUT 000A: sketch-in/sketch-out into and out of the P-002 panel (draws in via D-01–D-04, sketches back out into the next cut). Transition choice is noted per cut in the timesheet.

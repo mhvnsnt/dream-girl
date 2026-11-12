@@ -1,5 +1,6 @@
 # CUT 000A — "The diary opens" — TIMESHEET (v3 — aligned to FRAME-MAP-000A.md)
-- Cut: CUT 000A, 12 s, 288 f @ 24 fps. Hands on twos (a new drawing every 2 frames).
+- Cut: CUT 000A, 12 s, 288 f @ 24 fps — EXTENDED by the owner-ordered thumb-stroke insertion (22:12 CT): 294 f / 12.25 s in map slots (see T-01–T-03). Assembly runtime with the S-04 hold is ~304 f / 12.7 s; final runtime is set at the ffmpeg step. Hands on twos (a new drawing every 2 frames).
+- CONSISTENCY SYSTEM (owner order 22:11 CT, explicit): our SHEETS are the SETTEI (model sheets — Tammy V4, cast sheets, approved portraits); the OWN-EYES GATE is the SAKKAN (animation director) correction pass. Every frame is gated against the settei (likeness standard, binding — if a generated image does not trace back to an approved portrait/sheet, it does not ship) BEFORE it counts. Systematic, every frame, no exceptions.
 - Panels: P-001 + P-002 on main at `episodes/ep01/storyboard/panels/opening/`.
 - SINGLE SOURCE OF TRUTH: `FRAME-MAP-000A.md` (kept by the parent). This timesheet
   reports against the map's play order; frames below are derived from map
@@ -40,6 +41,52 @@
   spectral shapes stay full color). Palette only — never likeness.
 - RESUME UPDATE (22:09 CT): L-08 v2 + L-10/L-11/L-12 SHOWN. Resume point is
   now the settle S-01–S-12.
+- FPS / TIMING PER BEAT (owner order 22:11 CT — grounded rules, not guessed):
+  Playback is 24 fps ALWAYS. On twos (12 drawings/sec) is the default for most
+  of a TV episode (dialogue, walks, ordinary motion). On threes (8/sec) for
+  slower/calmer/lower-priority cuts, mixed with holds and camera moves on the BG
+  layer. On ones (24/sec) ONLY for action peaks / sakuga highlights. A standard
+  TV episode is ~3,000–4,000 drawings (300–400 cuts). A natural walk step is 12
+  frames (24-frame cycle, 12 drawings on twos). A head turn is 10–16 frames
+  (slow: 24). A blink is 4–12 frames. A quick reach is 6–10 frames. After an
+  action settles, hold at least 12 frames.
+  - LIFT (L-01–L-12 + R-01–R-03): TWOS — ordinary motion, cover rising, book turning.
+  - SETTLE (S-01–S-12): TWOS — pages flutter, drop, flatten.
+  - THUMB STROKE (S-03→S-10 + T-01–T-03): TWOS — the owner wants MORE motion,
+    not fewer drawings. A small deliberate hand motion runs 12–24 frames total
+    at 24 fps (slow head turn ~24f; quick reach 6–10f; casual blink 7f). The
+    stroke was 16f, now ~22f with the T extension — inside the range. The
+    problem was SPACING, not duration: each T frame moves the thumb ~1/3 of the
+    remaining page edge further along.
+  - S-04 NO-HANDS SPREAD: HOLD — the BG plate moment. In the assembly the plate
+    is held 12 frames (the settle's minimum hold after the action settles);
+    map frame numbers are drawing slots (2f each on twos) and the timesheet
+    states the playback reality — where a hold extends a slot, the assembly
+    repeats that drawing and the runtime extends accordingly.
+  - SPARKLE FX (S-11–S-12 + X-01–X-12 + twinkles): ONES — sparkle FX are on
+    ones (the fast shimmer peak).
+  - P-002 DRAW-ON (D-01–D-04): THREES — slow calm scene introduction, each
+    stage held ~12f in the assembly (pencil → figure → line → ink, slow reveal).
+    P-002 hero holds ≥12f after the ink completes (settle hold).
+  - TRANSITION OUT of P-002 (sketch-out into the next cut): THREES, calm.
+- SKETCH DRAW-ON IS SHOW LANGUAGE (owner vision 22:14 CT): the P-002 draw-on
+  (D-01 faint outline → D-02 figure → D-03 full room) is the reference pattern
+  for EVERY scene/panel introduction from now on — faint outline → figure →
+  full scene. CUT 000B gives each scene/panel introduction its own draw-on
+  beat in the same style. The draw-on is a TRANSITION DEVICE, not a
+  placeholder — it is how the show introduces its world. Likeness standard
+  still stands. Draw-on beats are noted per cut in this timesheet.
+- MANGA-ANIME TRANSITION LANGUAGE (owner direction 22:15 CT, signature show
+  device): CORE transition at EVERY scene change — sketch it OUT (full anime
+  → sketch) then sketch it BACK IN (sketch → full anime). VARIATIONS (rotate):
+  (a) full-color image on a white screen (belt-buckle, character item, prop)
+  then fade back in; (b) little stars/symbols (sparkles, hearts, diary
+  doodles); (c) show logo — show name in Japanese with the logo — as a
+  transition card; (d) same family (diary page, manga panel border, torn
+  diary edge). The transition is part of the SHOW'S LANGUAGE, not a generic
+  fade. TRANSITION CHOICE FOR CUT 000A: into P-002 = sketch-in via the
+  D-01–D-04 draw-on (built); out of P-002 into the next cut = sketch-out
+  (assembly step). Transition choice is noted per cut, per scene change.
 
 ## COUPLES (map positions, frames, status)
 | Couple | Drawings (map #) | Frames | Movement | Status |
@@ -51,6 +98,9 @@
 | R-2 | R-03 (#10) | f19–20 | Turn nearly complete: back cover coming into view, pages fanning. | STAGED — lane-gated, awaiting owner |
 | 4 | L-10 (#13), L-11 (#14), L-12 (#15) | f25–30 | Lift closes: fan → open spread, hands settle. NOTE: L-11→L-12 is a settle (small thumb move only). | SHOWN 22:08 CT (with L-08 v2) |
 | 5 | S-01 (#16), S-02 (#17), S-03 (#18) | f31–36 | Settle: pages flutter → page drops → thumb strokes edge. | STAGED 22:10 CT — lane-gated, awaiting owner |
+| T-1 | T-01 (#26), T-02 (#27) | f51–54 | Thumb stroke continues: 1/3 down → 2/3 down the right page. | STAGED 22:16 CT — lane-gated, awaiting owner |
+| T-2 | T-03 (#28) | f55–56 | Thumb stroke ends: near the BOTTOM edge of the right page. | STAGED 22:16 CT — lane-gated, awaiting owner |
+| 5b | S-11 (#29), S-12 (#30) | f57–60 | Pages settled, sparkle drawn in. NOTE: thumb back at top (reset after T-03 — flagged, see T gate). | NOT YET SHOWN — needs individual strip-gate |
 | P-002 | P-002 hero v2 + D-01, D-02 (redrawn), D-03, D-04 | zoom-in beat (after settle) | Handwriting resolves into the desk panel; pen draws it line by line, pencil → line → ink. | STAGED 22:10 CT — lane-gated vs V4 sheet, awaiting owner |
 
 ## ROTATION GATE (lane own-eyes, 22:03 CT)
@@ -99,6 +149,37 @@
   window, galaxy projector — V4 Tammy, correct final stage).
 - D-05–D-08 EXCLUDED (hair drifted black vs the blue-haired hero).
 
+## THUMB-STROKE EXTENSION GATE (owner correction 22:12 CT, lane own-eyes, 22:16 CT)
+- Problem: the thumb barely moved across S-07/S-08/S-09/S-10 — tip stayed
+  ~(0.61, 0.30) in all four. Owner: add 2–3 more thumb-stroke frames AFTER
+  S-10, BETWEEN S-10 and S-11, thumb travelling FURTHER along the page edge
+  with clear visible movement per frame.
+- T-01: PASS — tip ~(0.58, 0.40), ~1/3 down the right page. Clear move from
+  S-10 (Δy ≈ +0.10). Same hands, same pink diary, same nails (pink both —
+  accepted intro pattern).
+- T-02: PASS — tip ~(0.62, 0.52), ~2/3 down the right page. Clear move from
+  T-01 (Δy ≈ +0.12).
+- T-03 v1: FAIL — tip ~(0.62, 0.53), a hold of T-02 (Δy ≈ +0.01). Not an
+  inbetween. REDRAWN (conditioned on T-02), old kept as
+  cells/thumb/T-03-OLD-HOLD.jpg.
+- T-03 v2: PASS — tip ~(0.68, 0.68), near the BOTTOM edge of the right page,
+  clearly below T-02 (Δy ≈ +0.16). NOTE: v2 framing is slightly closer /
+  rotated vs T-02 (disclosed drift, same class as settle-grid drift); the
+  thumb travel is the gated element and it reads. File: cells/thumb/T-03.jpg
+  (273,126 B, sha256 329d3017c615a70b26ad2c9182a08593f7eec5267b37069d46626e1420ffeb01,
+  resized 912×912 to match T-01/T-02).
+- Full stroke now reads S-10 (0.30) → T-01 (0.40) → T-02 (0.52) → T-03
+  (0.68): each step a visibly different position. Stroke total ~22f on twos.
+- FLAG for parent/owner: S-11/S-12 show the thumb back at the TOP of the page
+  (they were generated before the T insertion). After T-03 ends at the bottom
+  edge, S-11 reads as the thumb having lifted and returned to the top for the
+  sparkle beat — a reset. No extra frame added unless the owner asks for a
+  lift-back frame.
+- Files: T-01.jpg 246,343 B (sha256 b8f32c590a4699c25db3f09f8e2c8cc6ddd814004508f1cf061248edc39764ea);
+  T-02.jpg 248,371 B (sha256 a4e0741f7781c1807d67cd5507cef71d77a4ca3bb14f57800ec58a8fa79723f9);
+  grid source drawings/media-generation-cut000a-thumb-stroke-t01-t03-g-0-95063e0f-f854-4081-8a28-3442fe7d6208.webp (673,222 B);
+  T-03 v2 source drawings/media-generation-cut000a-thumb-stroke-t03-v2-0-904b5932-627f-47a5-88bc-29bd4ea36f56.webp (542,736 B).
+
 ## SETTLE GATE — S-01/S-02/S-03 (lane own-eyes, 22:10 CT)
 - S-01: PASS — pages fluttering up, hands holding book, blue nail L thumb /
   pink R thumb, stacked rings, warm brown skin, star doodles, pink wash bg.
@@ -110,12 +191,17 @@
   S-03.jpg 80,504 B.
 
 ## COUNTS
-- Usable 26/176 + 3 rotation = 29/176 for CUT 000A (§7: 144 char + 32 FX).
-  Do NOT claim 176 individually generated frames.
+- Usable 37/176 + 3 thumb-stroke frames (T-01/T-02/T-03) = 40/176 for CUT 000A
+  (§7: 144 char + 32 FX). Do NOT claim 176 individually generated frames.
 - Staged on branch `cuts/cut000a-douga` after this delivery: L-01–L-09 + R-01–R-03
-  (12 drawings) + FRAME-MAP-000A.md + this TIMESHEET-000A.md.
-- Local cell inventory: lift 12, rotation 3 (+1 retired), settle 12, draw-on 8
-  (D-01–D-04 usable; D-05–D-08 excluded — black-hair drift), FX 12, heroes/plates 5.
-- RESUME POINT: L-10 (map #13). Next after that: L-11, L-12, then settle S-01–S-12,
-  then draw-on + FX. Next scene after CUT 000A: CUT 000B (220 fresh), anchored on
-  the real panels from the start.
+  (12 drawings) + FRAME-MAP-000A.md + this TIMESHEET-000A.md + P-002 hero v2 +
+  D-01–D-04 + S-01–S-03 + T-01–T-03.
+- Local cell inventory: lift 12, rotation 3 (+1 retired), settle 12, thumb 3
+  (+1 old-hold), draw-on 8 (D-01–D-04 usable; D-05–D-08 excluded — black-hair
+  drift), FX 12, heroes/plates 5.
+- RESUME POINT: settle S-04–S-12 next, a couple at a time (S-04 = no-hands
+  empty spread / BG plate moment, a HOLD in the assembly). Then FX X-01–X-12
+  + twinkles, then ffmpeg assembly (P-002 sketches in via D-01–D-04 and
+  sketches back out into the next cut). Next scene after CUT 000A: CUT 000B
+  (220 fresh), anchored on the real panels from the start, selective-color
+  type (a) for Quezada, with its own draw-on beat per scene/panel introduction.
