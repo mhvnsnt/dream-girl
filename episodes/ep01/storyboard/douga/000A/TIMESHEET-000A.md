@@ -367,3 +367,48 @@
 - NEXT: owner confirms the extended swirl + v3 assembly; then CUT 000B
   (220 fresh), anchored on the real panels from the start, selective-color
   type (a) for Quezada, with its own draw-on beat per scene/panel introduction.
+
+## ASSEMBLY v4 — SMOOTHING (ffmpeg, lane own-eyes + pixel-diff, 22:44 CT)
+- Script: assemble-000a-v4.py (adapted from v3; X overlay composited first
+  via ffmpeg blend all_mode=screen, S-12 base + X plate -> frames-xov/).
+  proof/cut000a-v4.mp4: 288f / 12.00s / 1280x1280 / 24fps / 12,614,504 B /
+  sha256 541a15a89a24790e55dd41222241b828843440311218ed4c4eadb8ce69fcda06.
+- Frame-accurate play order: lift L-01 2, L-01-IB 2, L-02 2, L-02-IB 2,
+  L-03 2, L-04 2, L-04-IB 2, L-05 2, L-06 2, L-06-OV 2, L-07 2 (f1-22);
+  rotation R-01 2, R-01-IB 2, R-02 2, R-03 2 (f23-30, NO R-04); L-08 2,
+  L-09 2, L-09-IB 2, L-10 2, L-10-IB 2, L-11 2, L-12 2 (f31-44); settle
+  S-00-IB 2, S-01 2, S-02 2, S-03 2, S-04 HOLD 12, S-05 2, S-05-IB 2,
+  S-06 HOLD 8 (deliberate calm beat; S-07-S-10 NOT in v4), T-01 2, T-02 2,
+  T-03 2, S-11 2, S-12 2 (f45-86); X overlay xov-01-11 ones (f87-97,
+  screen-blend over held S-12 — diary stays visible); Y-01-Y-12 twos
+  (f98-121); draw-on 7 stages x 8f (f122-177); P-002 hero v2 24f (f178-201);
+  twinkle A 8f, twinkle B 8f (f202-217); Y-07/Y-08 peak 4f + eased burst
+  X-11->X-03->X-12 2f each (f218-227); sketch-out 7 stages x 5f (f228-262);
+  pink-wash plate 26f into CUT 000B (f263-288).
+- Own-eyes keys verified in-clip: f1 L-01 closed diary; f23 R-01 open flat
+  spread, illegible handwriting, blue nails; f45 S-00-IB flutter peak;
+  f87 xov overlay — diary visible under pink wash, sparkle starburst
+  center (diary heavily pink-washed, disclosed); f98 Y-01 swirl start;
+  f122 D-01 faintest pencil outline; f178 P-002 hero; f202 twinkle A;
+  f218 Y-07 peak; f228 D-04 sketch-out start; f263 pink wash. Keys:
+  proof/assembly-key-v4-f*.jpg (11 keys); contact sheet
+  proof/cut000a-v4-contact-sheet.jpg (429,847 B, 6x4, 24 tiles).
+- MEASUREMENT (same 12fps extract + mean|diff| as v3): overall mean 20.7
+  (v3: 18.2), median 1.9 (v3: 0.0), max step 75.1 (v3: ~72). Per-step jumps
+  in the lift did NOT drop (v3 L-01-L-07 [39,22,29,31,36,53,34] vs v4
+  [45,51,32,31,28,57,54,36,61,60,33]; rotation ~46 both; L-08-L-12 ~50
+  both). Draw-on transitions v3 [65,32,69] vs v4 [65,30,48,59,75].
+  Cause: each generated drawing is a fresh redraw — redraw variance
+  (~30-60 for detailed full-color cells) dominates the motion step, so
+  inbetweens add steps but cannot shrink them below that floor. IMPROVED:
+  X overlay within-beat mean 1.4 (v3: 4.9); settle 24.8 (v3: 27.4); wash
+  0.0 (static); S-06 deliberate hold; twinkle dead zone trimmed; 12.00s
+  exact. DO NOT CLAIM v4 IS SMOOTH — parent gates own-eyes (frame by
+  frame AND at full speed) before the owner sees it.
+- STAGED to branch cuts/cut000a-douga (this delivery): 12 new inbetween
+  cells (v4 frame-range names) + cut000a-v4.mp4 + v4 keys + v4 contact sheet
+  + FRAME-MAP + TIMESHEET. (assemble-000a-v4.py + CHECKPOINT.md stay local
+  in the workdir; the branch never held them.)
+- NEXT: parent gates v4 own-eyes; then CUT 000B (220 fresh), anchored on
+  the real panels from the start, selective-color type (a) for Quezada,
+  with its own draw-on beat per scene/panel introduction.
