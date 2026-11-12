@@ -59,15 +59,15 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 16. S-01 (f31–32) — pages fluttering up, hands holding book. STAGED — lane-gated 22:10 CT, awaiting owner.
 17. S-02 (f33–34) — right page dropping/flattening, left page settled. STAGED — lane-gated 22:10 CT, awaiting owner.
 18. S-03 (f35–36) — pages flat open, thumb stroking right page edge. STAGED — lane-gated 22:10 CT, awaiting owner.
-19. S-04 (f37–38) — empty spread, NO hands (BG plate moment). NOT YET SHOWN — needs individual strip-gate.
-20. S-05 (f39–40) — NOT YET SHOWN — needs individual strip-gate.
-21. S-06 (f41–42) — NOT YET SHOWN — needs individual strip-gate.
-22. S-07 (f43–44) — NOT YET SHOWN — needs individual strip-gate.
-23. S-08 (f45–46) — NOT YET SHOWN — needs individual strip-gate.
-24. S-09 (f47–48) — NOT YET SHOWN — needs individual strip-gate.
-25. S-10 (f49–50) — NOT YET SHOWN — needs individual strip-gate.
-26. S-11 (f57–58) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate. NOTE: thumb is back at the TOP of the right page here — after T-03 ends at the bottom edge, S-11 reads as the thumb having lifted and returned to the top for the sparkle beat (a reset, flagged for the parent/owner; no extra frame added unless the owner asks).
-27. S-12 (f59–60) — pages settled, sparkle drawn in. NOT YET SHOWN — needs individual strip-gate.
+19. S-04 (f37–38) — empty spread, NO hands (BG plate moment). STAGED — lane-gated 22:18 CT: blank pages with star/heart doodles, pink wash — the HOLD plate.
+20. S-05 (f39–40) — page mid-turn/curling, blue nail L thumb, pink R thumb. STAGED — lane-gated 22:18 CT: real movement vs S-04.
+21. S-06 (f41–42) — pages flat open, both thumbs pressing. STAGED — lane-gated 22:18 CT: settled flat vs S-05's curl.
+22. S-07 (f43–44) — STAGED — lane-gated 22:18 CT PASS-WITH-NOTE: near-hold vs S-06 (thumb shifts a few px); retained — the T extension carries the stroke motion.
+23. S-08 (f45–46) — STAGED — lane-gated 22:18 CT PASS-WITH-NOTE: near-hold vs S-07.
+24. S-09 (f47–48) — STAGED — lane-gated 22:18 CT PASS-WITH-NOTE: near-hold vs S-08.
+25. S-10 (f49–50) — STAGED — lane-gated 22:18 CT PASS-WITH-NOTE: near-hold vs S-09; the frame the T extension continues from (tip ~(0.61, 0.30)).
+26. S-11 (f57–58) — pages settled, sparkle drawn in. STAGED — lane-gated 22:18 CT: small sparkle top-center + big sparkle bottom-right over the settled spread. NOTE: thumb is back at the TOP of the right page here — after T-03 ends at the bottom edge, S-11 reads as the thumb having lifted and returned to the top for the sparkle beat (a reset, flagged for the parent/owner; no extra frame added unless the owner asks).
+27. S-12 (f59–60) — pages settled, sparkle drawn in. STAGED — lane-gated 22:18 CT: sparkle peak — big starburst center-page + small star top. Thumb at top (reset, flagged as S-11).
 
 ## THUMB-STROKE EXTENSION (map #26–28, f51–56) — OWNER CORRECTION 22:12 CT, lane update 22:16 CT
 - The thumb barely moved across S-07/S-08/S-09/S-10 (tip stayed ~(0.61, 0.30)). Fix: 3 new frames T-01/T-02/T-03 inserted AFTER S-10, BETWEEN S-10 and S-11, each moving the thumb ~1/3 of the remaining page edge further down. Stroke extends by 6 frames (S-03→S-10 was 16f; now ~22f total). Cut extends 288f → 294f (12.25 s).
@@ -91,9 +91,14 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Lane picks: P-002 = type (a) — Tammy full canon color vs B&W manga room (hero v2 already matches). CUT 000B = type (a) — Quezada full canon color vs B&W manga background (blue + red spectral shapes stay full color).
 - Likeness standard (22:08 CT) still stands: selective color changes palette only, never likeness. Every character traces to an approved portrait/sheet.
 
-## COUNTS UPDATE (22:16 CT)
-- Usable 37/176 + 3 thumb-stroke frames (T-01/T-02/T-03) = 40/176. Do NOT claim 176 individually generated frames.
-- RESUME POINT: settle S-04–S-12 next, a couple at a time (S-04 = no-hands empty spread / BG plate moment).
+## COUNTS UPDATE (22:18 CT)
+- Usable 40/176 + settle S-04–S-12 (9) + FX X-01–X-12 (12) + twinkles A/B (2) = 63/176. Do NOT claim 176 individually generated frames.
+- RESUME POINT: ffmpeg assembly next (P-002 sketches in via D-01–D-04, sketches back out into the next cut; S-04 plate held 12f; sparkle FX on ones).
+
+## FX (X-01–X-12 + twinkles A/B) — lane-gated 22:18 CT
+- Sparkle grid (4x3, pink wash) split into cells/fx/X-01–X-12: each cell a different sparkle position/intensity (X-01 small top-left, X-02 mid, X-03 big burst, X-04 tiny top-right, X-05 big cross, X-06 tiny bottom, X-07 big center, X-08 two sparkles, X-09 near-blank, X-10 two sparkles, X-11 mid, X-12 huge burst). All 12 distinct — PASS as FX plates, ON ONES. Full pink-wash plates (not transparent overlays) — the assembly blends them over the settle frames (screen blend) at the sparkle beat.
+- Twinkles A/B (P-002 twinkle plates): staged alongside the FX.
+- Proof sheet: proof/settle-thumb-S04-S12-T01-T03.jpg (1,760×1,320, 860,697 B) — play order S-04…S-10, T-01…T-03, S-11, S-12.
 
 ## SHOW LANGUAGE — OWNER DIRECTIONS (22:14 + 22:15 CT, binding from here on)
 - SKETCH DRAW-ON IS SHOW LANGUAGE (22:14 CT): the P-002 draw-on (D-01 faint outline → D-02 figure → D-03 full room) is the reference pattern for every scene/panel introduction from now on. CUT 000B gives each scene/panel introduction its own draw-on beat in the same style. The draw-on is a transition device, not a placeholder. Likeness standard still stands.

@@ -180,6 +180,36 @@
   grid source drawings/media-generation-cut000a-thumb-stroke-t01-t03-g-0-95063e0f-f854-4081-8a28-3442fe7d6208.webp (673,222 B);
   T-03 v2 source drawings/media-generation-cut000a-thumb-stroke-t03-v2-0-904b5932-627f-47a5-88bc-29bd4ea36f56.webp (542,736 B).
 
+## SETTLE GATE — S-04–S-12 (lane own-eyes, individual strip-gates, 22:18 CT)
+- S-04: PASS — empty spread, NO hands. Blank pages with star/heart doodles,
+  pink wash. The BG plate moment / HOLD (held 12f in the assembly).
+  File: S-04.jpg 52,724 B (sha256 17478ddaa32e20ac89553693c34717ab4426a6dbe6dd36bef6a633691443ddf1).
+- S-05: PASS — page mid-turn/curling, left thumb blue nail, right thumb pink.
+  Real movement vs S-04. File: S-05.jpg 82,329 B.
+- S-06: PASS — pages flat open, both thumbs pressing, blue L / pink R.
+  Settled flat vs S-05's curl. File: S-06.jpg 83,470 B.
+- S-07: PASS-WITH-NOTE — near-hold vs S-06 (thumb shifts a few px, flutter
+  lines differ slightly). Retained — the T extension carries the stroke
+  motion; the owner's fix was additive, not a replacement. File: S-07.jpg 82,643 B.
+- S-08: PASS-WITH-NOTE — near-hold vs S-07 (tip ~(0.60, 0.31)). File: S-08.jpg 79,219 B.
+- S-09: PASS-WITH-NOTE — near-hold vs S-08 (tip ~(0.61, 0.32)). File: S-09.jpg 75,804 B.
+- S-10: PASS-WITH-NOTE — near-hold vs S-09 (tip ~(0.61, 0.30)); the frame
+  the T extension continues from. File: S-10.jpg 78,622 B.
+- S-11: PASS — sparkle beat: small sparkle top-center + big sparkle
+  bottom-right over the settled spread. Thumb back at top (reset after T-03
+  — flagged, see T gate). File: S-11.jpg 80,398 B.
+- S-12: PASS — sparkle peak: big starburst center-page + small star top.
+  Thumb at top (reset, as S-11). File: S-12.jpg 74,385 B.
+- Proof sheet: proof/settle-thumb-S04-S12-T01-T03.jpg (1,760×1,320, 860,697 B).
+
+## FX GATE — X-01–X-12 + twinkles A/B (lane own-eyes, 22:18 CT)
+- Sparkle grid 4x3 (pink wash) split into cells/fx/X-01–X-12. All 12 are
+  distinct sparkle positions/intensities — PASS as FX plates, ON ONES.
+  X-03 and X-12 are the big bursts; X-09 is the near-blank (breath between
+  sparkles). Full pink-wash plates — assembly blends them over the settle
+  frames (screen blend) at the sparkle beat. Twinkles A/B (P-002 plates)
+  staged alongside.
+
 ## SETTLE GATE — S-01/S-02/S-03 (lane own-eyes, 22:10 CT)
 - S-01: PASS — pages fluttering up, hands holding book, blue nail L thumb /
   pink R thumb, stacked rings, warm brown skin, star doodles, pink wash bg.
@@ -191,17 +221,17 @@
   S-03.jpg 80,504 B.
 
 ## COUNTS
-- Usable 37/176 + 3 thumb-stroke frames (T-01/T-02/T-03) = 40/176 for CUT 000A
-  (§7: 144 char + 32 FX). Do NOT claim 176 individually generated frames.
+- Usable 40/176 + settle S-04–S-12 (9) + FX X-01–X-12 (12) + twinkles A/B (2)
+  = 63/176 for CUT 000A (§7: 144 char + 32 FX). Do NOT claim 176 individually
+  generated frames.
 - Staged on branch `cuts/cut000a-douga` after this delivery: L-01–L-09 + R-01–R-03
   (12 drawings) + FRAME-MAP-000A.md + this TIMESHEET-000A.md + P-002 hero v2 +
-  D-01–D-04 + S-01–S-03 + T-01–T-03.
+  D-01–D-04 + S-01–S-12 + T-01–T-03 + X-01–X-12 + twinkles A/B.
 - Local cell inventory: lift 12, rotation 3 (+1 retired), settle 12, thumb 3
   (+1 old-hold), draw-on 8 (D-01–D-04 usable; D-05–D-08 excluded — black-hair
-  drift), FX 12, heroes/plates 5.
-- RESUME POINT: settle S-04–S-12 next, a couple at a time (S-04 = no-hands
-  empty spread / BG plate moment, a HOLD in the assembly). Then FX X-01–X-12
-  + twinkles, then ffmpeg assembly (P-002 sketches in via D-01–D-04 and
-  sketches back out into the next cut). Next scene after CUT 000A: CUT 000B
-  (220 fresh), anchored on the real panels from the start, selective-color
-  type (a) for Quezada, with its own draw-on beat per scene/panel introduction.
+  drift), FX 12, twinkles 2, heroes/plates 5.
+- RESUME POINT: ffmpeg assembly next (P-002 sketches in via D-01–D-04,
+  sketches back out into the next cut; S-04 plate held 12f; sparkle FX on
+  ones). Next scene after CUT 000A: CUT 000B (220 fresh), anchored on the
+  real panels from the start, selective-color type (a) for Quezada, with its
+  own draw-on beat per scene/panel introduction.
