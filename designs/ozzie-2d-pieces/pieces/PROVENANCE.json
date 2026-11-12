@@ -1,0 +1,370 @@
+[
+ {
+  "file": "DG_OZZIE_BARE_UPPERARM_L_FRONT.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_UPPERARM_L.png",
+  "size": 57187,
+  "sha256": "8fe746f59155bac0",
+  "opaque_frac": 0.013
+ },
+ {
+  "file": "DG_OZZIE_BARE_UPPERARM_R_FRONT.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_UPPERARM_R.png",
+  "size": 56661,
+  "sha256": "b899d8ef701537cf",
+  "opaque_frac": 0.0129
+ },
+ {
+  "file": "DG_OZZIE_BARE_UPPERARM_L_BACK.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_UPPERARM_L.png",
+  "size": 83460,
+  "sha256": "dfd5f9cf3c156073",
+  "opaque_frac": 0.0249
+ },
+ {
+  "file": "DG_OZZIE_BARE_UPPERARM_R_BACK.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_UPPERARM_R.png",
+  "size": 83161,
+  "sha256": "be671738c881309e",
+  "opaque_frac": 0.0247
+ },
+ {
+  "file": "DG_OZZIE_BARE_HEADBASE_FRONT.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_HEADBASE.png",
+  "size": 264313,
+  "sha256": "52da7c5c4de8191d",
+  "opaque_frac": 0.062
+ },
+ {
+  "file": "DG_OZZIE_BARE_HEADBASE_BACK.png",
+  "kind": "bare",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_HEADBASE.png",
+  "size": 128944,
+  "sha256": "9858c2443f02062a",
+  "opaque_frac": 0.0349
+ },
+ {
+  "file": "DG_OZZIE_BARE_EYE_OPEN_FRONT.png",
+  "kind": "bare-face-default",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_EYES_OPEN.png",
+  "size": 52857,
+  "sha256": "f40fb029c3335566",
+  "opaque_frac": 0.0091
+ },
+ {
+  "file": "DG_OZZIE_BARE_MOUTH_REST_FRONT.png",
+  "kind": "bare-face-default",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_MOUTH_REST.png",
+  "size": 42235,
+  "sha256": "36e4c8cd545dd0a6",
+  "opaque_frac": 0.0064
+ },
+ {
+  "file": "DG_OZZIE_BARE_BROW_NEUTRAL_FRONT.png",
+  "kind": "bare-face-default",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_BROWS_NEUTRAL.png",
+  "size": 35310,
+  "sha256": "cc7d8d6dc73e89e7",
+  "opaque_frac": 0.0046
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_PANTS_CARGO_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_LEGS_PANTS.png",
+  "size": 355748,
+  "sha256": "336abe646fbd7859",
+  "opaque_frac": 0.1224
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_PANTS_CARGO_LEG_L_FRONT.png",
+  "kind": "clothing-alt",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_LEG_L.png",
+  "size": 185137,
+  "sha256": "a1511e313359998f",
+  "opaque_frac": 0.0741
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_PANTS_CARGO_LEG_R_FRONT.png",
+  "kind": "clothing-alt",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_LEG_R.png",
+  "size": 189690,
+  "sha256": "f3bf22344491f58d",
+  "opaque_frac": 0.075
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_BOOT_L_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_BOOT_L.png",
+  "size": 128140,
+  "sha256": "48cf804cca681cf9",
+  "opaque_frac": 0.0247
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_BOOT_R_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_BOOT_R.png",
+  "size": 127688,
+  "sha256": "67ba06a36467c00c",
+  "opaque_frac": 0.0247
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_CHAIN_CUBAN_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_CHAIN.png",
+  "size": 121619,
+  "sha256": "69673d158eed9c93",
+  "opaque_frac": 0.0184
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_DURAG_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_DURAG.png",
+  "size": 109347,
+  "sha256": "9a8643ffcd7ee261",
+  "opaque_frac": 0.022
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_DURAG_BACKKNOT_FRONT.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_FRONT_HAIRBACK.png",
+  "size": 84894,
+  "sha256": "fbc4e69e17c5f721",
+  "opaque_frac": 0.0158
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_BOOT_L_BACK.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_BOOT_L.png",
+  "size": 94269,
+  "sha256": "0ba5cbc227f789da",
+  "opaque_frac": 0.0215
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_BOOT_R_BACK.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_BOOT_R.png",
+  "size": 92237,
+  "sha256": "31bcec054f2d94b8",
+  "opaque_frac": 0.0215
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_PANTS_CARGO_LEG_L_BACK.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_LEG_L.png",
+  "size": 194825,
+  "sha256": "cd32bdebd668b118",
+  "opaque_frac": 0.0771
+ },
+ {
+  "file": "DG_OZZIE_CLOTH_PANTS_CARGO_LEG_R_BACK.png",
+  "kind": "clothing",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BK_LEG_R.png",
+  "size": 155106,
+  "sha256": "9a2466aefa6c2d7f",
+  "opaque_frac": 0.0724
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_WIG_FRONT.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_WIG_FRONT.png",
+  "size": 364745,
+  "sha256": "3b43cd5c03a5dfa4",
+  "opaque_frac": 0.104
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_WIG_BACK.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_WIG_BACK.png",
+  "size": 138097,
+  "sha256": "aae0e5ff26cc178c",
+  "opaque_frac": 0.0356
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_HAT_FRONT.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_HAT_FRONT.png",
+  "size": 30215,
+  "sha256": "51bbb3692d0ababf",
+  "opaque_frac": 0.0222
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_HAT_BACK.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_HAT_BACK.png",
+  "size": 37793,
+  "sha256": "56be665ef04b5705",
+  "opaque_frac": 0.0351
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_TEE_SCREAM.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_TORSO.png",
+  "size": 646154,
+  "sha256": "1bd31a84033cf4c8",
+  "opaque_frac": 0.1668
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_HEADBASE.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_HEADBASE.png",
+  "size": 195885,
+  "sha256": "6db12f0334339a1f",
+  "opaque_frac": 0.0465
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_TORSO.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_TORSO.png",
+  "size": 475060,
+  "sha256": "b0e7a0ee55638312",
+  "opaque_frac": 0.162
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_LEG_L.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_LEG_L.png",
+  "size": 179651,
+  "sha256": "21b269ccbb33ff0e",
+  "opaque_frac": 0.0685
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_LEG_R.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_LEG_R.png",
+  "size": 155334,
+  "sha256": "4298fc8effa8259c",
+  "opaque_frac": 0.0678
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_BOOT_L.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_BOOT_L.png",
+  "size": 104101,
+  "sha256": "ac17a0dc8c57962b",
+  "opaque_frac": 0.023
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_BOOT_R.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_BOOT_R.png",
+  "size": 97809,
+  "sha256": "9bdd1fb5006ad62f",
+  "opaque_frac": 0.021
+ },
+ {
+  "file": "DG_OZZIE_BARE_FOREARM_L_FRONT.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_L_FRONT.png at wrist y=1018",
+  "size": 61599,
+  "sha256": "ae9f7a600d4c4109",
+  "opaque_frac": 0.0088
+ },
+ {
+  "file": "DG_OZZIE_BARE_HAND_L_FRONT.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_L_FRONT.png at wrist y=1018",
+  "size": 63150,
+  "sha256": "8a94f503594329a6",
+  "opaque_frac": 0.0082
+ },
+ {
+  "file": "DG_OZZIE_BARE_FOREARM_R_FRONT.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_R_FRONT.png at wrist y=1018",
+  "size": 61704,
+  "sha256": "e9051a740ce06229",
+  "opaque_frac": 0.009
+ },
+ {
+  "file": "DG_OZZIE_BARE_HAND_R_FRONT.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_R_FRONT.png at wrist y=1018",
+  "size": 63239,
+  "sha256": "710ea01e592ce495",
+  "opaque_frac": 0.0084
+ },
+ {
+  "file": "DG_OZZIE_BARE_FOREARM_L_BACK.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_L_BK.png at wrist y=1018",
+  "size": 63880,
+  "sha256": "34887681e6bf087d",
+  "opaque_frac": 0.0105
+ },
+ {
+  "file": "DG_OZZIE_BARE_HAND_L_BACK.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_L_BK.png at wrist y=1018",
+  "size": 64275,
+  "sha256": "c6c697f411afbffd",
+  "opaque_frac": 0.0063
+ },
+ {
+  "file": "DG_OZZIE_BARE_FOREARM_R_BACK.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_R_BK.png at wrist y=1018",
+  "size": 65673,
+  "sha256": "261f9a12b12d6c5e",
+  "opaque_frac": 0.0109
+ },
+ {
+  "file": "DG_OZZIE_BARE_HAND_R_BACK.png",
+  "kind": "bare-split",
+  "source": "split from DG_OZZIE_BARE_FOREARM_R_BK.png at wrist y=1018",
+  "size": 65083,
+  "sha256": "793a331e471ef5df",
+  "opaque_frac": 0.0063
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_FOREARM_L.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_FOREARM_L.png",
+  "size": 78093,
+  "sha256": "f639ad4e6a788e86",
+  "opaque_frac": 0.017
+ },
+ {
+  "file": "DG_OZZIE_FORM_BW_FOREARM_R.png",
+  "kind": "form-wigged",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_BW_FOREARM_R.png",
+  "size": 78695,
+  "sha256": "c9bd11c61cec658f",
+  "opaque_frac": 0.0174
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_UPPERARM_L.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_UPPERARM_L.png",
+  "size": 76359,
+  "sha256": "7cb60141900a2f4d",
+  "opaque_frac": 0.0147
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_UPPERARM_R.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_UPPERARM_R.png",
+  "size": 76935,
+  "sha256": "7d20f87784a62428",
+  "opaque_frac": 0.0149
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_FOREARM_L.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_FOREARM_L.png",
+  "size": 78990,
+  "sha256": "38f8bb7fc5fd7778",
+  "opaque_frac": 0.0157
+ },
+ {
+  "file": "DG_OZZIE_FORM_DB_FOREARM_R.png",
+  "kind": "form-zombie",
+  "source": "ozzie-puppet/pieces/DG_OZZIE_DB_FOREARM_R.png",
+  "size": 79255,
+  "sha256": "7f993c058d7ef91a",
+  "opaque_frac": 0.0156
+ }
+]
