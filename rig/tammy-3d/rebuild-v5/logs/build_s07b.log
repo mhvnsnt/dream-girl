@@ -1,0 +1,33 @@
+00:08.500  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07.blend"
+LOADED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07.blend
+HAIR BEFORE x[-0.140,0.137] y[-0.299,0.192] z[0.671,1.623]
+HAIR AFTER  x[-0.173,0.168] y[-0.335,0.215] z[0.671,1.623]
+V5 ARM DIR xz=(0.480, -0.877) angle=28.7 deg from vertical
+SLEEVE L verts=301
+SLEEVE L far_centroid=(0.499, -0.236, 0.91) v4dir=(0.577,-0.817) v5dir=(0.480,-0.877) theta=6.5 deg
+SLEEVE L AFTER far_dir=(0.480,-0.877) target=(0.480,-0.877)
+SLEEVE R verts=317
+SLEEVE R far_centroid=(-0.508, -0.236, 0.894) v4dir=(-0.573,-0.819) v5dir=(-0.480,-0.877) theta=-6.3 deg
+SLEEVE R AFTER far_dir=(-0.480,-0.877) target=(-0.480,-0.877)
+/home/hatch/workspace/_tammy-rig-v4-fix-20261112/scripts/build_rebuild_s07b.py:93: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+SKIN TAMMY_v5 -> TAMMY_skin_v5
+FACE TAMMY_eye_white_L      verts= 482 nonmanifold=0 static
+FACE TAMMY_iris_L           verts= 482 nonmanifold=0 static
+FACE TAMMY_lash_L           verts=   8 nonmanifold=0 static
+FACE TAMMY_brow_L           verts=   8 nonmanifold=0 static
+FACE TAMMY_blush_L          verts= 482 nonmanifold=0 static
+FACE TAMMY_eye_white_R      verts= 482 nonmanifold=0 static
+FACE TAMMY_iris_R           verts= 482 nonmanifold=0 static
+FACE TAMMY_lash_R           verts=   8 nonmanifold=0 static
+FACE TAMMY_brow_R           verts=   8 nonmanifold=0 static
+FACE TAMMY_blush_R          verts= 482 nonmanifold=0 static
+FACE TAMMY_mouth            verts= 482 nonmanifold=0 static
+FACE TAMMY_septum_ring      verts= 192 nonmanifold=0 static
+FACE TAMMY_nose_stud_L      verts= 482 nonmanifold=0 static
+FACE TAMMY_nose_stud_R      verts= 482 nonmanifold=0 static
+Info: Saved as "tammy_rig_v5_s07b.blend"
+S07b SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07b.blend
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

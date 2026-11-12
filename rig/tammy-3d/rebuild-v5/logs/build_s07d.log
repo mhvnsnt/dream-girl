@@ -1,0 +1,24 @@
+00:04.492  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07c.blend"
+LOADED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07c.blend
+DELETE: ['TAMMY_brow_L', 'TAMMY_brow_R', 'TAMMY_lash_L', 'TAMMY_lash_R', 'TAMMY_mouth']
+/home/hatch/workspace/_tammy-rig-v4-fix-20261112/scripts/build_rebuild_s07d.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+FACE TAMMY_lash_L           verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_L1    verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_L2    verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_L3    verts=   8 nonmanifold=0
+FACE TAMMY_brow_in_L        verts=   8 nonmanifold=0
+FACE TAMMY_brow_out_L       verts=   8 nonmanifold=0
+FACE TAMMY_lash_R           verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_R1    verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_R2    verts=   8 nonmanifold=0
+FACE TAMMY_lash_spike_R3    verts=   8 nonmanifold=0
+FACE TAMMY_brow_in_R        verts=   8 nonmanifold=0
+FACE TAMMY_brow_out_R       verts=   8 nonmanifold=0
+FACE TAMMY_lip_upper        verts= 482 nonmanifold=0
+FACE TAMMY_lip_lower        verts= 482 nonmanifold=0
+Info: Saved as "tammy_rig_v5_s07d.blend"
+S07d SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07d.blend
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

@@ -1,0 +1,26 @@
+00:04.300  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07b.blend"
+SLEEVE vs ARM (L): z-band, n, mean radial dist, min, max
+  z 1.15-1.25: n=   9 radial mean=0.030 min=0.013 max=0.053
+  z 1.02-1.15: n=  61 radial mean=0.055 min=0.025 max=0.111
+  z 0.90-1.02: n= 163 radial mean=0.128 min=0.009 max=0.288
+  z 0.80-0.90: n=  58 radial mean=0.211 min=0.101 max=0.299
+ARM radii (S04): upper 0.135 elbow 0.125 mid 0.105 lower 0.082 wrist 0.067
+HAIR locks@nose-h     n= 279 x[-0.156,0.156] y[-0.148,-0.024]
+HAIR locks@mouth-chin n= 213 x[-0.160,0.165] y[-0.209,0.106]
+HAIR locks@neck       n= 389 x[-0.165,0.164] y[-0.268,0.188]
+BANGS centre z 1.50-1.62 n=1638 y[-0.187,0.056]
+BANGS centre z 1.45-1.50 n=  89 y[-0.187,0.070]
+BANGS centre z 1.40-1.45 n=  58 y[0.052,0.080]
+SURFACE eye L centre     x=0.070 z=1.509 front y=-0.15084314346313477
+SURFACE eye R centre     x=-0.070 z=1.509 front y=-0.15084314346313477
+SURFACE eye L outer      x=0.105 z=1.509 front y=-0.14157813787460327
+SURFACE eye L inner      x=0.035 z=1.509 front y=-0.15597042441368103
+SURFACE brow L           x=0.070 z=1.556 front y=-0.14451956748962402
+SURFACE mouth centre     x=0.000 z=1.386 front y=-0.14846666157245636
+SURFACE mouth edge       x=0.055 z=1.386 front y=-0.14211252331733704
+SURFACE blush L          x=0.105 z=1.462 front y=-0.14221228659152985
+SURFACE nose tip         x=0.000 z=1.446 front y=-0.18271195888519287
+SURFACE chin             x=0.000 z=1.311 front y=-0.11839199811220169
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

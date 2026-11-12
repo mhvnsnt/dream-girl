@@ -1,0 +1,38 @@
+00:04.287  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07b.blend"
+LOADED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07b.blend
+/home/hatch/workspace/_tammy-rig-v4-fix-20261112/scripts/build_rebuild_s07c.py:46: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if skin and skin.use_nodes:
+SKIN TAMMY_skin_v5 -> linear (0.665, 0.376, 0.328)
+DELETE face objects: ['TAMMY_blush_L', 'TAMMY_blush_R', 'TAMMY_brow_L', 'TAMMY_brow_R', 'TAMMY_eye_white_L', 'TAMMY_eye_white_R', 'TAMMY_iris_L', 'TAMMY_iris_R', 'TAMMY_lash_L', 'TAMMY_lash_R', 'TAMMY_mouth', 'TAMMY_nose_stud_L', 'TAMMY_nose_stud_R', 'TAMMY_septum_ring']
+/home/hatch/workspace/_tammy-rig-v4-fix-20261112/scripts/build_rebuild_s07c.py:31: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+MAT TAMMY_eye_white    sRGB (0.95, 0.93, 0.9) -> linear (0.890, 0.848, 0.787)
+MAT TAMMY_iris_brown   sRGB (0.29, 0.165, 0.106) -> linear (0.068, 0.023, 0.011)
+MAT TAMMY_lash_brow    sRGB (0.08, 0.05, 0.04) -> linear (0.007, 0.004, 0.003)
+MAT TAMMY_lips         sRGB (0.45, 0.2, 0.16) -> linear (0.171, 0.033, 0.022)
+MAT TAMMY_blush        sRGB (0.8, 0.42, 0.38) -> linear (0.604, 0.147, 0.119)
+MAT TAMMY_metal        sRGB (0.8, 0.8, 0.85) -> linear (0.604, 0.604, 0.692)
+FACE TAMMY_eye_white_L      verts= 482 nonmanifold=0
+FACE TAMMY_iris_L           verts= 482 nonmanifold=0
+FACE TAMMY_lash_L           verts=   8 nonmanifold=0
+FACE TAMMY_brow_L           verts=   8 nonmanifold=0
+FACE TAMMY_blush_L          verts= 482 nonmanifold=0
+FACE TAMMY_nostril_L        verts= 482 nonmanifold=0
+FACE TAMMY_nose_stud_L      verts= 482 nonmanifold=0
+FACE TAMMY_eye_white_R      verts= 482 nonmanifold=0
+FACE TAMMY_iris_R           verts= 482 nonmanifold=0
+FACE TAMMY_lash_R           verts=   8 nonmanifold=0
+FACE TAMMY_brow_R           verts=   8 nonmanifold=0
+FACE TAMMY_blush_R          verts= 482 nonmanifold=0
+FACE TAMMY_nostril_R        verts= 482 nonmanifold=0
+FACE TAMMY_nose_stud_R      verts= 482 nonmanifold=0
+FACE TAMMY_mouth            verts= 482 nonmanifold=0
+FACE TAMMY_septum_ring      verts= 192 nonmanifold=0
+HAIR TAPER verts=2117 bbox x[-0.173,0.168] y[-0.335,0.215] z[0.671,1.623]
+SHRINKWRAP DG_fit_outside_body mode=NEAREST_SURFACEPOINT target=None offset=0.0065
+SHRINKWRAP DG_fit_outside_body -> target TAMMY_v5
+Info: Saved as "tammy_rig_v5_s07c.blend"
+S07c SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v5_s07c.blend
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
