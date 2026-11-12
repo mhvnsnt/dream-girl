@@ -80,6 +80,13 @@ in when it lands).**
 **v2.8 adds the swirl extension + assembly v3 completion (lane ef01836a,
 22:30 CT — Y-07–Y-12 gated, v3 assembled 259f / 10.79s, 75/176, branch
 HEAD c66d46ab, 86 files, coordinator-verified by API read-back).**
+**v2.9 adds §11 — the Studio Orange hybrid 2D/3D method (owner order
+08:32 CT Nov 12 — deep research + pull-in lane e45f2a6d: cel-shader +
+stepped animation proven on the real Tammy rig (Demo A, gated PASS),
+gemstone hair proven on Tammy (Demo B, gated PASS-WITH-NOTE), Godzilla
+Singular Point layering proven on the Quezada Stand test (Demo C, gated
+PASS); method doc + tools catalog + demo scripts/renders in
+`docs/production/studio-orange/`).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -693,3 +700,24 @@ The fill-in covers the WHOLE OPENING — all 6 cuts, 12 panels, 90 seconds: **84
 
 Wan 2.2 (Alibaba, Apache 2.0, open weights) first-last-frame image-to-video. Space `multimodalart/wan-2-2-first-last-frame` (HF ZeroGPU, `/generate_video`: start + end image, prompt, duration max 5.1s, steps 8, seed 42). Starter frames prepped (832×1152, matching res): start = Tammy close-up `1000183458_0_dgja.jpg`, end = EP1 cast poster `1000183422_1_irme.png`. Prompt + negative + run script in `~/workspace/_wan-video-20261111/`.
 **Status (21:44 CT): PAUSED — the drawn method (§10) outranks it. Proof still OWED: a real clip from his starter frames, gated by own eyes.** Routes all blocked at last check: HF Spaces ZeroGPU anonymous quota exhausted (confirmed, incl. a fork-Space test that timed out — ambiguous, not a quota error); Lightning auth dead (403); Kaggle GPU quota exhausted (30h/week); Colab blocked (GPU limits, needs browser); SageMaker blocked (needs owner's address/phone); Modal blocked (no token); Replicate/fal blocked (no tokens). Unlock: an HF token (free account, no card) via Secure Vault (parent-side), or wait for the ZeroGPU anonymous quota to reset and retry. Workdir `~/workspace/_wan-video-20261111/` (CHECKPOINT.md has the full route log).
+
+## 11. Studio Orange hybrid 2D/3D method (owner order 08:32 CT Nov 12)
+
+Studio Orange (Trigun Stampede, Beastars, Land of the Lustrous) makes 3DCG that reads as 2D anime. Their method is now Dream Girl's method for everything 3D: the Tammy rig, the guys' rigs, the Quezada Stand, the satsuei stage. Full research + pull-in report in the lane workdir (`~/workspace/_studio-orange-20261112/REPORT.md`); the repo copies are the method doc, the tools catalog, and the demo scripts/renders below. **Primary reference:** "How Studio Orange 'Cheats' 3D to Look Like 2D Anime" (Class Creatives + Hobbes Sakuga, https://www.youtube.com/watch?v=W117QR-9OHc) — owner-confirmed "pretty much exactly what we're going for." (Note: YouTube is IP-blocked from the VM, so no verbatim transcript was obtainable; the research rests on full summaries + primary sources, marked UNVERIFIED where it rests on summaries.)
+
+**The method in one paragraph:** refuse steady 24fps — drop frames on purpose (body on twos while cloth/hair runs on ones; holds snap between poses). The model is wrong on purpose — normals pushed so a curved surface takes flat light and a face holds one clean shadow shape; 2D animators draw guide animation for the CG animators to match and correct faces after the first pass, per shot, per camera angle. Faces stay 2D (Land of the Lustrous: everything 3D except the mouth, hand-drawn; BEASTARS: facial capture + mocap, then hand-corrected). Cel shading is soft shading + thick outlines that thin in bright areas + dynamic lighting per scene. Compositing (satsuei) is where the 2D look is finished: painted background → 3D base → 2D character cels → 2D hand-drawn effects → light/shadow passes → diffusion glow → colour grade → grain.
+
+**What is wired in (docs/production/studio-orange/):**
+- `STUDIO-ORANGE-METHOD.md` — the full method, plain-words + technical + Dream Girl mapping + handoffs (rig v4 lane takes the cel shader + gem shader; Quezada expression library + rebuild take the 2D-faces method; SFX lane takes the sakuga-VFX library + the layering stack; satsuei stage = Natron recipe §7).
+- `TOOLS-CATALOG.md` — every tool, its free equivalent, licence, link, tutorials watched.
+- `demos/` — the scripts that built each demo + the rendered proof: Demo A (Orange cel shader + stepped head turn on the real Tammy rig — gated PASS 5/5 frames, 24f clip), Demo B (Kirado gemstone hair on Tammy — gated PASS-WITH-NOTE, front + back), Demo C (Godzilla Singular Point layering stack on the Quezada Stand test — gated PASS, layer-separated renders + 24f pulse clip). The 5.5 MB Demo A .blend and 8.3 MB Demo B .blend stay in the lane workdir (too big for the Contents API path); the scripts + renders are the proof in the repo.
+
+**House rules this lane proved (use them everywhere 3D moves):**
+- Stepped animation is the house rule: bodies on twos, cloth/hair on ones, boil on outlines (F-curve Stepped modifier, frame_step 2; or constant keys every 2 frames).
+- Cel shader recipe (free, native Blender): Diffuse → ShaderToRGB → constant-interpolation ColorRamp (2–3 bands) → Emission (Eevee); outlines via the rig's existing inverted-hull Solidify modifiers; **turn OFF cast shadows on the key light** (the hull encloses the object — with shadows on, everything renders in the shade band).
+- **Inverted-hull outlines are an EEVEE technique: in Cycles they render as a SOLID BLACK SHELL** (proven by Demo B's diagnostic render). Any Cycles work (gem hair, etc.) disables the hulls; EEVEE work keeps them.
+- **TAMMY_skin renders BLACK in Cycles** (324-node procedural tree, attribute-driven) — a Cycles face needs the atlas rebuilt as a Cycles material (rig v4 lane's territory). Do not render the rig in Cycles expecting a face.
+- **Blender 5.2 API gotchas (cost real time):** F-curves live in the action's channelbag (`bpy_extras.anim_utils.action_get_channelbag_for_slot`), not `action.fcurves`; compositor node settings are input sockets, not properties; the compositor tree must be created via `bpy.data.node_groups.new(name, 'CompositorNodeTree')` — and this build has NO Composite node and NO Mix node at all (use Natron / PIL for the comp, which is what satsuei is); Glass BSDF distribution `'SHARP'` is gone (use `'GGX'` + roughness 0.02); `render.tile_x/tile_y` are gone; Blender's `--python` errors do NOT change the exit code — always check the log, not the exit code; Blender's bundled Python has no PIL (use system python3).
+- **VM memory rule:** this VM OOMs rendering the rig as a sequence — one frame per Blender invocation works, and the PNG is written BEFORE the kill, so check the FILE, not the exit code (137).
+- **Gemstone hair is for ONE character, owner's choice** — the demo is Tammy; it is NOT applied to the rig or to anyone else until he picks.
+- **Do not build a competing Stand** — the SFX/powers lane (414f0d63) owns the real Stand build; Demo C is the layering recipe for them to apply.
