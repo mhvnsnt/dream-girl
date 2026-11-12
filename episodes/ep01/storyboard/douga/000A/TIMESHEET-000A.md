@@ -281,3 +281,89 @@
   scene after CUT 000A: CUT 000B (220 fresh), anchored on the real panels
   from the start, selective-color type (a) for Quezada, with its own draw-on
   beat per scene/panel introduction.
+
+## PER-EFFECT TIMING RULE (owner correction 22:25 CT — binding from now on)
+- NOT everything gets 3, 4, or 5 frames. Each effect/motion gets the number of
+  frames IT deserves: quick sparkle = a few frames; swirl = many;
+  transformation = many; thumb stroke = what a thumb stroke takes. Vary the
+  timing per effect/motion; record the per-beat timing here.
+- PER-BEAT TIMING (updated 22:28 CT): lift twos; settle twos; thumb stroke
+  twos (~22f total); S-04 HOLD 12f; sparkle FX X-01–X-11 ones (fast shimmer
+  peak, 1f each); swirl Y-01–Y-12 TWOS, 12 drawings = 24f = 1s (the floor of
+  the Ferngully range — build 12f + peak/resolve/dissipate 12f); draw-on
+  threes, 12f per stage; P-002 hero hold 24f; twinkles 12f each; Y-07/Y-08
+  full peak over the panel moment 2f each; X-12 light burst held 6f;
+  sketch-out 6f per stage; pink wash 24f into CUT 000B.
+
+## LOGO + EMBLEM SWIRL EXTENSION GATE — Y-07–Y-12 (owner correction 22:25 CT, lane own-eyes + pixel-diff, 22:27 CT)
+- GROUNDED TIMING: Ferngully fairy flying-effects production document (Sari
+  Gennis, 1990) — when a flying trail stops suddenly it "divides roughly into
+  two or more pieces, swirling and dissipating away from the body in
+  approximately 12–20 frames. Kind of a 'tulip effect' like a swirling air
+  current as it dissipates." Trail animated on 2's if the character is on
+  2's; sparkle "friendlies" follow a loose spiral path, meander and lag
+  behind on 2's, never catch up (no less than 3, averaging about 5 on screen
+  at any one time). Full swirl arc (build → peak → resolve) ~24–36f
+  (1–1.5s on twos, 12–18 drawings). Y-01–Y-06 (6 cells, 12f) covered the
+  build; Y-07–Y-12 (6 more cells, 12f) takes the swirl to 12 cells = 24f =
+  1s — the floor of the research range.
+- Y-07: PASS — full peak, densest circling; swirl lines tightest vs Y-06
+  (mean|diff| Y-06→Y-07 = 57.6, largest step in the Y run). File: Y-07.jpg
+  179,372 B (sha256 3ff72f71…).
+- Y-08: PASS — still full peak; emblems circled further round in the same
+  ring while the swirl-line texture rotates heavily (mean|diff| 43.3 — more
+  than the Y-01→Y-02 step of 26.4 that passed; not a hold). File: Y-08.jpg
+  174,567 B (sha256 d316bed3…).
+- Y-09: PASS — resolving: emblems drifting outward, spacing widening,
+  swirl lines gone from the centre (42.1). File: Y-09.jpg 143,638 B.
+- Y-10: PASS — resolving further: emblems spread wide toward the frame
+  edges, swirl lines loosening (48.2 — largest inter-cell step in the run).
+  File: Y-10.jpg 142,747 B.
+- Y-11: PASS — dissipating: few emblems left trailing off in a loose
+  spiral, most of the frame clear pink diary again (34.3). File: Y-11.jpg
+  130,945 B.
+- Y-12: PASS — dissipated: just a couple of small emblems trailing away at
+  the edges, diary calm and clear, swirl resolved into the next beat (28.7).
+  File: Y-12.jpg 118,866 B.
+- Density falls monotonically Y-08→Y-12 by file size. No words anywhere
+  (only illegible diary handwriting). Every mark traces to the approved
+  bunny+heart logo mark + star/heart/moon/flower motifs — no invented marks.
+  Grid source: drawings/media-generation-cut000a-logo-emblem-swirl-y07-0-
+  f9e06c93-ea24-4bf6-a18a-2ab31f3bfa6f.webp (846,932 B), conditioned on Y-06.
+- ASSEMBLY v3 PLACEMENT: X-01–X-11 (ones) → Y-01–Y-12 (twos) over the diary
+  → draw-on → P-002 hero + twinkles → Y-07/Y-08 FULL PEAK over the panel
+  moment → X-12 burst held 6f → sketch-out → pink wash into CUT 000B.
+- COUNTS: usable 69/176 + Y-07–Y-12 (6) = 75/176. Do NOT claim 176
+  individually generated frames.
+
+## ASSEMBLY v3 — EXTENDED SWIRL Y-01–Y-12 (ffmpeg, lane own-eyes, 22:29 CT)
+- proof/cut000a-v3.mp4: 259 frames, 1280×1280, 24 fps, 10.79 s, 10,087,760 B,
+  sha256 33808444b6a7177c8765e4f90ff1b3ab577556c345c450c25f98dfd33938c70e.
+  ffprobe-verified (259f, 24/1, 10.791667 s).
+- Play order: lift (twos, f1–30) → settle S-01–S-03 (f31–36) → S-04 HOLD 12f
+  (f37–48) → S-05–S-10 (f49–60) → T-01–T-03 (f61–66) → S-11/S-12 (f67–70) →
+  X-01–X-11 sparkles on ones (f71–81) → Y-01–Y-12 swirl on twos (f82–105:
+  Y-07/Y-08 full peak f94–97, Y-09/Y-10 resolving f98–101, Y-11/Y-12
+  dissipating f102–105) → draw-on D-01–D-04 on threes, 12f each (f106–153)
+  → P-002 hero 24f (f154–177) → twinkle A 12f, twinkle B 12f (f178–201) →
+  Y-07/Y-08 FULL PEAK over the panel moment (f202–205) → X-12 light burst
+  held 6f (f206–211) → sketch-out D-04–D-01, 6f each (f212–235) → pink-wash
+  plate 24f into CUT 000B (f236–259).
+- Own-eyes keys verified in-clip: f95 Y-07 densest swirl peak over the
+  diary; f105 Y-12 dissipated, diary calm with only a couple of emblems
+  trailing; f203 Y-07 full peak over the panel moment; f209 X-12 full-frame
+  starburst. Keys: proof/v3-key-f*.jpg (11 keys: f65, f82, f95, f105, f154,
+  f178, f203, f205, f209, f236 + f95/f105 duplicates of the set); contact
+  sheet proof/cut000a-v3-contact-sheet.jpg (2,560×1,280, 837,416 B) — 8 keys
+  f65/f82/f105/f154/f178/f205/f209/f236.
+- v2 (proof/cut000a-v2.mp4, 247f, 10.29 s) superseded by v3 — kept on file
+  as the record, not staged again.
+- HONEST RUNTIME NOTE: the konte says 12 s / 288 f, but this keyed assembly
+  runs 10.79 s — the §7 accounting (176 drawings) is not yet fully generated;
+  follow-up inbetween lanes extend it toward 12 s. The clip does NOT claim
+  176 individually generated frames (75 usable generated drawings).
+- STAGED to branch cuts/cut000a-douga (this delivery): Y-07–Y-12 +
+  cut000a-v3.mp4 + v3 keys + v3 contact sheet + FRAME-MAP + TIMESHEET.
+- NEXT: owner confirms the extended swirl + v3 assembly; then CUT 000B
+  (220 fresh), anchored on the real panels from the start, selective-color
+  type (a) for Quezada, with its own draw-on beat per scene/panel introduction.

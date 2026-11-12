@@ -91,11 +91,15 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - Lane picks: P-002 = type (a) — Tammy full canon color vs B&W manga room (hero v2 already matches). CUT 000B = type (a) — Quezada full canon color vs B&W manga background (blue + red spectral shapes stay full color).
 - Likeness standard (22:08 CT) still stands: selective color changes palette only, never likeness. Every character traces to an approved portrait/sheet.
 
-## COUNTS UPDATE (22:24 CT)
-- Usable 69/176. Do NOT claim 176 individually generated frames.
-- ASSEMBLY v2 STAGED: proof/cut000a-v2.mp4 (247f, 1280×1280, 24 fps, 10.29 s)
-  + 8 v2 keys + v2 contact sheet on branch cuts/cut000a-douga.
-- RESUME POINT: owner confirms the T stroke + Y swirl + v2 assembly. Then
+## COUNTS UPDATE (22:28 CT)
+- Usable 75/176. Do NOT claim 176 individually generated frames.
+- ASSEMBLY v3 STAGED: proof/cut000a-v3.mp4 (259f, 1280×1280, 24 fps, 10.79 s)
+  + v3 keys + v3 contact sheet on branch cuts/cut000a-douga. v2 kept on file
+  as the record, superseded by v3.
+- OWNER VERDICT (22:25 CT): S-01 reads as RIPPING not FLIPPING — noted, keep going, judge in motion. NOT a redraw now.
+- OWNER CORRECTION (22:25 CT): swirl needs MORE FRAMES, timing per-effect — Y-07–Y-12 extension (see swirl-extension section above).
+- PARENT GATE OWED: the v3 assembly gets a parent own-eyes gate BEFORE owner delivery.
+- RESUME POINT: owner confirms the extended swirl (Y-07–Y-12) + v3 assembly. Then
   CUT 000B (220 fresh), anchored on the real panels from the start,
   selective-color type (a) for Quezada, with its own draw-on beat per
   scene/panel introduction.
@@ -108,6 +112,19 @@ nowhere else; the new L-08 sits between R-03 and L-09.
 - GATE (lane own-eyes, 22:22 CT) — ALL 6 PASS, staged: Y-01 sparse (one bunny top-left, few stars, moon, one flower); Y-02 more emblems circling; Y-03 loose spiral around the pages; Y-04 big vortex over the left page; Y-05 dense swirl ring; Y-06 fullest swirl, frame nearly filled with circling bunny+heart marks, stars, hearts, moons, flowers. Every mark traces to an approved source (bunny+heart logo mark, diary doodles, star/heart/moon/flower motifs) — no invented marks, no words anywhere. Grid source: drawings/media-generation-cut000a-logo-emblem-swirl-y01-0-4befc0e7-0be7-4679-9330-27ba1f656be2.webp (864,282 B). Cells 640×640: Y-01 127,995 B; Y-02 134,277 B; Y-03 147,442 B; Y-04 155,389 B; Y-05 163,423 B; Y-06 176,265 B.
 - ASSEMBLY v2 PLACEMENT: X-01–X-11 (ones) → Y-01–Y-06 (twos) over the diary → draw-on → P-002 hero + twinkles → Y-05/Y-06 peak over the panel moment → X-12 light burst held 6f → sketch-out D-04–D-01 → pink wash into CUT 000B.
 - Counts: Y adds 6 FX cells. Usable 63/176 + Y-01–Y-06 (6) = 69/176 when the Y set lands. Do NOT claim 176 individually generated frames.
+
+## LOGO + EMBLEM SWIRL EXTENSION (Y-07–Y-12) — OWNER CORRECTION 22:25 CT, lane-gated 22:27 CT
+- Owner: the swirl needs MORE FRAMES and timing per-effect, not uniform. Y-07–Y-12 (6 more cells on twos = 12 more frames) extend the arc: Y-01–Y-06 build (12f) + Y-07–Y-12 peak/resolve/dissipate (12f) = 12 cells = 24f = 1s, the floor of the Ferngully research range (trail dissipate ~12–20f, "tulip effect"; full arc ~24–36f / 12–18 drawings; sparkle friendlies on 2's, loose spiral, ~5 on screen).
+- Y-07 — full peak, densest circling (densest vortex, tightest swirl lines vs Y-06). STAGED — lane-gated 22:27 CT.
+- Y-08 — still full peak, emblems circled further round in the same ring, swirl lines rotated. STAGED — lane-gated 22:27 CT.
+- Y-09 — resolving: emblems drifting outward, spacing widening, swirl lines gone from centre. STAGED — lane-gated 22:27 CT.
+- Y-10 — resolving further: emblems spread wide toward the frame edges, swirl lines loosening. STAGED — lane-gated 22:27 CT.
+- Y-11 — dissipating: few emblems left trailing off in a loose spiral, most of the frame clear pink diary again. STAGED — lane-gated 22:27 CT.
+- Y-12 — dissipated: just a couple of small emblems trailing away at the edges, diary calm and clear, swirl resolved into the next beat. STAGED — lane-gated 22:27 CT.
+- GATE: all 6 PASS own-eyes + pixel-diff check (inter-cell mean|diff|: Y-06→Y-07 57.6, Y-07→Y-08 43.3, Y-08→Y-09 42.1, Y-09→Y-10 48.2, Y-10→Y-11 34.3, Y-11→Y-12 28.7 — every step exceeds the Y-01→Y-02 step of 26.4 that passed; no holds). No words anywhere; every mark traces to the approved bunny+heart logo mark + star/heart/moon/flower motifs, no invented marks. Grid source: drawings/media-generation-cut000a-logo-emblem-swirl-y07-0-f9e06c93-ea24-4bf6-a18a-2ab31f3bfa6f.webp (846,932 B), conditioned on Y-06. Cells 640×640: Y-07 179,372 B; Y-08 174,567 B; Y-09 143,638 B; Y-10 142,747 B; Y-11 130,945 B; Y-12 118,866 B.
+- ASSEMBLY v3 PLACEMENT: X-01–X-11 (ones) → Y-01–Y-12 (twos) over the diary → draw-on → P-002 hero + twinkles → Y-07/Y-08 FULL PEAK over the panel moment (replaces Y-05/Y-06 there — Y-07/Y-08 are the true peak now) → X-12 light burst held 6f → sketch-out D-04–D-01 → pink wash into CUT 000B.
+- Counts: Y extension adds 6 FX cells. Usable 69/176 + 6 = 75/176. Do NOT claim 176 individually generated frames.
+- RESUME POINT (updated): owner confirms the extended swirl + v3 assembly. Then CUT 000B (220 fresh), anchored on the real panels from the start, selective-color type (a) for Quezada, with its own draw-on beat per scene/panel introduction. No lift-back frame for S-11/S-12 unless the owner asks.
 
 ## FX (X-01–X-12 + twinkles A/B) — lane-gated 22:18 CT
 - Sparkle grid (4x3, pink wash) split into cells/fx/X-01–X-12: each cell a different sparkle position/intensity (X-01 small top-left, X-02 mid, X-03 big burst, X-04 tiny top-right, X-05 big cross, X-06 tiny bottom, X-07 big center, X-08 two sparkles, X-09 near-blank, X-10 two sparkles, X-11 mid, X-12 huge burst). All 12 distinct — PASS as FX plates, ON ONES. Full pink-wash plates (not transparent overlays) — the assembly blends them over the settle frames (screen blend) at the sparkle beat.
