@@ -1,0 +1,652 @@
+[
+  {
+    "name": "tammy2d_cloth_croptee_navy_front_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_front_v1.png",
+    "bytes": 14136,
+    "md5": "0077339404a14cad367bcdbba303428b",
+    "size_px": [
+      155,
+      80
+    ],
+    "sheet_box": [
+      1369,
+      789,
+      1524,
+      869
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1369,
+      789,
+      1524,
+      880
+    ],
+    "alpha_transparent_pct": 27.5,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy 'BABY GIRL' flame underboob crop tee, FRONT. Underboob skin excluded (bare torso shows through); flame print kept."
+  },
+  {
+    "name": "tammy2d_cloth_croptee_navy_side_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_side_v1.png",
+    "bytes": 11044,
+    "md5": "9f52e52a3277604ed8d0c2269d4a8aed",
+    "size_px": [
+      88,
+      88
+    ],
+    "sheet_box": [
+      1547,
+      788,
+      1635,
+      876
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1547,
+      788,
+      1635,
+      878
+    ],
+    "alpha_transparent_pct": 35.5,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy crop tee, SIDE view. Underboob skin excluded."
+  },
+  {
+    "name": "tammy2d_cloth_croptee_navy_front_alt_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_front_alt_v1.png",
+    "bytes": 11591,
+    "md5": "b16a009c093da5d9c3a8d396296625ff",
+    "size_px": [
+      114,
+      72
+    ],
+    "sheet_box": [
+      1657,
+      789,
+      1771,
+      861
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1657,
+      789,
+      1771,
+      866
+    ],
+    "alpha_transparent_pct": 28.1,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy crop tee, FRONT alt view. Underboob skin excluded."
+  },
+  {
+    "name": "tammy2d_cloth_croptee_navy_side_alt_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_side_alt_v1.png",
+    "bytes": 7474,
+    "md5": "8761906ac5e31d6f0aa95524bccf3b34",
+    "size_px": [
+      73,
+      75
+    ],
+    "sheet_box": [
+      1789,
+      789,
+      1862,
+      864
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1789,
+      789,
+      1862,
+      866
+    ],
+    "alpha_transparent_pct": 29.0,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy crop tee, SIDE alt view."
+  },
+  {
+    "name": "tammy2d_cloth_croptee_navy_back_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_back_v1.png",
+    "bytes": 10552,
+    "md5": "ca931c096edd87614a6e7b7aa4fe4dd4",
+    "size_px": [
+      129,
+      76
+    ],
+    "sheet_box": [
+      1873,
+      789,
+      2002,
+      865
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1873,
+      789,
+      2002,
+      865
+    ],
+    "alpha_transparent_pct": 28.2,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy crop tee, BACK view."
+  },
+  {
+    "name": "tammy2d_cloth_briefs_navy_front_v1",
+    "file": "clothing/tammy2d_cloth_briefs_navy_front_v1.png",
+    "bytes": 16117,
+    "md5": "1cb611378439c683e223892a55809332",
+    "size_px": [
+      115,
+      75
+    ],
+    "sheet_box": [
+      1389,
+      907,
+      1504,
+      982
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1389,
+      907,
+      1504,
+      982
+    ],
+    "alpha_transparent_pct": 47.0,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy briefs, FRONT (matching set with crop tee). Thigh tops excluded (skin-exclude)."
+  },
+  {
+    "name": "tammy2d_cloth_briefs_navy_mid_v1",
+    "file": "clothing/tammy2d_cloth_briefs_navy_mid_v1.png",
+    "bytes": 6735,
+    "md5": "4856700836f38ab1621e5b435d38dbb4",
+    "size_px": [
+      83,
+      43
+    ],
+    "sheet_box": [
+      1682,
+      876,
+      1765,
+      919
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1682,
+      876,
+      1765,
+      919
+    ],
+    "alpha_transparent_pct": 43.3,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy briefs, alt view."
+  },
+  {
+    "name": "tammy2d_cloth_briefs_navy_right_v1",
+    "file": "clothing/tammy2d_cloth_briefs_navy_right_v1.png",
+    "bytes": 5841,
+    "md5": "a1ddc9e475dc6e19d22872ac1c84124a",
+    "size_px": [
+      84,
+      40
+    ],
+    "sheet_box": [
+      1895,
+      879,
+      1979,
+      919
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1895,
+      879,
+      1979,
+      919
+    ],
+    "alpha_transparent_pct": 42.0,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy briefs, alt view 2."
+  },
+  {
+    "name": "tammy2d_cloth_prop_gamecube_v1",
+    "file": "clothing/tammy2d_cloth_prop_gamecube_v1.png",
+    "bytes": 24249,
+    "md5": "45451ff2ba8cdcede60121b9582451d6",
+    "size_px": [
+      140,
+      103
+    ],
+    "sheet_box": [
+      1638,
+      971,
+      1778,
+      1074
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1638,
+      971,
+      1778,
+      1074
+    ],
+    "alpha_transparent_pct": 25.7,
+    "alpha_semi_px": 0,
+    "note": "PROP \u2014 GameCube controller (relaxed/home)."
+  },
+  {
+    "name": "tammy2d_hair_fro_blonde_front_v1",
+    "file": "clothing/tammy2d_hair_fro_blonde_front_v1.png",
+    "bytes": 52862,
+    "md5": "325792f8a2c26d80fb30fafe363a3ac2",
+    "size_px": [
+      187,
+      186
+    ],
+    "sheet_box": [
+      693,
+      822,
+      880,
+      1008
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      693,
+      822,
+      880,
+      1008
+    ],
+    "alpha_transparent_pct": 36.4,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 blonde curly FRO, front crown layer. Face removed by skin-hull subtraction; curl gaps kept (no hole-fill)."
+  },
+  {
+    "name": "tammy2d_hair_fro_blonde_side_v1",
+    "file": "clothing/tammy2d_hair_fro_blonde_side_v1.png",
+    "bytes": 48696,
+    "md5": "7a036aa2864df04803bba5fef52edd06",
+    "size_px": [
+      181,
+      177
+    ],
+    "sheet_box": [
+      894,
+      823,
+      1075,
+      1000
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      894,
+      823,
+      1075,
+      1000
+    ],
+    "alpha_transparent_pct": 37.8,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 blonde curly FRO, side crown layer. Face removed by skin-hull subtraction; curl gaps kept."
+  },
+  {
+    "name": "tammy2d_hair_fro_blonde_back_v1",
+    "file": "clothing/tammy2d_hair_fro_blonde_back_v1.png",
+    "bytes": 44513,
+    "md5": "1a807e30cc7964776ed0998a2d2d4de7",
+    "size_px": [
+      189,
+      190
+    ],
+    "sheet_box": [
+      1089,
+      846,
+      1278,
+      1036
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      1089,
+      846,
+      1278,
+      1036
+    ],
+    "alpha_transparent_pct": 21.5,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 blonde curly FRO, back volume layer (solid). Curl gaps kept (no hole-fill)."
+  },
+  {
+    "name": "tammy2d_cloth_dress_gothic_front_v1",
+    "file": "clothing/tammy2d_cloth_dress_gothic_front_v1.png",
+    "bytes": 45689,
+    "md5": "bcd22117f2cb7b367ffa3825c2bfd044",
+    "size_px": [
+      200,
+      152
+    ],
+    "sheet_box": [
+      1365,
+      749,
+      1565,
+      901
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1365,
+      749,
+      1565,
+      901
+    ],
+    "alpha_transparent_pct": 42.1,
+    "alpha_semi_px": 0,
+    "note": "EVERYDAY \u2014 black gothic filigree long-sleeve dress (bodice + skirt, one piece). White filigree kept via bg-term."
+  },
+  {
+    "name": "tammy2d_cloth_skirt_gothic_v1",
+    "file": "clothing/tammy2d_cloth_skirt_gothic_v1.png",
+    "bytes": 33033,
+    "md5": "feb554f4d916cb1c8c9ed7eb1b549348",
+    "size_px": [
+      150,
+      122
+    ],
+    "sheet_box": [
+      1633,
+      765,
+      1783,
+      887
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1633,
+      765,
+      1783,
+      887
+    ],
+    "alpha_transparent_pct": 21.6,
+    "alpha_semi_px": 0,
+    "note": "EVERYDAY \u2014 black gothic filigree pelvis skirt (separate skirt piece)."
+  },
+  {
+    "name": "tammy2d_cloth_shin_boot_L_v1",
+    "file": "clothing/tammy2d_cloth_shin_boot_L_v1.png",
+    "bytes": 13415,
+    "md5": "9c1f4645821210344c1a07bd6ff6ca00",
+    "size_px": [
+      79,
+      139
+    ],
+    "sheet_box": [
+      1373,
+      949,
+      1452,
+      1088
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1373,
+      949,
+      1452,
+      1088
+    ],
+    "alpha_transparent_pct": 45.6,
+    "alpha_semi_px": 0,
+    "note": "EVERYDAY \u2014 shin + combat boot, character L (viewer R). Skin shin + boot, one piece; plugs the base-body SHIN_L/FOOT_L gap at P03 scale."
+  },
+  {
+    "name": "tammy2d_cloth_shin_boot_R_v1",
+    "file": "clothing/tammy2d_cloth_shin_boot_R_v1.png",
+    "bytes": 13315,
+    "md5": "af250ce7d2b50abc7ce60cc0803a98f3",
+    "size_px": [
+      76,
+      138
+    ],
+    "sheet_box": [
+      1466,
+      949,
+      1542,
+      1087
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1466,
+      949,
+      1542,
+      1087
+    ],
+    "alpha_transparent_pct": 43.9,
+    "alpha_semi_px": 0,
+    "note": "EVERYDAY \u2014 shin + combat boot, character R (viewer L). Skin shin + boot, one piece; plugs the base-body SHIN_R/FOOT_R gap at P03 scale."
+  },
+  {
+    "name": "tammy2d_cloth_choker_spiked_s5_v1",
+    "file": "clothing/tammy2d_cloth_choker_spiked_s5_v1.png",
+    "bytes": 10108,
+    "md5": "7c16b3c9a881acde720e1ad65b4c5dda",
+    "size_px": [
+      112,
+      43
+    ],
+    "sheet_box": [
+      1876,
+      751,
+      1988,
+      794
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1876,
+      751,
+      1988,
+      794
+    ],
+    "alpha_transparent_pct": 34.9,
+    "alpha_semi_px": 0,
+    "note": "ACCESSORY \u2014 spiked choker necklace (sheet5 variant; w1 has another). Speck 300 keeps the sparkle out."
+  },
+  {
+    "name": "tammy2d_cloth_bag_bear_ninja_v1",
+    "file": "clothing/tammy2d_cloth_bag_bear_ninja_v1.png",
+    "bytes": 19349,
+    "md5": "2757cc19eea63d5a501f36f52fc7376b",
+    "size_px": [
+      79,
+      96
+    ],
+    "sheet_box": [
+      1889,
+      803,
+      1968,
+      899
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1889,
+      803,
+      1968,
+      899
+    ],
+    "alpha_transparent_pct": 16.0,
+    "alpha_semi_px": 0,
+    "note": "PROP \u2014 plush bear ninja crossbody bag."
+  },
+  {
+    "name": "tammy2d_cloth_hand_peace_L_v1",
+    "file": "clothing/tammy2d_cloth_hand_peace_L_v1.png",
+    "bytes": 16926,
+    "md5": "a20e4719d6027595c28882f48a6671da",
+    "size_px": [
+      89,
+      115
+    ],
+    "sheet_box": [
+      1605,
+      970,
+      1694,
+      1085
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1605,
+      970,
+      1694,
+      1085
+    ],
+    "alpha_transparent_pct": 51.8,
+    "alpha_semi_px": 0,
+    "note": "HANDS \u2014 peace-sign hand, character L (viewer R). Rings + long nails."
+  },
+  {
+    "name": "tammy2d_cloth_hand_peace_R_v1",
+    "file": "clothing/tammy2d_cloth_hand_peace_R_v1.png",
+    "bytes": 16846,
+    "md5": "fa9ef94112efdd977cffb81c05d78bf7",
+    "size_px": [
+      89,
+      114
+    ],
+    "sheet_box": [
+      1703,
+      971,
+      1792,
+      1085
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1703,
+      971,
+      1792,
+      1085
+    ],
+    "alpha_transparent_pct": 52.1,
+    "alpha_semi_px": 0,
+    "note": "HANDS \u2014 peace-sign hand, character R (viewer L). Rings + long nails."
+  },
+  {
+    "name": "tammy2d_cloth_prop_tablet_v1",
+    "file": "clothing/tammy2d_cloth_prop_tablet_v1.png",
+    "bytes": 15097,
+    "md5": "e298e88194c709382646e4e1aad8ffe5",
+    "size_px": [
+      176,
+      121
+    ],
+    "sheet_box": [
+      1843,
+      964,
+      2019,
+      1085
+    ],
+    "source": "sheet5",
+    "source_box": [
+      1843,
+      964,
+      2019,
+      1085
+    ],
+    "alpha_transparent_pct": 21.5,
+    "alpha_semi_px": 0,
+    "note": "PROP \u2014 drawing tablet + stylus."
+  },
+  {
+    "name": "tammy2d_hair_blue_bangs_front_v1",
+    "file": "clothing/tammy2d_hair_blue_bangs_front_v1.png",
+    "bytes": 28233,
+    "md5": "e17d0c11ddb4f1fc7a267d36708de071",
+    "size_px": [
+      133,
+      129
+    ],
+    "sheet_box": [
+      730,
+      810,
+      863,
+      939
+    ],
+    "source": "sheet5",
+    "source_box": [
+      729,
+      809,
+      864,
+      939
+    ],
+    "alpha_transparent_pct": 55.4,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 cobalt blue straight-across bangs, FRONT (different style from v1 side-swept bangs). Face shape is near-white, stays transparent."
+  },
+  {
+    "name": "tammy2d_hair_blue_bangs_tq_v1",
+    "file": "clothing/tammy2d_hair_blue_bangs_tq_v1.png",
+    "bytes": 12527,
+    "md5": "40217b87e142c2c260044736b38d1e09",
+    "size_px": [
+      92,
+      74
+    ],
+    "sheet_box": [
+      943,
+      812,
+      1035,
+      886
+    ],
+    "source": "sheet5",
+    "source_box": [
+      936,
+      807,
+      1042,
+      934
+    ],
+    "alpha_transparent_pct": 32.5,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 cobalt blue straight-across bangs, 3/4 view."
+  },
+  {
+    "name": "tammy2d_hair_blue_bangs_side_v1",
+    "file": "clothing/tammy2d_hair_blue_bangs_side_v1.png",
+    "bytes": 9337,
+    "md5": "81d56bb33007e5ce25a39ad9f8671022",
+    "size_px": [
+      62,
+      78
+    ],
+    "sheet_box": [
+      937,
+      971,
+      999,
+      1049
+    ],
+    "source": "sheet5",
+    "source_box": [
+      937,
+      971,
+      1036,
+      1084
+    ],
+    "alpha_transparent_pct": 45.7,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 cobalt blue side-sweep bangs, SIDE view."
+  },
+  {
+    "name": "tammy2d_cloth_croptee_navy_print_front_v1",
+    "file": "clothing/tammy2d_cloth_croptee_navy_print_front_v1.png",
+    "bytes": 23998,
+    "md5": "4b0b347938c994c1b6bee5d504185608",
+    "size_px": [
+      165,
+      86
+    ],
+    "sheet_box": [
+      195,
+      232,
+      360,
+      318
+    ],
+    "source": "wardrobe4",
+    "source_box": [
+      195,
+      232,
+      360,
+      318
+    ],
+    "alpha_transparent_pct": 19.5,
+    "alpha_semi_px": 0,
+    "note": "RELAXED/HOME \u2014 navy 'BABY GIRL' flame-print crop tee, FRONT (worn-figure cut; the P03 standalone tees are plain navy). Print kept; fro curls on the shoulders excluded; underboob skin excluded. Scale ~0.94x vs P03 tees."
+  }
+]

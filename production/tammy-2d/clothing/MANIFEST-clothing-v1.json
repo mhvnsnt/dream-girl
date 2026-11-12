@@ -1,0 +1,444 @@
+[
+  {
+    "name": "tammy2d_cloth_bikini_pink_top_front_v1",
+    "file": "clothing/tammy2d_cloth_bikini_pink_top_front_v1.png",
+    "bytes": 21416,
+    "md5": "0b398e7fef6d7b963b76f5ef2279376f",
+    "size_px": [
+      122,
+      98
+    ],
+    "sheet_box": [
+      1670,
+      752,
+      1792,
+      850
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1670,
+      750,
+      1795,
+      850
+    ],
+    "alpha_transparent_pct": 62.3,
+    "alpha_semi_px": 0,
+    "note": "SWIMWEAR \u2014 pink halter bikini TOP (front/back standalone piece, Panel 03). Light-pink palette key; label text removed by edge-zone geometry (v3)."
+  },
+  {
+    "name": "tammy2d_cloth_bikini_pink_bottom_front_v1",
+    "file": "clothing/tammy2d_cloth_bikini_pink_bottom_front_v1.png",
+    "bytes": 14995,
+    "md5": "47d6d34c2df407b28702b487ff947d2b",
+    "size_px": [
+      125,
+      75
+    ],
+    "sheet_box": [
+      1670,
+      865,
+      1795,
+      940
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1670,
+      865,
+      1795,
+      940
+    ],
+    "alpha_transparent_pct": 58.4,
+    "alpha_semi_px": 0,
+    "note": "SWIMWEAR \u2014 pink bikini BOTTOM, front view (standalone piece, Panel 03). Label text removed by edge-zone geometry (v3)."
+  },
+  {
+    "name": "tammy2d_cloth_bikini_pink_bottom_back_v1",
+    "file": "clothing/tammy2d_cloth_bikini_pink_bottom_back_v1.png",
+    "bytes": 13908,
+    "md5": "b25c11907ca81c08fb3830037f5abe09",
+    "size_px": [
+      140,
+      110
+    ],
+    "sheet_box": [
+      1795,
+      740,
+      1935,
+      850
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1795,
+      740,
+      1935,
+      850
+    ],
+    "alpha_transparent_pct": 83.9,
+    "alpha_semi_px": 0,
+    "note": "SWIMWEAR \u2014 pink bikini BOTTOM, back view with tie bow (standalone piece, Panel 03 top-right). FAITHFUL outline-only piece: the dome interior IS sheet-bg colour in the source (sampled 221,207,206 at 6 points) \u2014 no fill was invented. Outline + bow + waistband define the shape over skin."
+  },
+  {
+    "name": "tammy2d_cloth_bikini_horror_top_front_v1",
+    "file": "clothing/tammy2d_cloth_bikini_horror_top_front_v1.png",
+    "bytes": 23562,
+    "md5": "0c69ce0e0e024a17116dc0b81b2208be",
+    "size_px": [
+      121,
+      93
+    ],
+    "sheet_box": [
+      1670,
+      755,
+      1791,
+      848
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      1670,
+      750,
+      1795,
+      850
+    ],
+    "alpha_transparent_pct": 63.3,
+    "alpha_semi_px": 0,
+    "note": "SWIMWEAR \u2014 horror-print (skulls) bikini TOP (standalone piece, Panel 03). Label text removed by edge-zone geometry (v3)."
+  },
+  {
+    "name": "tammy2d_cloth_bikini_horror_bottom_front_v1",
+    "file": "clothing/tammy2d_cloth_bikini_horror_bottom_front_v1.png",
+    "bytes": 15534,
+    "md5": "b128bfc358276c0e880d37841d2afed9",
+    "size_px": [
+      125,
+      70
+    ],
+    "sheet_box": [
+      1670,
+      870,
+      1795,
+      940
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      1670,
+      870,
+      1795,
+      940
+    ],
+    "alpha_transparent_pct": 58.7,
+    "alpha_semi_px": 0,
+    "note": "SWIMWEAR \u2014 horror-print bikini BOTTOM, front view (standalone piece, Panel 03). Label text removed by edge-zone geometry (v3)."
+  },
+  {
+    "name": "tammy2d_cloth_boots_black_L_v1",
+    "file": "clothing/tammy2d_cloth_boots_black_L_v1.png",
+    "bytes": 13310,
+    "md5": "50b53a9a71b427ac2500f1aae824d5be",
+    "size_px": [
+      88,
+      137
+    ],
+    "sheet_box": [
+      1609,
+      947,
+      1697,
+      1084
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1605,
+      945,
+      1700,
+      1085
+    ],
+    "alpha_transparent_pct": 47.3,
+    "alpha_semi_px": 0,
+    "note": "FOOTWEAR \u2014 black sock + combat boot, character L (viewer R). Panel 03 standalone."
+  },
+  {
+    "name": "tammy2d_cloth_boots_black_R_v1",
+    "file": "clothing/tammy2d_cloth_boots_black_R_v1.png",
+    "bytes": 13193,
+    "md5": "c82033c1e66c1e8d76c8176837354d24",
+    "size_px": [
+      87,
+      136
+    ],
+    "sheet_box": [
+      1707,
+      947,
+      1794,
+      1083
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1705,
+      945,
+      1795,
+      1085
+    ],
+    "alpha_transparent_pct": 46.4,
+    "alpha_semi_px": 0,
+    "note": "FOOTWEAR \u2014 black sock + combat boot, character R (viewer L). Panel 03 standalone."
+  },
+  {
+    "name": "tammy2d_cloth_hand_sep_L_v1",
+    "file": "clothing/tammy2d_cloth_hand_sep_L_v1.png",
+    "bytes": 19010,
+    "md5": "72ed0b9d7c3085aa7e7def5834bcadc3",
+    "size_px": [
+      103,
+      123
+    ],
+    "sheet_box": [
+      1799,
+      958,
+      1902,
+      1081
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1795,
+      955,
+      1905,
+      1085
+    ],
+    "alpha_transparent_pct": 59.2,
+    "alpha_semi_px": 0,
+    "note": "HANDS \u2014 separated hand, palm view, rings + long nails, character L (viewer R). Panel 03 standalone."
+  },
+  {
+    "name": "tammy2d_cloth_hand_sep_R_v1",
+    "file": "clothing/tammy2d_cloth_hand_sep_R_v1.png",
+    "bytes": 19232,
+    "md5": "f5c76003356078d267d6c908d3d7f40a",
+    "size_px": [
+      104,
+      123
+    ],
+    "sheet_box": [
+      1903,
+      958,
+      2007,
+      1081
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1900,
+      955,
+      2010,
+      1085
+    ],
+    "alpha_transparent_pct": 59.7,
+    "alpha_semi_px": 0,
+    "note": "HANDS \u2014 separated hand, palm view, rings + long nails, character R (viewer L). Panel 03 standalone."
+  },
+  {
+    "name": "tammy2d_cloth_choker_spiked_v1",
+    "file": "clothing/tammy2d_cloth_choker_spiked_v1.png",
+    "bytes": 12009,
+    "md5": "9d5c83369dfbfea49b71a54addf5045b",
+    "size_px": [
+      117,
+      52
+    ],
+    "sheet_box": [
+      1856,
+      756,
+      1973,
+      808
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      1855,
+      752,
+      1975,
+      810
+    ],
+    "alpha_transparent_pct": 39.4,
+    "alpha_semi_px": 0,
+    "note": "ACCESSORY \u2014 spiked choker with red heart (standalone piece, Panel 03). Speck filter 300 keeps the sparkle out."
+  },
+  {
+    "name": "tammy2d_cloth_phonecase_clown_v1",
+    "file": "clothing/tammy2d_cloth_phonecase_clown_v1.png",
+    "bytes": 21731,
+    "md5": "c6c82291e51b21ca068648bf6197492c",
+    "size_px": [
+      80,
+      117
+    ],
+    "sheet_box": [
+      1874,
+      805,
+      1954,
+      922
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      1870,
+      805,
+      1960,
+      925
+    ],
+    "alpha_transparent_pct": 35.4,
+    "alpha_semi_px": 0,
+    "note": "ACCESSORY \u2014 clown phone case (standalone piece, Panel 03)."
+  },
+  {
+    "name": "tammy2d_hair_blonde_frame_front_v1",
+    "file": "clothing/tammy2d_hair_blonde_frame_front_v1.png",
+    "bytes": 47734,
+    "md5": "53ff33a5045c63b39f0c6a8b5527ce6d",
+    "size_px": [
+      147,
+      211
+    ],
+    "sheet_box": [
+      712,
+      815,
+      859,
+      1026
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      710,
+      815,
+      859,
+      1048
+    ],
+    "alpha_transparent_pct": 68.0,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 platinum blonde FRONT framing layer. Face/neck stay transparent (skin far from blonde); no white top in source (bg behind chest)."
+  },
+  {
+    "name": "tammy2d_hair_blonde_frame_tq_v1",
+    "file": "clothing/tammy2d_hair_blonde_frame_tq_v1.png",
+    "bytes": 53624,
+    "md5": "9547d9cfbae202c3b434135dba4f712b",
+    "size_px": [
+      159,
+      224
+    ],
+    "sheet_box": [
+      892,
+      813,
+      1051,
+      1037
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      891,
+      813,
+      1051,
+      1048
+    ],
+    "alpha_transparent_pct": 66.4,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 platinum blonde 3/4 framing layer."
+  },
+  {
+    "name": "tammy2d_hair_blonde_back_v1",
+    "file": "clothing/tammy2d_hair_blonde_back_v1.png",
+    "bytes": 33823,
+    "md5": "c03dee50a2493fcdacd22690cdec1537",
+    "size_px": [
+      141,
+      234
+    ],
+    "sheet_box": [
+      1104,
+      815,
+      1245,
+      1049
+    ],
+    "source": "wardrobe2",
+    "source_box": [
+      1104,
+      814,
+      1248,
+      1051
+    ],
+    "alpha_transparent_pct": 42.1,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 platinum blonde BACK hair layer (solid drape)."
+  },
+  {
+    "name": "tammy2d_hair_black_frame_front_v1",
+    "file": "clothing/tammy2d_hair_black_frame_front_v1.png",
+    "bytes": 47891,
+    "md5": "67b181a902f3bfe88593c5cff95ec8cc",
+    "size_px": [
+      149,
+      231
+    ],
+    "sheet_box": [
+      710,
+      815,
+      859,
+      1046
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      710,
+      815,
+      859,
+      1048
+    ],
+    "alpha_transparent_pct": 62.9,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 jet-black FRONT middle-part strands. Face removed by skin-silhouette subtraction (face-shaped hole; drawn eyes/lips/brows are inside the silhouette)."
+  },
+  {
+    "name": "tammy2d_hair_black_frame_tq_v1",
+    "file": "clothing/tammy2d_hair_black_frame_tq_v1.png",
+    "bytes": 46533,
+    "md5": "5fb7173f4b93005c76037f0858e62759",
+    "size_px": [
+      158,
+      231
+    ],
+    "sheet_box": [
+      887,
+      814,
+      1045,
+      1045
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      887,
+      814,
+      1045,
+      1048
+    ],
+    "alpha_transparent_pct": 62.8,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 jet-black 3/4 framing layer. Face removed by skin-silhouette subtraction."
+  },
+  {
+    "name": "tammy2d_hair_black_back_v1",
+    "file": "clothing/tammy2d_hair_black_back_v1.png",
+    "bytes": 24675,
+    "md5": "fa2010e6196eee77793f7b62d5dce26c",
+    "size_px": [
+      143,
+      236
+    ],
+    "sheet_box": [
+      1104,
+      815,
+      1247,
+      1051
+    ],
+    "source": "wardrobe1",
+    "source_box": [
+      1104,
+      815,
+      1247,
+      1051
+    ],
+    "alpha_transparent_pct": 28.9,
+    "alpha_semi_px": 0,
+    "note": "WIG \u2014 jet-black BACK hair layer (solid drape)."
+  }
+]

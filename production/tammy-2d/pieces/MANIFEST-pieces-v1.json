@@ -1,0 +1,608 @@
+[
+  {
+    "name": "tammy2d_base_torso_front_v1",
+    "file": "pieces/tammy2d_base_torso_front_v1.png",
+    "bytes": 37132,
+    "md5": "7f7b8bfdf60dbc91458ed65cf5b09cb6",
+    "size_px": [
+      147,
+      189
+    ],
+    "sheet_box": [
+      456,
+      182,
+      603,
+      371
+    ],
+    "source_box": [
+      456,
+      182,
+      603,
+      371
+    ],
+    "alpha_transparent_pct": 17.5,
+    "alpha_semi_px": 0,
+    "note": "TORSO front \u2014 bare chest/belly, neck stump at top. REAL bare piece."
+  },
+  {
+    "name": "tammy2d_base_upperarm_R_front_v1",
+    "file": "pieces/tammy2d_base_upperarm_R_front_v1.png",
+    "bytes": 12825,
+    "md5": "a0c626f80662abab6d9db5726ae0e3a2",
+    "size_px": [
+      67,
+      110
+    ],
+    "sheet_box": [
+      371,
+      199,
+      438,
+      309
+    ],
+    "source_box": [
+      371,
+      199,
+      438,
+      309
+    ],
+    "alpha_transparent_pct": 34.9,
+    "alpha_semi_px": 0,
+    "note": "UPPER ARM, character R (viewer L). REAL bare piece."
+  },
+  {
+    "name": "tammy2d_base_forearm_hand_R_front_v1",
+    "file": "pieces/tammy2d_base_forearm_hand_R_front_v1.png",
+    "bytes": 22167,
+    "md5": "b150e1e2da9b6b95170b9d8d1358c515",
+    "size_px": [
+      86,
+      169
+    ],
+    "sheet_box": [
+      314,
+      300,
+      400,
+      469
+    ],
+    "source_box": [
+      314,
+      300,
+      400,
+      469
+    ],
+    "alpha_transparent_pct": 57.3,
+    "alpha_semi_px": 0,
+    "note": "FOREARM+HAND, character R (viewer L). Carries a small ring on one finger from source art \u2014 flagged, not removed."
+  },
+  {
+    "name": "tammy2d_base_upperarm_L_front_v1",
+    "file": "pieces/tammy2d_base_upperarm_L_front_v1.png",
+    "bytes": 12799,
+    "md5": "3021bd25a786fa28420eda7d12dc9094",
+    "size_px": [
+      69,
+      110
+    ],
+    "sheet_box": [
+      622,
+      199,
+      691,
+      309
+    ],
+    "source_box": [
+      622,
+      199,
+      691,
+      309
+    ],
+    "alpha_transparent_pct": 35.6,
+    "alpha_semi_px": 0,
+    "note": "UPPER ARM, character L (viewer R). REAL bare piece."
+  },
+  {
+    "name": "tammy2d_base_forearm_hand_L_front_v1",
+    "file": "pieces/tammy2d_base_forearm_hand_L_front_v1.png",
+    "bytes": 17055,
+    "md5": "25ccd77119567c10d52ecbf7c7863804",
+    "size_px": [
+      67,
+      162
+    ],
+    "sheet_box": [
+      661,
+      300,
+      728,
+      462
+    ],
+    "source_box": [
+      661,
+      300,
+      728,
+      462
+    ],
+    "alpha_transparent_pct": 52.9,
+    "alpha_semi_px": 0,
+    "note": "FOREARM+HAND, character L (viewer R). REAL bare piece."
+  },
+  {
+    "name": "tammy2d_base_pelvis_bikini_front_v1",
+    "file": "pieces/tammy2d_base_pelvis_bikini_front_v1.png",
+    "bytes": 32531,
+    "md5": "4715316c77ff4dddc829ba12e8fde0fd",
+    "size_px": [
+      169,
+      96
+    ],
+    "sheet_box": [
+      445,
+      354,
+      614,
+      450
+    ],
+    "source_box": [
+      445,
+      354,
+      614,
+      450
+    ],
+    "alpha_transparent_pct": 27.5,
+    "alpha_semi_px": 0,
+    "note": "GAP \u2014 PELVIS still wears the PINK BIKINI BOTTOM from wardrobe2 Panel 03. NOT a bare piece. True bare pelvis owed (blocked generation route)."
+  },
+  {
+    "name": "tammy2d_base_thigh_R_front_v1",
+    "file": "pieces/tammy2d_base_thigh_R_front_v1.png",
+    "bytes": 25946,
+    "md5": "4e02f80a902d87c3cc40584684e601b7",
+    "size_px": [
+      111,
+      196
+    ],
+    "sheet_box": [
+      407,
+      408,
+      518,
+      604
+    ],
+    "source_box": [
+      407,
+      408,
+      518,
+      604
+    ],
+    "alpha_transparent_pct": 22.4,
+    "alpha_semi_px": 0,
+    "note": "THIGH, character R (viewer L). Ends at rounded knee \u2014 NO shin/foot R in source (GAP)."
+  },
+  {
+    "name": "tammy2d_base_thigh_shin_L_front_v1",
+    "file": "pieces/tammy2d_base_thigh_shin_L_front_v1.png",
+    "bytes": 37075,
+    "md5": "e5ad16de66c1d6b0c0a6a60c03404557",
+    "size_px": [
+      112,
+      308
+    ],
+    "sheet_box": [
+      540,
+      408,
+      652,
+      716
+    ],
+    "source_box": [
+      540,
+      408,
+      652,
+      716
+    ],
+    "alpha_transparent_pct": 31.4,
+    "alpha_semi_px": 0,
+    "note": "THIGH+SHIN, character L (viewer R), one connected piece. TRUNCATED at sheet panel edge (y=716) \u2014 no foot L in source (GAP)."
+  },
+  {
+    "name": "tammy2d_head_faceplate_eyeroll_front_v1",
+    "file": "pieces/tammy2d_head_faceplate_eyeroll_front_v1.png",
+    "bytes": 83827,
+    "md5": "75ce06c3eb7251aaa8d7e2a4d8639c0a",
+    "size_px": [
+      214,
+      295
+    ],
+    "sheet_box": [
+      267,
+      804,
+      481,
+      1099
+    ],
+    "source_box": [
+      267,
+      804,
+      481,
+      1099
+    ],
+    "alpha_transparent_pct": 31.5,
+    "alpha_semi_px": 0,
+    "note": "FACE PLATE, Eye-Roll front \u2014 full features baked in (plate, NOT a base). Best likeness plate; bare ears, brow dots, under-eye mark, winged liner."
+  },
+  {
+    "name": "tammy2d_head_base_front_bald_v1",
+    "file": "pieces/tammy2d_head_base_front_bald_v1.png",
+    "bytes": 32072,
+    "md5": "80a24ef87938cee87748e03dd1ccac87",
+    "size_px": [
+      120,
+      163
+    ],
+    "sheet_box": [
+      504,
+      798,
+      624,
+      961
+    ],
+    "source_box": [
+      504,
+      798,
+      624,
+      961
+    ],
+    "alpha_transparent_pct": 31.1,
+    "alpha_semi_px": 0,
+    "note": "HEAD BASE, front bald (small) \u2014 small features baked in (M1 deviation, flagged). Rigging reference plate."
+  },
+  {
+    "name": "tammy2d_head_base_side_bald_v1",
+    "file": "pieces/tammy2d_head_base_side_bald_v1.png",
+    "bytes": 30480,
+    "md5": "046538f6647aa1a36b57dce765e27db8",
+    "size_px": [
+      123,
+      158
+    ],
+    "sheet_box": [
+      658,
+      798,
+      781,
+      956
+    ],
+    "source_box": [
+      658,
+      798,
+      781,
+      956
+    ],
+    "alpha_transparent_pct": 25.4,
+    "alpha_semi_px": 0,
+    "note": "HEAD BASE, side bald \u2014 small features baked in (M1 deviation, flagged)."
+  },
+  {
+    "name": "tammy2d_head_profile_bald_v1",
+    "file": "pieces/tammy2d_head_profile_bald_v1.png",
+    "bytes": 27245,
+    "md5": "76ed5f7a7946f9daa4412c0d02407522",
+    "size_px": [
+      123,
+      161
+    ],
+    "sheet_box": [
+      586,
+      953,
+      709,
+      1114
+    ],
+    "source_box": [
+      586,
+      953,
+      709,
+      1114
+    ],
+    "alpha_transparent_pct": 26.7,
+    "alpha_semi_px": 0,
+    "note": "HEAD PROFILE, bald side view \u2014 plate."
+  },
+  {
+    "name": "tammy2d_hair_blue_bangs_front_v1",
+    "file": "pieces/tammy2d_hair_blue_bangs_front_v1.png",
+    "bytes": 16684,
+    "md5": "14e99205a5bf222af20aca53a44d6a33",
+    "size_px": [
+      93,
+      105
+    ],
+    "sheet_box": [
+      1300,
+      845,
+      1393,
+      950
+    ],
+    "source_box": [
+      1300,
+      845,
+      1393,
+      950
+    ],
+    "alpha_transparent_pct": 45.1,
+    "alpha_semi_px": 0,
+    "note": "HAIR wig layer, cobalt blue \u2014 FRONT/BANGS (front, 3/4). Modular, never baked on head."
+  },
+  {
+    "name": "tammy2d_hair_blue_bangs_side_v1",
+    "file": "pieces/tammy2d_hair_blue_bangs_side_v1.png",
+    "bytes": 15693,
+    "md5": "d3e94768bf2c5f36a98a0ab1f2bfb5cf",
+    "size_px": [
+      91,
+      102
+    ],
+    "sheet_box": [
+      1301,
+      993,
+      1392,
+      1095
+    ],
+    "source_box": [
+      1301,
+      993,
+      1392,
+      1095
+    ],
+    "alpha_transparent_pct": 42.7,
+    "alpha_semi_px": 0,
+    "note": "HAIR wig layer, cobalt blue \u2014 SIDE BANGS."
+  },
+  {
+    "name": "tammy2d_hair_blue_drape_front_v1",
+    "file": "pieces/tammy2d_hair_blue_drape_front_v1.png",
+    "bytes": 27788,
+    "md5": "d489008a80239e00b39a05e6d4aa1918",
+    "size_px": [
+      112,
+      248
+    ],
+    "sheet_box": [
+      1442,
+      846,
+      1554,
+      1094
+    ],
+    "source_box": [
+      1442,
+      846,
+      1554,
+      1094
+    ],
+    "alpha_transparent_pct": 26.3,
+    "alpha_semi_px": 0,
+    "note": "HAIR wig layer, cobalt blue \u2014 BACK DRAPE front view."
+  },
+  {
+    "name": "tammy2d_hair_blue_drape_tq_v1",
+    "file": "pieces/tammy2d_hair_blue_drape_tq_v1.png",
+    "bytes": 25032,
+    "md5": "7df38f8b3c967e6d932140307add7bf9",
+    "size_px": [
+      92,
+      248
+    ],
+    "sheet_box": [
+      1564,
+      845,
+      1656,
+      1093
+    ],
+    "source_box": [
+      1564,
+      845,
+      1656,
+      1093
+    ],
+    "alpha_transparent_pct": 23.8,
+    "alpha_semi_px": 0,
+    "note": "HAIR wig layer, cobalt blue \u2014 BACK DRAPE 3/4 view."
+  },
+  {
+    "name": "tammy2d_hair_blue_drape_side_v1",
+    "file": "pieces/tammy2d_hair_blue_drape_side_v1.png",
+    "bytes": 30317,
+    "md5": "0f44542f9389fcfcc07cbfe6ac052afb",
+    "size_px": [
+      110,
+      249
+    ],
+    "sheet_box": [
+      1666,
+      846,
+      1776,
+      1095
+    ],
+    "source_box": [
+      1666,
+      846,
+      1776,
+      1095
+    ],
+    "alpha_transparent_pct": 29.5,
+    "alpha_semi_px": 0,
+    "note": "HAIR wig layer, cobalt blue \u2014 BACK DRAPE side view."
+  },
+  {
+    "name": "tammy2d_feat_eye_R_front_v1",
+    "file": "pieces/tammy2d_feat_eye_R_front_v1.png",
+    "bytes": 7984,
+    "md5": "b0e4c38f84526c22cfd8131bf6ddfffb",
+    "size_px": [
+      69,
+      48
+    ],
+    "sheet_box": [
+      288,
+      910,
+      357,
+      958
+    ],
+    "source_box": [
+      288,
+      910,
+      378,
+      958
+    ],
+    "skin_thresh": 30,
+    "alpha_transparent_pct": 47.5,
+    "alpha_semi_px": 0,
+    "note": "EYE, character R (viewer L) \u2014 winged liner + eye, skin-difference mask from Eye-Roll face."
+  },
+  {
+    "name": "tammy2d_feat_brow_R_front_v1",
+    "file": "pieces/tammy2d_feat_brow_R_front_v1.png",
+    "bytes": 2242,
+    "md5": "67565a3e810ec0d0cd7f13915843697a",
+    "size_px": [
+      61,
+      17
+    ],
+    "sheet_box": [
+      298,
+      893,
+      359,
+      910
+    ],
+    "source_box": [
+      293,
+      882,
+      375,
+      910
+    ],
+    "skin_thresh": 30,
+    "alpha_transparent_pct": 70.3,
+    "alpha_semi_px": 0,
+    "note": "BROW, character R (viewer L)."
+  },
+  {
+    "name": "tammy2d_feat_eye_L_front_v1",
+    "file": "pieces/tammy2d_feat_eye_L_front_v1.png",
+    "bytes": 10488,
+    "md5": "1e8aa4afd6c511996f98931e55551cb7",
+    "size_px": [
+      90,
+      48
+    ],
+    "sheet_box": [
+      393,
+      910,
+      483,
+      958
+    ],
+    "source_box": [
+      393,
+      910,
+      483,
+      958
+    ],
+    "skin_thresh": 30,
+    "alpha_transparent_pct": 40.3,
+    "alpha_semi_px": 0,
+    "note": "EYE, character L (viewer R) \u2014 winged liner + eye."
+  },
+  {
+    "name": "tammy2d_feat_brow_L_front_v1",
+    "file": "pieces/tammy2d_feat_brow_L_front_v1.png",
+    "bytes": 3640,
+    "md5": "dfabfb8831e52680a36d2fd5b7b9ee84",
+    "size_px": [
+      76,
+      28
+    ],
+    "sheet_box": [
+      397,
+      882,
+      473,
+      910
+    ],
+    "source_box": [
+      397,
+      882,
+      473,
+      910
+    ],
+    "skin_thresh": 30,
+    "alpha_transparent_pct": 62.3,
+    "alpha_semi_px": 0,
+    "note": "BROW, character L (viewer R)."
+  },
+  {
+    "name": "tammy2d_feat_nose_front_v1",
+    "file": "pieces/tammy2d_feat_nose_front_v1.png",
+    "bytes": 2929,
+    "md5": "03d4d5298f70ac63e23d4ca3e6c73b9a",
+    "size_px": [
+      43,
+      34
+    ],
+    "sheet_box": [
+      352,
+      968,
+      395,
+      1002
+    ],
+    "source_box": [
+      352,
+      958,
+      418,
+      1002
+    ],
+    "skin_thresh": 18,
+    "alpha_transparent_pct": 53.3,
+    "alpha_semi_px": 0,
+    "note": "NOSE \u2014 shadow/outline mask (subtle; threshold 18)."
+  },
+  {
+    "name": "tammy2d_feat_mouth_front_v1",
+    "file": "pieces/tammy2d_feat_mouth_front_v1.png",
+    "bytes": 6090,
+    "md5": "bf730e8549bb224bca1e19122b3f8a15",
+    "size_px": [
+      89,
+      38
+    ],
+    "sheet_box": [
+      343,
+      994,
+      432,
+      1032
+    ],
+    "source_box": [
+      338,
+      994,
+      432,
+      1032
+    ],
+    "skin_thresh": 25,
+    "alpha_transparent_pct": 68.4,
+    "alpha_semi_px": 0,
+    "note": "MOUTH \u2014 full glossy lips, skin-difference mask."
+  },
+  {
+    "name": "tammy2d_head_base_front_clean_v1",
+    "file": "pieces/tammy2d_head_base_front_clean_v1.png",
+    "bytes": 55447,
+    "md5": "094c5d72100861b9355de489985b8e82",
+    "size_px": [
+      214,
+      295
+    ],
+    "sheet_box": [
+      267,
+      804,
+      481,
+      1099
+    ],
+    "source_box": [
+      267,
+      804,
+      481,
+      1099
+    ],
+    "alpha_transparent_pct": 31.4,
+    "alpha_semi_px": 0,
+    "note": "CLEAN HEAD BASE (front) \u2014 Eye-Roll face silhouette with eyes/brows/nose/mouth flat-filled with LOCAL sampled skin (median of a 6px ring around each feature zone, feathered 4px). Features mount on this base; the filled zones sit UNDER the mounted feature pieces. Telea inpainting tried and rejected (smeared liner/lip colour, cheek smudge). Ears fused (as in source). No generation \u2014 built from existing art."
+  }
+]
