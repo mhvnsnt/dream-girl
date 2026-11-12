@@ -412,3 +412,53 @@
 - NEXT: parent gates v4 own-eyes; then CUT 000B (220 fresh), anchored on
   the real panels from the start, selective-color type (a) for Quezada,
   with its own draw-on beat per scene/panel introduction.
+
+## ASSEMBLY v5 (lane 4e11639c, 23:27 CT) — spine fix + dps + draw-on order
+- proof/cut000a-v5.mp4: 288f, 12.00s, 1280x1280, 24fps, 14,968,008 B,
+  sha256 f4c79fe7193c709a20644e2cfea3af3f62b680cc809e6d183736b2aafa960d13.
+  Script: assemble-000a-v5.py. Supersedes the "snappy" v5 (e7bc57d0…,
+  discarded) and v4 (541a15a8…).
+- PLAY ORDER (frame-accurate, 288f): lift f1-28 (L-01, L-01-IB, L-02,
+  L-02-IB, L-03, L-03-IB, L-04, L-04-IB, L-05, L-05-IB, L-06, L-06-IB,
+  L-06-OV, L-07 — 14 cells x 2f); rotation f29-40 (L-07-IB, R-01, R-01-IB,
+  R-02, R-02-IB, R-03 — 6 x 2f, ALL three-quarter angle, spine narrow);
+  lift-2 f41-54 (L-08, L-09, L-09-IB, L-10, L-10-IB, L-11, L-12 — 7 x 2f);
+  settle f55-94 (S-00-IB, S-01a, S-01, S-02, S-03, S-03a, S-04 HOLD 8f,
+  S-05, S-05-IB, S-06 HOLD 6f, T-01, T-02, T-03, S-11, S-12 — 40f);
+  X overlay f95-105 (xov-01–xov-11, screen-blend over held S-12, ones);
+  Y swirl f106-129 (Y-01–Y-12, 12 x 2f); draw-on f130-184 (D-01, D-01a,
+  D-01-IB, D-02, D-02a, D-02-IB, D-03, D-03-IB, D-03a, D-04, D-04a —
+  11 stages x 5f, STRICTLY MONOTONIC drawn-ness); P-002 hero f185-208
+  (24f); twinkles f209-224 (A 8f, B 8f); peak/burst f225-234 (Y-07, Y-08,
+  X-11→X-03→X-12, 2f each); sketch-out f235-256 (D-04a, D-04, D-03a,
+  D-03-IB, D-03, D-02-IB, D-02a, D-02, D-01-IB, D-01a, D-01 — 11 stages
+  x 2f, exact reverse of draw-on; the un-drawing STAYS per owner 23:16 CT);
+  pink wash f257-288 (32f).
+- DPS (counted from the SEQ by the script): 83 unique drawings = 6.92 dps.
+  v4 was 72 / 6.0 dps. Target 12 dps / 144 NOT REACHED; konte 176 / 14.67
+  NOT REACHED. Reported honestly. New drawings: continuity L-03-IB,
+  L-05-IB, L-06-IB, L-07-IB, R-02-IB (+5); draw-on D-01a, D-02a, D-03a,
+  D-04a (+4); settle S-01a, S-03a (+2). Rejected grid cells (12) kept in
+  cells/_v5-dps-staging/ as records. Twinkle/hero grid FAILED (wrong P-002
+  hero path; not retried per tool instruction) — twinkles stay 2 drawings.
+- SPINE FIX (owner 23:02 CT): 8 cells regenerated at three-quarter angle
+  (R-01, R-01-IB, R-02, R-03, L-09, L-09-IB, L-10, L-10-IB). R-02 redo
+  (emblem right) after grid v1 failed (emblem left). New L-08 v2 B unchanged.
+  BEAT GATE (own-eyes, proof/v5-gate/v5-beat-rotation-lift2-contact-sheet.jpg,
+  14 frames f29-f54): ALL 14 PASS — three-quarter angle, spine narrow, emblem
+  right, no front-on wide-spine frames. Note: f41 L-08 reads slightly smaller
+  in frame than the rotation cells (approved cell, framed wider) — disclosed.
+- DRAW-ON ORDER FIX (owner 23:16 CT): D-03 regenerated (v3, 915d2a05…,
+  top BLACK, hair light) — the old D-03's white top vs D-02-IB's black top
+  was the black→white→black flicker. D-03 v2 (dark hair, fa0d39ef…)
+  REJECTED. DRAW-ON/SKETCH-OUT GATE (own-eyes,
+  proof/v5-gate/v5-drawon-sketchout-contact-sheet-v2.jpg, 22 frames): PASS —
+  build-up strictly increasing, wind-down strictly decreasing, top stays
+  black. Note: D-04's hair reads lighter than D-03a/D-04a (pre-existing cell,
+  minor). The v1 sheet had mislabeled sketch-out frames (settle 40f, not
+  42f) — superseded by v2.
+- REJECTION-LIST verification (script-enforced): PASS — no old L-08, no
+  L-08-v2-A, no R-04, no S-07–S-10, no -OLD-* records in the SEQ.
+- STAGED: (to be filled at staging) branch cuts/cut000a-douga.
+- NEXT: parent gates v5 own-eyes; owner decides. Then CUT 000B (220 fresh),
+  built to the dps standard from the start (12 dps minimum).
