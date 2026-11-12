@@ -13,8 +13,8 @@ Owner order: 2026-11-12 15:13 CT — characters change clothes (relaxed wear at 
 - [x] Step 4 — hair as modular wig layers (8 wigs + GIR hat headwear); buckles as separate prop pieces (5 cards)
 - [x] Step 5 — assembly check: bare FRONT v8 PASS, clothed blackzip FRONT v8 PASS (residuals listed below)
 - [x] Step 6 — manifest written (PIECE-MANIFEST.json)
-- [ ] Step 7 — stage to branch basebody/janae-2d (worktree, commit, push; NO merge)
-- [ ] Step 8 — generation attempt for the 3 missing outfit sheets (relaxed/home, less clothes, swimwear) via a genuinely different route; record one real attempt + exact error if it fails
+- [x] Step 7 — stage to branch basebody/janae-2d (worktree, commit 08f3a01, pushed; NO merge)
+- [~] Step 8 — generation attempt for the 3 missing outfit sheets: SWIMWEAR FRONT attempt SUBMITTED to AI Horde (WAI-NSFW-illustrious-SDXL, 8 workers), job f6cb2487-e904-4078-94fa-fb62c7c526, queue position 360, est. wait 1041s at submit. Source: front-figure crop of the full base-body sheet; owner's words "swimwear at the beach". Output target: sheets/janae-swimwear-front-horde-a1.png. Outcome pending — to be recorded here when the job lands (relaxed/home + less-clothes attempts follow only if the swimwear route proves out).
 - [ ] TRUE BARE TURNAROUND — ALREADY EXISTS: designs/janae-basebody-full-sheet-v1.jpg (FRONT/3/4/SIDE/BACK, completed by the prior lane via AI Horde img2img from the owner's sanitized sheet; see BASEBODY-JANAE-FULL-CHECKPOINT.md). The brief's "do not present as a true bare turnaround" applied to the v1 FALLBACK sheet only — superseded by the full sheet. No new bare generation was attempted in this lane (built-in refusal bar respected).
 
 ## CORRECTION TO THE BRIEF (found on disk)
