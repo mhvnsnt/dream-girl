@@ -1,0 +1,199 @@
+{
+ "body_width_warp": {
+  "_note": "post-bake x-widening by height fraction (0=sole, 1=crown of the body before head cut). MPFB targets saturate ~10% short of her sheet widths on every band; this warp closes the measured gap (waist +13%, belly +12%, hips +9%, bust +8%). Neck zone stays 1.00 so the head join math is untouched.",
+  "control_points": [
+   [
+    0.0,
+    1.0
+   ],
+   [
+    0.25,
+    1.02
+   ],
+   [
+    0.38,
+    1.06
+   ],
+   [
+    0.5,
+    1.09
+   ],
+   [
+    0.55,
+    1.12
+   ],
+   [
+    0.6,
+    1.13
+   ],
+   [
+    0.72,
+    1.08
+   ],
+   [
+    0.8,
+    1.0
+   ],
+   [
+    1.0,
+    1.0
+   ]
+  ]
+ },
+ "character": "Janae Vanenburg II \u2014 Dream Girl",
+ "gnm_params_file": "janae_gnm_params.json",
+ "hair": {
+  "color_srgb": [
+   0.095,
+   0.072,
+   0.065
+  ],
+  "style": "long straight black, centre part, front strands to chest, back drape to mid-back (v0 shell, strand-split curtain)"
+ },
+ "mpfb": {
+  "macro": {
+   "african": 1.0,
+   "age": 0.45,
+   "asian": 0.0,
+   "caucasian": 0.0,
+   "cupsize": 1.0,
+   "firmness": 0.35,
+   "gender": 1.0,
+   "height": 0.5,
+   "muscle": 0.3,
+   "proportions": 0.5,
+   "weight": 1.0
+  },
+  "targets": [
+   [
+    "hip/hip-scale-horiz-incr",
+    1.0
+   ],
+   [
+    "hip/hip-scale-depth-incr",
+    0.7
+   ],
+   [
+    "buttocks/buttocks-volume-incr",
+    1.0
+   ],
+   [
+    "torso/measure-waist-circ-incr",
+    0.75
+   ],
+   [
+    "torso/measure-bust-circ-incr",
+    0.9
+   ],
+   [
+    "torso/measure-hips-circ-incr",
+    0.8
+   ],
+   [
+    "pelvis/bulge-incr",
+    0.7
+   ],
+   [
+    "breast/breast-trans-down",
+    0.25
+   ],
+   [
+    "arms/l-upperarm-fat-incr",
+    1.0
+   ],
+   [
+    "arms/r-upperarm-fat-incr",
+    1.0
+   ],
+   [
+    "arms/l-upperarm-scale-horiz-incr",
+    0.4
+   ],
+   [
+    "arms/r-upperarm-scale-horiz-incr",
+    0.4
+   ],
+   [
+    "legs/l-upperleg-fat-incr",
+    1.0
+   ],
+   [
+    "legs/r-upperleg-fat-incr",
+    1.0
+   ],
+   [
+    "legs/l-upperleg-scale-horiz-incr",
+    0.8
+   ],
+   [
+    "legs/r-upperleg-scale-horiz-incr",
+    0.8
+   ],
+   [
+    "legs/measure-thigh-circ-incr",
+    0.9
+   ],
+   [
+    "legs/l-lowerleg-fat-incr",
+    0.25
+   ],
+   [
+    "legs/r-lowerleg-fat-incr",
+    0.25
+   ],
+   [
+    "legs/upperlegs-height-decr",
+    0.25
+   ],
+   [
+    "legs/lowerlegs-height-decr",
+    0.15
+   ],
+   [
+    "torso/torso-scale-depth-incr",
+    0.3
+   ],
+   [
+    "torso/torso-scale-horiz-incr",
+    0.4
+   ],
+   [
+    "torso/torso-vshape-decr",
+    0.4
+   ],
+   [
+    "stomach/stomach-pregnant-incr",
+    0.35
+   ],
+   [
+    "torso/measure-underbust-circ-incr",
+    0.3
+   ]
+  ]
+ },
+ "note": "Parametric record for build_janae.py. Proportions are RELATIVE to her sheets of record (designs/janae-basebody-full-sheet-v1.jpg, owner-approved 2026-11-11; designs/media-generation-janae-body-outfit-sheet-v1-0-200082e7-6068-4da9-9e42-1f848b1ede73.webp). Her height is NOT public and is NOT claimed anywhere: total_height_m below is a staging scale only, chosen so the head/body ratio matches her sheet.",
+ "sheet_ratios_front": {
+  "_source": "measured 2026-11-11 from janae-basebody-full-sheet-v1.jpg front view (silhouette runs)",
+  "belly_over_height": 0.288,
+  "bust_span_over_height": 0.31,
+  "head_over_height": 0.133,
+  "hips_over_height": 0.314,
+  "waist_over_height": 0.283,
+  "waist_over_hips": 0.9
+ },
+ "skin": {
+  "_source": "sampled from her approved base-body sheet (belly lit tone RGB ~ (199,120,92)); deep warm brown, never lightened",
+  "base_srgb": [
+   0.75,
+   0.44,
+   0.33
+  ],
+  "shadow_srgb": [
+   0.55,
+   0.315,
+   0.22
+  ]
+ },
+ "staging_total_height_m": 1.66,
+ "version": "v0-r9"
+}

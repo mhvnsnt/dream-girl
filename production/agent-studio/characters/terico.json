@@ -1,0 +1,52 @@
+{
+  "id": "terico",
+  "name": "Terico Vega",
+  "onShowName": "Terico Vega",
+  "productionName": "Pronounced 'tuh-REE-koh VE-guh'",
+  "productionNumber": null,
+  "role": "Comedy creator — has his own show 'Unfortunately Human' (Season 4, co-host Brandy Johnson); comedy/memes + vinyl collecting. The polished one: 'Silver has no worth, until it's refined.'",
+  "anchors": [
+    "Heavyset build — his REAL build, never slimmed",
+    "Full thick beard",
+    "Short fade",
+    "Warm open expression"
+  ],
+  "driftZone": [
+    "UPGRADED likeness tier: 10-20% MORE ANIME in the eyes + detail at Junji Ito detail level, same identity (he reads hyper-realistic next to the cast; the gap closes in the upgraded tier)"
+  ],
+  "faceSpec": [
+    "Close-up v1 = DEFAULT likeness (owner accepted 2026-11-10)"
+  ],
+  "skinLock": "As in his real photos (owner-sent terico-vega-real-*.png).",
+  "bodyLock": "Heavier build per his real photos — sheet v1 was rejected for drawing him too slim (and for the drag error).",
+  "signatureItems": [
+    "Vinyl records (his hobby)"
+  ],
+  "forefrontLikeness": [
+    "designs/work/showcase-20261110/src/terico-v3.webp (only file in the restore set whose name is terico-v3; this is a work extract used for the showcase, not confirmed as the full locked v3 character sheet — CAST locked 'Terico sheet v3' on 2026-11-10 11:03 CT but no full-sheet filename was ever committed; restored from 881151f^)",
+    "designs/media-generation-terico-body-outfit-sheet-v1-0-6fd46f75-bac9-4eba-85b8-b640a884027f.webp (Terico body + outfit sheet v1 — OWNER APPROVED 2026-11-10; restored from 881151f^)",
+    "designs/media-generation-terico-character-sheet-v2-0-c41a2df5-c6fe-4025-ba37-751292cf2976.webp (v2 character sheet, superseded by v3 per CAST; restored for completeness from 881151f^)"
+  ],
+  "likenessLanguages": [
+    "Sheet v3 (locked design base)",
+    "Close-up v1 (default tier)",
+    "Upgraded tier (10-20% more anime) — to be developed"
+  ],
+  "canonRules": [
+    "NO DRAG — owner correction 2026-11-10: Terico does NOT do a drag look; the blonde-wig images on his page are meme pictures of OTHER people. Never draw him in drag.",
+    "v4 (more-anime img2img) must come from the photo-driven stack — the built-in pipeline attempts returned restyles of MONTRAY's sheet and were QUARANTINED; do not retry that route.",
+    "His body+outfit sheet prints 'approx 5'9\" / ~220lb' — generator-invented, NOT canon (Stats Law)."
+  ],
+  "voiceNotes": "Comedy/meme timing; polished, refined-silver persona.",
+  "stats": {
+    "age": 34,
+    "ageBasis": "Researched: born Feb 4, 1992 (his page)",
+    "height": null,
+    "heightBasis": "Not published — the sheet's printed figures are generator-invented and void"
+  },
+  "status": "Design-locked on v3. Close-up v1 accepted as default likeness. v4 (upgraded anime tier) waits on the photo-driven pipeline.",
+  "sourceRefs": [
+    "docs/BIBLE.md (anchor list, likeness tiers)",
+    "docs/CAST.md (Who is Terico Vega; corrections 2026-11-10; v3 locked)"
+  ]
+}

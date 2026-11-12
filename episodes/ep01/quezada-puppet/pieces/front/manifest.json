@@ -1,0 +1,481 @@
+{
+  "DG_QUEZADA_FRONT_HAIR_FRONT": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HAIR_FRONT.png",
+    "w": 218,
+    "h": 490,
+    "sheet_x": 586,
+    "sheet_y": 14,
+    "bytes": 229381,
+    "md5": "38b60f12d28551e205f197c20ca427e3",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_HAIR_SIDE_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HAIR_SIDE_L.png",
+    "w": 98,
+    "h": 437,
+    "sheet_x": 511,
+    "sheet_y": 67,
+    "bytes": 48406,
+    "md5": "b84def073993746ee575cc311a7e035a",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_HAIR_SIDE_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HAIR_SIDE_R.png",
+    "w": 63,
+    "h": 256,
+    "sheet_x": 781,
+    "sheet_y": 248,
+    "bytes": 21731,
+    "md5": "db342d1ef39addb2ab5d332cbca2924b",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_HEAD_BASE": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HEAD_BASE.png",
+    "w": 87,
+    "h": 207,
+    "sheet_x": 637,
+    "sheet_y": 167,
+    "bytes": 37781,
+    "md5": "81af4b7c9e94f18f0b411f848f9a5d55",
+    "anchor_sheet": [
+      680,
+      240
+    ]
+  },
+  "DG_QUEZADA_FRONT_EYES_L_OPEN": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_L_OPEN.png",
+    "w": 24,
+    "h": 24,
+    "sheet_x": 656,
+    "sheet_y": 220,
+    "bytes": 1053,
+    "md5": "50a59cd04e12981d309a9b620440802b",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_L_HALF": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_L_HALF.png",
+    "w": 24,
+    "h": 24,
+    "sheet_x": 656,
+    "sheet_y": 220,
+    "bytes": 518,
+    "md5": "b9094f34f0b6475d168a90b2eae1e07e",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_L_CLOSED": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_L_CLOSED.png",
+    "w": 24,
+    "h": 24,
+    "sheet_x": 656,
+    "sheet_y": 220,
+    "bytes": 169,
+    "md5": "c9a038dfff90b35758c718295ca7e3fc",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_L_HAPPY": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_L_HAPPY.png",
+    "w": 24,
+    "h": 24,
+    "sheet_x": 656,
+    "sheet_y": 220,
+    "bytes": 174,
+    "md5": "d5c48d62bc282a678fcaacb10a04f875",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_R_OPEN": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_R_OPEN.png",
+    "w": 22,
+    "h": 24,
+    "sheet_x": 692,
+    "sheet_y": 226,
+    "bytes": 1614,
+    "md5": "556e80363401371476de724ffe335a23",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_R_HALF": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_R_HALF.png",
+    "w": 22,
+    "h": 24,
+    "sheet_x": 692,
+    "sheet_y": 226,
+    "bytes": 775,
+    "md5": "b95cb502cef201c1d66fc568130e1082",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_R_CLOSED": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_R_CLOSED.png",
+    "w": 22,
+    "h": 24,
+    "sheet_x": 692,
+    "sheet_y": 226,
+    "bytes": 166,
+    "md5": "1636da571359e2c54b7a7c082d1f573e",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EYES_R_HAPPY": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EYES_R_HAPPY.png",
+    "w": 22,
+    "h": 24,
+    "sheet_x": 692,
+    "sheet_y": 226,
+    "bytes": 167,
+    "md5": "baed099cb8068d5977efac3391eb0ff8",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_BROW_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_BROW_L.png",
+    "w": 22,
+    "h": 12,
+    "sheet_x": 657,
+    "sheet_y": 214,
+    "bytes": 437,
+    "md5": "a0478f6122ebd89fece23e6bc576aaae",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_BROW_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_BROW_R.png",
+    "w": 22,
+    "h": 12,
+    "sheet_x": 692,
+    "sheet_y": 220,
+    "bytes": 895,
+    "md5": "031b7da5e479b0c999f6bab0c4b5a964",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EAR_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EAR_L.png",
+    "w": 41,
+    "h": 49,
+    "sheet_x": 620,
+    "sheet_y": 221,
+    "bytes": 5044,
+    "md5": "6601950676adf896d5054a1a580cda28",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_EAR_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_EAR_R.png",
+    "w": 41,
+    "h": 49,
+    "sheet_x": 700,
+    "sheet_y": 221,
+    "bytes": 5046,
+    "md5": "66dc6d933957ec636c495ca011493fb3",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_REST": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_REST.png",
+    "w": 22,
+    "h": 14,
+    "sheet_x": 669,
+    "sheet_y": 308,
+    "bytes": 1101,
+    "md5": "6961f89e48cbf19b57d23caceaceb5b2",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_BMP": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_BMP.png",
+    "w": 19,
+    "h": 6,
+    "sheet_x": 671,
+    "sheet_y": 312,
+    "bytes": 113,
+    "md5": "69b9ba4c986a7a0f24a3a23478967f55",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_NS": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_NS.png",
+    "w": 11,
+    "h": 7,
+    "sheet_x": 675,
+    "sheet_y": 312,
+    "bytes": 121,
+    "md5": "f9281a05201c0cac21aea80c121b8bf6",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_FV": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_FV.png",
+    "w": 19,
+    "h": 17,
+    "sheet_x": 671,
+    "sheet_y": 307,
+    "bytes": 139,
+    "md5": "5090a445cc419021d19d00a5afed45dd",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_O1": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_O1.png",
+    "w": 13,
+    "h": 11,
+    "sheet_x": 674,
+    "sheet_y": 310,
+    "bytes": 150,
+    "md5": "d2eddf43af729c53d53e2d4bc0e1cc13",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_O2": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_O2.png",
+    "w": 25,
+    "h": 23,
+    "sheet_x": 668,
+    "sheet_y": 304,
+    "bytes": 234,
+    "md5": "e51c5cf6219fffb5a3b2d8b4292f992c",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_UW": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_UW.png",
+    "w": 13,
+    "h": 15,
+    "sheet_x": 674,
+    "sheet_y": 308,
+    "bytes": 167,
+    "md5": "b9d6ce6df9012c724bc9be55826635d7",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_L.png",
+    "w": 19,
+    "h": 14,
+    "sheet_x": 671,
+    "sheet_y": 308,
+    "bytes": 178,
+    "md5": "5842f5b81d2d2d2b563b960280785aa5",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_A": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_A.png",
+    "w": 25,
+    "h": 23,
+    "sheet_x": 668,
+    "sheet_y": 304,
+    "bytes": 279,
+    "md5": "ab52a9845d81256662cdda4003dbce62",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_MOUTH_SMILE": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_MOUTH_SMILE.png",
+    "w": 19,
+    "h": 11,
+    "sheet_x": 671,
+    "sheet_y": 310,
+    "bytes": 144,
+    "md5": "f295ea107476a87545ca881f900a379e",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FRONT_NECK_TATTOO": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_NECK_TATTOO.png",
+    "w": 72,
+    "h": 69,
+    "sheet_x": 639,
+    "sheet_y": 331,
+    "bytes": 14425,
+    "md5": "f577ff032734edd68bb18a0da75716c4",
+    "anchor_sheet": [
+      675,
+      365
+    ]
+  },
+  "DG_QUEZADA_FRONT_TORSO": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_TORSO.png",
+    "w": 388,
+    "h": 453,
+    "sheet_x": 481,
+    "sheet_y": 336,
+    "bytes": 290566,
+    "md5": "ff4b7a6296c276c8ebd7ddb4c8fbda86",
+    "anchor_sheet": [
+      675,
+      560
+    ]
+  },
+  "DG_QUEZADA_FRONT_ARM_UPPER_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_ARM_UPPER_R.png",
+    "w": 123,
+    "h": 173,
+    "sheet_x": 466,
+    "sheet_y": 241,
+    "bytes": 26797,
+    "md5": "80eb4d2d9506fea0d2285e8ae31510aa",
+    "anchor_sheet": [
+      530,
+      330
+    ]
+  },
+  "DG_QUEZADA_FRONT_ARM_FORE_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_ARM_FORE_R.png",
+    "w": 123,
+    "h": 173,
+    "sheet_x": 466,
+    "sheet_y": 96,
+    "bytes": 26225,
+    "md5": "777c7e923aaa28d1f1ef74fb410ee4cf",
+    "anchor_sheet": [
+      515,
+      185
+    ]
+  },
+  "DG_QUEZADA_FRONT_HAND_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HAND_R.png",
+    "w": 75,
+    "h": 118,
+    "sheet_x": 466,
+    "sheet_y": 6,
+    "bytes": 16014,
+    "md5": "be9e688575b2b91ab444412f4239aa68",
+    "anchor_sheet": [
+      522,
+      60
+    ]
+  },
+  "DG_QUEZADA_FRONT_ARM_UPPER_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_ARM_UPPER_L.png",
+    "w": 110,
+    "h": 203,
+    "sheet_x": 776,
+    "sheet_y": 371,
+    "bytes": 31687,
+    "md5": "8c7b1a1ed04b07eb1da73dbcfacb44f2",
+    "anchor_sheet": [
+      830,
+      470
+    ]
+  },
+  "DG_QUEZADA_FRONT_ARM_FORE_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_ARM_FORE_L.png",
+    "w": 94,
+    "h": 183,
+    "sheet_x": 776,
+    "sheet_y": 551,
+    "bytes": 33277,
+    "md5": "df70e94204e488795abc4d124d3c237d",
+    "anchor_sheet": [
+      838,
+      640
+    ]
+  },
+  "DG_QUEZADA_FRONT_HAND_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_HAND_L.png",
+    "w": 79,
+    "h": 113,
+    "sheet_x": 776,
+    "sheet_y": 711,
+    "bytes": 17786,
+    "md5": "a59aa804cb49d900f112134cce6662a0",
+    "anchor_sheet": [
+      842,
+      765
+    ]
+  },
+  "DG_QUEZADA_FRONT_LEG_THIGH_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_LEG_THIGH_L.png",
+    "w": 197,
+    "h": 248,
+    "sheet_x": 483,
+    "sheet_y": 766,
+    "bytes": 81995,
+    "md5": "e0bc7f8a65e174524add44e9f9eb204e",
+    "anchor_sheet": [
+      610,
+      890
+    ]
+  },
+  "DG_QUEZADA_FRONT_LEG_THIGH_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_LEG_THIGH_R.png",
+    "w": 184,
+    "h": 248,
+    "sheet_x": 685,
+    "sheet_y": 766,
+    "bytes": 78221,
+    "md5": "7bdea9cf9454e313b94d5e008d400f95",
+    "anchor_sheet": [
+      745,
+      890
+    ]
+  },
+  "DG_QUEZADA_FRONT_LEG_SHIN_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_LEG_SHIN_L.png",
+    "w": 188,
+    "h": 153,
+    "sheet_x": 481,
+    "sheet_y": 991,
+    "bytes": 49697,
+    "md5": "c085a86298475e62d16bd0f37ff198c6",
+    "anchor_sheet": [
+      610,
+      1065
+    ]
+  },
+  "DG_QUEZADA_FRONT_LEG_SHIN_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_LEG_SHIN_R.png",
+    "w": 150,
+    "h": 153,
+    "sheet_x": 719,
+    "sheet_y": 991,
+    "bytes": 44525,
+    "md5": "149c8eb9fd9b914884b63b9c16354240",
+    "anchor_sheet": [
+      745,
+      1065
+    ]
+  },
+  "DG_QUEZADA_FRONT_BOOT_L": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_BOOT_L.png",
+    "w": 156,
+    "h": 158,
+    "sheet_x": 471,
+    "sheet_y": 1111,
+    "bytes": 43780,
+    "md5": "d92749c0cabf8701682bba06f3fd8f7e",
+    "anchor_sheet": [
+      605,
+      1195
+    ]
+  },
+  "DG_QUEZADA_FRONT_BOOT_R": {
+    "file": "pieces/front/DG_QUEZADA_FRONT_BOOT_R.png",
+    "w": 158,
+    "h": 154,
+    "sheet_x": 731,
+    "sheet_y": 1111,
+    "bytes": 43326,
+    "md5": "f8d2b56aa83517e3b02aa1677c4592f9",
+    "anchor_sheet": [
+      750,
+      1195
+    ]
+  },
+  "DG_QUEZADA_FX_STAND_BLUE": {
+    "file": "pieces/front/DG_QUEZADA_FX_STAND_BLUE.png",
+    "w": 422,
+    "h": 973,
+    "sheet_x": 48,
+    "sheet_y": 158,
+    "bytes": 827480,
+    "md5": "0f475ccf4587f5cf54bf1a335478873e",
+    "anchor_sheet": null
+  },
+  "DG_QUEZADA_FX_STAND_RED": {
+    "file": "pieces/front/DG_QUEZADA_FX_STAND_RED.png",
+    "w": 423,
+    "h": 675,
+    "sheet_x": 890,
+    "sheet_y": 459,
+    "bytes": 543049,
+    "md5": "46b856d9c55550f02747dd7823062e5f",
+    "anchor_sheet": null
+  },
+  "_meta": {
+    "sheet": "/home/hatch/workspace/dream-girl/designs/media-generation-quezada-character-sheet-v1-0-2cb9ada8-eafd-4ffe-928b-39df2d2a9249.webp",
+    "scale_study_to_figure": 0.6,
+    "gap_x": 688,
+    "overlap_px": 8,
+    "iou": 0.9405,
+    "owed": [
+      "DG_QUEZADA_TQ_* body (no source)",
+      "DG_QUEZADA_BACK_* body (no source)",
+      "DG_QUEZADA_FRONT_POUCH (no source anywhere)"
+    ],
+    "method": "ink-boundary segmentation of approved sheet v1; head/eyes/mouth/neck/ears from head-study panels scaled 0.60; phoneme mouths drawn in-style on cheek-sampled paper",
+    "mouth_recentered": "phonemes centered on REST center (680,315), 2026-11-11"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "janae",
+  "name": "Janae Vanenburg II",
+  "onShowName": "Janae Vanenburg II",
+  "productionName": null,
+  "productionNumber": "#2",
+  "role": "Dream Girl #2 — enters around EPISODE 5. The opposite presence pole to Tammy: outgoing, prevalent, in scenes. Her hand-sculpted belt-buckle art is the show's SECONDARY LANGUAGE (world dressing only).",
+  "anchors": [
+    "Locked face: extreme winged eyeliner sweeping far out, long dramatic lashes, MULTIPLE nose piercings (septum + studs), cheek dermal dots/gems, full glossy lips, arched brows",
+    "Face shape: NARROWER, HEART-shaped at the cheeks; jaw SHORT and SOFT, chin SMALL and ROUNDED (never pointed)",
+    "Deep warm brown skin — locked, never lightened",
+    "Thick curvaceous build held at EVERY angle: very large bust, FULL soft uncinched midsection (NOT a cinched hourglass), very wide hips, very thick thighs, full upper arms",
+    "Tattoo sleeve on one arm",
+    "Long styled stiletto NAILS — a frequent signature with real identity weight (owner 2026-11-11); styles vary by look (designs/janae-nailsheet-v1.jpg is the evidenced catalog); not mandatory in every single drawing",
+    "Hoop earrings + piercings are HERS in dressed art; on BASE sheets ears are bare and hoops live as a separate labeled accessory piece (modularity correction)"
+  ],
+  "driftZone": [
+    "Hair color (black default past chest; cobalt-blue variant is valid and modular)",
+    "Nail style/length per look",
+    "Outfits across her approved sheets"
+  ],
+  "faceSpec": [
+    "aw0qP v6 softjaw face = approved face of record language",
+    "Forefront portrait (profile d45) OUTRANKS all other renderings as identity anchor"
+  ],
+  "skinLock": "Deep warm brown in every figure; the filter-lit/car-light sources never govern.",
+  "bodyLock": "Thick and curvaceous per her real photos: full soft midsection, thick upper arms — never slimmed, never cinched.",
+  "signatureItems": [
+    "Her hand-sculpted glossy cartoon-face belt buckles (BIG FAT NAILZ is her nail label)",
+    "Stiletto nails",
+    "Hoop earrings (dressed art)",
+    "GIR alien hat (top-tier favorite outfit)"
+  ],
+  "forefrontLikeness": [
+    "MISSING on main — cited path designs/bootstrap-phase2/janae-portraits/janae-vanenburg-profile__d45__wai.webp (owner 2026-11-11: looks most like her of ALL her art and sheets — FOREFRONT LIKENESS OF RECORD). Not in the 881151f^ restore set; not present on branch bootstrap/tammy-phase2 under that filename (that branch only has janae-vanenburg-ginger__d45redo{1,2,3}__wai.webp). Do not invent a substitute as the of-record portrait.",
+    "designs/generated-art/janae-aw0qP-v6-softjaw.webp (approved face of record / aw0qP v6; restored from 881151f^) — interim face file that DOES exist, not a replacement of the missing profile portrait",
+    "designs/janae-basebody-full-sheet-v1.jpg (full base body, owner approved 2026-11-11; restored from 881151f^)",
+    "designs/janae-sheet-profile-v1.jpg (silver sheer-top look — owner: favorite outfit, #1; already on main)"
+  ],
+  "likenessLanguages": [
+    "aw0qP v6 softjaw (approved face of record)",
+    "Close-up v1 = DEFAULT likeness tier; upgrade direction: a little closer to the real her",
+    "Horde WAI portrait language"
+  ],
+  "canonRules": [
+    "BUCKLE LANGUAGE: her buckle art dresses logos/transitions/props/signage ONLY — characters NEVER look like buckles.",
+    "Presence: Janae is more PRESENT than Tammy from ep 5 — that does not make her the center (hierarchy law).",
+    "Favorite outfits of record: silver-hair fishnet sheer top (#1), GIR outfit and original black fit (top tier) — owner 2026-11-11.",
+    "Twins concept approved: Janae dressed in FreakyT's fit ('FreakyT twin fit', designs/janae-sheet-puffcon-v1.jpg) — a twins/dressed-alike episode with FreakyT is owner-approved story material."
+  ],
+  "voiceNotes": "Outgoing social personality; a singer. Enters ~episode 5.",
+  "stats": {
+    "age": null,
+    "ageBasis": "Birthday July 27 public; year not public — unknown per Stats Law",
+    "height": null,
+    "heightBasis": "Not public — never invented"
+  },
+  "status": "Design-locked: base body owner-approved; 6 outfit sheets built (ginger FRONT + GIR BACK views still owed at wiring time); nail sheet + nail close-ups approved/built 2026-11-11; 3D build (MPFB+GNM) in progress in characters/janae-3d/.",
+  "sourceRefs": [
+    "docs/BIBLE.md (Janae body spec, anchor list, likeness tiers)",
+    "docs/CAST.md (Dream Girl #2, owner lock 21:04, forefront likeness of record, nail anchor + sheet verdicts 2026-11-11)"
+  ]
+}

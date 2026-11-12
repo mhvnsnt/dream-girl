@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "description": "Dream Girl repo — agent configuration (OpenCode / agent-ready). Wired 2026-11-11 under production/agent-studio/.",
+  "instructions": [
+    "READ FIRST, before any work: docs/BIBLE.md (the show's laws) and the newest entries of docs/CAST.md (the living record; latest owner rulings win).",
+    "Character truth lives in production/agent-studio/characters/*.json (validated against production/agent-studio/schema/character.schema.json) — anchors never change; if canon and a spec disagree, CAST/BIBLE win and the spec gets fixed.",
+    "CHECKPOINT LAW: before substantive work create/update a CHECKPOINT.md in your workdir/lane folder; update it after every meaningful step. Resume, never restart.",
+    "LANDING PROTOCOL: work in a scratch clone or side branch — NEVER disturb the shared clone's working tree. Push a side branch, merge via the GitHub API, then READ BACK every payload file from main (size check) before claiming anything landed.",
+    "OWNER GATE: no creative output ships without the owner's verdict. Deliver artwork individually, one file per send, numbered — never batched.",
+    "ROUTE-SWITCHING LAW: when a generation route/provider is down, switch to the next working route in the SAME run; a route earns a 'blocked' note only after one real attempt with the exact error recorded.",
+    "HARD STOPS: never put a card on any service without the owner's explicit say; API keys go to the Secure Vault only — never commit secrets, tokens, or the owner's phone number.",
+    "Production pipeline: production/agent-studio/pipeline/graph.py (intake -> script -> manga storyboard -> art route -> QA -> OWNER GATE -> CAST log). Skills/routes index: production/agent-studio/SKILLS.md."
+  ],
+  "permission": {
+    "external_directory": "ask"
+  }
+}

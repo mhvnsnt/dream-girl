@@ -1,0 +1,50 @@
+{
+  "id": "montray",
+  "name": "Montray Brooks",
+  "onShowName": "Montray Brooks",
+  "productionName": "Owner calls him 'Andre' in speech — production note only",
+  "productionNumber": null,
+  "role": "Skateboarder — gives skate lessons at Quickie Mart (#universityofskate). The character is built around the board: skater movement/identity is the core, not a costume.",
+  "anchors": [
+    "Dreadlocks + short beard",
+    "Quickie Mart cap",
+    "Lean skater build",
+    "Big grin energy"
+  ],
+  "driftZone": [
+    "Style variants on file: white patched jumpsuit + Champions cap (lesson look), yellow headwrap, glasses + dread topknot"
+  ],
+  "faceSpec": [
+    "Close-up v1 accepted as default likeness (2026-11-10)"
+  ],
+  "skinLock": "As in his refs.",
+  "bodyLock": "Lean skater build.",
+  "signatureItems": [
+    "Skateboard",
+    "Quickie Mart cap"
+  ],
+  "forefrontLikeness": [
+    "designs/media-generation-montray-character-sheet-v1-0-acb4ad4a-def5-42f1-a274-50e18bca7791.webp (Montray character sheet v1 — OWNER APPROVED 2026-11-10; restored from 881151f^)",
+    "cast-refs/montray-brooks-fullbody-1.jpg",
+    "MISSING_FILE — Montray face close-up v1 (CAST: GOOD/ACCEPTABLE, locked as close-up reference) and Montray body + outfit sheet v1 (CAST: presented 2026-11-10, owner verdict pending) were described in docs/CAST.md but no filename for either was ever committed in this repo's history."
+  ],
+  "likenessLanguages": [
+    "Sheet v1 (approved)",
+    "Close-up v1 (accepted)"
+  ],
+  "canonRules": [
+    "Skater identity is core: board, movement, and the lesson-giver energy travel with the character."
+  ],
+  "voiceNotes": null,
+  "stats": {
+    "age": null,
+    "ageBasis": "Not researched — blank per Stats Law",
+    "height": null,
+    "heightBasis": "Not published/researched — blank per Stats Law"
+  },
+  "status": "Design-locked (sheet v1 + close-up v1 accepted). Body + outfit v1 built and presented 2026-11-10; no explicit owner verdict recorded on it — do not claim one.",
+  "sourceRefs": [
+    "docs/BIBLE.md (anchor list)",
+    "docs/CAST.md (character direction)"
+  ]
+}
