@@ -1,6 +1,6 @@
 # DREAM GIRL — FULL-STACK PRODUCTION STUDIO ARCHITECTURE
 
-**Status: v1.8 — 2026-11-11 ~22:06 CT.** Living doc. Owner vision 19:59 CT:
+**Status: v1.9 — 2026-11-11 ~22:09 CT.** Living doc. Owner vision 19:59 CT:
 OpenArt is pretty much what he's been trying to create — but FULL STACK,
 with everything we have going, pulled in and wired up to everything, kept
 expanding. This doc is the map of that studio: every stage, the tool(s)
@@ -27,6 +27,12 @@ the latest frame after the inserted ones).**
 **v1.8 adds the L-08 replacement (owner correction 22:05 CT — old L-08's
 spine dominated and read as pages; regenerate as a 3/4 front view; then
 resume from L-10).**
+**v1.9 adds the likeness standard (owner direction 22:08 CT — every
+likeness traces back to an approved portrait/sheet or it does not ship)
++ the intro visual language (B&W manga + pastel pink anchors; non-canon
+colour shifts in the middle; always back; ends at CUT 000F/P-012 title
+card) + the anime-OP research first pass (OP grammar, mapped to our
+intro).**
 
 **Blender / Grease Pencil STAYS the rig and animation core.** Generative
 fills the gaps; it does not replace the rig. **Real drawings only** for
@@ -462,6 +468,31 @@ Old L-08 is weird and must be replaced. In it the SPINE of the book turns into w
 - **Continuity:** keep the same style, the same hands, the same pink diary, the same bunny emblem — ONLY the ANGLE changes to 3/4 front. Replace the old L-08 in the sequence with the new 3/4 version (same slot, between R-03 and L-09). The old L-08 is kept on file for the record, not in the sequence.
 - **Resume:** once the new L-08 is gated and shown to the owner, the next NEW frames are L-10, L-11, L-12 (L-09 is already shown and stays as is). Do not re-show L-01–L-09 except the new L-08. Report the new L-08 as soon as it is gated, then report L-10/L-11/L-12 as a couple.
 - **Status:** R-01/R-02/R-03 are STAGED (lane-gated 22:03 CT, awaiting owner). The new L-08 is OWED. Recorded in the frame map (`~/workspace/_cut000a-douga-20261111/FRAME-MAP-000A.md`).
+
+### Likeness standard — every likeness traces back to an approved source (owner direction 22:08 CT, BINDING)
+
+Every character likeness in the intro must be tied to the APPROVED portraits + APPROVED images + the good clip art + the good sheets. Use clean clips and new generated images that are BASED FROM the actual good clip art and good sheets. That is the likeness source. Nothing off-model, nothing from an unapproved source. The approved portraits (Tammy V4, the Valerie portraits, the cast sheets) and the approved images are the anchors. **If a generated image does not trace back to an approved portrait/sheet, it does not ship.**
+- This governs the zoom-in (P-002 Tammy scene), the cast (CUT 000B), and the whole intro. The CUT 000A lane applies it to the P-002 Tammy scene and the draw-on NOW: the tiny Tammy at her desk (from behind, drawing on her tablet) must be based on the approved Tammy V4 sheet + approved Tammy portraits — not a generic anime girl. Condition the P-002 hero v2 + the draw-on grid on the V4 sheet/portraits as likeness-only references, and gate each one by own-eyes against the V4 sheet before it counts.
+- The same standard applies to every cast flash in CUT 000B: each character's likeness traces back to their approved sheet/portrait (Quezada, Ozzie, Montray, Boochie, Terico, Janae).
+
+### Intro visual language + theme (owner direction 22:08 CT)
+
+Nothing in the intro goes against the universe language and theme laid out for it. The intro's visual language is: **B&W manga look + pastel pink as the two anchors.** There WILL be some non-canon color-changing scenes in the middle (a stylistic flourish — the colors shift), but it ALWAYS comes back to pastel pink + B&W manga. It ends with the end thing in the storyboard for the intro (**CUT 000F, P-012, the DREAM GIRL title card**). That structure is the intro's spine: **B&W manga → pastel pink → (non-canon color shifts) → back to pastel pink + B&W manga → title card.**
+- CUT 000A beats after the turn (konte): the turning is the FIRST part (f1–96, cover lifting + pages fanning). Then pages SETTLE (f97–192, flutter settles, thumb strokes the page edge f193–288, one sparkle crosses f200–240). Then ZOOM INTO the page: the handwriting RESOLVES into a B&W manga panel-within-the-page — tiny Tammy at her desk from behind, drawing on her tablet, poster/plushie room around her (the "RARE GLIMPSE" composition); a pen line draws the panel as we watch (draw-on, real frames); galaxy stars twinkle. Captions: "this is a diary about a girl nobody really knows" (P-001) / "she draws the people she watches. she never draws herself" (P-002). Then CUT 000B: the cast as manga (Quezada first, pointing, blue + red spectral shapes behind him).
+
+### Anime-OP research — first pass (owner direction 22:08 CT; research, not copying)
+
+Started slowly, 2026-11-11 22:08 CT. Our intro stays our language (diary/pink, Junji Ito detail, Sanrio brightness), informed by how the best OPs work. Sources: mkanime.ai (how to make an anime opening), getziztu.com (anime opening template), arcloop.ai (OP/ED prompt guide), animepapa.com (color theory; detective OPs; hidden truths in OPs), catzye.com (the OP as a ninety-second masterclass in the grammar of motion).
+- **An OP does not tell a story; it promises one.** Its job: establish mood, introduce characters, hint at themes, captivate through audiovisual spectacle. It is a psychological threshold (like an overture) — the viewer crosses into the world of the show. It is a self-contained short film (~90 s), unburdened by narrative progression, often with a distinct directorial vision and a higher density of genga + douga than an episode can sustain.
+- **Four elements do most of the work:** (1) Cast entrances — each main character gets one short shot that shows who they are: a look, a pose, a signature item. (2) The world — one or two wide shots establish the place and the genre. (3) Rhythm — calm shots and fast shots alternate, and the cuts land on the beat of the music. (4) The title card — the show's name appears once, usually after the first build-up or at the very end, on a clean image that leaves room for the text.
+- **Cast readability:** opening flashes should identify ROLE, not just faces — one action per cast flash is enough (the rival closing a gate, the healer tying a bandage, the lead choosing a dangerous path). The cast pan / character lineup is the most ubiquitous OP convention: main characters introduced walking purposefully or standing in an iconic pose.
+- **One motif across the sequence:** a recurring object or image (a broken compass, a paper crane) appears as mystery in the OP and as memory later. Our motif is the DIARY — it opens the intro (000A), carries the cast (000B), and returns at the end.
+- **Repeat one picture:** many OPs return to an early image at the end with a change (the same rooftop at night; the first frame's sky comes back in the final shot). Our return is the diary + the pink wash.
+- **Colour as emotional shorthand:** colours are never accidental — they carry symbolic weight and chart an inner transformation. A monochromatic wash followed by a sudden burst of colour denotes a pivotal emotional breakthrough (cited: Your Name). A character who begins in cold sterile whites and later moves to warm colour charts a change from isolation to connection. Black and white form a foundational contrast (unknown vs purity). **Our B&W → colour bleed (000E) is exactly this technique, in our language.**
+- **Title-card pacing:** leave clean space for the title (empty sky/wall/background where the text can sit); the logo is added in the edit, never generated. The last chord gets a held shot. Cut on the beat — the chorus gets the fastest cuts, the last chord gets the held shot.
+- **Show the cast, hide the threat:** an opening shows every hero and keeps the villain as a shadow (face never shown). It gives viewers someone to wonder about.
+- **Mapping to our intro (90 s, 000A–000F):** 000A (diary opens = opening image + motif) → 000B (cast as manga = cast flashes/lineup, Quezada first) → 000C (schemer + host = conflict/danger flash) → 000D (her room = the world) → 000E (colour bleeds in = the monochromatic→colour breakthrough, the emotional pivot) → 000F (title card = the logo, held on the last chord, clean space for the title). The non-canon colour shifts in the middle are the OP convention of a mid-sequence palette shift that always returns to the home palette.
+- **Next research:** study specific OPs related to our anime (Sailor Moon, Madoka Magica, Monogatari, Jujutsu Kaisen, MHA, Demon Slayer) — different branches horizontally (shojo/magical-girl vs shonen/action vs mystery) and vertically (classic vs modern) — and fold the findings into the intro's per-cut notes. This is research, not copying.
 
 ### Frame bookkeeping — the map is the single source of truth (owner order 22:02 CT)
 
