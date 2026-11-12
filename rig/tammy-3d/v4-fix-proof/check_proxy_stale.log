@@ -1,0 +1,14 @@
+00:37.696  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+PROXY: True verts: 1490
+PROXY modifiers: []
+PROXY hide_render: False
+PROXY location: (0.0, -1.562, -0.393)
+PROXY scale: (1.0, 1.0, 1.0)
+HEAD sample n=500 vs PROXY nearest-dist: min=0.0023 p25=0.0115 median=0.0164 p75=0.0252 max=0.1434
+(median > 0.005 means the proxy shape no longer matches the head — STALE)
+NOSE TIP nearest proxy vert dist=0.0159 at (0.0, -0.146, 1.448)
+CHIN nearest proxy vert dist=0.0743 at (-0.01, -0.082, 1.383)
+PROXY CHECK DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

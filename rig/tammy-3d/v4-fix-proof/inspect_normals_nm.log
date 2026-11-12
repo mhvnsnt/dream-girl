@@ -1,0 +1,22 @@
+00:01.725  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+DT DG_face_normals_xrd: object=TAMMY_head_normal_proxy mix_mode=REPLACE
+DT layers: vert_data=False edge_data=False loop_data=True poly_data=False
+DT mapping: vert=NEAREST loop=POLYINTERP_NEAREST poly=NEAREST
+DT SOURCE: TAMMY_head_normal_proxy type=MESH (same object? False)
+HAS CUSTOM NORMALS: False
+NON-MANIFOLD EDGES: 166
+NM BY Z-BAND: {0.7: 58, 1.1: 84, 1.4: 10, 1.5: 14}
+NM EDGE at (-0.008,-0.159,1.446)-(-0.008,-0.159,1.446) faces=0
+NM EDGE at (-0.009,-0.153,1.430)-(-0.009,-0.153,1.430) faces=0
+NM EDGE at (-0.054,-0.244,1.075)-(-0.078,-0.256,1.075) faces=1
+NM EDGE at (-0.054,-0.244,1.075)-(-0.038,-0.226,1.080) faces=1
+NM EDGE at (-0.038,-0.226,1.080)-(-0.027,-0.203,1.089) faces=1
+NM EDGE at (-0.105,-0.264,1.081)-(-0.078,-0.256,1.075) faces=1
+NM EDGE at (-0.031,0.113,1.088)-(-0.014,0.108,1.088) faces=1
+NM EDGE at (-0.109,0.109,1.084)-(-0.087,0.115,1.086) faces=1
+NM EDGE at (-0.176,0.047,1.077)-(-0.166,0.025,1.062) faces=1
+NM EDGE at (-0.027,-0.203,1.089)-(-0.036,-0.196,1.070) faces=1
+INSPECT DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

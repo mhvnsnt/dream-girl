@@ -1,0 +1,17 @@
+00:00.751  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+SOURCE verts=11845 polys=11862
+DUPLICATE: TAMMY_body_retopo
+MODIFIERS STRIPPED
+QUADRIFLOW START target=25000 symmetry=True
+Warning: QuadriFlow: The mesh needs to be manifold and have face normals that point in a consistent direction
+QUADRIFLOW DONE
+RETOPO verts=11845 polys=11862 sides={3: 240, 4: 11622}
+RETOPO NON-MANIFOLD EDGES: 166
+RETOPO VALENCE: {1: 12, 2: 51, 3: 266, 4: 11230, 5: 208, 6: 52, 7: 13, 8: 8, 9: 2, 12: 2, 17: 1}
+MATERIALS CLEARED (clay)
+Info: Saved as "tammy_retopo_test.blend"
+SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_retopo_test.blend
+RETOPO TEST DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

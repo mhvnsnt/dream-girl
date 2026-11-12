@@ -1,0 +1,21 @@
+00:07.236  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+DUP: TAMMY_body_clean verts: 11845
+Info: Removed 489 vertices
+MERGE 0.001: verts 11845 -> 11845 (removed 0)
+NORMALS RECALC OUTSIDE
+NON-MANIFOLD AFTER CLEAN: 166
+BOUNDARY (1-face) EDGES: 145
+DEGENERATE (0-face) EDGES: 0
+BOUNDARY BY Z: {0.7: 32, 0.71: 18, 0.72: 8, 1.07: 4, 1.08: 28, 1.09: 28, 1.1: 24, 1.49: 3}
+BND at (-0.066, -0.250, 1.075)
+BND at (-0.046, -0.235, 1.077)
+BND at (-0.032, -0.214, 1.084)
+BND at (-0.092, -0.260, 1.078)
+BND at (-0.022, 0.110, 1.088)
+BND at (-0.098, 0.112, 1.085)
+Info: Saved as "tammy_clean_test.blend"
+SAVED /home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_clean_test.blend
+CLEAN TEST DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

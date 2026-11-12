@@ -1,0 +1,20 @@
+00:08.441  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-v4-fix-20261112/tammy_rig_v4_fix.blend"
+MESH: TAMMY_body verts: 11845 edges: 23699 polys: 11862
+POLY SIDES: {3: 240, 4: 11622}
+TRIS: 240 (2.0%)  QUADS: 11622 (98.0%)  NGONS: 0
+VERTEX VALENCE: {1: 12, 2: 51, 3: 266, 4: 11230, 5: 208, 6: 52, 7: 13, 8: 8, 9: 2, 12: 2, 17: 1}
+POLES: 3-valence=266, 5+-valence=286 (of 11845 verts)
+NON-MANIFOLD EDGES: 166
+LOOSE verts: 0  loose edges: 24
+REGION HEAD z>1.30 verts: 3700
+REGION TORSO 0.65<z<1.30 verts: 5059
+REGION LEGS z<0.65 verts: 3086
+REGION ARMS |x|>0.30, z 0.9..1.35 verts: 626
+REGION FACE z 1.35..1.55, |x|<0.12 verts: 3392
+MODIFIERS: [('ARMATURE', 'Armature'), ('SUBSURF', 'DG_smooth_subd'), ('DATA_TRANSFER', 'DG_face_normals_xrd'), ('SOLIDIFY', 'DG_outline_hull'), ('SUBSURF', 'v4_smooth')]
+SMOOTH polys: 11862 / 11862 (100.0%)
+SHARP marked edges: 0
+AUDIT DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
