@@ -35,3 +35,16 @@ still discovers a box install at
 `/workspace/dcc/blender-5.2.0-linux-x64/blender` first (the install of
 record on this machine) and only needs `--download-dcc` when a tool is
 missing.
+
+## Toon Boom Harmony 27.1 Premium (separate release)
+
+Harmony is pinned on its own release, `toolchain-harmony-27.1-v1`, as two
+split parts (`split -b 900M`) plus `SHA256SUMS`. Scripts and checksums live
+in `toolchain/harmony/`; the full procedure is
+`docs/production/HARMONY-LINUX.md`.
+
+```bash
+toolchain/harmony/fetch_harmony.sh
+sudo toolchain/harmony/install_harmony_linux.sh --low-disk
+toolchain/harmony/harmony_doctor.sh --start-fnp
+```
