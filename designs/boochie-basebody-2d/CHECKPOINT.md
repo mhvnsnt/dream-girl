@@ -75,9 +75,11 @@ Owner order: 2026-11-12 15:13 CT — characters change clothes (relaxed wear at 
 - PIECE-MANIFEST.json — consolidated manifest (current + everyday + UNUSED + assembly + impurities + owed)
 
 ## STAGING
-- Branch: basebody/boochie-2d (NO merge — owner judges first). Staged via git worktree (shared repo checkout untouched — it sits on basebody/freakyt-2d with uncommitted changes, not mine).
-- Path in repo: episodes/ep01/boochie-basebody-2d/ (mirrors freakyt-basebody-2d layout).
-- (commit hash + push verification filled below on landing)
+- Branch: basebody/boochie-2d (NO merge — owner judges first). Commit 5fba7787002328e3acbe3257c60a00883bc62378 ("Boochie 2D bare-body + clothing pieces..."), pushed to origin 2026-11-12, read-back verified: 40 files on origin/basebody/boochie-2d, tee-front piece sha256 matches workdir byte-for-byte (e20ba91d73e3...).
+- Staged via git worktree at ~/workspace/_cast-basebodies-20261112/boochie-2d-repo (shared repo checkout untouched — it sits on industry-pullin with uncommitted changes, not mine).
+- Path in repo: designs/boochie-basebody-2d/ (mirrors quezada-2d pattern) + designs/boochie-outfit-*.png/webp at designs/ root.
+- PR: https://github.com/mhvnsnt/dream-girl/pull/new/basebody/boochie-2d (not created — owner judges the branch first).
+
 
 ## OWED (for the parent / next lane)
 - TRUE BARE TURNAROUND + bare-body pieces + shirtless look (BLOCKER 1).
