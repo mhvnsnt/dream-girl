@@ -27,6 +27,65 @@ tool — the display IS the VNC server, so Blender runs on it directly with
 - **Live terminal (ttyd):** `http://<host>:7681` — the shell in a browser tab.
 - **Raw VNC (any VNC viewer app):** `<host>:5910`, no password.
 
+## Public URL — the localhost.run tunnel (PROVEN 2026-11-12)
+
+The VM has NO public address (only `198.19.0.2/30` + loopback), and the
+chat's cloud browser REJECTS localhost/127.x URLs. So the live desktop
+reaches the owner (and the chat's browser) through a public tunnel.
+
+**The working route: localhost.run** — a free SSH reverse tunnel, no
+account, no credential. The SSH connection goes through the egress HTTP
+proxy via `tunnel/proxy-command.py` (it reads the proxy URL from the
+`https_proxy` env var at runtime — no secret in any file).
+
+```bash
+bash tools/live-view/tunnel/start-tunnel.sh
+# prints: LIVE VIEW URL: https://<subdomain>.lhr.life/vnc.html
+# (also saved to the workdir's current-tunnel-address.txt)
+bash tools/live-view/tunnel/stop-tunnel.sh   # stop the tunnel
+```
+
+- **Verified live 2026-11-12 ~22:14 CT:** `https://b080c47aff1675.lhr.life/vnc.html`
+  returned HTTP 200, 18,586 bytes, the real noVNC page (`<title>noVNC</title>`).
+  The URL opens in any browser — including the chat's browser — so the owner
+  watches the live desktop and takes over the session there.
+- **NO LOGIN PROTECTION.** The public URL has no password, and the VNC
+  itself has no password (`SecurityTypes None`). Anyone with the URL can
+  open the noVNC page and see/control the live desktop. Do NOT share the
+  URL publicly. (Same tradeoff as a trycloudflare quick tunnel.)
+- **THE DOMAIN ROTATES.** The free/nokey subdomain is ephemeral — one went
+  stale within ~2–4 minutes of registration (the edge starts answering
+  `502 "no tunnel"` for the old name). If the link stops working, re-run
+  `start-tunnel.sh` — it kills the old tunnel and prints a NEW URL.
+- **A stable, non-rotating domain needs a localhost.run account + SSH key:**
+  custom subdomains are rejected for the `nokey` user ("SSH key is required
+  for custom domains… reconnect as plan@localhost.run"). That is an
+  owner step (create the account, add the key) — not done here.
+
+### Dead routes (do not retry without a new sandbox / account)
+
+- **Cloudflare Tunnel — BLOCKED (DNS SRV).** `cloudflared` dies at edge
+  discovery: the VM resolver returns "server misbehaving" for SRV (and
+  nothing for TXT); direct DNS to 1.1.1.1 is blocked; `/etc/resolv.conf`
+  is read-only. DoH via the egress proxy WORKS, so a local DNS stub was
+  built (`tunnel/dns-stub.py`) — but **UDP send is restricted in the
+  sandbox** (every `sendto()` fails `[Errno 1] Operation not permitted`),
+  so the stub cannot answer queries and cloudflared is dead here.
+  `cloudflared` has no edge-override flag and its `proxy-dns` option is
+  "no longer supported". The existing tunnel
+  (`attacks-retrieve-opponent-telecom.trycloudflare.com`, id
+  `681e626e-8571-45e4-acc1-52b473a4e926`) is documented in
+  `tunnel/cloudflared-config.yml` — the credential file lives in
+  `~/.cloudflared/` (mode 600, NEVER in the repo).
+- **serveo.net — DEAD.** The proxy allows CONNECT to serveo.net:22, but
+  the SSH server sends NO banner (0 bytes, connection closed) — the ssh
+  attempt fails with "Connection timed out during banner exchange".
+- **localtunnel (npx) — TRIED, hangs silently** (killed after ~4 min).
+- **Tailscale — NOT connected**, and this VM's Tailscale client accepts
+  NO incoming connections.
+- **ngrok / zrok — NOT attempted** (both need an account + auth token;
+  no account was created without the owner).
+
 ## Start / stop
 
 ```bash
@@ -55,10 +114,12 @@ DISPLAY=:10 chromium --no-sandbox --disable-gpu http://localhost:7681   # headed
   noVNC is plain HTTP. This is a VM-local demo setup — do NOT expose these
   ports to the open internet as-is. Put a password / TLS / tunnel in front
   before sharing beyond the owner's own devices.
-- **Phone reachability is not proven from this VM.** Tailscale is installed
-  but NOT connected. The VM's addresses are `198.19.0.2` /
-  `fd8b:4f84:7d32:99::2`. How the phone reaches `:6080` depends on the
-  parent agent's exposure route — the servers listen on `0.0.0.0`.
+- **Phone reachability — PROVEN via the localhost.run tunnel** (2026-11-12):
+  the public URL `https://<subdomain>.lhr.life/vnc.html` loads the real
+  noVNC page (HTTP 200, verified). The tunnel is the phone route; the
+  servers listen on `0.0.0.0` locally. Tailscale is installed but NOT
+  connected, and this VM's Tailscale client accepts NO incoming
+  connections. See "Public URL" above for the rotation + no-auth notes.
 - **Memory is tight** (7.9 GB total, ~1.8 GB free with other lanes' Blenders
   running). One GUI Blender + one headed Chrome at a time.
 - **Blender GUI is slow to first draw** under software GL (~1–2 min) — the

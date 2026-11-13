@@ -1,0 +1,6 @@
+tunnel: 681e626e-8571-45e4-acc1-52b473a4e926
+credentials-file: /home/hatch/.cloudflared/681e626e-8571-45e4-acc1-52b473a4e926.json
+ingress:
+  - hostname: attacks-retrieve-opponent-telecom.trycloudflare.com
+    service: http://localhost:6080
+  - service: http_status:404
