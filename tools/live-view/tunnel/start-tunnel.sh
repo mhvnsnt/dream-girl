@@ -41,15 +41,17 @@ mkdir -p "$WORKDIR"
 LOG="$WORKDIR/localhost-run-json.log"
 ADDR_FILE="$WORKDIR/current-tunnel-address.txt"
 
-# If a tunnel is already running, report its current address instead of
-# starting a duplicate.
-if pgrep -f "ssh.*nokey@localhost.run" >/dev/null 2>&1; then
-    if [ -s "$ADDR_FILE" ]; then
+# If a tunnel is already running AND its saved URL still loads the noVNC
+# page, report it instead of starting a duplicate. The free domain rotates,
+# so a saved URL can go stale while the tunnel is up — verify it live.
+if pgrep -f "ssh.*nokey@localhost.run" >/dev/null 2>&1 && [ -s "$ADDR_FILE" ]; then
+    SAVED="$(cat "$ADDR_FILE")"
+    if curl -s --max-time 15 -o /dev/null -w "%{http_code}" "https://$SAVED/vnc.html" 2>/dev/null | grep -q "^200$"; then
         echo "Tunnel already running. Current URL:"
-        echo "LIVE VIEW URL: https://$(cat "$ADDR_FILE")/vnc.html"
-        echo "(If that link is stale/rotated, run stop-tunnel.sh then start-tunnel.sh.)"
+        echo "LIVE VIEW URL: https://$SAVED/vnc.html"
         exit 0
     fi
+    echo "Saved URL https://$SAVED/vnc.html is stale (rotated) — restarting the tunnel."
 fi
 
 # Kill any stale tunnel ssh (by exact match — not pkill -f on our own cmdline).
