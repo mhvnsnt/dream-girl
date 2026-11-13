@@ -24,7 +24,7 @@ if ! is_listening 5910; then
   # New display = desktop apps are gone; relaunch the live terminal.
   LD_LIBRARY_PATH=$LIVE/libtinfo5-root/lib/x86_64-linux-gnu DISPLAY=:10 \
     setsid $LIVE/xterm-root/usr/bin/xterm -geometry 128x16+0+700 \
-    -title "LIVE-GUARDIAN-WATCH" -e /tmp/guardian-watch.sh \
+    -title "LIVE-GUARDIAN-WATCH" -e $LIVE/guardian-watch.sh \
     > "$LIVE/logs/xterm.log" 2>&1 < /dev/null &
 fi
 
