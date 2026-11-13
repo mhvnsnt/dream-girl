@@ -2,12 +2,12 @@
 
 **Status:** New character, created 2026-11-12 by owner order (22:04 CT). Not yet approved by the owner. Not yet in the show. This sheet is the proposal. **LATER ENTRANT (owner direction 22:16 CT):** Vert Burt appears LATER ON — not in the intro, not early. He is one of the MORE POWERFUL MEN in the universe (see below).
 **Basis:** Convertible Burt (Richard Simmons), Miami kingpin from Liberty City, 1980s. See STUDY.md for the full research + sources.
-**Name:** "Vert Burt" — "Vert" is short for "convertible" in car culture (a convertible is a "vert" / "drop-top"). Convertible Burt → Vert Burt. The name keeps "Burt" and the convertible reference in one word.
+**Name:** "Vert Burt" — "Vert" is short for VERTICAL in their world. They call him Vert because he lives the "High Life" — fast cars, fast cash, fast women, fast money, private jets, convertibles & corvettes. He KEEPS the convertible (the Delta 88, top down, chrome). The name is VERT, not VERY (the "Very" was a typo/autocorrect in the owner's message, corrected by him to "Vert*").
 
 ---
 
 ## WHAT CARRIES OVER (from Convertible Burt — the real man)
-- **The convertible.** The Oldsmobile Delta 88, top down, chrome gleaming, cruising 15th Avenue. The name IS the car. In the show, Vert Burt's convertible is a character in itself.
+- **The convertible.** The Oldsmobile Delta 88, top down, chrome gleaming, cruising 15th Avenue. He KEEPS the convertible — it is his throne, his signature, and it is part of his identity. In the show, Vert Burt's convertible is a character in itself.
 - **The style.** Dressed to the nines, trendsetter, gold chains, jewelry, different themed jewelry for every event. "My style and my grace" is what made him different.
 - **The star power.** He walks in a room and everyone notices. He is the city's movie star, the superstar.
 - **The crown tattoo on his forehead.** A literal crown. (Kept — it is his mark.)
@@ -72,7 +72,7 @@ Owner: "I want to make him be a character that appears later on too and maybe be
 ## DISTINCTIVE TRAIT
 - **The convertible.** When Vert Burt appears, the convertible appears (or is nearby). The car IS him. His entrance is always a drive-in. In the show's selective-color language, the car is the pop of color — the world goes B&W manga, and the convertible + Vert Burt are in full canon color.
 - **The crown tattoo.** A small crown on his forehead. It is his mark — the kingpin's crown.
-- **The "Vert" wordplay.** "Vert" is a convertible. "Convertin' the work" (the Rick Ross line) plays on convertible/converting. In the show, Vert Burt "converts" — he turns a plain car into a legend, he turns a kid from the block into an entrepreneur, he turns a fall into a comeback.
+- **The "Vert" name.** "Vert" is short for VERTICAL — they call him Vert because he lives the "High Life": fast cars, fast cash, fast women, fast money, private jets, convertibles & corvettes. He KEEPS the convertible (the Delta 88, top down, chrome). "Convertin' the work" (the Rick Ross line) plays on convertible/converting — and Vert Burt "converts" in the show: he turns a plain car into a legend, he turns a kid from the block into an entrepreneur, he turns a fall into a comeback. The name is VERT, not VERY.
 
 ## CANON LOCKS (standing rules that apply to Vert Burt)
 - **Skin tone:** Deep warm brown, NEVER lightened/whitewashed. (Skin-tone lock.)
