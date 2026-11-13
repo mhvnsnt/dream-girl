@@ -1,0 +1,33 @@
+[
+  {
+    "file": "proof/montray-skate-v3.mp4",
+    "fps": 24.0,
+    "frames": 288,
+    "duration_s": 12.0,
+    "mean_luminance": 0.4895,
+    "peak_luminance_swing": 0.3681,
+    "worst_1s_luminance_swing": 0.2887,
+    "worst_1s_swing_at_s": 0.0,
+    "general_flashes_total": 5,
+    "general_flashes_max_per_s": 2,
+    "general_worst_window_s": [
+      3.4166666666666665,
+      4.416666666666667
+    ],
+    "general_longest_run_s": 0.0,
+    "red_flashes_total": 0,
+    "red_flashes_max_per_s": 0,
+    "red_worst_window_s": null,
+    "red_longest_run_s": 0.0,
+    "peak_saturated_red_fraction": 0.0004,
+    "peak_red_at_frame": 109,
+    "peak_red_at_s": 4.542,
+    "max_flash_area_fraction": 0.8406,
+    "max_flash_area_note": "per-frame change area: fraction of pixels whose per-pixel relative luminance changes >= 0.10 between consecutive frames. This is a CONSERVATIVE UPPER BOUND on the WCAG flash area (pixels that actually undergo opposing reversals), not the WCAG area itself. A high value here means most of the frame is redrawing every frame; it does not by itself mean the frame is flashing.",
+    "max_flash_area_at_frame": 216,
+    "mean_frame_to_frame_delta": 0.1499,
+    "wcag_2_3_1": "PASS",
+    "japan_broadcast": "PASS",
+    "verdict": "PASS"
+  }
+]
