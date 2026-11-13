@@ -194,4 +194,4 @@ Branch: music/theme-song-v1 (dream-girl repo). NO MERGE.
   size 66610908 — verified against the local file. Other release assets untouched.
 - TIER: unchanged V2 (honest) — intro draft, formant-guide vocal by design.
   This round fixed post-production only: the muxed video is now the FULL approved intro.
-- CHECKPOINT COMMIT: this file committed to the branch as commit <CHECKPOINT-COMMIT> (see below).
+- CHECKPOINT COMMIT: this file committed to the branch as commit f3926d25d29bf98b141928a2b58484e10096a064.
