@@ -39,3 +39,16 @@ Every file under generated/ is EVIDENCE ONLY, marked UNUSED. Never present as ar
 - R2 views (branch basebody/valerie-2d-r2, commit 33cbd9db) — rejected by the owner.
 - v1/v2 sheets (designs/valerie-basebody-v1.jpg + v2.jpg) — rejected, deleted from main.
 - Any file under generated/ in this directory — all 8 failed their own-eyes gates.
+
+## ROUND 2 (quality loop run 17, 2026-11-13 ~02:30–03:00 CT) — SHEET ASSEMBLED, HEAD PANEL OWED
+Method: composition-first — PIL-assemble the Janae-layout sheet from the PROVEN
+round-1 views (pulled via GitHub API from basebody/valerie-2d-r2 @ 426bc60a),
+generate ONLY the missing pieces by the proven single-view Horde method.
+Delivered: designs/valerie-2d-sheets/valerie-basebody-full-sheet-v1.jpg (2048×1560).
+Full record: MANIFEST-R2.md. Jobs:
+- headpanel-v1 (d05eb07f, Grapefruit, denoise 0.45): FAIL — teeth/fangs hold, eyes drawn + elf ears + straight hair.
+- headpanel-v2 (d651c13d, Grapefruit, denoise 0.35): FAIL — teeth/fangs hold, eyes drawn + elf/cat ears again.
+- Qwen-Image-Edit fallback (one try): FAIL, no image — free GPU quota out (240s > max allowed).
+- side-v1 (9834503f, Grapefruit, denoise 0.35, from c3-f48): FAIL — side profile but black-silhouette skin + bent-over pose.
+Horde single-view CLOSED for the head panel (same failure family twice). Generation
+stopped per the stop rule; head panel = single owed piece.

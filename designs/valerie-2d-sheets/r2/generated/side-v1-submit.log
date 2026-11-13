@@ -1,0 +1,10 @@
+submitting...
+job id: 9834503f-37aa-4665-b621-49f2e914b602
+waiting: queue=367 wait=465s
+waiting: queue=335 wait=432s
+waiting: queue=301 wait=404s
+waiting: queue=280 wait=377s
+waiting: queue=0 wait=7s
+done, model: Grapefruit Hentai, img: https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com/stable-horde/390fbb99-76c6-4829-9870-7a5de71aa8f6.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=246782cc9101762ba914350d8058cd83%2F20261113%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261113T084114Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=fcb4d8861db3cc367c2bcaf75389a66278a9e4b681c48f580a9e5dc7fb835cd0
+downloading via curl (3 tries)...
+wrote generated/r2/side-v1.webp (19556 bytes)
