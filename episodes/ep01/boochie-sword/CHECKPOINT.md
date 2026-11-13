@@ -642,3 +642,101 @@ pink field. Landing hold reuses DVF-001 (upright, 0°) for 24f.
 Branch cuts/boochie-sword-v2-fixed. NO merge, no PR. Full-tree check + API
 read-back of the clip (size + sha256) before reporting done. v1 stays the
 approved version on main; v3 stays as-is.
+
+## ROUND 2 — BOOCHIE SWORD v2-fixed (LAST automatic round) — STARTED 17:31 CT Nov 12
+- QUALITY-LOOP GAP (run 3 own-eyes, run 4 confirms still open): frame f337 — first
+  frame of the B FIERCE run — is a FULL SMILE, not a "slight smile" (round-1 gate
+  report understated it). B FIERCE is therefore 41f fierce + 1f smile, strictly
+  short of its own 42f face-run gate. Clip honest Tier V2. Weakest phases:
+  production (old v2 drawings micro-vary) + post (assembled, not composited).
+  Owner has NOT approved or rejected the clip; he flagged it fast/jumpy.
+  Photosensitivity study (docs/production/PHOTOSENSITIVITY-SAFETY.md) cleared it
+  of seizure risk — PASSES WCAG + Japan — so this is a face-gate fix, not a
+  safety fix.
+- ONE TASK: replace ONLY the old spin-start cell at f337 (M-095) with a locked
+  fierce drawing — the same fierce face as f338 (M-096), head size/angle/framing
+  matched to f338 — then re-assemble proof/boochie-sword-v2-fixed-48fps.mp4 and
+  re-gate. Keep all other 433 drawings untouched. Do NOT touch f11 (slight smile
+  + framing pop, out of scope) or anything else.
+- METHOD (decided this lane): f337 plays M-096 itself (the f338 drawing), held
+  2f (f337–338). That is the ONLY way to guarantee "same fierce face as f338,
+  head size/angle/framing matched to f338" exactly — a fresh generation cannot
+  match head size/angle/framing exactly and risks grin leak / hair drift.
+  Precedent: v2's own honest holds (M-147 = M-146 held etc.) and this clip's
+  DVF-001 24f landing hold. M-095 file stays on disk as UNUSED reference.
+- COUNT IMPACT (honest): unique drawings 434 → 433 (M-095 leaves the play
+  order; M-096 plays twice). Clip dps 45.1 → 45.0. Body dps 47.3 → 47.2.
+  Both stay ≥42. Face runs: all seven 42f, B FIERCE now 42f fierce (was 41+1).
+- NEVER REGRESS: body dps stays ≥42, every face run ≥42f, logo spin 120°/s
+  monotonic clockwise, lands upright, 24f hold. Gate re-run + own-eyes on
+  f337/f338 + full B FIERCE run. Photosensitivity re-run before staging.
+- HONEST LIMIT (carried): this single-cell swap does NOT reach V3. Pixel-locked
+  faces within runs, compositing, and the head-anchoring/easing/rest defects in
+  docs/production/FLOW-DIAGNOSIS.md (head jumps 9–48px/frame in every run, no
+  easing, 5.9% true holds, background never rests) require a rebuild — an owner
+  call, not this lane. Target: V2 with ALL its own gates met.
+- STAGING: branch cuts/boochie-sword-v2-fixed, new commit. NO merge, NO PR.
+  Verify by API read-back (mp4 blob sha + size match local).
+- NEXT STEP: own-eyes verify current f337 (smile) + f338 (fierce) from the
+  staged clip before changing anything.
+- OWN-EYES VERIFIED (this lane, from the staged clip, frames extracted
+  /tmp/r2-verify/f337.jpg + f338.jpg): f337 (M-095) IS a full smile — 3/4
+  front-facing, head slightly bowed, closed-lip smile, eyes crinkled. NOT
+  fierce, NOT a "slight smile". The quality loop was right. f338 (M-096) IS
+  fierce — head turned to profile-right, brows angled down hard, eyes
+  narrowed, mouth a hard flat line, robe flaring into the spin. Gap confirmed
+  exactly as briefed: B FIERCE opens 1f smile + 41f fierce.
+- METHOD CONFIRMED: f337 plays M-096 itself, held 2f (f337–338). A fresh
+  generation cannot guarantee head size/angle/framing matched to f338 and
+  risks grin leak / hair drift; the brief's words ("the same fierce face as
+  f338, head size/angle/framing matched to f338") point at using f338's
+  drawing. The 2f hold is 1/24s at 48fps — invisible as a freeze; the spin
+  continues from M-097 at f339. Precedent: v2's honest holds + DVF-001 24f
+  landing hold. M-095 file stays on disk, marked UNUSED.
+- NEXT STEP: edit assemble-sword-v2fixed.py (B FIERCE: M-096 x2 + M-097..105)
+  + gate_v2fixed.py (exclude M-095 from the used-M count), then re-assemble.
+- ASSEMBLY ATTEMPT 1 — KILLED MID-ENCODE (this lane, ~23:54–00:02 CT): the
+  full assemble-sword-v2fixed.py run was SIGTERM'd at ~453s during the ffmpeg
+  encode. Frame-writing phase had COMPLETED (all 462 JPEGs in
+  proof/frames-v2fixed/, f0337.jpg == f0338.jpg byte-identical, sha
+  2d6a3745bd30d7a540ac96baada3062d74ab3c6f63912730704fe4cd13db2ac8 — the
+  replacement landed in the frames). The mp4 left behind was TRUNCATED (no
+  moov atom, ffprobe/ffmpeg refuse it, 22,020,144 B partial). Cause of the
+  kill is unknown (not OOM — no oomKill recorded; not disk — 43G free).
+  Recovery: re-running ONLY the ffmpeg encode step from the finished frames
+  (backgrounded). No re-run of the PIL frame phase — the frames are done.
+- ENCODE DONE (00:09 CT): proof/boochie-sword-v2-fixed-48fps.mp4, 462f /
+  9.625s / 1280x1280 / 48fps / 27,143,129 B / sha256
+  fae7523b5b3ec076cdf58d088f15bc95f9745d2be5857d1e394029872d2fac11.
+  ffprobe confirms 462f; ffmpeg full decode exit 0. Size is 81,988 B smaller
+  than round 1 (27,225,117 B) — consistent with one frame now being a
+  duplicate (slightly more compressible), not a truncation.
+- NEXT STEP: run gate_v2fixed.py, then own-eyes gate f337/f338 + full
+  B FIERCE run, then photosensitivity re-run.
+- FRAME MAP updated this lane (round-2 section, B FIERCE rows, counts
+  434→433 / 45.1→45.0 / 47.3→47.2).
+
+## STAGING — VERIFIED (22:40 CT Nov 12)
+Branch `cuts/boochie-sword-v2-fixed`, commit 0c6ef0b55588e3ec0c1c3885d7cb31e56685a018,
+parent main f16e32d1. NO merge, no PR. Staged via a sparse worktree (only
+episodes/ep01/boochie-sword/, 3.9M — the main clone was left on its own branch
+with its own uncommitted work untouched; worktree removed after push).
+- Full-tree check via API: all 33 entries present; clip
+  boochie-sword-v2-fixed-48fps.mp4 size 27,225,117, blob 2aa0734bb22f.
+- Read-back: fetched the branch, `git cat-file blob 2aa0734bb22f | sha256sum` =
+  f3ed6532958477fe1dd84bb66923390729d01241241b9c9e28f275c6ae7dfc4d — EXACT match
+  to the local clip. Size 27,225,117 exact.
+- Staged set: clip + DPS-REPORT-v2fixed.md + FACE-LOCK-REPORT-v2fixed.md +
+  FRAME-MAP-BOOCHIE-SWORD-V2-FIXED.md + CHECKPOINT.md (this file) +
+  v2fixed-gate/GATE-REPORT.md + 24 gate frames.
+- LANE COMPLETE. Awaiting the owner's verdict on the clip (v1 stays approved
+  on main; v3 stays as-is).
+
+## ROUND-2 STAGING — IN PROGRESS (Nov 13 ~00:30 CT, staging lane)
+- Quality loop run 4 timed out after the swap was done but before staging. The swap itself was already done and verified (clip fae7523b, 462f, 9.625s, 27,143,129 B). This lane stages ONLY — no re-swap, no re-assembly.
+- Verified before staging (this lane, own-eyes + hashes): f337 + f338 from the new clip are the SAME fierce drawing (profile-right, brows down hard, eyes narrowed, mouth hard flat line); source frames proof/frames-v2fixed/f0337.jpg == f0338.jpg byte-identical (sha 2d6a3745…); f010 focused, f011 slight smile + framing pop (out of scope, unchanged); full B FIERCE run read via contact sheets — fierce throughout, no smile frame. Flash re-run (quality loop run 4, /tmp/r2-gate/flash-r2.json): PASS both rules (max 1 flash/s, 0 red, longest run 0.0s).
+- Reports updated for the swap: DPS-REPORT-v2fixed.md (433 unique, 45.0 / 47.2 dps), FACE-LOCK-REPORT-v2fixed.md (B FIERCE 42f fierce, smile note corrected), GATE-REPORT-v2fixed.md (round-2 re-gate addendum), FRAME-MAP-BOOCHIE-SWORD-V2-FIXED.md (already updated by the round-2 lane: 433 / 45.0 / 47.2).
+- Gate frames refreshed in proof/v2fixed-gate/: f0010, f0011, f0336, f0337, f0338 re-extracted fresh from the swapped clip (old f0337 was the smile — replaced), f0338 added, bfierce-run-sheet1/2/3.jpg added. NOTE: proof/frames-v2fixed-gate/ still holds the ROUND-1 frame set (f337 = smile there) — it is a working copy, not the gate record; the gate record is proof/v2fixed-gate/.
+- Staging: branch cuts/boochie-sword-v2-fixed, new commit on parent 0c6ef0b5. NO merge, no PR. Method: sparse worktree (same as round 1 — the live clone sits on cuts/quezada-shugorei-video-ramp with other lanes' uncommitted changes; do NOT disturb it).
+- Files in this commit: boochie-sword-v2-fixed-48fps.mp4 (new clip), DPS-REPORT-v2fixed.md, FACE-LOCK-REPORT-v2fixed.md, FRAME-MAP-BOOCHIE-SWORD-V2-FIXED.md, CHECKPOINT.md (this file), v2fixed-gate/GATE-REPORT.md + refreshed gate frames (f0010, f0011, f0336, f0337, f0338, bfierce-run-sheet1/2/3).
+- Verification: PENDING at the time this entry was written (staged before verification; the local file is the complete record — verification lines appended below after the API read-back).

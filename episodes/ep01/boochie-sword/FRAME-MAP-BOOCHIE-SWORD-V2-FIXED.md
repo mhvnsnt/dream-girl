@@ -7,10 +7,24 @@ v2-fixed keeps ALL 164 v2 drawings playing 1 frame each (body on ones, 43.9 dps 
 and inserts 135 NEW locked-face body drawings so every expression run holds 42f.
 
 Clip: proof/boochie-sword-v2-fixed-48fps.mp4 — 462f / 9.625s @48fps, 1280×1280.
-Unique drawings: 434 (155 v2 + 135 new F + 144 DVF). Clip dps 45.1; body dps 47.3.
-(The SEQ references 438 file paths, but 4 v2 cells are byte-identical to their
-predecessor — honest holds M-131/M-147/M-150/M-154, found in v2's own gate.)
+Unique drawings: 433 (154 v2 + 135 new F + 144 DVF). Clip dps 45.0; body dps 47.2.
+(The SEQ references 437 file paths, but 4 v2 cells are byte-identical to their
+predecessor — honest holds M-131/M-147/M-150/M-154, found in v2's own gate —
+and M-095 no longer plays (round 2: replaced by M-096 held 2f at f337–338).)
 v1 stays the approved version on main. v3 stays as-is. This makes TWO sword cuts.
+
+## ROUND 2 (quality-loop redo, LAST automatic round — 17:31 CT Nov 12)
+- GAP: f337 (M-095, first frame of B FIERCE) was a FULL SMILE, not "slight" —
+  B FIERCE was 41f fierce + 1f smile, short of its own 42f face-run gate.
+- FIX: f337 now plays M-096 (the f338 fierce drawing) — M-096 held 2f
+  (f337–338). M-095 leaves the play order; its file stays on disk as UNUSED
+  reference. All other 433 drawings untouched. f11 (slight smile + framing
+  pop) NOT touched — out of scope.
+- COUNTS: unique 434 → 433, clip dps 45.1 → 45.0, body dps 47.3 → 47.2.
+  All face runs still exactly 42f; B FIERCE now 42f fierce.
+- HONEST LIMIT (carried): this single-cell swap does NOT reach V3. Pixel-locked
+  faces within runs, compositing, and the head-anchoring/easing/rest defects
+  (FLOW-DIAGNOSIS.md) require a rebuild — an owner call, not this lane.
 
 ## THE FIX (vs v2)
 - **FACE RUNS STRETCHED TO 42f.** Every expression run holds exactly 42f @48fps — the
@@ -48,7 +62,7 @@ focused). The run reads one calm focused expression family.
 | A slash | f43–84 | FIERCE | M-013..044 (32) + F-AFI-01..10 (10) |
 | A settle | f85–126 | GRIN | M-045..075 (31) + F-AG-R-01..03 (3) + M-079..082 (4) + F-AG-01..04 (4) |
 | B wind-up | f295–336 | FOCUSED | M-083..094 (12) + F-BFO-01..30 (30) |
-| B spin | f337–378 | FIERCE | M-095..105 (11) + F-BF-01..31 (31) |
+| B spin | f337–378 | FIERCE | M-096 held 2f (f337–338, round-2 replacement for the smiling M-095) + M-097..105 (9) + F-BF-01..31 (31) |
 | B second slash | f379–420 | GRIN | M-106..142 (37) + F-BG-01..05 (5) |
 | B close | f421–462 | SCHEMING | M-143..164 (22) + F-BS-01..20 (20) |
 
@@ -76,7 +90,7 @@ focused). The run reads one calm focused expression family.
 |---|---|---|---|
 | f295–306 | M-083..M-094 | FOCUSED | Wind-up, 12f of v2 focused |
 | f307–336 | F-BFO-01..F-BFO-30 | FOCUSED | Coil building, robe lifting to full height, hand gripping hilt |
-| f337–347 | M-095..M-105 | FIERCE | Spin begins, 11f of v2 fierce |
+| f337–347 | M-096 ×2 + M-097..M-105 | FIERCE | Spin begins — f337 is the round-2 replacement (M-096 held 2f, fierce); the old M-095 (1f smile) no longer plays |
 | f348–378 | F-BF-01..F-BF-31 | FIERCE | Follow-through, charging/lunging slashes, blade lowering, stance squaring |
 | f379–415 | M-106..M-142 | GRIN | Second slash, 37f of v2 grin |
 | f416–420 | F-BG-01..F-BG-05 | GRIN | Slash settling into standing sheathed, grin holding |
