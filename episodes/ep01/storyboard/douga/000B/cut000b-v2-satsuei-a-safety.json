@@ -1,0 +1,31 @@
+{
+  "file": "proof/cut000b-v2-satsuei-a.mp4",
+  "fps": 24.0,
+  "frames": 380,
+  "duration_s": 15.833,
+  "mean_luminance": 0.5798,
+  "peak_luminance_swing": 0.4814,
+  "worst_1s_luminance_swing": 0.4427,
+  "worst_1s_swing_at_s": 7.958,
+  "general_flashes_total": 10,
+  "general_flashes_max_per_s": 2,
+  "general_worst_window_s": [
+    11.083333333333334,
+    12.083333333333334
+  ],
+  "general_longest_run_s": 1.75,
+  "red_flashes_total": 0,
+  "red_flashes_max_per_s": 0,
+  "red_worst_window_s": null,
+  "red_longest_run_s": 0.0,
+  "peak_saturated_red_fraction": 0.0123,
+  "peak_red_at_frame": 110,
+  "peak_red_at_s": 4.583,
+  "max_flash_area_fraction": 0.9309,
+  "max_flash_area_note": "per-frame change area: fraction of pixels whose per-pixel relative luminance changes >= 0.10 between consecutive frames. This is a CONSERVATIVE UPPER BOUND on the WCAG flash area (pixels that actually undergo opposing reversals), not the WCAG area itself. A high value here means most of the frame is redrawing every frame; it does not by itself mean the frame is flashing.",
+  "max_flash_area_at_frame": 114,
+  "mean_frame_to_frame_delta": 0.0484,
+  "wcag_2_3_1": "PASS",
+  "japan_broadcast": "PASS",
+  "verdict": "PASS"
+}
