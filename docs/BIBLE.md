@@ -601,3 +601,9 @@ Owner: "See, this will just bring some texture and some more darkness and some m
 - **THE CONTRAST IS THE POINT.** The nightlife CONTRASTS with the daytime (pink + B&W vs. neon + dark grunge). The show gets DEEP when it goes to the nightlife — the audience reaction is "damn, I didn't expect this show to get this deep." The nightlife brings texture, darkness, and real life.
 - **Vert Burt lives in the nightlife side.** He is the kingpin of the custom car scene, the underworld figure — his scenes are nightlife scenes (neon + dark grunge), not daytime diary-pink scenes. His drive-in entrance is a nightlife entrance.
 - Do NOT invent specific nightlife locations or scenes — the owner named the feel (neon + dark grungy urban, deep cinematic atmospheric almost-3D, city nightlife, street life) and the contrast; the specific locations are his call later.
+
+### NIGHTLIFE PACING — DAY FIRST, FORESHADOWING IN EP1/EP2 (owner, 2026-11-12 22:21 CT)
+- The first few scenes/episodes focus on the DAY (the daytime pink + B&W manga language).
+- EP1 or EP2 gets some insight / FORESHADOWING into the nightlife and the change in feel — a glimpse of the night side before the show goes there fully.
+- The nightlife colorways are NON-CANONICAL (they break from the canon pink/B&W) — the night side is a deliberate break from the daytime canon, not a mistake.
+- We'll see how to incorporate the nightlife later (the owner said "we'll see how we incorporate that later") — the pacing is: day first, foreshadow in EP1/EP2, then the nightlife opens up.
