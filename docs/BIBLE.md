@@ -511,6 +511,10 @@ Base-body art is ANATOMICALLY COMPLETE and studied from the person's OWN photos 
 - LIKENESS REFERENCES (owner-approved 2026-11-11): all three portraits — designs/valerie-portraits/valerie-portrait-1-front.jpg, valerie-portrait-2-closeup.jpg, valerie-portrait-3-catpaws.jpg.
 - SHEETS (in progress): bare-body base sheet first (anatomically complete), then the fully clothed reel-look sheet, then other outfit sheets collected from her actual public content.
 - BACK / ASS: VERY LARGE and ROUND (owner 16:21 CT) — her real back frame (cast-refs/zurihart-milk-reel-back.jpg) is the reference; the back view is measured off it, never slimmed or flattened.
+## JANAE + VALERIE — 2 SHEETS EACH (owner, 2026-11-13)
+- ORDER: two character sheets each for Janae Vanenburg II and Valerie, matching Tammy's two-sheet set — in the Tammy v2 style (cohesive, generated-style, all views, clean cutouts, no "owed" boxes, no rejected views). Janae is covered by v1 + v3 (v2 is a superseded intermediate — see below). Valerie still needs 2 NEW sheets in this style (v1 partial, v2 rejected collage — see Valerie canon above).
+- JANAE BARE-BODY SHEET v2 — REJECTED (owner, 2026-11-13): her second bare-body sheet (designs/janae-basebody-sheet-v2.jpg, branch basebody/janae-2d, commit 0056c3d6) was rejected — its bottom cut pieces were not actually cut cleaner and it still looked like the first sheet. It went back for a v3 redo, with pieces cut fresh from the full-body views. Do NOT present v2 as the sheet of record.
+- JANAE BARE-BODY SHEET v3 (branch basebody/janae-2d, commit 120cc01): Panel 03 rebuilt to the Tammy OWNER standard — pieces cut fresh from the top views with smooth cubic-bezier seam curves, barrier + flood-fill cutting, Gaussian-smoothed alpha; thighs + shins now separate pieces with complete feet; real hands with white stiletto nails; complete hoop earrings. Top + Panel 01 + Panel 02 pixel-identical from v1. Shown to owner ~10:26 CT — owner verdict owed. NO MERGE until he rules.
 ## WORLD-BUILDING + TONE (owner direction 22:24 CT — the show's world and its tone; also in docs/production/STUDIO-ARCHITECTURE.md §10)
 
 ### 1. THE WORLD IS FULL OF CHARACTERS

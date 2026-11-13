@@ -452,6 +452,15 @@ OWNER VERDICT 2026-11-10 10:17 CT: "way better" — and the MAIN
 (all-black) figure's face is her best likeness yet = LOCKED face
 reference for Janae.
 
+## JANAE + VALERIE — 2 SHEETS EACH (owner order, 2026-11-13)
+ORDER: two character sheets each for Janae Vanenburg II and Valerie, matching Tammy's two-sheet set, in the Tammy v2 style (cohesive, generated-style, all views, clean cutouts, no "owed" boxes, no rejected views). Janae is covered by v1 + v3 (v2 is a superseded intermediate — see below). Valerie still needs 2 NEW sheets in this style (v1 partial, v2 rejected collage).
+
+## JANAE BARE-BODY SHEET v2 — REJECTED (owner, 2026-11-13)
+Her second bare-body sheet (designs/janae-basebody-sheet-v2.jpg, branch basebody/janae-2d, commit 0056c3d6) was REJECTED — its bottom cut pieces were not actually cut cleaner and it still looked like the first sheet. It went back for a v3 redo, with pieces cut fresh from the full-body views. Do NOT present v2 as the sheet of record.
+
+## JANAE BARE-BODY SHEET v3 (branch basebody/janae-2d, commit 120cc01)
+Panel 03 rebuilt to the Tammy OWNER standard: pieces cut fresh from the top views with smooth cubic-bezier seam curves, barrier + flood-fill cutting, Gaussian-smoothed alpha; thighs + shins now separate pieces with complete feet; real hands with white stiletto nails; complete hoop earrings. Top + Panel 01 + Panel 02 pixel-identical from v1. Shown to owner ~10:26 CT — owner verdict owed. NO MERGE until he rules.
+
 ## TAMMY SHEET v3 (2026-11-10, per eye ruling + body + skin laws)
 Built from her close-up photo + the v1 sheet as eye reference:
 - EYES: v1 style restored — very large, round, glossy, sparkle
