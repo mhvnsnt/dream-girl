@@ -1,0 +1,9 @@
+F-I2 night grade multiplier (0.85,0.95,1.2) applied whole-frame
+PROVISIONAL LUT lut-33-neon-alley-pink-cyan.cube size 33 trilinear (template, NOT final)
+character mask OK: coverage 0.216 bbox (367, 25, 976, 1246)
+pink sky: hot pink (255,64,180) Screen 0.45 top-45% falloff, character excluded
+bloom/glow: brights-only blur, cyan hue-keyed, Add 0.35
+city shafts: PIL gradient fan Screen 0.20 cyan — DRAFT placeholder (M6: no volumetric source for neon-alley key)
+rim V3: gold inner 0-2px (255,180,80) + cyan outer 2-5px (0,200,255), Add 0.9
+cast shadow SKIPPED: no floor plane on this rooftop plate (run-2 smear); F-I2 dx -120 kept in spec for floor plates
+skin patch mean BEFORE rgb=(133,80,62) AFTER rgb=(108,63,77)
