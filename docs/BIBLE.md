@@ -557,6 +557,9 @@ into mischief, and growing into powers they didn't ask for."
   the episode pulls into full color, with selective-colour scenes through the intro,
   always back to pastel pink + B&W manga, ending on the DREAM GIRL title card
   (CUT 000F, P-012). (See `docs/bible/COLOR-SYSTEM.md` §c.)
+- **CUT 000B — BOTH VERSIONS KEPT (owner, 2026-11-13):** both versions of CUT 000B
+  are good and either may be used in the intro — the owner does not care which one is
+  used. Both versions are kept/saved; do not delete either as a duplicate.
 - **Production method:** Blender + Grease Pencil 2D cutout puppet rigs (pieces cut from
   the locked settei, rigged on bones with swap controls) plus hand-drawn genga/douga
   where the motion needs it. Each cut gets owner approval before the next starts.
