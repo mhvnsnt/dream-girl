@@ -1,0 +1,53 @@
+{
+  "bpm": 124,
+  "bar_s": 1.935483870967742,
+  "beat_s": 0.4838709677419355,
+  "duration_s": 7.741935483870968,
+  "frames": 186,
+  "fps": 24,
+  "timeline": [
+    {
+      "start_bar": 1,
+      "bars": 2,
+      "start_s": 0.0,
+      "key": "PINK",
+      "transition": {
+        "type": "crossfade",
+        "duration_s": 0.5
+      },
+      "wash": "PINK",
+      "moving_heads": "PINK beam sweep left->right",
+      "strobe": "off",
+      "practicals": "steady (pink sky)",
+      "ao": "constant"
+    },
+    {
+      "start_bar": 3,
+      "bars": 2,
+      "start_s": 3.870967741935484,
+      "key": "CYAN",
+      "transition": {
+        "type": "crossfade",
+        "duration_s": 0.5
+      },
+      "wash": "CYAN",
+      "moving_heads": "CYAN beam sweep left->right",
+      "strobe": "off",
+      "practicals": "steady (pink sky)",
+      "ao": "constant"
+    }
+  ],
+  "colour_changes": 1,
+  "colour_change_rate_per_s": 0.1292,
+  "source_order": "ping-pong loop of valerie-007-r2-clip1-rooftop (88 frames): 0..87, 86..1, 0..11 \u2014 no hard jump cut; set + character constant, only light moves",
+  "invariants": [
+    "no segment shorter than 1 bar",
+    "no colour change mid-bar",
+    "colour-change rate 0.129/s <= 0.5/s",
+    "no strobe",
+    "no white hit",
+    "no red",
+    "AO constant (same base layer every frame)",
+    "practicals steady"
+  ]
+}

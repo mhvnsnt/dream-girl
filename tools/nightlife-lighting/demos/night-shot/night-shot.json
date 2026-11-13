@@ -1,0 +1,49 @@
+{
+  "demo": "night-shot",
+  "plate": "valerie-007-r2-clip1-rooftop.mp4 t=0.5s (frame 13/88), 1280x1280",
+  "clip_s": 3.667,
+  "fps": 24,
+  "frames": 88,
+  "layers": [
+    "F-I2 grade (0.85,0.95,1.2)",
+    "PROVISIONAL LUT-12 33^3 (template, NOT final)",
+    "AO rooftop row: band 12px, contact 2px, 18%/25% multiply, + floor-join AO",
+    "pink sky steady practical (hot pink Screen 0.45 top-45%)",
+    "bloom brights-only (0.72) + hot core (0.88)",
+    "haze: 2 parallel shafts (cyan 0.28 + pink 0.12, mask-interrupted) + veil",
+    "skin-protect (blue 30% toward original)",
+    "rim V3 gold inner + cyan outer"
+  ],
+  "safety": {
+    "file": "/tmp/nd-demo/out/night-shot.mp4",
+    "fps": 24.0,
+    "frames": 88,
+    "duration_s": 3.667,
+    "mean_luminance": 0.3659,
+    "peak_luminance_swing": 0.316,
+    "worst_1s_luminance_swing": 0.2746,
+    "worst_1s_swing_at_s": 1.042,
+    "general_flashes_total": 2,
+    "general_flashes_max_per_s": 1,
+    "general_worst_window_s": [
+      0.125,
+      1.125
+    ],
+    "general_longest_run_s": 0.0,
+    "red_flashes_total": 0,
+    "red_flashes_max_per_s": 0,
+    "red_worst_window_s": null,
+    "red_longest_run_s": 0.0,
+    "peak_saturated_red_fraction": 0.0057,
+    "peak_red_at_frame": 48,
+    "peak_red_at_s": 2.0,
+    "max_flash_area_fraction": 0.6871,
+    "max_flash_area_note": "per-frame change area: fraction of pixels whose per-pixel relative luminance changes >= 0.10 between consecutive frames. This is a CONSERVATIVE UPPER BOUND on the WCAG flash area (pixels that actually undergo opposing reversals), not the WCAG area itself. A high value here means most of the frame is redrawing every frame; it does not by itself mean the frame is flashing.",
+    "max_flash_area_at_frame": 24,
+    "mean_frame_to_frame_delta": 0.0854,
+    "wcag_2_3_1": "PASS",
+    "japan_broadcast": "PASS",
+    "verdict": "PASS"
+  },
+  "skin_patch_before_after": "see build-log.json (per-frame)"
+}
