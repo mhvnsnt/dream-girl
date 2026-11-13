@@ -150,3 +150,48 @@ Branch: music/theme-song-v1 (dream-girl repo). NO MERGE.
   (git fetch was slow; worktree add running in background proc_830179caec28).
 - NEXT: copy deliverables into worktree, commit, push (NO MERGE), Release
   for stems, report back with the MP3 + muxed video.
+
+## STAGED + RELEASED (2026-11-13 ~13:20 CT)
+- Branch: music/theme-song-v1, commit 7dc5162, pushed to origin. NO MERGE.
+  (Staged via git plumbing — temp index + hash-object + commit-tree —
+  because a full worktree checkout hit the disk quota wall, and the
+  ~/workspace/dream-girl clone is on another branch with uncommitted work
+  that was NOT disturbed. One bad commit 09b5d7b was made first with a
+  wrong README (relative-path hash-object error) and was reset/replaced
+  by 7dc5162 — verified by ls-tree: all 11 files, correct sizes.)
+- Release: https://github.com/mhvnsnt/dream-girl/releases/tag/theme-song-v1
+  (muxed intro+theme video + 7 stems).
+- DONE. Report delivered to parent.
+
+## QUALITY LOOP — ROUND 1 MUX FIX (2026-11-13 ~14:02 CT)
+- GAP (loop-measured, own-eyes): muxed file dream-girl-intro-v1-with-theme.mp4
+  had 2387 video frames / 99.458s, but the approved intro source
+  ~/workspace/_intro-assembly-20261113/dream-girl-intro-v1.mp4 has 2391 frames /
+  99.625s (ffprobe -count_frames, both sides). The mux was 4 frames (0.167s)
+  SHORT of the approved intro, and its video (99.458s) was shorter than its
+  audio (99.600s). The v1 "untouched, stream copy" claim was wrong for video.
+- CAUSE: the v1 mux used -shortest, which trimmed the video to the audio
+  length. Plain stream copy with no -shortest keeps all 2391 frames.
+- FIX (post-production only, no re-render): re-muxed from the verified intro
+  source + the AAC audio stream-copied out of the v1 mux. No -shortest,
+  no re-encode, no audio/stem/MIDI/lyric/research touch:
+  ffmpeg -i <intro-v1.mp4> -i <v1-mux.mp4> -map 0:v:0 -map 1:a:0 -c copy
+  -movflags +faststart dream-girl-intro-v1-with-theme.mp4
+- VERIFICATION (own-eyes, ffprobe -count_frames): output video
+  nb_read_frames=2391, duration 99.625s; audio duration 99.600s (4291 AAC
+  frames). Stream hashes prove untouched tracks: video bit-identical to the
+  approved intro (sha256 f22e1103fcc6fd7eeb493e967d63b8182bdfbc7891c48197a3496a9c835b1dab),
+  audio bit-identical to the v1 mux AAC (sha256 273fe7fc81d46ec15b5b528179c6a909af28a700cf916619351def6fcbdf8444).
+- BEFORE/AFTER: video 2387f / 99.458s (sha256 ea2564f2dd5ccfad53ce527460930eeeaca3d49e90ae6d732021edb11624d31f)
+  → 2391f / 99.625s (sha256 eb124b057f79cb1b39432c8a3c75e6525abea85be19d23de41f16a3be90fc206,
+  66,610,908 B). Old mux kept locally as
+  dream-girl-intro-v1-with-theme-v1-2387f.mp4 (superseded, same ea2564f2 hash).
+- STAGING: branch music/theme-song-v1, commit 2e2233ba037576f34d189a46b9ad7f28d2219df1
+  (mux file now IN the branch at music/theme-song-v1/dream-girl-intro-v1-with-theme.mp4,
+  blob 855a6c6e; v1 branch had it release-only), pushed to origin. NO MERGE.
+  Release theme-song-v1 asset replaced (gh release upload --clobber); release
+  digest now sha256:eb124b057f79cb1b39432c8a3c75e6525abea85be19d23de41f16a3be90fc206,
+  size 66610908 — verified against the local file. Other release assets untouched.
+- TIER: unchanged V2 (honest) — intro draft, formant-guide vocal by design.
+  This round fixed post-production only: the muxed video is now the FULL approved intro.
+- CHECKPOINT COMMIT: this file committed to the branch as commit <CHECKPOINT-COMMIT> (see below).
