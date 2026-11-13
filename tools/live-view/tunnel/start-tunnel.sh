@@ -16,10 +16,12 @@
 #     current-tunnel-address.txt, and prints the public URL.
 #
 # ROTATION (honest limitation): the free/nokey domain ROTATES periodically
-# (observed: a domain went stale within minutes). The URL is ephemeral.
-# If the link stops working, re-run this script — it kills the old tunnel
-# and starts a fresh one, then prints the NEW URL. A stable, non-rotating
-# domain needs a localhost.run account + SSH key (see README.md).
+# (measured lifetimes: ~1 min, ~2-4 min, ~5 min, ~7 min). The URL is
+# ephemeral. If the link stops working, re-run this script — it kills the
+# old tunnel and starts a fresh one, then prints the NEW URL. Open the URL
+# IMMEDIATELY (within a minute or two) — a URL handed over minutes ago is
+# likely already dead. A stable, non-rotating domain needs a localhost.run
+# account + SSH key (see README.md).
 #
 # NO LOGIN PROTECTION: the public URL has NO password. Anyone with the
 # URL can open the noVNC page and see/control the live desktop. The VNC
@@ -82,5 +84,7 @@ if [ -z "$ADDR" ]; then
 fi
 echo "$ADDR" > "$ADDR_FILE"
 echo "LIVE VIEW URL: https://$ADDR/vnc.html"
-echo "Tip: add ?autoconnect=true&resize=scale to connect immediately and fit the screen."
+echo "Tip: open it immediately (it rotates in 1-7 min) with the tuned params:"
+echo "  https://$ADDR/vnc.html?autoconnect=true&resize=scale&quality=4&compression=2"
+echo "  (autoconnect + fit the screen + lower Tight quality so it updates faster on a phone)"
 echo "Address also saved to $ADDR_FILE"
