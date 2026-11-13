@@ -1,6 +1,6 @@
 # VERT BURT — Character Sheet + Bible Entry (Dream Girl)
 
-**Status:** New character, created 2026-11-12 by owner order (22:04 CT). Not yet approved by the owner. Not yet in the show. This sheet is the proposal.
+**Status:** New character, created 2026-11-12 by owner order (22:04 CT). Not yet approved by the owner. Not yet in the show. This sheet is the proposal. **LATER ENTRANT (owner direction 22:16 CT):** Vert Burt appears LATER ON — not in the intro, not early. He is one of the MORE POWERFUL MEN in the universe (see below).
 **Basis:** Convertible Burt (Richard Simmons), Miami kingpin from Liberty City, 1980s. See STUDY.md for the full research + sources.
 **Name:** "Vert Burt" — "Vert" is short for "convertible" in car culture (a convertible is a "vert" / "drop-top"). Convertible Burt → Vert Burt. The name keeps "Burt" and the convertible reference in one word.
 
@@ -25,6 +25,17 @@
 - **He is an anti-hero.** He has a past, he is not clean, but he is trying to do right now. He is not a villain, and he is not a saint. He is the OG who tells it straight.
 
 ---
+
+## LATER ENTRANT, MYSTERY, POWER (owner direction 22:16 CT — his words, recorded exactly)
+
+Owner: "I want to make him be a character that appears later on too and maybe become somebody that you know is also mysterious maybe has some type of power maybe has some type of other people you know we'll continue to expand the world and universe you know there'll be these more powerful men in the universe and then there's our focused group of characters that are going to feel like you know just like everyday Joes or whatever while all these other niggas is like you know people like this."
+
+- **He appears LATER ON.** Vert Burt is not in the intro and not an early character. He enters the show later, when the world starts expanding. His first appearance is a later-season/episode moment (exact episode is the owner's call).
+- **He is MYSTERIOUS.** He is not an open book like the focused group. He shows up, he is somebody, and the audience (and the main characters) do not fully know who he is or what he can do. The mystery is part of him.
+- **He HAS A POWER (type TBD — the owner's call).** The owner said "maybe has some type of power." NO specific power is invented here. The power type is left OPEN for the owner to decide — it is recorded only that he has one. Do not assign him a power in any drawing, sheet, or scene until the owner names it.
+- **He HAS OTHER PEOPLE around him (details TBD — the owner's call).** He is not alone. He has a crew / followers / other powerful people around him. The specifics (who they are, how many, what they do) are left OPEN for the owner to decide. Do not invent his people.
+- **He is one of the MORE POWERFUL MEN in the universe.** He sits above the focused group in the world's hierarchy (see the Bible's two-tier universe structure + the hierarchy of money, power, and women). He is the FIRST NAMED one of these powerful men — more will be introduced later as the world keeps expanding.
+- **The world keeps expanding.** Vert Burt is the start of the expansion, not the end of it. More powerful figures come later, one by one, each with their own mystery, power, and people.
 
 ## LOOK (Dream Girl universe language)
 - **Art style:** B&W manga + pastel pink anchors, diary/pink Sailor Moon × Hello Kitty. Vert Burt is drawn in the show's anime style, with his look held to the Convertible Burt references.
@@ -51,7 +62,7 @@
 - **The fall.** He was on top, he lost it all, he went away for a long time. He lost his shop, his cars, and his name.
 - **The return.** He came back as a mentor/OG. He runs a small custom car shop (or a garage) now, and he is the one the younger characters go to for wisdom, for style, for a ride. He is the one who tells Tammy's story, or who gives Quezada a ride, or who connects the characters to the city's history.
 - **Role in the show:** Side character / mentor / OG. He appears in flashbacks (his prime) and in the present day (as a mentor). He is not a main cast member, but he is a legend the characters talk about. He could be the one who gives a character a ride in his convertible at a key moment, or the one who tells the story of the city's founders.
-- **First appearance (proposed):** A flashback or a drive-in — he pulls up in the convertible, top down, and the younger characters stop and stare. That is his introduction: the car first, then the man.
+- **First appearance (owner direction 22:16 CT):** He appears LATER ON — not in the intro, not early. His introduction is a later moment: a drive-in — he pulls up in the convertible, top down, and the younger characters stop and stare. That is his introduction: the car first, then the man. The exact episode is the owner's call.
 
 ## VOICE
 - **How he sounds:** Deep, measured, reflective, older-man storyteller. Miami/Southern accent, relaxed storytelling cadence. He speaks with pride about his past but with a teaching frame now.
@@ -71,11 +82,12 @@
 - **No drug dealing on screen.** The show is diary/pink for a female audience. His past is told in story, not shown as drug dealing. The empire is cars, style, and music.
 
 ## OPEN QUESTIONS (for the owner)
-1. Does Vert Burt stay a side character/mentor, or does he get a bigger role?
-2. When does he first appear (flashback? drive-in? which episode)?
-3. Does he interact with a specific main character (Quezada? Ozzie? Montray? Tammy?)?
-4. Is his convertible pink/white (the show's pastel pink language) or does it stay the burgundy/Delta 88 colors from the real story?
-5. Does he get a voice fitted (VOX-VERT), and if so, who records the donor clips?
+1. What type of power does he have? (Owner's call — do not invent one.)
+2. Who are the other people around him? (Owner's call — do not invent them.)
+3. When does he first appear (which episode / which point in the story)?
+4. Does he interact with a specific main character (Quezada? Ozzie? Montray? Tammy?)?
+5. Is his convertible pink/white (the show's pastel pink language) or does it stay the burgundy/Delta 88 colors from the real story?
+6. Does he get a voice fitted (VOX-VERT), and if so, who records the donor clips?
 
 ## SOURCES
 - Full study notes + source list: STUDY.md in this workdir.
