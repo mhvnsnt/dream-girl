@@ -1,6 +1,6 @@
 {
   "fla": "/home/hatch/workspace/_adobe-animate-wirein-20261112/rig/DG_QUEZADA_PUPPET_V001.fla",
-  "bytes": 9792813,
+  "bytes": 9792843,
   "entries": 135,
   "errors": [],
   "warnings": [],
@@ -8,6 +8,10 @@
     "MASTER: DG_QUEZADA_PUPPET_V001",
     "DG_QUEZADA_FRONT_HAIR_FRONT (loop=loop, at 586,14 px)",
     "  [bitmap] media/DG_QUEZADA_FRONT_HAIR_FRONT.png (scale 1, at 0,0 px)",
+    "DG_QUEZADA_FRONT_HAIR_SIDE_L (loop=loop, at 511,67 px)",
+    "  [bitmap] media/DG_QUEZADA_FRONT_HAIR_SIDE_L.png (scale 1, at 0,0 px)",
+    "DG_QUEZADA_FRONT_HAIR_SIDE_R (loop=loop, at 781,248 px)",
+    "  [bitmap] media/DG_QUEZADA_FRONT_HAIR_SIDE_R.png (scale 1, at 0,0 px)",
     "DG_QUEZADA_HEADCOMP (loop=loop, at 0,0 px)",
     "  DG_QUEZADA_FRONT_BROW_L (loop=loop, at 625,115 px)",
     "    [bitmap] media/DG_QUEZADA_FRONT_BROW_L.png (scale 1, at 0,0 px)",
@@ -73,5 +77,5 @@
     "DG_QUEZADA_FX_STAND_RED (loop=loop, at 890,459 px)",
     "  [bitmap] media/DG_QUEZADA_FX_STAND_RED.png (scale 1, at 0,0 px)"
   ],
-  "render_iou_vs_reassembly": 0.6048583037282045
+  "render_iou_vs_reassembly": 0.6085569522046563
 }

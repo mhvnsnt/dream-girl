@@ -190,6 +190,8 @@ def master_place(piece):
 m_layers = ''
 m_layers += layer('POSES_LABELS', frame(0, '', duration=1, name='DG_QUEZADA_FRONT_POINT'), color='#FF0000', locked=True)
 m_layers += layer('HAIR_FRONT', frame(0, master_place('DG_QUEZADA_FRONT_HAIR_FRONT')), color='#000000')
+m_layers += layer('HAIR_SIDE_L', frame(0, master_place('DG_QUEZADA_FRONT_HAIR_SIDE_L')), color='#000000')
+m_layers += layer('HAIR_SIDE_R', frame(0, master_place('DG_QUEZADA_FRONT_HAIR_SIDE_R')), color='#000000')
 m_layers += layer('HEADCOMP', frame(0, symbol_instance(HEADCOMP, loop='loop', tx=0, ty=0,
     tp=(tw(678), tw(270)))), color='#000000')
 m_layers += layer('ARM_FORE_R', frame(0, master_place('DG_QUEZADA_FRONT_ARM_FORE_R')), color='#000000')

@@ -1,11 +1,12 @@
-# DG_QUEZADA_PUPPET_V001 — symbol tree (from validation.json, 0 errors)
+# SYMBOL TREE — DG_QUEZADA_PUPPET_V001 (fixed: HAIR_SIDE_L/R placed)
 
-Stage 1920x1280 @24fps, white void, XFL 2.1. 47 symbols, 42 bitmaps.
-
-```
 MASTER: DG_QUEZADA_PUPPET_V001
 DG_QUEZADA_FRONT_HAIR_FRONT (loop=loop, at 586,14 px)
   [bitmap] media/DG_QUEZADA_FRONT_HAIR_FRONT.png (scale 1, at 0,0 px)
+DG_QUEZADA_FRONT_HAIR_SIDE_L (loop=loop, at 511,67 px)
+  [bitmap] media/DG_QUEZADA_FRONT_HAIR_SIDE_L.png (scale 1, at 0,0 px)
+DG_QUEZADA_FRONT_HAIR_SIDE_R (loop=loop, at 781,248 px)
+  [bitmap] media/DG_QUEZADA_FRONT_HAIR_SIDE_R.png (scale 1, at 0,0 px)
 DG_QUEZADA_HEADCOMP (loop=loop, at 0,0 px)
   DG_QUEZADA_FRONT_BROW_L (loop=loop, at 625,115 px)
     [bitmap] media/DG_QUEZADA_FRONT_BROW_L.png (scale 1, at 0,0 px)
@@ -70,6 +71,3 @@ DG_QUEZADA_FX_STAND_BLUE (loop=loop, at 48,158 px)
   [bitmap] media/DG_QUEZADA_FX_STAND_BLUE.png (scale 1, at 0,0 px)
 DG_QUEZADA_FX_STAND_RED (loop=loop, at 890,459 px)
   [bitmap] media/DG_QUEZADA_FX_STAND_RED.png (scale 1, at 0,0 px)
-```
-
-Render IoU vs front reassembly (no-FX figure): 0.6049
