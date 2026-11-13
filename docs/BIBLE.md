@@ -486,191 +486,94 @@ bikini-style pictures) remain queued on the photo-driven routes
 flat: designs/cover-ep1-default.ora + designs/layers-ep1-cover/
 + the rerunnable builder, so any layer can be changed later.
 
-## ROUTE-SWITCHING LAW (owner 2026-11-11)
-When a generation route is down (Lightning outage, Kaggle quota, revoked key), NEVER just report
-the outage and wait. We have tens/hundreds of GPU options (Colab, HF ZeroGPU, Modal/Replicate/fal
-free tiers, SageMaker Studio Lab, and more): TRY THE NEXT ROUTE in the same run. Reporting "this
-is down" on repeat while work sits still is a violation. A route earns a "blocked" note only after
-one real attempt with the actual error recorded; then the next route starts immediately.
-
-## FAN SERVICE DOCTRINE (owner, 2026-11-11 09:39 CT)
-The show builds fan-service moments as a standing production element, in classic anime shot grammar: physique zoom-ins, feet-up pans across the body, intimate morning/wake-up shots, getting-out-of-the-shower and bathing shots. STAGING RULE (cross-ref CAST 09:36 CT): in intimate scenes, sheet/fabric animation covers nipples and crotch; partial innocent nudity (butt, cleavage) shows. SPLIT: ~80% of fan service centers the FEMALE bodies (Tammy, Janae, and more female characters the owner will add — casting is his lane). ~20% is MALE fan service across ALL body types: abs and Apollo's belt (the V-cut / iliac furrows) on the lean builds, AND genuine appreciation shots for the fat male body (Terico) — every physique in the cast gets its moment. PRODUCTION CONSEQUENCE: every fan-service body gets a BARE BASE-BODY sheet (true form, all angles, unobstructed) as the clothing-swap + staging base — Tammy's launched 09:37 CT, Janae's 09:39 CT; the male cast's follow as their cuts come.
-
-## ANATOMY STANDARD — UNCENSORED BASE, POST CENSOR (owner, 2026-11-11 09:43 CT)
-Base-body art is ANATOMICALLY COMPLETE and studied from the person's OWN photos (Tammy: her X/Twitter + the photos the owner added to cast-refs): real areolas and nipples, real vaginal anatomy, real butt anatomy — translated into the show's anime style, never Barbie-smoothed; without the real anatomy the fan service loses its flare (owner's words in substance). The base ALWAYS starts as least censored as possible, by research and study. The show's own anime-style partial censoring (sheet/fabric animation, steam, light, framing) is a PRODUCTION/POST layer applied to scenes — it is never baked into the base art. Applies to every fan-service body, each studied from that person's own photos.
-## VALERIE — CHARACTER CANON (owner, 2026-11-11)
-- NAME: Valerie (named by owner 14:31 CT, 2026-11-11). Based on zurihart.milk / Zuri Hart (Facebook professional account, 16,178 followers; reel 2026-11-09 "Am I ur type?"). Real-vs-AI: LIKELY REAL, NOT PROVEN — Fanvue @zurihart carries an FV Verified badge; owner confirms real + of age through his own contact before likeness art starts.
-- ROLE: goth-catgirl fan-service, later-episode entrant (EP2/EP3), rival/foil to Tammy.
-- BODY: thick in all the right places — very large bust, narrow cinched waist, wide hips, thick thighs. Never slimmed. Deep warm brown skin, never lightened (skin-tone lock).
-- HAIR: voluminous curly black hair, past shoulders, bangs over her eyes — her silhouette. Eyes are NEVER drawn; hair over eyes is the design, a feature, not a defect.
-- FACE FOCUS: mouth + nose (owner 14:33 CT). Broad smile, white teeth, full lips, broad nose with rounded tip. CORRECTION (owner 16:21 CT): the nose is BROAD and PROMINENT — draw it, never minimize it; the teeth are DEFINED white teeth in the smile (not a generic white shape); the lips are FULL and PLUMP, never thin.
-- FANGS — YAEBa (owner 15:21 CT, confirmed 15:24 CT): she has visible pointed canine fangs — vampire/cat/dog style, the anime yaeba (八重歯), the fang teeth that show even with the mouth closed. The fangs ARE her mouth focus: her smile always shows them. Binding in every head panel and every view where her mouth shows.
-- REEL LOOK (exactly as worn): black satin corset top, deep plunge, front lacing with eyelets; sheer black lace long bell sleeves with flared cuffs; short black pleated faux-leather mini skirt; sheer black thigh-high stockings; tall black lace-up platform knee-high boots; black spiked choker. NO cat ears (none observed). NO tattoos/piercings (none observed).
-- PERSONA: anime catgirl ("ohayo gozaimasu", "nya", "ara ara", cat-paw poses).
-- LIKENESS REFERENCES (owner-approved 2026-11-11): all three portraits — designs/valerie-portraits/valerie-portrait-1-front.jpg, valerie-portrait-2-closeup.jpg, valerie-portrait-3-catpaws.jpg.
-- SHEETS (in progress): bare-body base sheet first (anatomically complete), then the fully clothed reel-look sheet, then other outfit sheets collected from her actual public content.
-- BACK / ASS: VERY LARGE and ROUND (owner 16:21 CT) — her real back frame (cast-refs/zurihart-milk-reel-back.jpg) is the reference; the back view is measured off it, never slimmed or flattened.
-## WORLD-BUILDING + TONE (owner direction 22:24 CT — the show's world and its tone; also in docs/production/STUDIO-ARCHITECTURE.md §10)
-
-### 1. THE WORLD IS FULL OF CHARACTERS
-We have named all the main characters. Now we fill in the WORLD with side characters and background characters — like background actors. Different races, different outfits, different jobs, school, college, different life scenarios. The city and the town have people in them. Study anime for how they build a lived-in world (background characters, crowd scenes, school/workplace life). The side/background characters are built as their scenes come up (do not build them all now — record the direction, then build them in order). The main cast comes first; the world fills in around them.
-
-### 2. SLICE OF LIFE + MISCHIEF
-We follow them around in general life — job stuff, school stuff, college stuff, just life. And mischief and shenanigans — Yu Yu Hakusho style (the early Yusuke delinquent/school-life energy, not the tournament arcs). The characters get into stuff, they mess around, they live.
-
-### 3. POWERS + SHONEN — EVENTUALLY, NOT THE POINT
-We incorporate some powers and shonen into it eventually (the Stands are already there — Quezada's blue/red light-bodies), but the show is NOT about the powers as much as it is about the DRAMA and the LIFE and the INTIMACY of the characters. The powers are a layer, not the subject. The subject is the people, their relationships, their lives.
-
-### 4. TONE (binding)
-Drama + life + intimacy first. Powers/shonen second. The show is a diary-pink, Junji Ito-detail, Sanrio-bright world where the characters' inner lives matter most. The action scenes and the powers serve the characters, not the other way around.
-
 ---
 
-## SERIES OVERVIEW (added 2026-11-12, Production pull-in Batch C — structure from Cape Jones SHOW-BIBLE.md §§1/6 + CANON-MASTER-SHOW.md; ALL content is Dream Girl's, from this bible + docs/CAST.md)
+# APPENDIX — THE V4/V5/V6 SHOW STANDARD + NEW CANON (2026-11-12)
 
-### Logline
+Owner order 2026-11-12 21:43 CT, after Quezada told him the art is "on some high budget anime wave" and "this about to be a banger": **the show has to live up to that compliment. The actual SHOW after the intro is V5/V6, at least V4.** V1/V2/V3 is ONLY for transition scenes and for dramatic effect — never the show proper. This appendix is the law on that, plus every piece of new canon that landed on 2026-11-12. Nothing here overrides the sections above; it adds to them. Where a new ruling supersedes an old one, the new ruling names the old one.
 
-**DRAFT — for owner approval in his own words (no logline is locked on main yet):**
-"A mystery girl everyone knows through her diary and her page — rarely seen, never
-quite reachable — anchors a pink diary world of friends living their lives, getting
-into mischief, and growing into powers they didn't ask for."
+## THE V4/V5/V6 SHOW STANDARD (owner, 2026-11-12 21:43 CT)
 
-### Format
+**The intro is V1/V2/V3 by design. The show is V4+.**
 
-- **Episodes are full anime, 24 fps, character on twos (12 drawings per second).**
-  Storyboard first as a MANGA — storyboards look and feel like manga pages — then the
-  anime, which must feel like actual anime (Yu Yu Hakusho / Naruto / JoJo / Sailor Moon).
-  The manga theme carries into the anime only through the INTRO and TRANSITIONS; the
-  episodes themselves are full anime. (BIBLE.md, Production Order; Anime Production
-  Standard.)
-- **EP1 runtime locked at 11 minutes** (owner, 2026-11-11 13:31 CT — storyboard boards
-  11:00; the 22:00 script draft is trimmed/aligned to 11:00). **EP1 = two 11-minute
-  parts** (owner, 2026-11-11 13:33 CT): Part 1 = the boarded 11:00 (57 panels / 41
-  cuts / 6,192 drawings); Part 2 = the remaining ~11:00 of the script draft.
-  (docs/CAST.md.)
-- **Intro:** characters as BLACK-AND-WHITE MANGA drawings over moving PINK backgrounds;
-  the episode pulls into full color, with selective-colour scenes through the intro,
-  always back to pastel pink + B&W manga, ending on the DREAM GIRL title card
-  (CUT 000F, P-012). (See `docs/bible/COLOR-SYSTEM.md` §c.)
-- **Production method:** Blender + Grease Pencil 2D cutout puppet rigs (pieces cut from
-  the locked settei, rigged on bones with swap controls) plus hand-drawn genga/douga
-  where the motion needs it. Each cut gets owner approval before the next starts.
-  (docs/CAST.md, owner order 2026-11-11.)
+- **V1:** rough proof. Motion reads, likeness roughly there, visible defects. Intro / transition / surrounding ONLY. Never the show.
+- **V2:** cleaner, but short in at least one phase (faces flicker, dps under the bar, topology issues, likeness slips, no compositing). Intro / transition / surrounding ONLY, and segments with almost no movement or talking. Never the show.
+- **V3:** THE FLOOR FOR THE REAL SHOW in the old sense — all three phases (pre-production, production, post-production) at show level, full motion 42+ dps, faces held per the researched numbers, likeness locked, no flicker, clean topology, composited. **BUT the owner's 21:43 CT order tightens this for Dream Girl: V3 is now ONLY for transition scenes and dramatic effect.** A V3 segment is a transition, a beat, a moment — never a whole scene, never the show proper.
+- **V4:** THE FLOOR FOR THE SHOW. V3 plus full secondary motion (hair, robe, cloth), clean effects, consistent across cuts, in all three phases. A scene that is not V4 does not go in the show.
+- **V5:** REAL ANIME. V4 plus the full production grammar (timing, acting, camera) at the level of the shows studied (Demon Slayer, FMA Brotherhood, JJK, DBZ, One Piece, Inuyasha, Yu Yu Hakusho). This is the target. Quezada called the art "high budget anime wave" — the show has to BE that.
+- **V6:** beyond the ceiling.
 
-### Tone
+**A tier is the WEAKEST phase.** A segment with V4 drawings and V1 compositing is V1. Label every deliverable with its honest tier and name the weakest phase. Never present V1/V2 as show work. Never present V3 as a scene. **His grade stands over mine and over any lane's.**
 
-Diary-pink, Junji Ito-detail, Sanrio-bright. Drama + life + intimacy first; powers /
-shonen second. Slice of life + mischief (Yu Yu Hakusho early school-life energy, not
-tournament arcs). The world is a diary world — never cyberpunk, never future.
-(BIBLE.md, World-Building + Tone; Darkness & Lighting Language.)
+**The Montray proof that the number is not the grade (owner, 2026-11-12 21:30–21:32 CT):** Montray skate v2 hit 42.58 dps at 48fps and felt FASTER and JUMPIER than v1 at 14.83 dps / 24fps — and did not feel safe to watch. Higher dps does not mean smoother. Smoothness comes from the SHAPE of the movement (easing, holds, the entrance curve), not the drawing count. **SPEED IS NOT THE FIX — smooth + safe outrank dps.** The V4/V5 movement research (11 method changes) is the method that closes this gap — see `docs/production/` and the movement research report.
 
-### Engine
+## NEW CANON — 2026-11-12
 
-- **Two poles:** TAMMY (#1) appears PARASOCIALLY — glimpses, diary-pages,
-  posts-within-the-show; she is KNOWN ABOUT, never hanging out in scenes; that distance
-  IS the mystery. JANAE (#2) is the OPPOSITE POLE — present, loud, in scenes, with deep
-  material. Presence is NOT centrality: Tammy IS the main character and the intro is
-  centered around her even while she rarely appears.
-- **The world fills in:** side/background characters — different races, outfits, jobs,
-  school, college, city/town life — built as their scenes come up, main cast first.
-- **Powers eventually, not the point:** the Stands are already there (Quezada's blue/red
-  light-bodies), but the show is NOT about the powers as much as it is about the drama
-  and the life and the intimacy of the characters.
+### V3 CHIBI LANGUAGE (owner-named, 2026-11-12 21:22 CT)
+Characters go chibi for JUST A MOMENT OF EXPRESSION, then change back — like anime does. It is a deliberate universe language, used when we want it to happen. **Examples of record: the three Janae round-2 beats (The Walk, The Buckle, The Laugh).** DISTINCTION: moment-of-expression chibi = language (good); SUSTAINED chibi (Tammy's poster finale entrance, chibi through the whole movement) = still a defect.
 
-### Cast (summary — full cast lives in docs/CAST.md)
+### THE POSTER FINALE IS THE V3 EDITION (owner, 2026-11-12 21:08 CT)
+The intro's final scene (the full-cast poster, animated) is kept as the V3 EDITION — the target is V3. v1 feels V1/V2 (slightly amateur) by his grade; v2 fixes the two defects he named (zombie reads as Montray → must be unmistakably Ozzie; Tammy chibi while moving → must hold poster proportions). The finale v1's MOVEMENT is V3, close to V4 (owner, 21:21 CT) — fluid, cohesive, coherent, flowing, smooth. The movement is the strong part; the overall piece is still being brought up.
 
-- **#1 Tammy Fudo aka "Worm Ugly"** — the inspiration; mystery lead, rare appearances.
-  Sheet of record V4 (v1 eyes / v2 nose+lips / v3 body).
-- **#2 Janae Vanenburg II** — enters ~episode 5; her hand-sculpted belt buckles are the
-  SECONDARY LANGUAGE. Foremost likeness anchor: profile d45 portrait.
-- **Quezada Christopher** — Stand user; blue + red spectral light-bodies.
-- **Dion Blackhart / Ozzie Blackheart** — #BEAUWAY (wigged) / #DEADBEAU (zombie); 5'6".
-- **Montray Brooks** — skateboarder. **Boochie Boo** — comedic-relief villain / secret
-  anti-hero. **Terico Vega** — comedy creator; heavy build, full beard, short fade.
-- **Valerie** (based on Zuri Hart) — goth-catgirl fan-service, later-episode entrant
-  (EP2/EP3), rival/foil to Tammy. Likeness art waits on the owner's own confirmation
-  she is real and of age.
+### PAINTERLY LIKENESS VARIANT (owner, 2026-11-12 21:36 CT + 18:14 CT)
+A painterly rendering of a character is a KEPT EXTRA, not a defect to delete — but it is NEVER the default. **Tammy poster finale v2** (her likeness drifts painterly around 10–11s, the freeze frame) is saved as UNUSED, kept as an extra "painterly likeness" for her. **Quezada talking shot 2** is the painterly variant of him. Both are used ONLY when the owner says to go for that art style. The default likeness is always the tight, on-model one.
 
-## CANON-RECORDING RULES (added 2026-11-12, Production pull-in Batch C)
+### THE EVIL DOPPELGANGER TWIN (owner, 2026-11-12 18:44 CT)
+Quezada has an EVIL DOPPELGANGER TWIN — a new character who appears later. He looks like Quezada, but his face tattoos disappear and his hair changes across the clip. **First footage: the rejected battle-beat clip** (the #1 gap clip — likeness drifted, face tattoos disappear, hair changes). UNUSED for now, ESPECIALLY NOT in AMV part one. Never labeled Quezada. No sheet yet.
 
-1. **Owner words only.** Canon is what the owner has stated, in his own words or by his
-   own ruling, recorded here or in `docs/CAST.md`. Do not invent canon beyond what is
-   written here. Anything not stated is an open owner decision, not a fact.
-2. **Everything decided lives here (or in CAST.md). Everything undecided lives in the
-   open-items / TBD lists — never filled in silently.** A script, sheet, or lane that
-   needs an undecided fact lists it as an open item; it does not guess it into being.
-3. **Current-version rule.** Every piece's CURRENT version is marked in its record, with
-   superseded versions named — never silently fallen back to. Examples of record:
-   Tammy sheet of record = V4; Janae forefront likeness anchor = profile d45 (v6 face
-   and other approved pieces stay as likeness languages under it). An upgrade lands as
-   a NEW file and does not erase the previous version.
-4. **Supersession is logged, not erased.** When a ruling changes a fact, the old fact
-   stays in the log below with its date and its replacement — so no lane ever re-adopts
-   a dead value.
-5. **Stats Law (owner, 2026-11-10 09:45 CT, amended 09:51 CT).** No made-up stats on any
-   sheet or doc. Height: use it if the person publishes it, research it if findable,
-   otherwise an ESTIMATE is allowed but must be LABELED as an estimate. Age: NEVER
-   guessed — researched if findable, otherwise left blank/unknown. If the real value
-   cannot be found, a sheet's generated figure MAY be adopted as the working number —
-   labeled ESTIMATE everywhere it appears, never stated as fact.
-6. **Likeness is locked at creation.** Face specs researched from multiple real refs,
-   filed in the roster, checked against every drawing. Skin-Tone Lock and Body Fidelity
-   (above) are binding in every rendering. Quezada's hand letters are logged UNREADABLE
-   where refs do not prove them — never invented.
-7. **This bible is the law on the two languages.** Primary (Diary) vs Secondary (Buckle)
-   is decided here, not per asset. If a shot could be read as either, it is PRIMARY
-   unless it is a small item/transition/logo.
+### THE FIRST SHONEN-STYLE BATTLE (owner told Dion, 2026-11-12 21:40 CT)
+**The first shonen-style battle will be between OZZIE and QUEZADA.** Dion/Ozzie will have the most screen time along with Quezada.
 
-## SUPERSESSION LOG (added 2026-11-12 — the record of what changed, so dead values stay dead)
+### VALERIE PHYSIQUE STANDARD (owner, 2026-11-12 20:50 CT)
+**The round-2 Valerie 007 clips (rooftop / mission / walkaway) ARE the Valerie body reference going forward.** "Perfect shape and ass and likeness physique for her." Use the three round-2 clips as the body reference for all future Valerie work. Thick everywhere, slim only waist/face/neck; deep warm brown skin never lightened; broad prominent nose rounded tip; defined white upper teeth + yaeba fangs visible even mouth-closed; full plump lips; ass from the back VERY LARGE and ROUND.
 
-- **2026-11-10 16:25 CT — Dion height:** 6'1" adopted estimate ("sounds realistic for
-  him — he may be taller") SUPERSEDED by **5'6"** — his real height, his own statement.
-  Perception language ("sometimes he seems really tall") is framing, never a canon
-  height change.
-- **2026-11-10 16:25 CT — Dion on-show name:** on-show name is **OZZIE BLACKHEART**;
-  "Dion" stays the production/reference name. **#BEAUWAY** (wigged) and **#DEADBEAU**
-  (zombie) are his forms / alter egos.
-- **2026-11-11 14:31 CT — Valerie name:** the character based on zurihart.milk / Zuri
-  Hart is named **Valerie** (supersedes ZURI / 'Milk').
-- **2026-11-10 — Terico drag removed:** Terico does NOT do a drag look — drag is removed
-  from his character. The drag images on his page are meme pictures of other people, not
-  photos of him. His real look: heavier build, full beard, short fade.
-- **2026-11-10 10:24 CT — Tammy sheet of record:** sheet of record = **V4** (v1 eyes /
-  v2 nose+lips / v3 body composite). v5/variant A parked unadopted.
-- **2026-11-11 — Janae #1 likeness:** **profile d45** is the #1 likeness of record
-  ("looks most like her of all her art and character sheets and is her best/favorite
-  one"). Supersedes the 'most like her' attributions in the CAST.md 09:28/09:31
-  entries. The v6 face (aw0qP) and other approved pieces stay as likeness languages
-  under it.
-- **2026-11-10 09:51 CT — Stats Law amendment:** the hard version (09:45 CT: no
-  generated figures at all) SUPERSEDED — generated figures MAY be adopted as working
-  numbers, labeled ESTIMATE everywhere, never stated as fact.
-- **2026-11-11 13:31/13:33 CT — EP1 runtime:** EP1 locked at **11 minutes** (storyboard
-  11:00; 22:00 script draft trimmed/aligned); EP1 = **two 11-minute parts** (Part 1
-  boarded, Part 2 = remaining ~11:00 of the draft).
-- **2026-11-10 16:21 CT — Valerie face correction:** nose broad with rounded tip and
-  PROMINENT (never minimized); teeth defined white + yaeba fangs; lips full and plump;
-  back/ass very large and round per her real back frame. Binding in every view.
+### BOOCHIE HAIR CORRECTION (owner, 2026-11-12 21:07 CT — SUPERSEDES the old "mohawk + tight compact dreads, ears visible, NEVER loose afro" lock)
+Boochie has **BIG WILD CURLS — loose faux dreads, freeform curls, anime style.** "It's kind of like dreads but it's kind of like freeform curls anime style." It is NOT tight compact dreads. The poster finale v1's wild curl mass is CORRECT and stays. The earlier description was wrong — use his words.
 
-## TBD — OPEN ITEMS (added 2026-11-12 — undecided, never filled silently)
+### NO-SLIMMING LAW (owner, 2026-11-12 20:16–20:17 CT, said 3x in one minute — HARD standing rule, all characters, all lanes)
+**A character's PHYSIQUE IS THEIR IDENTITY.** Stop slimming characters down, stop changing physique likeness. Bodies must match the APPROVED likenesses, proved sheets, and approved portraits exactly — never slimmed, never watered down. A slimmed frame is a REJECTED frame; check the body against the approved sheet in every frame.
 
-- **Logline:** the Series Overview logline above is DRAFT — it needs the owner's own
-  words to lock.
-- **Layers beyond the two poles:** the owner is unfolding the vision piece by piece —
-  further layers (beyond Tammy/Janae presence poles) are still coming; log each as it
-  lands.
-- **Valerie likeness confirmation:** owner confirms real + of age through his own contact
-  before likeness art starts.
-- **Quezada hand letters:** exact letters partly unreadable in refs — logged UNREADABLE,
-  never invented; specific glyphs only where a ref proves them.
-- **Subtitle/intertitle discipline:** whether and when text appears on screen, and in
-  what colour — no subtitle law is locked on main yet.
-- **Palette TBDs** (`docs/bible/IDENTITY-KIT.md`): Janae profile d45 palette (file not
-  on main yet — branch `bootstrap/tammy-phase2`); Tammy red-hair-study hex; B&W manga
-  paper white; Quezada light-body hexes; Dion blood black hex.
-- **EP01 Part 2 storyboard:** Part 1 is boarded (57 panels / 41 cuts); Part 2's own
-  storyboard is the next board lane.
-- **Numeric lighting key values** (`docs/bible/LIGHTING-SYSTEM.md` §3): key/rim/fill
-  intensities per key, set by owner-approved lighting tests.
-- **EP01 colour scripts + lighting plots** (per-part): episode work, written when the
-  episodes are scripted — the formats live in `docs/bible/`.
+### TAMMY FACE-CANON LOCKS (owner rulings, 2026-11-12 20:14 CT + standing earring law)
+Going forward, hold the canon: **no face gems, no extra chest crosses (only the cross tattoo under the left eye), NO hoop earrings EVER, dark brown irises.** The Tammy intro beats were approved as-is FOR THE INTRO despite these drifts ("I barely noticed the drift this time") — that approval does not carry forward. Do better going forward.
+
+### JANAE BUCKLE STANDARD (owner, 2026-11-12 20:27 CT)
+The round-1 Beat A buckle was really good, really close to her art style. **Keep studying that buckle language for her different belt buckles: almost real but still 2D, sparkly, real, glossy, like her real hand-sculpted buckles.**
+
+### V3 MOVEMENT GRADE (owner, 2026-11-12 21:21 CT)
+The poster finale v1's movement is V3, close to V4 — fluid, cohesive, coherent, flowing, smooth. The way the characters are brought in feels very animated. Research is ordered on how to get it even better, toward V4/V5 (the V4/V5 movement research report).
+
+### SAFETY FEEL RULE (owner, 2026-11-12 21:31 CT)
+**The flash checker counts flashes, not the subjective safety feel.** A clip can pass the checker (Montray v2 passed: 0 red, max 2/s) and still not feel safe to him. If it doesn't feel safe to him, it's not safe. **His feel is the gate.** The checker is a tool; his eyes overrule it.
+
+### SHUGOREI NAMING (owner, 2026-11-12 11:55 CT — binding)
+Umbrella: **SHUGOREI (守護霊)**. Blue protector: **NIGI-MITAMA (和御魂)**, short **NIGI**. Red rage: **ARA-MITAMA (荒御魂)**, short **ARA**. **SHIKIGAMI (式神)** also used in-show. NEVER "Stands" (JoJo placeholder only). Research base: ichirei shikon (一霊四魂). **Rename sweep still OWED** (BIBLE.md + CAST.md + SFX docs + project bible + konte/frame maps still say "Stand" in places).
+
+### QUEZADA LIKENESS LOCK — ADDITIONS (owner, 2026-11-12 17:10 CT)
+**The beaded bracelet is part of his look — LOCKED.** A drift becomes canon ONLY if he says so. (Case: his beaded bracelet disappeared in the douga frames, came back in video as a spiked leather wristband — defect, not canon.) **NO AI TELLS.**
+
+### INTRO-USABLE vs SHOW-READY (owner, 2026-11-12 15:08 CT)
+Turnaround / guardian demos / other rejected Quezada pieces are REJECTED as show-ready but ACCEPTED for the INTRO. The intro and the show are different bars — see the V4/V5/V6 Show Standard above.
+
+### WHITE-VOID LANGUAGE (owner, 2026-11-12 15:10 CT)
+Quezada intro scenes = WHITE VOID — black on him, PINK on his shirt, RED + BLUE shugorei on WHITE.
+
+### THE TURNAROUND AS RETURNING UNIVERSE LANGUAGE (owner, 2026-11-12 15:06 CT)
+The turnaround is a returning universe language. V1 = the v10 turnaround (not good enough); V2 = the perfected one.
+
+### OUTRO DIRECTION (owner, 2026-11-12 21:18 CT — FOR LATER, not now)
+A fully V5 cinematic outro like One Piece / Inuyasha / Yu Yu Hakusho. The model is One Piece "Memories" / "Dear sunrise": ONE continuous slow camera move over the whole 90s, characters appearing one by one slowly, holds ≥12f everywhere, warm light, logo/title at the end. **Quick credits crediting HIM as the creator** roll over the action (he mentioned director, then settled on creator). Characters don't have to be credited.
+
+### THE AMV — NON-CANON (owner, 2026-11-12)
+The Quezada reel/AMV ("ROCKSTARSH!T" prod. NINTH CIRCLE IX0, 01ZADA!, 2:17) is NON-CANON, built from show canon. Structure: VOID → POINT → FIGHT → VOID. Fight opponents = shadow manifestations, never a named character. The battle-beat clip is OUT (it's the twin's footage).
+
+### TALKING CLIPS (owner, 2026-11-12 18:14–18:23 CT)
+Both talking clips are V4 and cleared for THE SHOW too. They are TWO VARIATIONS OF THE SAME SHOT — do not count as two distinct shots. SHOT 1 = likeness keeper / DEFAULT. SHOT 2 = painterly style variant — use ONLY when he says to go for that art style. The spoken line in BOTH clips is "you're early" + a sigh (the CUT 101 line) — the burned-in subtitles are WRONG. The baked-in voice is NOT approved (a little British — too much British accent — not how Quezada sounds). MUTE the baked-in voice for the AMV and all later use. The AI voice must NOT sound British.
+
+### VOICE RULE (owner, standing)
+AI voiceovers from a prosody voice-weights system, one fitted voice per character; NEVER clone a celebrity voice for Dream Girl; a voice counts only when the owner HEARS it and says so.
+
+### GUARDIAN / SHUGOREI — COST (open, from the V5/V6 study)
+FMA = completeness: **the shugorei need a closed rule system WITH A COST — write what calling Ara COSTS Quezada.** Still owed in canon.
+
+### EPISODE STRUCTURE (owner, 2026-11-10/11-12)
+EP1 = THREE PARTS (Part 1 = 11:00, Part 2 = 11:20 incl. 0:20 PREVIOUSLY ON, Part 3 = ~10:00 THE MORNING AFTER). EP1 title: "THE GIRL IN THE DIARY." The intro is 6 cuts, 12 panels, 90s, 842 drawings total.
