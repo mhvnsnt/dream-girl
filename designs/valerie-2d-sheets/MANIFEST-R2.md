@@ -81,3 +81,69 @@ multi-view sheet layout, teeth (yaeba fangs), right hair.
   used here are the ROUND-1 re-generations @ 426bc60a (front r1, 3/4 r1b) + the back
   anchor (same pixels as r2 back, explicitly named the anchor by the round-2 brief).
 - v1/v2 sheets (designs/valerie-basebody-v1.jpg + v2.jpg) — rejected, deleted, never reused.
+
+---
+
+# ROUND 4 — SHEET v2 (owner orders 2026-11-13 07:37 + 08:07 + 08:14 + 08:15 CT)
+Lane: valerie bare-body sheets round 4. Workdir: ~/workspace/_valerie-basebody-sheets-20261112/
+Branch: basebody/valerie-2d-sheets (new commit on 9d78ea9). No merge, no PR.
+
+## OWNER ORDERS
+- 07:37 CT: FRONT + 3/4 PERFECT (do not touch). BACK is still the old bad one — redo a
+  NEW back view that fits front + 3/4, with the AFRO.
+- 08:07 CT: use whatever made the Janae + Tammy sheets to make the next Valerie sheet;
+  the back view must get done; save all sheets (do NOT delete any).
+- 08:14 CT: A v3 interim REJECTED ("too AI slop... can't tell if it's the top front or
+  back... weird crops and edit cuts"). Do NOT composite the front afro onto a back view
+  in a way that creates front/back confusion or visible cuts. Back view must be a CLEAN
+  back view, clearly from the back. Use the r2 walkaway clip's real back-view frames as
+  the base. If the afro cannot go on cleanly, leave the hair as it is and note it plainly
+  — a clean back view with the wrong hair is better than a confusing one with the right hair.
+- 08:15 CT: Panel 03 pieces must be PROPERLY CUT along the real outlines/contours/shapes,
+  clean alpha, rounded where the shape is rounded. NOT rectangular crops. Applies to ALL sheets.
+
+## OWNER CLARIFICATION (08:10 CT)
+- The 8 Horde images (front-v1..v5, back-v1, side-v1, threequarter-v1) are PORTRAITS /
+  CONCEPT ART / POSTERS — good art, saved, NOT character sheets, NOT sheet source material.
+- Side-v1 is a NEW CYCLOPS CHARACTER (unnamed), not Valerie. Save as the cyclops; never
+  use on Valerie's sheet.
+
+## WHAT v2 DELIVERS
+- **valerie-basebody-full-sheet-v2.jpg** (2048×1560, 463,089 B, sha256
+  254b48572a23fcfbbda7ba68aa9848986997467a1a494c54c56442dcfcecb2db) — Janae layout.
+  FRONT + 3/4 unchanged (owner: perfect). BACK = clean r2 back, unchanged, with the note
+  "hair straight (r2) — curly afro owed" printed under it. SIDE still OWED.
+- **Panel 01 FILLED (was OWED):** head plate from APPROVED portrait-2-closeup
+  (r2/headpanel-portrait2.png, 666×362) — big curly hair covering eyes (no eyes drawn),
+  broad nose, full lips, smile with WHITE TEETH. Caption notes "approved portrait 2".
+  LIMIT: fangs not distinctly pointed in this portrait (teeth read as a white smile) —
+  yaeba-fang emphasis still owed to the generation routes.
+- **Panel 02 + Panel 03 PROPERLY CUT:** background-removal segmentation (figure mask
+  by background colour, closed MaxFilter/MinFilter 5; masks verified own-eyes in
+  r2/test-mask-front.png + test-mask-back.png). Each piece follows its real outline
+  with clean alpha; top/bottom are straight joint cuts. NOT rectangular crops.
+  Script: r2/assemble_sheet_v2.py.
+
+## BACK-VIEW REDO — PIL VERDICT (final)
+PIL compositing CANNOT produce a clean afro back. Proven across 12+ attempts, 3 sources:
+- FRONT afro: body-shaped centre hole — every fill creates fake anatomy (white hole /
+  fake breast / fake front torso). Round 3 attempts A/A2/A3/E/F + owner-rejected A v3.
+- 3/4 hair: carries a raised arm + partial face — mirroring doubles the artifacts
+  (Round 3 D swallows body; Round 4 G preview shows skin fragments).
+- WALKAWAY hair: inseparable from black clothing (both dark, connected) — transplant
+  pastes a clothed torso onto the bare body + ghost outlines (Round 4 H,
+  r2/back-v3-attemptH.png, evidence only). The walkaway clip's hair IS curly (the r2
+  back's straight hair is a Horde regeneration error), but it cannot be extracted cleanly.
+- Afro back redo OWED to generation: (1) Qwen retry ~18:00 CT 2026-11-13 (script
+  qwen_backhair.py ready); (2) Leonardo Character Reference via browser/phone.
+
+## TIER: V2 → V2 (held, not raised)
+Panel 01 + Panel 03 gaps closed; back afro hair + side view + 3/4 feet + fang emphasis
+still owed. Weakest phase still PRODUCTION. NOT V3 — a sheet with owed panels is not complete.
+
+## STILL OWED
+1. BACK VIEW afro: big voluminous curly afro matching the front, clean back view, no
+   front/back confusion, no crop/edit cuts. Via Qwen 18:00 CT or Leonardo.
+2. Side view: neutral standing side profile, head-to-feet, skin matched to back anchor.
+3. 3/4 full head-to-feet (feet cropped at knees). 4. Yaeba fangs distinctly pointed
+   in Panel 01 (currently a white smile from portrait 2).
