@@ -1,0 +1,20 @@
+# THREAD 1 — LIVING/ACTIVE WORLDS — CHECKPOINT (FINAL)
+- Done: 2026-11-13 ~02:30 CT. Workdir: ~/workspace/_living-worlds-study-20261113/thread1-living-worlds/
+- Step 1 DONE: read prior Crazy Rari REPORT.md (22,127 B). Carried in: 24.0fps, 1280x720, 97.387s, 2,337 frames, ~46 cuts, DPS ~12.5/s, background moving 89%, edge/center 0.72.
+- Step 2 DONE (own-eyes): watched fb-crazy-rari-h264.mp4 frame by frame — 1fps contact sheets t0-31 / t32-63 / t64-97 + full-res stills at t6.5, 7.5, 8.5, 19.0, 20.0, 62.0, 63.0, 64.0, 65.5, 83.5, 84.5, 90.5.
+- Step 3 DONE (measured, OpenCV 160x90 grayscale mean-abs-diff, edge vs center vs top vs bottom, per second): edge>3 in 65/98s, edge>1 in 84/98s (86%); frozen seconds 8 (s23,40,43,54,55,81,94,95); character-still seconds 7; AMBIENT-ONLY SECONDS = 0 (headline correction: ambient does NOT run under holds). Muzzle flash = exactly 1 frame (t=65.00, brightness 104.3 vs ~92). Bounty-phone hold brightness flat 95.8-95.9 for ~2.6s. Prior "87/98s" does not reproduce from prior diffs.npy by per-second mean>3 (recompute: 72/97) — recorded in REPORT §1.
+- Step 4 DONE (catalog): 12 entries A-L — camera (dominant layer), bullet-hole smoke (~2s, evolves), stove/pot steam (~20s screen time), feathers burst/fall/record (~18s moving + ~15s settled, ~65 counted on floor at t84.5), gun smoke (~3-4s), muzzle flash (1 frame), neon city (~40s, parallax only, no blink), TV glow (~35-40s, steady, no flicker), pendant lamps (steady), debris (rolling can, thrown leek, fallen can), frozen holds table, negatives (no dust, no flicker, no background people, no rain/curtains).
+- Step 5 DONE (principle): 6 rules — separate AMB layer/column; loops vs events only; ambient moves with the beat, freezes with the hold (gate: hold mean<0.6, moving edge>1); one layer at a time, never competes with face; camera is layer #0 (parallax); aftermath is a layer.
+- Step 6 DONE (Dream Girl plan): scene-by-scene for intro cuts 000A-000F + all 8 Location Bible sets (Tammy's room, Quezada's room/CUT 101, Quickie Mart+lot, skate park/Montray v3, alley/rooftop, town street, record shop/stage, diary space) + beats (poster finale v3, Ozzie v3, Janae, Valerie 007 r2, Tammy, CUT 101). GAP FLAGGED: no club set exists in v1 Location Bible — club plan written for record-shop stage + Quickie Mart night showcase; standalone club needs ordering.
+- Step 7 DONE (sources): 22 sources with title + verbatim URL in REPORT §5 (technique, smoke/steam/particles, parallax/multiplane, Ghibli) + primary sources (video, prior study, Bible, Location Bible, XSHEET, e-konte).
+- Step 8 DONE: REPORT.md written (52,305 B). No git staging (coordinator synthesizes). No running work touched (Montray/000B satsuei, guardian Blender renders untouched). No purchase, no card.
+- Files (paths + sizes):
+  - REPORT.md — 52,305 B
+  - CHECKPOINT.md — this file
+  - per_second.json — 98 per-second rows
+  - frames/diffs_edge_center.npy — 130,944 B (2,336 per-frame rows)
+  - measure_out.txt / measure2_out.txt — measurement logs
+  - measure.py / measure2.py — measurement scripts
+  - frames/contact-1fps-1.png (2,457,212 B), contact-1fps-2.png (2,508,044 B), contact-1fps-3.png (2,477,754 B), contact-1fps-4.png (69,746 B)
+  - frames/amb-t*.png — 12 full-res stills
+- Limits (in REPORT §7): bullet-hole ROI was mis-aimed (measured wall, not plume — recorded, not used as smoke number); feather count ±10 eye-count; steam/city/TV times are eye-counts from 1fps stills; no live-browser work (subagent).

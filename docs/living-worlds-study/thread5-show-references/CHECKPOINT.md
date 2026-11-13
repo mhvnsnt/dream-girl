@@ -1,0 +1,11 @@
+# THREAD 5 — CHECKPOINT
+- Status: COMPLETE 2026-11-13 ~01:55 CT
+- Task: ≥5 NEW shows, verified by studying footage/analyses, each with scenes+timestamps, Dream Girl use (which cut), sources with title+URL.
+- Delivered: 9 shows (Arcane, Spider-Verse, Waking Life/A Scanner Darkly, Uzumaki, FLCL, Mob Psycho 100, Serial Experiments Lain, Chainsaw Man, Vinland Saga).
+- Artifacts:
+  - REPORT.md (~44.6 KB)
+  - CHECKPOINT.md (this file)
+- Method: web research via browser.search + browser.open on production interviews (AWN Arcane, AWN Scanner Darkly), post-mortems (SlashFilm Uzumaki), episode guides (Lain wiki Layers 02/09), fight rankings, video essays/shorts (CodeInspect Spider-Verse). Episode+beat cited; exact mm:ss NOT invented where unverified; one verified duration (Leap of Faith ~87s) stated as such.
+- Cross-show synthesis table (5 gaps) + top 3 demo priorities included. Anti-patterns recorded (Uzumaki collapse, Spider-Verse cost, Vinland CG crowds).
+- NOT done: no git staging (coordinator stages once). No live-browser video playback (subagent has no live browser); footage studied via clips/essays/frame analyses linked in report — stated plainly in report.
+- No purchase, no card. Running Montray satsuei / 000B satsuei / guardian Blender renders untouched.
