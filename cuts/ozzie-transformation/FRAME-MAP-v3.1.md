@@ -1,3 +1,18 @@
+# STATUS: REJECTED + UNUSED (owner 2026-11-13 00:25 CT)
+
+v3.1 is REJECTED and UNUSED. Do not use in the intro. v3 (commit 5db4cfb3) is the approved version of record — "We can just use this one for now" (owner 00:26 CT).
+
+Owner's words on the rejection: "Keep that as rejected ind unused, ur getting sloppy."
+
+What v3.1 was (recorded, not used):
+- B went from 6 to 12 drawings, the mane unfurl reads moderate to full to fullest.
+- F went from 8 to 12, hat high to hand on the brim to the big grin settle.
+- Nothing else moved.
+- Honest part, it's 10.0 not 12. B and F only span 48 frames, so they max out at 24 drawings on twos. Getting to 12 overall would mean lifting A and G and C too, that's a separate order if you want it.
+- And F is still a medium shot, no full body, the hat needs the room above his head.
+
+---
+
 # Ozzie Transformation v3.1 — Frame Map (single source of truth)
 
 288f @ 24fps, 12.0s, 1280x1280. All 2D, approved grid way. No Blender, no rig, no piece moves, no static hold longer than 12f. v3.1 = v3 + more dps on B and F (owner direction 2026-11-13 00:13 CT). v3 stands approved (❤️); this is a new improvement, not a redo.
