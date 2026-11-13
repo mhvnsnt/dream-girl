@@ -53,14 +53,21 @@ bash tools/live-view/tunnel/stop-tunnel.sh   # stop the tunnel
   itself has no password (`SecurityTypes None`). Anyone with the URL can
   open the noVNC page and see/control the live desktop. Do NOT share the
   URL publicly. (Same tradeoff as a trycloudflare quick tunnel.)
-- **THE DOMAIN ROTATES.** The free/nokey subdomain is ephemeral — one went
-  stale within ~2–4 minutes of registration (the edge starts answering
-  `502 "no tunnel"` for the old name). If the link stops working, re-run
-  `start-tunnel.sh` — it kills the old tunnel and prints a NEW URL.
-- **A stable, non-rotating domain needs a localhost.run account + SSH key:**
-  custom subdomains are rejected for the `nokey` user ("SSH key is required
-  for custom domains… reconnect as plan@localhost.run"). That is an
-  owner step (create the account, add the key) — not done here.
+- **THE DOMAIN ROTATES — fast.** The free/nokey subdomain is ephemeral.
+  Measured lifetimes (2026-11-12): ~1 min, ~2–4 min, ~5 min. When it goes
+  stale the edge answers `502 "no tunnel"` for the old name even though the
+  tunnel ssh is still up. `start-tunnel.sh` now curls the saved URL and
+  restarts the tunnel for a NEW URL when it is stale — but a link that
+  lives 1–5 minutes is not a reliable live window. **The real fix is a
+  stable domain (see below).**
+- **A stable, longer-lasting domain needs a localhost.run account + SSH key
+  (FREE, "forever-free" plan — owner step):** custom subdomains are
+  rejected for the `nokey` user ("SSH key is required for custom
+  domains… reconnect as plan@localhost.run"). The server itself says:
+  "create an account and add your key for a longer lasting domain name.
+  see https://localhost.run/docs/forever-free/". That is an owner step
+  (create the account, add the key, reconnect as `plan@localhost.run`) —
+  not done here. No payment is involved in the forever-free plan.
 
 ### Dead routes (do not retry without a new sandbox / account)
 
@@ -80,6 +87,16 @@ bash tools/live-view/tunnel/stop-tunnel.sh   # stop the tunnel
 - **serveo.net — DEAD.** The proxy allows CONNECT to serveo.net:22, but
   the SSH server sends NO banner (0 bytes, connection closed) — the ssh
   attempt fails with "Connection timed out during banner exchange".
+- **bore (open source, Rust) — CONNECTED ONCE, then FLAKY.** bore has no
+  proxy support, so a TCP relay is used (`tunnel/proxy-relay.py`: listens
+  on 127.0.0.1:7835, forwards through the egress proxy to bore.pub:7835;
+  bore 0.5.0 hardcodes port 7835 in `--to`, so the relay must sit on
+  7835). First run connected and got remote port 53264
+  (`bore local 6080 --to 127.0.0.1`). Two later runs failed: the relay's
+  CONNECT to bore.pub:7835 timed out and bore timed out waiting for the
+  initial message. bore.pub is unreliable through this egress proxy.
+  The relay script is staged for reuse; the bore binary itself is NOT in
+  the repo (download from github.com/ekzhang/bore releases).
 - **localtunnel (npx) — TRIED, hangs silently** (killed after ~4 min).
 - **Tailscale — NOT connected**, and this VM's Tailscale client accepts
   NO incoming connections.
