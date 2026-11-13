@@ -1,0 +1,11 @@
+description=Dream Girl 1280x1280 24 fps
+frame_rate_num=24
+frame_rate_den=1
+width=1280
+height=1280
+progressive=1
+sample_aspect_num=1
+sample_aspect_den=1
+display_aspect_num=1
+display_aspect_den=1
+colorspace=709

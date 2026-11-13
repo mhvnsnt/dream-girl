@@ -1,0 +1,40 @@
+{
+  "version": "3.0.0",
+  "aspectRatio": 0.7221428571428572,
+  "fps": 24,
+  "defaultBoardTiming": 2000,
+  "boards": [
+    {
+      "uid": "P006A",
+      "url": "board-1-P006A.png",
+      "newShot": true,
+      "lastEdited": 1794548646489,
+      "number": 1,
+      "shot": "1A",
+      "time": 0,
+      "action": "Boochie: finger rises f1-96, grin builds f97-240, tilt + brow snap f241-360. Scheming grin full.",
+      "notes": "Konte P-006 has NO sword; the katana is a future action beat (sheet Samurai-Flash pose), not forced into this cut.",
+      "layers": {
+        "fill": {
+          "url": "board-1-P006A-fill.png"
+        }
+      }
+    },
+    {
+      "uid": "P007A",
+      "url": "board-2-P007A.png",
+      "newShot": true,
+      "lastEdited": 1794548646489,
+      "number": 2,
+      "shot": "2A",
+      "time": 2000,
+      "action": "Terico: vinyl lifts f1-144, smile warms f145-288, tilt + glint f289-360.",
+      "notes": "P-007 board panel has NO vinyl; the douga adds the vinyl lift per konte.",
+      "layers": {
+        "fill": {
+          "url": "board-2-P007A-fill.png"
+        }
+      }
+    }
+  ]
+}
