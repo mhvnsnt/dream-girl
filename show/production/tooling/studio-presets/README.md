@@ -60,6 +60,22 @@ Authorizer only) stays OPEN.
 - Reference chain home (owner's 20-DSP doc):
   `show/production/tooling/music-wave/VOCAL-CHAIN-DIGITAL-FAIRY-YAMEII-DEKO-20DSP.md`.
 
+## STANDING RULE — the data decides the voice, never the label
+A voice's gender/range is decided by MEASURED pitch data, never by the
+voicebank's label or the synthesizer's default. A Vocaloid/synth voicebank
+labeled female can still produce male voices — the data decides, and the
+data lives in the preset description.
+- The mistake this fixes: the LIEE vocal was assumed female because the
+  voicebank is labeled female-presenting. The owner heard male, the
+  measurement proved tenor (EN F3–F#4, median C4, tessitura A#3–E4),
+  and the assumption is now dead. Never assume again.
+- Every singer preset carries its measured range in its description/
+  metadata (right next to the voice itself) so anything reading the preset
+  understands what it is working with BY DATA.
+- New singer, new measurement: YIN pitch tracking on the raw vocal stem,
+  same method as the VOCAL-RANGE report (`~/workspace/_dg-vocal-range-20261113/VOCAL-RANGE.md`).
+  No range claim without a measurement.
+
 ## Provenance
 - Built from: theme song v1 (branch `music/theme-song-v1`, commit 7dc5162)
   + v2 vocal (branch `music/theme-song-v2-vocal`, HEAD ab0d53e) + v2.1/v2.2

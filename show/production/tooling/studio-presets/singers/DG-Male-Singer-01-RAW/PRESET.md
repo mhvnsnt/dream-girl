@@ -1,6 +1,25 @@
 # DG-Male-Singer-01-RAW — Dream Girl Male Singer 1 (dry voice, NO plugins, NO effects)
 Status: READY — rendered and proven (see PROOF below). Owner order 2026-11-13 ~21:17 CT.
 
+## Preset metadata — what this voice IS (by measured data, not by label)
+- Voicebank: DiffSinger LIEE Immortal Idol MM 2.8 (JubiLIEE 2025). The bank's
+  label is "female-presenting" — the label is NOT what this voice is. The
+  data below is.
+- Classification (MEASURED): TENOR — low tenor, baritone warmth at the bottom.
+- EN (measured, YIN pitch tracking on the raw vocal stem): range F3–F#4
+  (174–378 Hz); median C4 (268 Hz); tessitura A#3–E4 (236–325 Hz);
+  41.5% below C4 / 58.4% C4–C5 / ~0% above C5; most-sung E4, C#4, C4, B3,
+  A#3; median spectral centroid 2210 Hz.
+- JP (measured): same tenor family; median D#4 on the loudest frames;
+  darker tone (centroid ~1750 Hz vs EN 2210 Hz) — that is why JP sounds
+  more masculine, not lower pitch.
+- Composed melody (what was written): F3–F4, median C4.
+- Full report: `~/workspace/_dg-vocal-range-20261113/VOCAL-RANGE.md`
+  (also see the VOCAL RANGE section at the end of this file).
+- Standing rule: a voice's gender/range is decided by MEASURED pitch data,
+  never by the voicebank's label or the synthesizer's default. See the
+  library README.
+
 ## What this is
 The RAW voice of Dream Girl Male Singer 1: the vocal exactly as the synthesizer
 rendered it — dry, no shaping, no EQ, no compression, no delay, no reverb, no
