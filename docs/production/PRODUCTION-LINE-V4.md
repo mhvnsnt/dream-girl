@@ -53,6 +53,23 @@ Model scenes — how the rungs stack: Quezada point + head tilt = hand take (poi
 
 **FOURTH-WALL BREAK — a universe-language effect (owner direction 2026-11-14 ~11:28 CT):** the owner sent four videos from a channel (creator "Andy") whose 3D anime characters in Blender feel alive — like they have thoughts and minds, trying to escape Blender / jump out of the computer — and says we have to reach that channel's level. OUR version is different: our characters are NOT escaping Blender. Instead, SOMETIMES they feel like they're breaking out of the FOURTH WALL of the manga/anime — that effect, only sometimes, to give it that feel. Recorded here as a universe-language effect in the same family as the V1–V3 dips: deliberate, marked, occasional, never the default. DIFFERENCE FROM A DIP: a V1–V3 dip is a deliberate quality drop for dramatic effect; a fourth-wall break is a deliberate universe-language moment produced AT V4+ QUALITY — the character pushing against / stepping out of the manga page / anime frame, drawn and composited at the V4 bar, gated on its own rung. The line must be able to produce a fourth-wall-break moment at V4+ quality when the story calls for it. Technique study: a browser study of the Andy channel is running; its findings will be forwarded and folded into this section (technique, not just the effect name) when they arrive — nothing about the channel's method is claimed here until the study reports.
 
+## 0.7. TIER MIX — LOCKED (owner order 2026-11-14 ~11:39 CT)
+
+- V4/V5/V6 = 80–90% of runtime. V1/V2/V3 = 10–20% TOTAL, only where the konte marks a transition or a universe-language moment. Floor = Quezada head-tilt-and-point + Ozzie ooze-mouth (slight movement that looks real).
+- Inventory band math (EP01 scene-production lane, PHASE-0-INVENTORY.md): intro (90s) + ink cuts 207/308 (30s) = 120s = 18.2% V1–V3, 81.8% V4+ — inside the band. CUT 106 reads V4 (real hand turns the page on twos); if the owner rules it V3, the band goes to 20.9% — his call.
+
+## 0.8. STUDIO ORANGE LAYERING (owner order 2026-11-14 ~11:39 CT)
+
+- Every scene is built in separate layers — background plate on its own, character drawings on their own, effects on their own layer — then stacked and composited at the end (satsuei). This is the Studio Orange method the owner named.
+- The line design must have background / character / effects as separate departments with a compositing stage (§3); the test cut must prove the layering (each layer filed separately, the composite built from the layers, never baked together).
+
+## 0.9. 48+ DRAWINGS PER SECOND (owner order 2026-11-14 ~11:39 CT)
+
+- The storyboard does NOT get us there — it is the plan, not the drawings. Target: 48+ drawings per second; FPS follows drawings (48fps on ones).
+- Scale, faced honestly: an 11-minute Part 1 = 660 seconds, so 48 dps = ~31,680 drawings per part (~2,640 grids of 12). The episode's konte drawings total 6,192 — the 48-dps budget is ~5× the konte count (PHASE-0-INVENTORY.md states both numbers per cut).
+- Honest tension with §0: the dual-count rule says a 24fps master caps unique drawings/sec at 24. 48 unique drawings/sec requires a 48fps master. The 001R proof (§6B) is where this gets settled: if a 48fps master + 48 unique drawings/sec cannot be done on the line, the lane reports EXACTLY what is missing — the doc does not pretend the 24fps master already delivers 48 unique/sec.
+- §5's throughput math is the V5-profile plan; the 48+ target prices at ~31,680 drawings/part — the staffing plan for 48+ is owed from the 001R proof's measured throughput, not asserted here.
+
 ## 1. THE BAR — WHAT V5/V6 ACTUALLY MEASURES (research)
 
 | Title | Overall rank | Why (measured) |
@@ -75,6 +92,11 @@ Model scenes — how the rungs stack: Quezada point + head tilt = hand take (poi
 - **Camera:** V5 = storyboarded camera grammar (centre-framed action, camera bump in the direction of each strike, slow push-ins and long holds trusted to carry quiet scenes). V6 = camera as character language, 3D-camera majority in action.
 - **Consistency (the gate that decides V5 vs V6):** V5 = no cut in an episode drops below V4. V6 = no cut drops below V5 AND at least one axis exceeds the ceiling sustained. The line's V-rank is its worst shipped cut, not its best.
 - **Cost honesty:** V6 at V5 cost/schedule without naming what is cut is a wish, not a plan. The audit prices V5 and V6 separately (§5).
+
+## 1.1. THE FIVE-SHOW BAR (owner order 2026-11-14 ~11:39 CT — RESEARCH RUNNING)
+
+- The show's quality bar is BETTER THAN Dragon Ball Z, Yu Yu Hakusho, Fullmetal Alchemist, Black Clover, and Bleach. A research lane is measuring all five honestly (drawings per second, fps, compositing, secondary motion, background detail/density, camera) — findings fold into this section when they return.
+- Dark pole: Uzumaki / Junji Ito level. The same research covers the studio behind the Uzumaki anime and how they get that look.
 
 ## 2. WHERE THE LINE STANDS — AUDIT SUMMARY (audit §2–§3, §6)
 
@@ -190,21 +212,25 @@ Real TV buys density with holds, bank material, and modulation — not by drawin
 - **V4 line staffing: 3 parallel lanes minimum for one part/week** (one drawing lane, one secondary/FX lane, one compositing + QC lane), with a fourth lane for cleanup/shiage as volume grows. This is a planning figure: it assumes the modulated profile (§5.2), not the flat 42, and it will be corrected once the test cut measures secondary-layer throughput. Sustained pace sits closer to the conservative column; the yield falls further if face-hold is not fixed (audit R4).
 - **Pricing V5 vs V6 separately (research §9.7):** V5 sustained is the line's target at the staffing above. V6 (sustained ~15 dps avg or Infinity Castle-grade compositing/camera) costs more — more lanes, more time per cut, or narrower scope per episode — and the design doc does not promise V6 at V5 staffing. What costs what is measured by the test cut and priced in the line's first production plan, not asserted here.
 
-## 6. THE V4 TEST CUT — PROOF SPEC (build lane executes this)
+## 6. THE PROOF — TWO PARTS (revised per owner order 2026-11-14 ~11:39 CT)
 
-**Purpose:** prove the line can hit V4 in every phase on real show material — or say exactly which piece is missing and what the route is. No hand-patching, no faking, no re-labelling a lower tier as V4.
+**Purpose:** prove the line can hit V4+ in every phase on real show material — or say exactly which piece is missing and what the route is. No hand-patching, no faking, no re-labelling a lower tier as V4.
 
-- **Material — LADDER REEL (revised per owner orders 2026-11-14 ~10:23 + ~10:25 CT):** a short reel, ~15–20s total, 5 beats, each ~3–4s (dip ~2–3s), built from the existing CUT101 board + Ozzie transformation material (pre-production is real, not invented):
-  1. **V3 — standing talking** (~3s, Quezada or Tammy, whoever's likeness is most locked): talking, NO other movement. Labelled RUNG V3.
-  2. **V3+ — talking + hair in the wind** (~3s): same character talking, hair/dreads moving in wind as its own layer, looking kind of real. Labelled RUNG V3+.
-  3. **V4 — Quezada point + head tilt** (~3–4s): slight hand movement (the point) + head tilt + expression actually changing. Labelled RUNG V4.
-  4. **V4 — Ozzie mouth opening with black ooze** (~3–4s): mouth opens, ooze pours, mouth closes — one real movement, no fighting, no big talking. Labelled RUNG V4.
-  5. **UNIVERSE-LANGUAGE MOMENT — deliberate, marked** (~2–3s): one of two forms, lane picks one and names it on the timing chart AND in the gate report with the reason named — (a) V1–V3 DIP: mid-scene, the world slows down into frames / turns into anime pages / goes choppier flipbook-style, for dramatic effect; or (b) FOURTH-WALL BREAK: the character pushes against / steps out of the manga page / anime frame, produced at V4+ quality (§0.6). Done on purpose, never by accident. This beat proves the governing rule (§0.6): the universe-language moment is a choice, not a failure.
-  The reel is V4+ by default (beats 3–4 carry the default); beats 1–2 are ladder demonstrations labelled with their rung; beat 5 is the marked dip. The 48fps element: author the V4 beats' slight movement on ones (the honest reading of "48fps slight movement", §0.5) AND produce a literal 48fps-master version of one V4 beat as an experiment ONLY if the pipeline supports a 48fps master; flag in the gate report what each version took and the delivery question (24fps master vs 48fps moments) — do not silently drop it and do not fake it with interpolation.
-- **Bar (all must be measured, not claimed):** V4 beats — slight movement authored on ones; layer-summed ≥42 per V4-beat second (body + secondary + FX, dual-count §0); V3 beat — talking reads real with no other movement; V3+ beat — hair layer present with its own cadence (follow-through, settle after the action). Secondary-motion layer present in beats 2–4 with its own cadence; cleanup/shiage pass run (or fallback documented per §4.2); composited over the dark-room BG plate (bg-room-v2, the guardian/mirror room) with multiplane + grade + FX layer through the §4.1 template; timing chart + layout filed before production; safety PASS on the deliverable encode; timing checker + delivery_gate.py outputs attached. Each beat gated on ITS rung; the universe-language moment gated on being deliberate and marked (and on V4+ quality if it is a fourth-wall break).
-- **Audio:** no voice exists (0 of 8 refs held). The test cut carries the CUT101 V2 room-tone/sfx bed as a TEMP BED, labelled TEMP in the gate report — never passed off as final audio. Voice is the voice-weights lane's delivery, not this cut's.
-- **Gates:** own-eyes gate (boundary + midpoint reads), safety pass, timing checker output, tier named honestly with weakest phase. If any phase cannot hit V4, the lane reports EXACTLY which piece is missing and the route to it — the cut is staged at the tier it honestly hits, never labelled V4 unless it measures V4.
-- **Staging:** branch `tools/production-line-v4`, path `episodes/ep01/cut101-v4-proof/` (or the beat's own cut folder), with gate report + timing chart + layout + frame map. NO MERGE.
+### 6A. TOOLING PROOF — THE LADDER REEL (nearly complete; successor finishes + stages it)
+- **Status at handover:** L1 own-eyes gated (comp_0010.png — Tammy head over diary-pink room reads well; tight CU, faint card-edge halo, hairback seam at x~1330 are noted, not blocking); L5 fourth-wall-break test render 42/60 frames done when the lane died; Natron proof PASS; timing checker + delivery_gate + Tahoma2D shiage + gate report + staging still owed. Template bug to fix: L1 rebuild failed rc=1 (`CompositorNodeComposite undefined` — diagnose the compositor-tree init in v4_comp_template.py; the guided_tweening addon GPU error is unrelated noise).
+- **Material:** the 5-beat ladder reel as specified before (V3 talking → V3+ hair in wind → V4 Quezada point + head tilt → V4 Ozzie ooze mouth → universe-language moment, form (b) fourth-wall break picked). Beats 1–2 are ladder demonstrations labelled with their rung; beat 5 is the marked fourth-wall break at V4+ quality.
+- **Bar:** as before — V4 beats on ones, layer-summed ≥42 per V4-beat second (dual-count §0); each beat gated on ITS rung; universe-language moment gated on being deliberate and marked (and on V4+ quality — it is a fourth-wall break).
+- **Staging:** branch `tools/production-line-v4`, path `episodes/ep01/ladder-reel/` (LAYOUT.md + TIMING-CHART.md already there in the worktree), with gate report + timing checker + delivery_gate.py outputs. NO MERGE.
+- **Why finish it:** the reel is the tooling proof — the compositing template, timing checker, and delivery gate are unproven until it lands. The 001R proof (6B) is built on the proven line, not in parallel with an unproven one.
+
+### 6B. FIRST REAL SCENE — CUT 001R (the test cut, per owner order 2026-11-14 ~11:39 CT)
+- **The test cut is now the first real scene, not a throwaway test:** prove the line on the first unproduced episode-body scene in story order (e-konte storyboard v1), built the full layered way (Studio Orange layering, §0.8).
+- **Cut:** CUT 001R — Tammy. Layout + BG plates DONE and verified own-eyes by the EP01 scene-production lane (`~/workspace/_ep01-scene-production-20261114/layouts/CUT-001R-LAYOUT.md`; BG+BOOK 2304×1296; gate frames f61 gaze-arrival, f96 end pose; flag: galaxy stars not visible in preview — check full-res BG or add as light layer at composite). That lane owns 001R layout/BG; THIS lane owns the 001R douga+composite proof. Coordinate via checkpoints; nothing built twice. Do NOT build 001R douga until the 6A tooling proof lands.
+- **Existing material warning:** cut001r-v1 + cut001r-v2 puppet cuts exist in the clone (4s/96f mp4s, Blender 5.2 EEVEE 2.5D cutout-puppet from approved tammy-figure-fullbody-v1 pieces — NOT 48 newly inked genga/douga drawings). v2 has a KNOWN DEFECT: open eyes at f80 (the blink does not close). NEITHER version has an owner verdict. The proof must fix the f80 blink, not inherit it — and must not present v1/v2 as the finished cut.
+- **Bar:** V4+ by default (tier mix §0.7); 48+ dps question settled here (§0.9) — if a 48fps master + 48 unique drawings/sec cannot be done on the line, report EXACTLY what is missing and stage at the tier it honestly hits, never labelled V4 unless it measures V4.
+- **Audio:** no voice exists (0 of 8 refs held). TEMP BED only, labelled TEMP. Voice is the voice-weights lane's delivery, not this cut's.
+- **Gates:** own-eyes gate (boundary + midpoint reads), safety PASS on the deliverable encode, timing checker output, tier named honestly with weakest phase.
+- **Staging:** branch `tools/production-line-v4`, path `episodes/ep01/cut001r-proof/` (or the cut's own folder), with gate report + timing chart + layout + frame map. NO MERGE.
 
 ## 7. DELIVERY SPEC — EPISODE MASTER (decided here, first enforced by the test cut)
 - **Episode master:** 1920×1080, 24 fps, H.264 video + AAC audio (48 kHz stereo), sRGB / Rec.709 colour.
