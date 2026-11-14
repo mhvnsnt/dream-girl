@@ -436,11 +436,14 @@ def _hand(im, spec, end, prev, scale=1.0):
     tapered_limb(d, [tb, tt], 0.06 * hh * scale, 0.04 * hh * scale, skin)
     _n()
 
-def v4_hands(im, spec):
-    """Near hand full detail; far hand smaller and simpler (darker)."""
+def v4_hands(im, spec, skip_near=False):
+    """Near hand full detail; far hand smaller and simpler (darker).
+    skip_near: leave the near hand off (the pack's pointing poster draws
+    v4_point_hand there instead)."""
     pose = spec["pose"]
-    near = _arm_pts(spec, 1, pose)
-    _hand(im, spec, near[-1], near[-2], 1.0)
+    if not skip_near:
+        near = _arm_pts(spec, 1, pose)
+        _hand(im, spec, near[-1], near[-2], 1.0)
     far = _arm_pts(spec, -1, pose)
     d = ImageDraw.Draw(im, "RGBA")
     hh = spec["Hf"] / 7.0
@@ -631,7 +634,7 @@ def v4_folds(im, spec):
         _n()
 
 # ---------------- the V4 detail pass (all passes, in order) ----------------
-def v4_detail_pass(im, spec):
+def v4_detail_pass(im, spec, skip_near_hand=False):
     """Run every V4 pass on top of a finished V3 figure. Returns the
     number of detail elements added (the V4 layer count for this figure)."""
     LAYERS[0] = 0
@@ -639,18 +642,18 @@ def v4_detail_pass(im, spec):
     v4_rim_light(im, spec)
     v4_outline_weight(im, spec)
     v4_face_detail(im, spec)
-    v4_hands(im, spec)
+    v4_hands(im, spec, skip_near=skip_near_hand)
     v4_feet(im, spec)
     v4_hair_detail(im, spec)
     v4_folds(im, spec)
     return LAYERS[0]
 
-def v4_figure(im, spec):
+def v4_figure(im, spec, skip_near_hand=False):
     """One V4 figure: V3 mannequin + all V4 detail passes. Returns the
     V4 layer count for this figure."""
     figure(im, spec)
     front_hair_and_face(im, spec)
-    return v4_detail_pass(im, spec)
+    return v4_detail_pass(im, spec, skip_near_hand=skip_near_hand)
 
 # ---------------- V4 specs (V3 canon + the owner corrections) ----------------
 # Quezada: PALE skin (208, 172, 140) — the V3 (132, 88, 60) was too dark.
