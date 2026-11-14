@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "soundFile": "/home/hatch/workspace/_anime-rig-pullin-20261114/proofs/dialogue-talk-warn-shot1.wav",
+    "duration": 10.02
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.02, "value": "X" },
+    { "start": 0.02, "end": 0.10, "value": "B" },
+    { "start": 0.10, "end": 0.58, "value": "A" },
+    { "start": 0.58, "end": 1.58, "value": "B" },
+    { "start": 1.58, "end": 1.91, "value": "X" },
+    { "start": 1.91, "end": 2.13, "value": "B" },
+    { "start": 2.13, "end": 2.34, "value": "F" },
+    { "start": 2.34, "end": 2.41, "value": "E" },
+    { "start": 2.41, "end": 2.48, "value": "F" },
+    { "start": 2.48, "end": 2.76, "value": "B" },
+    { "start": 2.76, "end": 5.66, "value": "X" },
+    { "start": 5.66, "end": 6.00, "value": "B" },
+    { "start": 6.00, "end": 6.28, "value": "E" },
+    { "start": 6.28, "end": 6.49, "value": "F" },
+    { "start": 6.49, "end": 6.80, "value": "X" },
+    { "start": 6.80, "end": 7.26, "value": "B" },
+    { "start": 7.26, "end": 7.61, "value": "X" },
+    { "start": 7.61, "end": 8.57, "value": "B" },
+    { "start": 8.57, "end": 8.75, "value": "X" },
+    { "start": 8.75, "end": 9.62, "value": "B" },
+    { "start": 9.62, "end": 10.02, "value": "X" }
+  ]
+}

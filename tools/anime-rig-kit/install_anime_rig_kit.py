@@ -54,7 +54,6 @@ ADDON_ZIPS = [
     "cat3-slight-movement/wiggle-bones/add-on-wiggle-bones-v1.1.2.zip",
     "cat3-slight-movement/jiggle-physics/add-on-jiggle-physics-v4.5.3.zip",
     "cat3-slight-movement/ext/exea-jiggle-v1.1.0.zip",
-    "cat3-slight-movement/animaide/animaide-v1.0.39.zip",
     "cat3-slight-movement/easeit/add-on-easeit-v2.0.3.zip",
     "cat3-slight-movement/anim-auto-offset/add-on-anim-auto-offset-v1.5.0.zip",
     "cat3-slight-movement/ext/editable-motion-paths-v2.0.5.zip",
@@ -67,13 +66,14 @@ ADDON_ZIPS = [
 
 # Known-risk items: attempted anyway, failures expected on some Blender
 # versions. See PULLIN-CATALOG.md for what to do when one fails.
+# REMOVED 2026-11-14: AnimAide 1.0.39 — PROVED FAILED on Blender 5.2.4 (P15):
+# the folder name animaide-1_0_39 has dashes, so it cannot import as a Python
+# module. Dropped from the kit; EaseIt + Animation Auto Offset cover the job.
 KNOWN_RISKS = {
-    "cat3-slight-movement/animaide/animaide-v1.0.39.zip":
-        "bl_info targets Blender 2.93; may refuse to load on 5.2. If it "
-        "fails, drop it — EaseIt + Animation Auto Offset cover the job.",
     "cat4-character-creation/charmorph/CharMorph-v0.4.0-3.zip":
-        "declares Blender 4.4 only; 5.x unverified. If it errors, fall back "
-        "to MPFB2, do not hand-patch.",
+        "declares Blender 4.4 only; PROVED to install+enable on 5.2.4 (P4). "
+        "Full character creation from its bases not yet tested — fall back "
+        "to MPFB2 if creation fails, do not hand-patch.",
     "cat3-slight-movement/dynamic-skinning/add-on-dynamic-skinning-v0.1.2.zip":
         "preview-only: no bake yet. Installs fine; do not build a "
         "deliverable on it.",

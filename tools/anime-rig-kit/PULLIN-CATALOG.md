@@ -1,357 +1,192 @@
 # PULLIN-CATALOG — Anime Rig + Animation Tool Pull-In
 
-- **Pulled:** 2026-11-14 (owner order ~10:30 CT, verbatim: "go pull in all the
-  top stuff like all the industry standard stuff... to help you build anime
-  character rigs in Blender 2D and 3D... 2D and then our 3D rigs that look 2D...
-  pull in like actual stuff... or like top things you can find or like anything
-  helpful that's out there you can pull in and wire in").
-- **Target:** Blender **5.2.4 LTS**. Every compatibility claim was read from the
-  file actually downloaded (manifest / `bl_info`), not from a web page.
-- **Method:** two lanes pulled in parallel into the same workdir and
-  independently verified each other's files (hashes, manifests, licences).
-  This lane re-verified **31 sha256 hashes** against the lanes' records —
-  all matched, including the Rigby2D AppImage against the publisher's
-  SHA256SUMS file — plus `bl_info`/manifest reads and `py_compile` on the
-  add-ons. Where the lanes disagreed, this lane re-checked the downloaded
-  file; corrections are in § Corrections.
-- **Verification limit (honest): NO Blender was run.** No Blender binary
-  exists on the pull-in VM and RAM is tight. Verification is static only:
-  zip/tar integrity, `bl_info`, `blender_manifest.toml`, LICENSE files,
-  `py_compile`, publisher digests. **Live install + proof on Blender 5.2.4
-  is owed** — see § Proof queue. Nothing here is production-trusted until
-  its proof passes on a real Dream Girl character.
-- **Cost: $0.** No purchase list, no card, no paid account. Licence never
-  gated a pull-in; licence + source are logged honestly per item
-  (see `LICENSES.md`).
-- **Staged:** branch `tools/anime-rig-pullin`, no merge. Files ≤50 MB are in
-  this folder; larger files are on the GitHub Release
-  `anime-rig-kit-20261114` (see § Release contents). Per-file sha256:
-  `SHA256SUMS` in this folder.
-- **Per-category records:** each `cat*/MANIFEST.md` (first lane) and
-  `cat*/TOOL-NOTES.md` (second lane) are kept in place — the full trail.
+Owner order 2026-11-14 ~10:30 CT: pull in the top free industry-standard tools/systems for building anime characters and animating them in Blender 2D and 3D, and WIRE THEM IN — a pull-in counts only when PROVEN working on our material. Free first, licence never gates (source + licence logged honestly next to each item), no purchase list, no card, ever.
 
-## Cat 1 — 2D anime rigging / animation
+- **Target:** Blender 5.2.4 LTS. Proofs run `xvfb-run -a env -u PYTHONPATH <blender> -b --factory-startup --python <proof>`. EEVEE renders under software GL are SLOW (~5–11 min per 320px character render) — proofs run one Blender at a time.
+- **Install rule (learned in proofs, 2026-11-14):** Extension zips (contain `blender_manifest.toml`) install via `bpy.ops.extensions.package_install_files(filepath=..., repo='user_default')` — the repo argument is REQUIRED under `--factory-startup` ("Repository not set" without it). Manifest-only extensions have NO `bl_info`, so the legacy `addon_utils.modules()` scan never lists them — enable by manifest id, check via `preferences.addons` / the extension's own operators. Legacy add-on zips install via `addon_install`. Never install the same add-on as BOTH legacy and extension (double-install unregister cascade). Shared helper: `proofs/install_helper.py`.
+- **Branch:** `tools/anime-rig-pullin` — NO MERGE (owner's call). Oversize assets go to a GitHub Release with a manifest + download script in the branch (100 MB git blob limit).
+- **Proof scripts + renders:** `proofs/` in this lane's workdir (`~/workspace/_anime-rig-pullin-20261114/`). Every proof result below was read own-eyes where a render exists.
 
-Lanes served: guys-rigs-recut, tammy-rig-v4-fix, cast-basebodies (2D puppet
-rigs), all douga/inbetween lanes.
+## 0. The Kensyouen_Y bar — what "alive" actually is (research 2026-11-14)
 
-| Tool | Version | Source | Licence | Size | Staged as |
-|---|---|---|---|---|---|
-| COA Tools 2 (Aodaruma fork — the maintained line) | v2.3.0, 2026-06-23 | github.com/Aodaruma/coa_tools2 | GPL-3.0-or-later | 213,171 B + exporters (Krita 3,516; GIMP 8,222; Photoshop 8,970; Godot 6,166) | `cat1-2d-rig/coa-tools2/` |
-| Rigby2D (2D skeletal editor, Spine alternative) | v0.5.1, 2026-11-11 | github.com/jaisurya-dev-art/rigby2d | Apache-2.0 | 96,979,448 B AppImage | Release asset |
-| Bluik (Krita→Blender OCA pipeline) | 0.7.1, commit eac2faed | codeberg.org/OCA/Bluik_Krita-2-Blender-2-GameEngine | GPL-3.0 | 10,725,143 B tarball | `cat1-2d-rig/bluik-main.tar.gz` |
-| SakugaGP — 7 Grease Pencil add-ons (Manager, Camera, Exporter, ExtraTools, Extras, BrushSizes, Stamps) | 5.0 builds, 2026-07-21 | github.com/spikysaurus/SakugaGP | GPL-3.0 | 2,893–5,978 B each | `cat1-2d-rig/sakugagp/` |
-| GP Tween (GP inbetweening via Geometry Nodes) | v2.4.0 | extensions.blender.org/add-ons/gp-tween | GPL-3.0-or-later | 169,988 B | `cat1-2d-rig/gp-tween/` — **FLAGGED, see below** |
-| Grease Pencil Tools (Box Deform, Rotate Canvas, Timeline Scrub) | v2.3.1, 2026-10-24 | extensions.blender.org/add-ons/grease-pencil-tools | GPL-3.0-or-later | 52,610 B | `cat1-2d-rig/grease-pencil-tools/` |
-| Rhubarb Lip Sync (CLI phoneme engine) | v1.14.0, 2025-04-03 | github.com/DanielSWolf/rhubarb-lip-sync | MIT | 87,225,003 B | Release asset |
-| Rhubarb Lipsync NG (Blender add-on, drives GP mouth Time Offset / shape keys) | v1.8.2, 2026-11-11 | github.com/Premik/blender_rhubarb_lipsync_ng | MIT | 71,247,160 B | Release asset |
-| Grease Pencil (built-in) | Blender 5.2.4 | ships with Blender | GPL | — | `cat1-2d-rig/GREASE-PENCIL-SETUP.md` (guide, grounded in Blender 5.2 manual) |
-| Rigify (built-in; 3D only — NOT a 2D puppet rigger) | Blender 5.2.4 | ships with Blender | GPL | — | noted in TOOL-NOTES.md; enable in Preferences |
-| Import Images as Planes (built-in) | Blender 5.2.4 | ships with Blender | GPL | — | noted in TOOL-NOTES.md |
+CORRECTION: there is NO creator called "Andy". All four videos are by Japanese artist **Kensyouen_Y** (X @kensyouen_Y), YouTube channel **"(ｲﾄｳ / Ito)"** / たたかう伊藤, 390K subs. Characters: **Myuu** (pink, twin braids) and **Kaya** (green/yellow hair). Full report: `~/workspace/research_notes/andy-channel-ai-blender-alive-characters-20261114-1731/report.md`.
 
-Notes:
-- **COA Tools 2 is the top pick for the 2D puppet rig.** Import layered
-  Krita/PSD art as pieces, auto-mesh, bone rig with IK, sprite swapping for
-  mouth/eye libraries, JSON export. Manifest min Blender 4.2.0, `bl_info`
-  (5,0,0), README says tested 5.1 — **5.2.4 is NOT explicitly stated; proof
-  needed.** The original `ndee85/coa_tools` (2019) is superseded; the
-  `iapetos45` fork is dead (2022). Use the Aodaruma fork.
-- **Rhubarb Lipsync NG is the lowest-risk item here:** the author's own test
-  table lists Blender 5.2.0 LTS passing (67 passed, 0 failed). It bundles an
-  old Rhubarb binary (2022); point it at the standalone 1.14.0 binary for
-  new work. The same add-on is sold on Superhive for $12 — do not buy it;
-  the GitHub release is the same add-on, free.
-- **GP Tween — OWNER-RULE FLAG.** It interpolates between keyframes. The
-  owner's standing rule (2026-11-11) bans ghostly AI frame interpolation
-  and orders clean solid drawings moving on a tween curve instead. GP Tween
-  interpolates **vector** Grease Pencil strokes (geometrically clean, not a
-  pixel smear) — but it is still interpolation, not hand-placed drawings.
-  **Do not treat it as compliant by default and do not ship its output as
-  finished inbetweens.** Proof: run it on a real cut (e.g. Quezada head
-  tilt), own-eyes check every generated inbetween for warp/smear; the owner
-  judges. Until then it is a pre-viz/blocking aid only.
-- **Already covered, not re-downloaded:** Tahoma2D 1.6.3 + Krita 6.0.4 are
-  pinned in the repo's `setup_toolchain.sh` / `tools/setup_toolchain.sh`
-  (Tahoma2D latest release confirmed still v1.6.3); repo branches
-  `tools/tahoma2d` and `method/harmony-cutout` already exist. Harmony
-  itself is paid (Toon Boom) — the repo holds the method/toolchain docs,
-  not the software.
-- **Not pulled:** OpenToonz v1.8.0 (2026-06-19) — release ships macOS .pkg
-  and Windows .exe only, **no Linux binary** (Tahoma2D is the
-  Linux-carrying fork); DragonBones — evaluated, not applicable (game-engine
-  skeletal runtime, no Blender add-on or Blender I/O); original COA Tools
-  (superseded); scaredyfish `blender-rhubarb-lipsync` v3.0.2 (2021,
-  superseded by NG); Papagayo-NG (last release 2017, Windows-only binaries).
-  Paid, noted only: Spine 2D, Toon Boom Harmony, ToonSquid, Cartoon
-  Animator 5, Moho, LipKit, LipSync Studio ($9.99), Puppet Studio ($21),
-  Grease Pencil Into Mesh Animations ($2).
+- **No AI is credited anywhere in their pipeline.** Credited pipeline: model + morph animation in **Maya**, shading/rendering in **Blender (Eevee)**, textures in **Substance 3D Painter**. The "alive" effect is hand-keyframed acting (blinks, eye darts, blush, posing, reaction shots, two-character contrast), the Blender viewport itself as the stage, the character performing real Blender operations as animation (Edit Mode mesh editing, Shader-Node colour wheels as turntables, crashing Blender), simulated hair/cloth, Eevee NPR cel rendering, Blender in-jokes as plot.
+- **Free-first stack that reaches that level:** Blender 5.2 LTS + Rigify + shape keys (ARKit 52) + cloth + Eevee cel (Shader to RGB → ColorRamp) + Line Art + drivers/NLA + Wiggle Bones; Mixamo free (ML auto-rig + 2,000 clips); Rokoko Vision free single-cam; Plask free 15s/day; DeepMotion free tier non-commercial; KinemIQ free beta until **18 Nov 2026 (time-sensitive)**; CEB SAM 3D Body Loader add-on now 100% free (17 Oct 2026); HY-Motion 1.0 open-source text-to-motion + Motion Gen Blender add-on (heavy GPU); Retarget extension free on Blender Extensions; VRoid/VRM for background cast; Live Link Face free iOS + free GitHub receiver (`shun126/livelinkface_arkit_receiver` — no repo named "Applicator" exists) → 52 ARKit shape keys. (Cat6 done — see §7.)
+- **The show's fourth-wall application (NOT escaping Blender):** our characters sometimes break the FOURTH WALL of the manga/anime itself — once, with a distinct visual signal, then back to the story. The character notices the panel border / speech bubble / page, looks at the reader, steps across a panel edge, once, then the story resumes. Rare, signalled, in-universe. Never about the production, the audience, or the real world.
+- **HY-Motion source correction (quality loop run 84):** use the Tencent link https://github.com/Tencent-Hunyuan/HY-Motion-1.0 — NOT the fork (github.com/robustonian/HY-Motion-1.0) listed in the report's sources.
 
-## Cat 2 — 3D anime look (rigs that read as 2D)
+## 1. Category 1 — 2D anime rigging / animation in Blender
 
-Lanes served: quezada-rig-blender, quezada-stand-blender-v2,
-tammy-rig-v4-fix (3D rigs + look).
+Already wired in the repo (verified, not re-derived): **Tahoma2D** (branch `tools/tahoma2d`) and the **Harmony cutout method** (branch `method/harmony-cutout`; Harmony itself is paid — repo holds method/toolchain docs, not the software).
 
-| Tool | Version | Source | Licence | Size | Staged as |
-|---|---|---|---|---|---|
-| Paper Anime Render Helper | v2.5.0, 2026-08-06 | extensions.blender.org/add-ons/paperzhu-animehelper-extension | GPL-3.0-or-later | 2,459,367 B | `cat2-3d-anime-look/add-on-paperzhu-animehelper-extension-v2.5.0.zip` |
-| MMD Tools | v4.5.14 (extensions-platform build) | extensions.blender.org/add-ons/mmd-tools | GPL-3.0-or-later | 803,729 B | `cat2-3d-anime-look/add-on-mmd-tools-v4.5.14.zip` |
-| Mixamo Rig (community) | v1.2.3, 2026-10-29 | extensions.blender.org/add-ons/mixamo-rig | GPL-3.0-or-later | 181,634 B | `cat2-3d-anime-look/add-on-mixamo-rig-v1.2.3.zip` |
-| EL4CTEO blender-skills — `toon_setup.py` (scripted toon/cel + Line Art) | repo v1.3.1, 2026-11-13; skill v1.2.0 | github.com/EL4CTEO/blender-skills | MIT | 6,253,155 B zipball + extracted folder | `cat2-3d-anime-look/blender-stylized-npr-skill/` + `el4cteo-blender-skills/` |
-| Malt (free NPR render engine) | 1.0.0, 2026-03-29 | github.com/bnpr/Malt | MIT | Linux 13,111,906 B; Windows 9,756,437 B | `cat2-3d-anime-look/malt/` |
-| MochiToon (one-click comic toon) | 0.3.3, 2026-10-23 | github.com/kanaworksai-hue/mochitoon | GPL-3.0-or-later | 23,021 B | `cat2-3d-anime-look/mochitoon/` |
-| Painterly 2.5D (hand-painted look, incl. anime-cel medium) | 1.1.1, 2026-11-08 | github.com/kanaworksai-hue/painterly-25d | GPL-3.0-or-later | 56,967 B | `cat2-3d-anime-look/painterly-25d/` |
-| Senga Sketch (hand-inked manga pen) | 1.0.0, 2026-11-09 | github.com/kanaworksai-hue/senga-sketch | GPL-3.0-or-later + §7(b) attribution | 80,445 B | `cat2-3d-anime-look/senga-sketch/` |
-| KiraPaint (sparkly painterly 2.5D) | 0.2.0, 2026-11-08 | github.com/kanaworksai-hue/kirapaint | GPL-3.0-or-later + §7(b) attribution | 44,830 B | `cat2-3d-anime-look/kirapaint/` |
-| Goo Engine (Blender fork for 3D anime) | current build Blender 4.4-based | github.com/dillongoostudios/goo-engine | GPL | README only (no binary) | `cat2-3d-anime-look/goo-engine/README.md` + `GOO-ENGINE.md` |
-| Built-in: Shader-to-RGB cel + Line Art + Rigify face | Blender 5.2.4 | ships with Blender | GPL | — | `cat2-3d-anime-look/TOON-SETUP.md` + `built-in-lineart-shader-rgb-rigify/BUILT-IN-WIRE-IN.md` |
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| **COA Tools 2** (Aodaruma fork) — TOP PICK | 2.3.0 | https://github.com/Aodaruma/coa_tools2 | GPL-3.0-or-later | 2D cutout puppet rigger: layered PSD/Krita/GIMP art → auto-mesh → bone rigs + IK, sprite swapping (mouth/eye libraries), JSON export. The free Spine-equivalent inside Blender; direct wire-in for the show's FLA-piece workflow. | Extensions install from disk, id `coa_tools2` | **P9 — RUNNING NEXT** (Quezada pieces → automesh → bind → pose → render) |
+| **Rhubarb Lip Sync** (CLI engine) | 1.14.0 | https://github.com/DanielSWolf/rhubarb-lip-sync | MIT | Audio → timed mouth-shape cues (9 visemes A–H + X). Engine under every free Blender lip-sync add-on. | Standalone binary, no Blender install | **PASS (CLI)** — ran on real dialogue `proofs/dialogue-talk-warn-shot1.wav` ("you're early", 10.03s) → 22 phoneme cues in `proofs/dialogue-talk-warn-shot1.tsv` |
+| **Rhubarb Lipsync NG** — TOP PICK lip-sync | 1.8.2 | https://github.com/Premik/blender_rhubarb_lipsync_ng | MIT | Blender add-on wrapping Rhubarb; bakes mouth keys onto pose library / shape keys / Grease Pencil Time Offset. Author-tested on Blender 5.2.0 LTS (71 tests, 67 passed, 0 failed). Bundles an old Rhubarb binary — point it at standalone 1.14.0. Same add-on sold $12 on Superhive — GitHub release is the same add-on free; do not buy. | Extensions install, id `rhubarb_lipsync` | **P10 — PASS** (see §6; cue import needs a capture object created first) |
+| **SakugaGP** (7 add-ons) | 5.0 builds | https://github.com/spikysaurus/SakugaGP | GPL-3.0 | Grease Pencil workflow kit by 2D animator Sadewoo: Manager, Camera, Exporter (xdts timesheets), ExtraTools, Extras, BrushSizes, Stamps. Blender v5.x. | Legacy install, one zip each | **P11 — QUEUED** (register + GP Tween test) |
+| **GP Tween** | 2.4.0 | https://extensions.blender.org/add-ons/gp-tween/ | GPL-3.0-or-later | Interpolated Grease Pencil frames between two keys via Geometry Nodes, non-destructive, bake to commit. | Extensions install, id `gp_tween` | **P11 — QUEUED, OWNER-GATED** — see flag below |
+| **Grease Pencil Tools** | 2.3.1 | https://extensions.blender.org/add-ons/grease-pencil-tools/ | GPL-3.0-or-later | Box Deform strokes, Rotate Canvas, Timeline Scrub, straight-stroke/layer tools. Formerly bundled, now on Extensions. | Extensions install, id `grease_pencil_tools` | **P11 — QUEUED** |
+| Built-in: Grease Pencil v3, Rigify, Import Images as Planes | 5.2.4 | ships with Blender | GPL | GP v3 = 2D surface (Time Offset modifier = mouth-swap mechanism). Rigify is a 3D rigger, NOT a 2D puppet rigger — reference only. Import Images as Planes = cut pieces into Blender as puppet parts. | Enable in Preferences | Built-in, no proof of existence needed |
 
-Notes:
-- **Proof order (most valuable first):** (1) built-in recipe first — cel +
-  Line Art on a real character, zero install, baseline look; (2) MochiToon
-  vs Painterly anime-cel medium on the same character, same pose; (3)
-  EL4CTEO `toon_setup.py` — the only repeatable, reversible, scripted
-  character-look pipeline here (note: skill text says written for Blender
-  5.3; 5.2.4 is older — run it and see if it errors); (4) Malt — needs
-  OpenGL 4.5 + a real GPU, judge whether its power is worth its cost vs
-  the one-click tools; (5) Senga Sketch + KiraPaint — secondary looks (B&W
-  manga ink; sparkle/dreamy).
-- **Malt correction:** an early note in this pull-in said Malt caps at
-  Blender 5.0. That is wrong. This lane read the downloaded zip's `bl_info`:
-  Blender **(5, 1, 0)**, declared minimum 5.1.0. Last release 2026-03-29 —
-  quiet, not dead (a finished 1.0). 5.2.4 is in range but unproven; proof
-  needed. It also needs OpenGL 4.5 and a dedicated GPU is highly
-  recommended; advanced users only.
-- **MMD Tools:** no GitHub Releases exist (tags top out at v0.7.2) — the
-  extensions-platform build 4.5.14 is the current distribution.
-- **Mixamo Rig:** no LICENSE file inside the zip; licence is declared only
-  in `blender_manifest.toml` (GPL-3.0-or-later).
-- **Goo Engine:** record-only. No GitHub releases at all — compiled
-  binaries are Patreon-only. The repo alone is ~806 MB of git data before
-  submodules/build libraries; a full source compile is out of scope here.
-  It is a separate 4.4-based Blender build, not an add-on — it cannot run
-  inside Blender 5.2.4. Parent decision: accept a second, older Blender
-  for a look comparison, or skip it.
-- **PD Toon Kit Lite v1.0.1 — NOT downloaded.** itch.io serves it behind a
-  JS-driven $0 "purchase" flow; curl gets the download page, not the zip.
-  Needs one real browser click (13 kB, GPL-3.0-or-later, Blender 4.2+,
-  EEVEE). Steps: `cat2-3d-anime-look/pd-toon-kit-lite/README-NOT-DOWNLOADED.md`.
-  It is the only tool here explicitly tested on Blender 5.2.
-- **Paid, noted only:** Pencil+ 4 Material (~¥7,480), Pencil+ 4 Line (listed
-  free but download needs a PSOFT account — lead, not a pull), Auto-Rig Pro,
-  FaceIt, MANI NPR ($39.99), Style Engine ($24.99), PD Toon Kit full
-  ($4.79), Goo Physics ($20+). **Dead:** BEER (superseded by Malt).
+**⚠️ GP Tween OWNER-GATE:** GP Tween interpolates between keyframes. The owner's standing rule (2026-11-11) bans ghostly AI frame interpolation and orders clean solid tween drawings instead. GP Tween interpolates *vector* strokes (geometrically clean, not a smeared pixel blend) — but it is still interpolation, not hand-placed solid drawings. **Its output is NEVER shipped as finished inbetweens until the owner eye-judges a real test frame by frame.** P11 proves only that it loads and produces an inbetween.
 
-## Cat 3 — Slight-movement animation
+**Not pulled:** original coa_tools 2019 (superseded), scaredyfish Rhubarb 3.0.2 (superseded), Papagayo-NG (2017, Windows-only). Paid refs noted only: Spine 2D, Toon Boom, ToonSquid, Cartoon Animator 5, Moho, LipKit.
 
-Lanes served: all rig + animation lanes. The bar: V3 = standing talking;
-above V3 = talking + hair in wind looking kind of real; V4 = slight hands,
-head tilt, expressions changing, 48 fps. Model scenes: Quezada point +
-head tilt, Ozzie mouth opening with ooze.
+## 2. Category 2 — 3D anime rigs that read as 2D (toon/cel, line art, face rigs)
 
-| Tool | Version | Source | Licence | Size | Staged as |
-|---|---|---|---|---|---|
-| Wiggle 2: RTX Edition (spring/jiggle bones) — PRIMARY PICK | v2.4.0, 2026-09-28 | extensions.blender.org/add-ons/wiggle-2 | GPL-3.0-or-later | 79,231 B | `cat3-slight-movement/wiggle-2-rtx/` |
-| Wiggle Bones (clean refactor, Blender 5.0+) | v1.1.2, 2026-09-07 | extensions.blender.org/add-ons/wiggle-bones | GPL-3.0-or-later | 27,628 B | `cat3-slight-movement/wiggle-bones/` |
-| Jiggle Physics (Verlet fork, Hair/Rope/Tail presets) | v4.5.3, 2026-08-16 | extensions.blender.org/add-ons/jiggle-physics | GPL-3.0-or-later | 33,029 B | `cat3-slight-movement/jiggle-physics/` |
-| EXea Jiggle (jiggle layers per category) | v1.1.0 | extensions.blender.org/add-ons/exea-jiggle | GPL-3.0-or-later | 60,621 B | `cat3-slight-movement/ext/exea-jiggle-v1.1.0.zip` |
-| Spring Bones (single-file add-on) | HEAD 77ee0fb0, 2026-03-30; updated 2026-11-07 | github.com/artellblender/springbones | **none declared** | 34,961 B (`spring_bones.py`) | `cat3-slight-movement/springbones/` |
-| AnimAide (graph-editor easing / key manipulation) | v1.0.39, 2025-04-01 | github.com/aresdevo/animaide | **none declared** | 57,564 B | `cat3-slight-movement/animaide/` |
-| EaseIt (one-click easing presets — modern AnimAide replacement) | v2.0.3, 2026-09-04 | extensions.blender.org/add-ons/easeit | GPL-3.0-or-later | 66,960 B | `cat3-slight-movement/easeit/` |
-| Animation Auto Offset (offset editing + easing window) | v1.5.0, 2026-11-05 | extensions.blender.org/add-ons/anim-auto-offset | GPL-3.0-or-later | 20,208 B | `cat3-slight-movement/anim-auto-offset/` |
-| Editable Motion Paths (edit motion paths like a mesh) | v2.0.5 | extensions.blender.org/add-ons/editable-motion-paths | GPL-3.0-or-later | 397,503 B | `cat3-slight-movement/ext/editable-motion-paths-v2.0.5.zip` |
-| Dynamic Skinning (velocity-driven secondary motion, Rohmer et al. 2026) | v0.1.2, 2026-11-03 | extensions.blender.org/add-ons/dynamic-skinning | GPL-3.0-or-later (repo MIT) | 21,918 B | `cat3-slight-movement/dynamic-skinning/` |
-| Built-in: cloth / soft body / hair curves / graph editor / NLA / shape keys + drivers / pose library | Blender 5.2.4 | ships with Blender | GPL | — | `cat3-slight-movement/SECONDARY-MOTION-GUIDE.md` + TOOL-NOTES.md §8 |
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| Built-in cel recipe — BASELINE | 5.2.4 | Blender Manual 5.2 | GPL | Diffuse BSDF → Shader to RGB → ColorRamp (Constant, 2–3 bands) → Output; Line Art modifier on a Grease Pencil object (collection source) + inverted-hull outline; Rigify face rig (Human Meta-Rig → super_face). Zero install. | Scripted in `proofs/proof_p5_cel.py` | **P5 — RUNNING** (cel + Line Art on the P1 VRM character) |
+| **MochiToon** | 0.3.3 | https://github.com/kanaworksai-hue/mochitoon | GPL-3.0-or-later | One-click cute comic toon for EEVEE: palette shadows, heart/star/sparkle highlights, hatching, rim, outlines. 13 palettes. | Extensions install, id `mochitoon` | **P6a — QUEUED** (install+enable + `mochitoon.apply` already proved in the split P6 run; render still owed) |
+| **Painterly 2.5D** | 1.1.1 | https://github.com/kanaworksai-hue/painterly-25d | GPL-3.0-or-later | One-click hand-painted look: toon shading with brush strokes on the light/shadow edge, hand-drawn outlines wobbling on twos, oil-paint finish. 6 media incl. anime cel × 5 presets. | Extensions install, id `painterly_25d` | **P6b — QUEUED** (apply + render) |
+| **Senga Sketch** | 1.0.0 | https://github.com/kanaworksai-hue/senga-sketch | GPL-3.0-or-later + attribution | Pen-and-ink manga drawing: hatching in shadows, ink outlines + inner contours, paper finish. 8 media (manga G-pen, screentone…) × 8 papers. B&W manga intro frames. | Extensions install, id `senga_sketch` | **P16 — QUEUED** |
+| **KiraPaint** | 0.2.0 | https://github.com/kanaworksai-hue/kirapaint | GPL-3.0-or-later + attribution | Sparkly painterly 2.5D: glossy facets, star glints, pink/cyan/violet/gold light. Glitter/dreamy flourishes, title-card sparkle. | Extensions install, id `kirapaint` | **P16 — QUEUED** |
+| **EL4CTEO blender-stylized-npr skill** | v1.3.1 | https://github.com/EL4CTEO/blender-skills | MIT | Scripted toon/cel + Line Art pipeline: `toon_setup.py` (365 lines) inserts NPR_Toon emission group (2–3 band cel, shadow tint, rim, hard specular), inverted-hull outlines, anime-face custom normals, scene Line Art. Reversible (`--remove`). Written for Blender 5.3 — 5.2.4 is older, may need adaptation. | `blender -b f.blend -P toon_setup.py -- --objects Hero [--bands 2\|3] [--outline 0.004] [--save out.blend]` | **P7 — QUEUED** (CLI run on p1-vrm.blend) |
+| **Malt** | 1.0.0 | https://github.com/bnpr/Malt | MIT | Full NPR render framework: custom GLSL pipelines, cel/soft-toon/x-toon/watercolour/hatching/halftone. Deep end — technical-artist tool. Needs OpenGL 4.5 + real GPU. | Legacy install, engine `MALT` | **P8 — INSTALL PASS, RENDER FAILED on this VM** (see §6: Bridge dies, Blender segfaults, black frame — needs a real GPU) |
 
-Notes:
-- **Pick ONE spring solver per rig.** Proof order: (a) Wiggle 2 RTX 2.4.0
-  — newest, explicitly 5.2-fixed (v2.2.9 changelog fixes a Blender
-  5.2-specific display bug), layered baking; (b) Wiggle Bones 1.1.2 if RTX
-  proves too complex; (c) Jiggle Physics 4.5.3 if the Verlet feel fits the
-  hair better. Do NOT run two spring solvers on the same bones. The
-  original Wiggle 2 by shteeve3d is DEAD (last push 2024-04-18, Blender
-  3.x) — do not use it.
-- **AnimAide is at-risk:** `bl_info` targets Blender 2.93, no licence
-  declared, no verified 5.2 build; community reports are mixed on 4.5.
-  One attempt on 5.2.4; if it fails, drop it — EaseIt + Animation Auto
-  Offset cover the easing job with current code.
-- **Dynamic Skinning is preview-only:** v0.1.x has no bake yet and the
-  effect is playback-speed-dependent. Do not build a deliverable on it
-  until a bake path exists.
-- **Spring Bones correction:** an early note in this pull-in claimed no free
-  add-on called "Spring Bones" exists. That is wrong — it exists
-  (`artellblender/springbones`, "Updated to Blender 5x"). It is
-  alpha-grade, not a primary pick, but it is staged here as a single file.
-- **Built-in NLA is the free answer to Animation Layers** — push each pass
-  (base talk, head tilt, hand move, hair settle) to its own NLA strip and
-  blend. The paid add-on is only a nicer UI on top of this.
-- **Not pulled (research only):** Rokoko plugin (free but account-gated, no
-  direct no-account zip; Starter plan is 30 s/month of video-to-motion and
-  live Blender streaming is paid — marginal, one test clip someday at most);
-  Cascadeur Free (verified $0 forever, but export is `.casc` only and
-  non-commercial — not usable as a money-first commercial pipeline);
-  Plask Freemium (15 s/day, non-commercial); DeepMotion free (25 credits/mo,
-  non-commercial). **Mixamo (Adobe)** is the most immediately usable free
-  mocap source: free Adobe ID, library of idle/talking/gesture clips,
-  royalty-free for personal AND commercial projects; see
-  `cat4-character-creation/MIXAMO-GUIDE.md`.
-- **Paid, noted only:** Animation Layers ($30), Auto-Rig Pro (~$50), Hair
-  Tool, Pegaso Springify ($8.50), SpringFX ($15), BoneDynamics Pro ($15),
-  AnimLayer ($9.99). **Dead:** Additive Keyer (2017, Blender 2.79).
+**Not pulled / open items:**
+- **Goo Engine — NO free binary.** Source is GPL (https://github.com/dillongoostudios/goo-engine) but compiled binaries are Patreon-only; 4.4-based, no 5.2 support; ~806 MB source + build libs. Lane decision: do NOT compile — Malt + built-ins + toon tools cover the NPR job on 5.2. Source-compile path documented in `downloads/cat2-3d-anime-look/goo-engine/README.md` as an option.
+- **PD Toon Kit Lite v1.0.1** — free ($0), GPL, explicitly tested on 5.2. NOT downloaded: itch.io serves it behind a JS $0 purchase flow; curl returned HTML. Needs ONE browser click — open item for the parent. Steps in `downloads/cat2-3d-anime-look/pd-toon-kit-lite/README-NOT-DOWNLOADED.md`.
+- Paid refs noted only: Pencil+ 4, Auto-Rig Pro, Faceit, MANI NPR $39.99, Style Engine $24.99, PD Toon Kit full $4.79. BEER dead (2021, superseded by Malt).
 
-## Cat 4 — Anime character creation
+## 3. Category 3 — Slight-movement animation (secondary motion, easing, cloth)
 
-Lanes served: cast-basebodies coordinator, tammy-rig-v4-fix,
-quezada-rig-blender. Standing rule: tutorials = METHOD, our refs =
-LIKENESS. Bases are starting points only; likeness always comes from our
-approved refs. Never use a tutorial's characters. Skin-tone and likeness
-locks hold.
+The bar: NOT photorealism — the MOVEMENT looking real. V3 = standing talking, nothing else moving. More than V3 = talking + hair in wind looking kind of real. V4 = slight hand movements, head tilt, expressions actually changing, 48fps. Model scenes: Quezada point + head tilt, Ozzie mouth opening with ooze — one real movement per scene. Tools must serve arcs, hair moving last (follow-through/overlap), easing that breathes.
 
-| Tool | Version | Source | Licence | Size | Staged as |
-|---|---|---|---|---|---|
-| VRM Add-on for Blender (VRM 0.x + 1.0 import/export, MToon, spring bones) | v4.10.5, 2026-11-11 | github.com/saturday06/VRM-Addon-for-Blender | MIT OR GPL-3.0-or-later | 1,652,505 B (legacy) + 1,649,936 B (extension) | `cat4-character-creation/vrm-addon-for-blender/` |
-| Cats Blender Plugin (NeoNeko fork — import + optimise anime models) | 5.3.1.0, 2026-11-10 (maintainer's final release) | git.neoneko.org/NeoNeko/Cats-Blender-Plugin | MIT | 1,399,311 B | `cat4-character-creation/cats-blender-plugin/` |
-| MPFB2 (parametric human generator in Blender) | 2.0.18 + nightly 2026-11-14 | github.com/makehumancommunity/mpfb2 | GPL-3.0-or-later code; CC0 assets | 44,955,548 B + 280,737,770 B assets | Release assets |
-| MB-Lab (parametric humanoid creator) | 1.8.1, 2024-06-08 (FINAL) | github.com/animate1978/MB-Lab | GPLv3 code; AGPLv3 database | 104,990,291 B source zip | Release asset — **Blender 4.0/4.1 ONLY, do NOT install on 5.2.4** |
-| CharMorph (MB-Lab successor) | v0.4.0-3, 2025-03-27 | github.com/Upliner/CharMorph | GPLv3 code; per-base licences | 225,754 B | `cat4-character-creation/charmorph/` |
-| VRoid sample models — HairSample_Female + HairSample_Male (VRM 0.x proof models) | VRoid beta samples | github.com/madjin/vrm-samples | CC0 | 17,518,216 B + 18,481,892 B | `cat4-character-creation/vrm-sample-models/` |
-| Seed-san (official VRM 1.0 sample) | VRM 1.0 sample | github.com/madjin/vrm-samples | VRM Public License 1.0 (credit required) | 10,745,680 B | `cat4-character-creation/vrm-sample-models/` |
-| Rain rig (Blender Studio free character rig) | v3.3 | studio.blender.org | CC-BY Blender Foundation | 67,579,177 B zip | Release asset |
-| Mixamo (auto-rigger + animation library) | web service | mixamo.com | free Adobe ID; royalty-free incl. commercial | — | `cat4-character-creation/MIXAMO-GUIDE.md` |
-| VRoid Studio (anime character creator app) | v2.14 | vroid.com/en/studio | free app (pixiv) | — | link only — **no Linux build** (Windows/Mac/iPad) |
-| MakeHuman standalone | 1.3.0, 2024-05-15 | github.com/makehumancommunity/makehuman | AGPL code; CC0 assets/output | — | research only — MPFB2 covers the need; source clone stays in workdir |
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| **Wiggle 2: RTX Edition** — PRIMARY PICK | 2.4.0 | https://extensions.blender.org/add-ons/wiggle-2/ (docs https://mayalhc.github.io/Wiggle2-RTX/, source https://github.com/mayalhc/blender-wiggle-2) | GPL-3.0-or-later | Real-time spring physics on pose bones — hair, dreads, cloth strips lag, overshoot, settle. Collision, pinning, per-bone limits, disk cache, one-click bake, Sim Mix Layers (non-destructive physics layers over base animation). Changelog fixes a 5.2-specific bug. Original Wiggle 2 (shteeve3d) is DEAD (2024) — do NOT use it. | Extensions install, id `wiggle_2`; enable per scene/armature/bone, bake via Global Utilities | **P12 — QUEUED** (3-bone dread chain, swing, bake, follow-through check) |
+| **Wiggle Bones** (clean refactor alternative) | 1.1.2 | https://extensions.blender.org/add-ons/wiggle-bones/ | GPL-3.0-or-later | Same job as Wiggle 2 (springy bones, collision, pinning, one-click bake with preroll/loop) refactored for Blender 5.0+; simpler, no Sim Mix Layers / disk cache. | Extensions install, id `wiggle_bones` | **P15 — PASS** (register-only: `wiggle.bake`) |
+| **Jiggle Physics** (Verlet-fork alternative) | 4.5.3 | https://extensions.blender.org/add-ons/jiggle-physics/ | GPL-3.0-or-later | Wiggle 2 fork re-implemented with a Verlet algorithm (stretchier feel). Presets: Rope, Hair, Tail, Breast, Stiff. | Extensions install, id `jiggle_physics` | **P15 — PASS** (register-only: `armature.jiggle_bake`) |
+| **AnimAide** — USE WITH CARE | 1.0.39 | https://github.com/aresdevo/animaide | **UNSTATED** (no licence file found) | Graph-editor easing / key manipulation across many F-curves at once: Ease To Ease, Blend Ease, Anim Offset, key scaling. | Legacy install, module `animaide-1_0_39` | **P15 — FAILED, NOT usable on 5.2.4** (see §6: folder name has dashes, un-importable; dead install removed) |
+| **EaseIt** (modern AnimAide replacement) | 2.0.3 | https://extensions.blender.org/add-ons/easeit/ | GPL-3.0-or-later | One-click easing presets in Graph Editor + Dope Sheet: ease in/out, cubic, exponential, bounce, overshoot. | Extensions install, id `easeit` | **P13 — PASS** (bouncy easing moved real F-curve handles; see §6) |
+| **Animation Auto Offset** | 1.5.0 | https://extensions.blender.org/add-ons/anim-auto-offset/ | GPL-3.0-or-later | Offset-editing mode: transform changes apply as an OFFSET to existing keys; easing window blends the offset into neighbours. Covers the AnimOffset half of AnimAide, maintained. | Extensions install, id `anim_auto_offset` | **P13 — PASS** (register check: `anim.adjust_easing_window`) |
+| **Dynamic Skinning** (NEW, experimental) | 0.1.2 | https://extensions.blender.org/add-ons/dynamic-skinning/ | Repo MIT / package GPL-3.0-or-later | Velocity-driven secondary motion (Rohmer et al. IEEE TVCG 2026): soft parts lag during motion, oscillate and settle when it stops. No setup, no cache. **CAVEAT: preview-only — NO BAKE yet**, real-time only, playback-speed-dependent. | Extensions install, id `dynamic_skinning` | **P15 — PASS** (register-only: `dynamic_skinning.enable`; bake path undecided) |
+| Built-in: cloth, hair curves, soft body, graph Noise, NLA, shape keys + drivers, 48fps | 5.2.4 | ships with Blender | GPL | Cloth sim (pin groups, bake to cache) for dresses/skirts/sleeves; soft body for Ozzie's ooze; graph Noise modifier for breathing/idle; NLA layers = the free answer to paid Animation Layers; shape keys + drivers for expressions changing. | No install | **P14 — QUEUED** (cloth drape + bake, Noise breathing, render) |
 
-Notes:
-- **VRM add-on:** manifest min 4.2.0, max 5.4.0 — 5.2.4 is inside the
-  range. Use the Extension zip on 5.2.4. (Correction: the repo is
-  `saturday06/VRM-Addon-for-Blender`; the hyphenated
-  `VRM-Add-on-for-Blender` name 404s.)
-- **Cats 5.3.1.0 supersedes 0.19.0.** The old GitHub line
-  (absolute-quantum) is dead at 0.19.0 (2021-06-27) and does not support
-  modern Blender — the 0.19.0 copy was deliberately NOT staged. 5.3.1.0
-  declares Blender 5.2.0–5.4.0 and is the maintainer's final release.
-- **MPFB2 is the main realistic human-base route** (same bases/assets as
-  MakeHuman, inside Blender). The nightly zip's manifest still reads
-  2.0.18. The system assets pack (CC0, 281 MB) is REQUIRED for it to be
-  useful. Hair editor fixed for Blender 4.2–5.2 per the 2.0.18 notes.
-- **MB-Lab is archived, not working, on 5.2.4.** It declares Blender 4.0.0,
-  is discontinued, and its changelog says development moved to CharMorph.
-  Its source zip is in the Release as an archive only. If a proof is ever
-  wanted, it needs a Blender 4.0/4.1 install.
-- **CharMorph is unverified on 5.2.4.** `bl_info` reads Blender 4.4.0
-  minimum, no 5.x claim. Try enabling it; if it errors, fall back to
-  MPFB2 — do not hand-patch it. Prefer the **Vitruvian (CC0)** base first
-  to avoid AGPL propagation from the MB-Lab bases.
-- **VRM samples are CC0 / VRM Public License — clean.** The other VRoid
-  samples (AvatarSample_A/B/C) are NOT CC0 and were deliberately not
-  downloaded. `masc_vroid.vrm` (a male VRoid sample pulled by one lane)
-  has an **ambiguous licence and was NOT staged** — it stays in the
-  workdir as internal reference only; never redistribute or ship it.
-- **Mixamo uploads go to Adobe's servers.** Owner clears each mesh upload;
-  never a hero character or likeness sheet. Bipedal humanoids only; only
-  the last uploaded character is stored.
-- **Paid, noted only:** Human Generator ($68 personal / $128 commercial),
-  Daz 3D (paid content), Character Creator 4 ($299), Blender Studio course
-  `.blend` files (subscription €11.50/mo — the free Rain rig was pulled
-  instead). VRoid Hub is a per-model source (each model carries its own
-  creator terms; pixiv account needed) — not bulk-downloaded.
+**Pick ONE spring solver** for the show's rigs (do NOT run two solvers on the same bones): RTX Edition first (newest, explicitly 5.2-fixed, layered baking), Wiggle Bones if RTX proves too complex, Jiggle Physics if the Verlet feel fits the hair better.
 
-## Release contents (`anime-rig-kit-20261114`)
+**Free mocap seeds (research only, no accounts created):** **Mixamo** (Adobe) — free with a free Adobe ID, no card, royalty-free commercial, 2,000+ clips + ML auto-rig, FBX export — the most immediately usable free mocap seed for the V3 standing-talk scene; **needs owner go-ahead for the account**. Rokoko Vision free single-cam (~30s/month AI allowance, commercially usable per FAQ — marginal, drip); Plask free 15s/day, non-commercial (test only); DeepMotion free tier non-commercial (test only); Cascadeur Free — real toolset but .casc-only export + non-commercial (trapped, not a pipeline).
 
-Files over 50 MB, on the GitHub Release for this repo (tag
-`anime-rig-kit-20261114`, target branch `tools/anime-rig-pullin`):
+**Could not be obtained free:** Animation Layers add-on ($30 paid — free replacement is built-in NLA + Anim Auto Offset); "Spring Bones" as a standalone free add-on does not exist (SpringFX $15 / Pegaso Springify $8.50 paid refs); Additive Keyer free but dead (2017, Blender 2.79).
 
-| File | Size | sha256 | Why in Release |
-|---|---|---|---|
-| `Rigby2D_0.5.1_amd64.AppImage` | 96,979,448 B | `27afa7de71a43e2fe45f27e605176a62b9a559db4b7f5f00f3a105870bdbd6ee` | >50 MB |
-| `Rhubarb-Lip-Sync-1.14.0-Linux.zip` | 87,225,003 B | `a9a9074862cff47b2d59b8bf399a678a3b0b74f9452ad6ad94cb292913dd8667` | >50 MB |
-| `rhubarb_lipsync_ng-Linux-1.8.2.zip` | 71,247,160 B | `c9fa7b0509912e243e84e5f3d47f919bc3747b880fb8377d2323da6077cf0b31` | >50 MB |
-| `MB-Lab-1.8.1-source.zip` | 104,990,291 B | `c55bd8352d88f19fe6b46a9cd020a0b8002d3d0f3fb0b4ded7c3a9d6e3e979b2` | >50 MB (and 4.x-only archive) |
-| `mpfb2-latest-nightly.zip` | 44,955,548 B | `816250ba51e6f38e753d2f0dfcac6c852e5a7b67b15e76fd808467e5ceedc492` | with the 281 MB assets pack |
-| `makehuman_system_assets_cc0.zip` | 280,737,770 B | `b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107` | >50 MB, required by MPFB2 |
-| `rain-v3-blender-studio.zip` | 67,579,177 B | `80217f163f6392dc829233d63c2cfb5e1376775bc34101ad14f39631fea70d24` | >50 MB |
+## 4. Category 4 — Anime character creation (male + female bases, faces, hair, bodies)
 
-Note: all Release-file hashes above were re-verified by this lane from the
-files being uploaded. Pull-back for every Release file is its source URL in
-the tables above.
+Standing rule: tutorials = METHOD, our refs = LIKENESS. The Kumo/Shonzo tutorial method stays the character-modeling standard — never use a tutorial's characters, only our approved likenesses. Bases below are starting points, never finished likenesses. Skin-tone and likeness locks hold.
 
-## Corrections (where the two lanes disagreed — settled by re-checking the file)
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| **VRM Add-on for Blender** | 4.10.5 | https://github.com/saturday06/VRM-Addon-for-Blender | Dual MIT / GPL-3.0-or-later | Imports/edits/exports VRM (0.x and 1.0) anime avatars: MToon shaders, Humanoid bones, blend shapes/expressions, spring bones. Wire-in for VRoid Studio models. Manifest min 4.2.0, max 5.4.0. | Extensions install, id `vrm` | **P1 — PASS** (Female VRM 0.x + Seed-san VRM 1.0 import, render) |
+| **Cats Blender Plugin** (NeoNeko fork) | 5.3.1.0 | https://git.neoneko.org/NeoNeko/Cats-Blender-Plugin | MIT | Import + optimise character models (MMD, VRM, Mixamo…): Fix Model, decimation, atlas/texture baking, shape-key tools, armature fixes. Companion to the VRM add-on. FINAL release from the maintainer. Old Cats 0.19.0 (2021) is DEAD — do not use. Manifest min 5.2.0, max 5.4.0. | Extensions install, id `cats_blender_plugin` | **P2 — PASS** (install+enable, VRM import, `cats_armature.fix` ran, render) |
+| **MPFB2** (MakeHuman Plugin for Blender) | 2.0.18+ nightly 2026-11-14 | https://github.com/makehumancommunity/mpfb2 | Code GPL-3.0-or-later, bundled assets CC0 | Parametric human generator inside Blender: male + female bases, sliders for age/build/gender/ethnicity/proportions/skin/eyes/teeth/hair/clothes; Rigify rigs. Bases are realistic-human proportioned — anatomy-correct starting points to anime-ify, not finished anime characters. 268 MB CC0 system-assets pack (skins/eyes/teeth) required to be useful. | Extensions install, id `mpfb`; assets via MPFB tab → Apply assets → Library settings → "Load pack from zip" | **P3 — PASS (caveats)** — see §6 |
+| **CharMorph** (MB-Lab successor) | 0.4.0-3 | https://github.com/Upliner/CharMorph | Code GPLv3; MB-Lab bases AGPLv3; Vitruvian CC0 / Reom + Antonia CC-BY | Parametric character generation (hair, clothing, rigging, morphs, cloth fitting). Prefer Vitruvian (CC0) or Reom/Antonia (CC-BY) bases to avoid AGPL propagation. Renders are the renderer's own work (commercial OK). | Legacy install, module `CharMorph` | **P4 — PASS (enable-only)** — see §6 |
+| **MB-Lab** | 1.8.1 FINAL | https://github.com/animate1978/MB-Lab | Code GPLv3; bases AGPLv3 | Parametric humanoid creator (MB-Lab bases, morphs, hair engine, facial rigging). Discontinued; declares Blender 4.0.0. **Do NOT force onto 5.2.4** — use CharMorph or MPFB2 instead. | Blender 4.0/4.1 only — no 5.2 proof | **NO-GO on 5.2.4** (by declaration + discontinued) |
+| VRoid sample models (HairSample_Female + HairSample_Male) | beta samples | https://github.com/madjin/vrm-samples | **CC0** | Official VRoid Studio beta samples: full anime characters (54 humanoid bones, 3 meshes each). Proof models for the VRM import path only — never finished show likenesses. AvatarSample_A/B/C deliberately NOT downloaded (not CC0). | Data files — File → Import → VRM | **P1 — PASS** (imported + rendered) |
+| Seed-san (VRM Consortium sample) | VRM 1.0 | https://github.com/madjin/vrm-samples | VRM 1.0 licence, credit required | Official VRM 1.0 sample (51 humanoid bones, 5 meshes). Exercises the VRM 1.0 import path. | Data file — File → Import → VRM | **P1 — PASS** (imported) |
+| VRoid Studio itself | 2.14 line | https://vroid.com/en/studio | Free app; models you make are yours | pixiv's free anime character creator (parametric bodies, face sliders, pen-drawn hair, painted clothes; exports VRM). **Windows/Mac/iPad only — cannot run on this Linux VM.** Blender-side VRM import is the wire-in instead. | N/A on this VM | **NO-GO on this VM** (platform gap, not a paywall) |
 
-1. **Malt Blender cap:** "caps at Blender 5.0" is WRONG. The downloaded
-   zip's `bl_info` reads Blender (5, 1, 0); declared minimum 5.1.0. Malt
-   1.0.0 is in range for 5.2.4 (unproven), not capped at 5.0.
-2. **"Spring Bones" existence:** "no free add-on called Spring Bones
-   exists" is WRONG. It exists (`artellblender/springbones`, updated
-   2026-11-07, "Updated to Blender 5x"). Alpha-grade, not a primary pick,
-   but staged.
-3. **Cats version:** 0.19.0 (2021) is dead; 5.3.1.0 (NeoNeko fork, final
-   release, Blender 5.2–5.4) is the current line. 0.19.0 not staged.
-4. **VRM repo name:** `saturday06/VRM-Addon-for-Blender` (no hyphen after
-   VRM); the hyphenated name 404s.
-5. **MMD Tools distribution:** no GitHub Releases exist (tags top at
-   v0.7.2); the extensions-platform build 4.5.14 is current.
-6. **EL4CTEO target version:** one lane's notes say the skill needs Blender
-   5.2 LTS+; the other's say it is written for 5.3. Both readings are in
-   the docs; the proof run on 5.2.4 settles it.
-7. **MB-Lab on 5.2:** one lane said "test on 4.x first"; the other read the
-   file and found it declares Blender 4.0.0 and is discontinued. Settled:
-   4.0/4.1 only, do not install on 5.2.4.
+**Not pulled:** MakeHuman 1.3.0 standalone binary (research only — MPFB2 covers the need); Alicia Solid (no clean VRM copy found); Live2D samples (2D, out of scope); MMD models generally (unclear/non-commercial/no-redistribution terms).
 
-## Proof queue (for the parent — sequential Blender proofs, no Blender was run here)
+## 5. Category 5 — Spine2D ecosystem + lizznull mesh-deform workflow
 
-1. COA Tools 2 v2.3.0 on 5.2.4 — install, build a minimal puppet from two
-   real cut pieces, confirm automesh + bones + sprite swap work, no Python
-   errors. If it fails, fall back to Blender 5.1 for the COA step or patch
-   per the fork's issue tracker — do not silently hand-tool a replacement.
-2. Rhubarb Lipsync NG 1.8.2 on 5.2.4 — install, run on a real dialogue clip
-   with a GP mouth Time Offset setup; confirm the bundled binary runs and
-   keys bake. Compare against pointing it at the standalone Rhubarb 1.14.0.
-3. Built-in look recipe — Shader-to-RGB cel + Line Art on a real character
-   (zero install, baseline look), then MochiToon vs Painterly anime-cel on
-   the same character, same pose.
-4. EL4CTEO `toon_setup.py` on 5.2.4 — run it and see if it errors (written
-   for 5.3 per its text).
-5. Wiggle 2 RTX 2.4.0 — enable on a hair/dread bone chain, scrub a head
-   tilt, bake, check the bake is clean. Then pick ONE spring solver for the
-   rigs; keep the others as fallbacks.
-6. EaseIt 2.0.3 / Animation Auto Offset 1.5.0 / Jiggle Physics 4.5.3 /
-   Wiggle Bones 1.1.2 — confirm each registers on 5.2.4.
-7. AnimAide v1.0.39 — one attempt to load on 5.2.4; if it fails, drop it.
-8. Dynamic Skinning 0.1.2 — confirm it runs AND decide whether no-bake
-   blocks it for final shots (preview-only until then).
-9. VRM add-on 4.10.5 — import HairSample_Female (VRM 0.x) and Seed-san
-   (VRM 1.0); confirm bones / MToon materials / blend shapes arrive. Then
-   Cats 5.3.1.0 Fix Model on an imported VRM.
-10. MPFB2 nightly — install, load the assets pack, generate one male and
-    one female base, confirm the hair editor works on 5.2.
-11. CharMorph 0.4.0-3 — try enabling on 5.2.4; if it errors, fall back to
-    MPFB2, do not hand-patch.
-12. Malt 1.0.0 — needs OpenGL 4.5 + a real GPU on the proof machine.
-13. SakugaGP + Grease Pencil Tools — install all, confirm each registers.
-14. GP Tween vs the no-interpolation rule — generate inbetweens for a real
-    head-tilt / point move, own-eyes check every frame; owner judges.
-15. PD Toon Kit Lite — needs a browser lane to fetch the 13 kB zip first
-    (steps in `cat2-3d-anime-look/pd-toon-kit-lite/README-NOT-DOWNLOADED.md`).
-16. MB-Lab 1.8.1 — do NOT proof on 5.2.4 (4.0/4.1 only).
+Worker notes: `downloads/cat5-spine2d/TOOL-NOTES.md` (974 MB total on disk). Two corrections to the brief, read first:
 
-## Not staged (deliberately left out of the repo)
+- **Spine Runtimes are NOT BSD-licensed.** The brief said BSD — wrong. They carry the proprietary **Spine Runtimes License Agreement** (last updated 2025-04-05; GitHub licence field `other`/`NOASSERTION`): integration/derivative works permitted under §2 of the Spine Editor License Agreement, otherwise **each user must obtain their own Spine Editor licence**. Public and readable, but shipping a product on them legally requires a Spine Editor licence. Logged honestly; pulled as format reference + playback code.
+- **The Spine editor has NO free route that reaches the job.** Trial = all Professional features, but **cannot save, cannot pack textures, cannot export animation data, images, or video** — nothing made in it can leave it. No time limit is stated on the trial page (do not claim one). **Verdict: DO NOT USE for production.** The free cover is **DragonBones (MIT runtimes) + COA Tools 2 (cat1) + Inochi2D family**. If the owner ever wants the real Spine editor, that is a purchase decision for him alone — never presented as a next step.
 
-- `masc_vroid.vrm` — ambiguous licence; workdir internal reference only.
-- CATS 0.19.0 zip + extracted copy — dead 2021 line, superseded by 5.3.1.0.
-- MB-Lab 1.8.1 git clone (278 MB) — the 105 MB source zip is in the
-  Release instead.
-- MakeHuman 1.3.0 source clone (141 MB) — research only; MPFB2 covers it.
-- Rain rig extracted copy (65 MB) — the zip is in the Release instead.
-- Top-level duplicate COA Tools 2 zips — byte-identical to the copies in
-  `cat1-2d-rig/coa-tools2/` (sha256-verified); one copy staged.
-- Top-level duplicate Seed-san.vrm — byte-identical to the copy in
-  `cat4-character-creation/vrm-sample-models/`; one copy staged.
-- Cat-3 source clones (`github/animaide`, `github/wiggle-2-source`) and the
-  old Wiggle 2 GitHub release zip v2.1.5 — the Extensions zips are the
-  distribution; clones stay in the workdir.
+**What covers the job (the gap is NOT left open):** the lizznull technique (character split into mesh parts — head, Hair_front, Eye_L, Hand, Middle_finger, Pinky — mesh vertices/triangles per part, then bone posing) is a mesh-deform skeletal rig. Inside Blender that is **COA Tools 2 v2.3.0** (cat1) — cut pieces → auto-mesh per piece → bones + weights + IK → sprite swap. The Spine/DragonBones/Inochi tools below are the reference for what "good" looks like (mesh density, weight falloff, deformer behaviour) and the playback/live-puppet side — not the prover. **P17** proves the lizznull part-split + bone posing on our material with COA Tools 2.
 
-## Workdir (lane bookkeeping, not in the repo)
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| **Spine Runtimes** (sparse subset) | 4.3, HEAD 405f432 (2026-11-10) | https://github.com/EsotericSoftware/spine-runtimes | **Spine Runtimes License Agreement (proprietary)** | Official playback runtimes: load Spine skeleton JSON/.skel + atlas, render animations in game/app. Subsets pulled: `spine-ts/` (web player), `spine-c/`, `spine-cpp/`, `spine-godot/`, `examples/` (Spineboy test data — the only Spine-format test data we can legally hold without the editor). 187 MB. | Engine-side (Godot GDExtension / npm / CMake), not Blender | Not a Blender proof — optional Godot/web playback of an `examples/` skeleton |
+| **DragonBonesJS** | master 64b6c69 (2025-05-24) | https://github.com/DragonBones/DragonBonesJS | MIT | Free Spine-equivalent runtime for web/JS: load DragonBones armature JSON + atlas, play skeletal + mesh-deform animation. Bindings for PixiJS, Phaser, Cocos, Egret, Hilo, ThreeJS. 132 MB (bulk is per-engine demos; core is 804 KB). | Web/game runtime, not Blender | — |
+| **DragonBonesCPP** | master f696143 (2025-07-04) | https://github.com/DragonBones/DragonBonesCPP | MIT | Same as JS, C++ engines (Cocos2d-x family). 29 MB. | Engine runtime, not Blender | — |
+| **Godot-DragonBones** | master 0e65581 (2025-09-26) | https://github.com/DragonBones/Godot-DragonBones | MIT | Godot plugin playing DragonBones armatures — the Godot-side equivalent of spine-godot. 4.6 MB. | Godot plugin, not Blender | — |
+| DragonBones site repo | master 2c5d175 (2025-03-11) | https://github.com/DragonBones/dragonbones.github.io | None declared | Official site source — the first-party record of where the editor lives. Editor downloads point to Egret (`egret.com/downloads/dragonbones.html`, "Download old version"); site ships a `webEditor/` (6 MB) web editor build. 271 MB (107 MB is demo media — first to trim under disk pressure). | Reference only | — |
+| **Inochi Creator** | 0.8.6 (2024-09-18) | https://github.com/Inochi2D/inochi-creator | BSD-2-Clause | Free open-source Live2D alternative — the rigging editor: layered art → meshes per part, parameters/keyforms, deformers, physics (hair/clothes swing), dynamic masking, real-time lighting. Native Linux build. Stable reference; 0.9 in progress, 0.8 line continued by nijigenerate. | Standalone binary (`inochi-creator-linux.zip`, 22,341,517 B, size-verified; SHA-256 `799b989d…eef86f`) | Smoke test owed: rig one cut piece, confirm it runs on this Linux |
+| **Inochi Session** | 0.8.7 (2024-09-19) | https://github.com/Inochi2D/inochi-session | BSD-2-Clause | Live puppet performer: maps face/body tracking onto the rig in real time (livestreaming/teleconferencing). | Standalone binary (`inochi-session-linux.zip`, 19,410,367 B, size-verified) | — (live-puppet route only) |
+| **nijigenerate** — TOP PICK standalone puppet editor | 1.0.0-beta4 (2026-10-10) | https://github.com/nijigenerate/nijigenerate | BSD-2-Clause | Actively-developed Inochi2D continuation (pushed 2026-11-09): 2D rigging editor for the nijilive format — mesh/deformer/parameter/physics, same method as Inochi Creator. Newest release, Linux-native. | Standalone binary (`nijigenerate-linux-x86_64.zip`, 36,990,439 B; SHA-256 `0616c430…7bafc7bf` — **matches publisher digest exactly**) | Smoke test owed: rig one cut piece (e.g. Tammy head crop) with a mesh + one parameter |
+| **Umamo** | 0.5.0 (2026-11-07) | https://github.com/umamoorg/umamo | GPL-3.0 | Free Live2D `.cmo3`/`.moc3`-compatible editor (ALPHA): opens/saves .cmo3 byte-compatible with Cubism Editor 4.2–5.4, imports/exports runtime .moc3. Only free editor here that speaks Live2D's own format — a rig built here opens in VTube Studio unchanged. Animation support is on the roadmap (Summer 2027); modelling/rigging is the current work. | `umamo-linux-x64-0.5.0.deb` (160,431,006 B; SHA-256 `8c2e5ab6…437db9` — **verified OK vs publisher SHA256SUMS.txt**); `sudo apt install ./umamo-linux-x64-0.5.0.deb` | Install test owed (ALPHA — evaluate only, no show-critical rigs yet) |
+| **Synfig Studio** | 1.5.5 (2026-03-16) | https://github.com/synfig/synfig | GPL-3.0 | Free vector 2D animation studio: bones/skeleton system, cutout + vector tweening, layers, sound sync. Fallback 2D surface; `.sif` does not round-trip to Blender. Lowest priority. | AppImage (115,539,968 B; SHA-256 `b85aabc2…95740e9` — **verified OK vs publisher checksum**) | — |
+| **Ayatsuri2D** | v0.6.0 source (HEAD 68aa887, 2026-10-30) | https://github.com/secr3t/ayatsuri_2d | GPL-3.0 (editor); runtime crate Apache-2.0 | Free Live2D-style rigging editor: layered art → auto mesh, warp + rotation deformers, parameters/keyforms, physics, animation scenes, render to GIF/PNG/video. Reads/writes .moc3 (3.0–5.3), .cmo3, its own open .aom format. Most Live2D-complete free editor here — IF it builds. | **Source only — NO prebuilt binary obtainable.** Zero GitHub Releases; download page https://ayatsuri-2d.org/download/ returned HTTP 410 (2026-11-14). Build needs recent stable Rust (`rustup.rs`). | Parent decision: build from source, or hold until distribution returns |
 
-`~/workspace/_anime-rig-pullin-20261114/` — `CHECKPOINT.md` (progress log),
-`downloads/` (all pulled files incl. the not-staged ones above, both lanes'
-originals). If the repo copy is ever lost, re-stage from here or re-pull
-from the source URLs in the tables above.
+**Not pulled:** Spine editor trial (cannot save/export — learning/eval only; installer NOT downloaded, no account homework); DragonBones Pro editor 5.6.2 (Windows/Mac only, no Linux build, project effectively unmaintained — LoongBones successor is paid/non-open; runtimes are the free part); Spriter free (no verified free Linux installer; no mesh deform anyway); Live2D Cubism Editor FREE (proprietary, Windows/Mac only, caps: 1 texture ≤2048px, 100 ArtMesh, 30 params, 50 deformers, 30 parts — too small for a full show character); SpineSkeletonDataConverter (PolyForm Noncommercial; only useful if you already hold Spine files — we don't).
+
+## 6. Proof results (own-eyes where a render exists)
+
+- **P1 VRM add-on 4.10.5 — PASS.** Installs+enables on 5.2.4 (Extensions). HairSample_Female (VRM 0.x): 62 objects, 1 armature, 3 meshes, 119 bones. Seed-san (VRM 1.0): 22 new objects, 1 armature, 141 bones. `proofs/p1-vrm-female.png` read own-eyes: full anime female in light-blue dress, T-pose, clean (head cut at top of frame — proof-script camera framing, not a tool failure). `proofs/p1-vrm.blend` 24.9 MB.
+- **P2 Cats NeoNeko 5.3.1.0 — PASS.** Installs+enables via Extensions (`repo='user_default'`, `bl_ext.user_default.cats_blender_plugin`). VRM import works (119 bones), `cats_armature.fix` RAN. `proofs/p2-cats-female.png` read own-eyes: same character, clean. `proofs/p2-cats.blend` 17.4 MB. Note: Cats' bundled opencc wheel is handled by the Extensions install; also pip-installed into this Blender's Python as belt-and-braces.
+- **P3 MPFB2 2.0.18 — PASS (with caveats).** Installs+enables via Extensions. Two base humans created and rendered; `proofs/p3-mpfb-bases.png` read own-eyes: two dark untextured humanoids. Caveats: `create_human` has NO gender/sex operator property in this build — both bases are the same default (gender is set post-creation via the MPFB panel); no asset-dir pref found, so the 268 MB CC0 assets pack (extracted to `proofs/mpfb-assets/`) was NOT applied — bases render dark/untextured. `proofs/p3-mpfb.blend` 3.5 MB.
+- **P4 CharMorph 0.4.0-3 — PASS (enable-only).** Installs + ENABLES on 5.2.4 via legacy install (module `CharMorph`) despite declaring Blender 4.4.0 only. Full character creation from its bases not yet tested — follow-up, not a failure.
+- **Rhubarb CLI 1.14.0 — PASS.** Ran on real dialogue ("you're early", 10.03s) → 22 phoneme cues, `proofs/dialogue-talk-warn-shot1.tsv`.
+- **P5 built-in cel — PASS (cel only).** Diffuse → Shader to RGB → 3-band ColorRamp renders on the imported VRM character (fresh single import, 256px). `proofs/p5-cel-lineart.png` read own-eyes: full character, head included, flat lavender cel tones, T-pose. Monotone because ONE material was applied to all meshes — a production cel look needs per-part colors (skin/hair/dress), a material-authoring step, not a tool gap. (The script's log line still says "cel + Line Art" — Line Art was skipped in this run; see P5b.)
+- **P5b Line Art modifier — PASS (with a visual caveat).** `obj.modifiers.new('LINEART')` with collection source registers + renders on 5.2.4 (tiny scene, 256px, 445s). `proofs/p5b-lineart.png` read own-eyes: sphere + cube rendered, but the outline read is ambiguous (horizontal grey bands on the sphere, solid-black cube — no clean contour lines visible). Modifier works; the clean-contour look still needs an eye-check on a real character when RAM allows. Do not claim "Line Art look proved" from this image alone.
+- **P5 v1/v2 — OOM (resource failure, not a tool failure).** Both killed during the EEVEE render with only ~2–3.6 GB RAM available and other lanes' Blenders running. Also found the 5.2.4 API fact: Grease Pencil modifiers live in the unified `obj.modifiers` collection, type enum `'LINEART'` (not `grease_pencil_modifiers` / `'GP_LINEART'`).
+- **P6 MochiToon vs Painterly — SPLIT, MochiToon apply PROVED.** Combined P6 OOM'd (exit 137) in the first render — but the log proves MochiToon 0.3.3 installs+enables via Extensions and `mochitoon.apply` RAN on the character before the render died on RAM. Split into P6a (MochiToon) + P6b (Painterly), one render per Blender process — queued.
+- **P10 Rhubarb NG 1.8.2 — PASS.** Installs+enables via Extensions; all 20 rhubarb ops registered; executable path set to standalone Rhubarb 1.14.0; `get_executable_version` ran; CLI JSON produced 21 mouth cues from the real dialogue. Caveat: `import_json_cue_list` failed with "No capture selected" — the import op needs a capture object created first (panel/UI step); the bridge is proved up to that step. `proofs/dialogue-talk-warn-shot1.json` + `proofs/p10-rhubarb-ng.blend` saved.
+- **P13 EaseIt 2.0.3 + Anim Auto Offset 1.5.0 — PASS.** Both install+enable via Extensions; 34 EaseIt graph ops + `anim.adjust_easing_window` registered. `apply_bouncy_easing` changed a real F-curve: handles (4.67, 0.0)/(8.33, 2.0) → (4.90, 0.0)/(5.53, 2.0), types AUTO_CLAMPED → FREE. Headless notes (worth knowing): Blender 5.x actions are layered — F-curves live in `layer > strip > channelbag(slot)`; EaseIt reads `context.selected_visible_fcurves`, empty headless — supply via `temp_override`; its `execute()` then crashes on `context.area.tag_redraw()` headless (no area) — the easing IS applied before that call, so the crash is a headless artifact, not a tool failure.
+- **P15 alternate solvers — MIXED (3 pass, 1 fail).** Wiggle Bones 1.1.2: enabled, `wiggle.bake` registered ✓. Jiggle Physics 4.5.3: enabled, `armature.jiggle_bake` registered ✓. Dynamic Skinning 0.1.2: enabled, `dynamic_skinning.enable` registered ✓ (preview-only — no bake yet, per its listing). **AnimAide 1.0.39: FAILED — NOT usable on 5.2.4.** Legacy install "succeeds" but the folder name is `animaide-1_0_39` (dashes = un-importable as a Python module), so enable fails with "No module named 'animaide'". One attempt only, per the brief — fall back to EaseIt + Anim Auto Offset (P13 proved). Dead install removed from the config.
+- **P8 Malt 1.0.0 — INSTALL PROVED, RENDER FAILED on this VM.** Installs+enables on 5.2.4 (legacy), engine `MALT` registers. But the render fails: Malt's out-of-process Bridge dies (multiprocessing Manager EOFError), Blender segfaults at shutdown (crash log written), output `p8-malt.png` is a BLACK frame. Malt needs a real GPU / OpenGL 4.5 environment — not usable for renders on this software-GL VM. The working NPR path here is built-in cel + one-click toon tools.
+- **P7 input build — OOM'd on RAM (resource failure, not a tool failure).** The fresh-Female-import builder (`proofs/proof_p7_input.py`) died with an empty log while the Blender-quality lane's Tammy proof render was using ~2.3 GB (avail 2,356 MB). Retry when no other Blender is rendering. Mesh names in p1-vrm.blend are already known: `['Face', 'Body', 'Hair001', 'hair', 'hair_tail', 'head', 'robo_arm', 'wear']` (Female + Seed-san mixed — the fresh import gives the clean Female set).
+- **P6a, P6b, P7, P9, P11, P12, P14, P16, P17 queued in order.** P6a next when RAM frees.
+
+## 7. Category 6 — Andy-stack (Kensyouen_Y) tools
+
+Worker notes: `downloads/cat6-andy-stack/TOOL-NOTES.md` (~414 MB). The reference pipeline is Kensyouen_Y's (see §0) — Maya model/morph, Blender Eevee shading/render, Substance textures, hand-keyframed acting, simulated hair/cloth. No "Andy" exists — the label is a working name only. Corrections from the worker: **"Applicator for Blender" does not exist under that name** — the free GitHub Live Link Face receiver is `shun126/livelinkface_arkit_receiver` (§6 below); Motion Gen's docs-site zip is a dead 404 (installable built from source instead); DeepMotion's free amount is genuinely in conflict (see §9).
+
+| Tool | Version | Source | Licence | What it does | Wire-in | Proof |
+|---|---|---|---|---|---|---|
+| **KinemIQ** — TIME-SENSITIVE | Public beta, **free exports end 18 Nov 2026** | https://kinemiq.app/ | Library clips CC0 / CC BY 4.0 / CC BY 3.0; text-to-motion model under NVIDIA Open Model License; beta exports usable personal AND commercial | Browser AI mocap: phone video → 3D character animation; text-to-animation (WebGPU); 460-clip free animation library. Exports FBX, GLB/glTF, BVH. 35-clip CC0 pack on itch.io (FBX+GLB). | Browser service — no download. Studio → upload video / type prompt → export → import to Blender → Retarget (§5) onto Dream Girl rigs. First export needs no account; free account after that. | Browser step owed: download the 35-clip CC0 pack at https://kinemiq.itch.io/free-game-animations (JS-gated, no direct URL) + use free exports **before 18 Nov 2026** |
+| **CEB SAM 3D Body Loader** | 2026-10-17 release | https://www.patreon.com/cebstudios/posts/ceb-sam-3d-body-172610949 | Add-on itself FREE ($0 since 17 Oct 2026). **Caveats on underlying models:** SAM 3D Body (Meta AI Research), Fast-SAM-3D-Body, SAM3DBody-cpp, GEM-X (NVIDIA Research) each carry their own licences/terms, some restricted to non-commercial research/educational use | Complete AI mocap + animation-finishing studio inside Blender: video→3D mocap (GEM-X), multi-person scanning, single-photo pose extraction, SLAM camera + point clouds, pre-rigged MHR/SOMA characters, Auto-Rig Pro bi-directional retargeting, foot-sliding killer, curve-walk drive, NLA HUD. Needs an external Python 3.11 + PyTorch 2.0+ worker. | **NOT downloaded** — Patreon serves a Cloudflare challenge to curl; no direct file URL. Browser step: open the Patreon post (public, $0, no account) → click "Download CEB_Sam3d_Body_loader.zip" + `gem_x_assets.zip` (unpack into `inputs/soma_assets`). Post states Windows — **Linux support unproven** (SAM 3D Body upstream normally runs under WSL2/Linux, so a path likely exists). | Browser fetch + Linux wire-in proof owed |
+| **HY-Motion 1.0** (Tencent Hunyuan) | 1.0, released 2025-12-30 | https://github.com/Tencent-Hunyuan/HY-Motion-1.0 (Tencent link — NOT the fork) · HF https://huggingface.co/tencent/HY-Motion-1.0 · paper arXiv:2512.23464 | **Tencent HY-MOTION 1.0 Community License Agreement** — **TERRITORY EXCLUSION: does NOT apply in the EU, UK, or South Korea.** Also: >1M monthly active users needs a separate licence; outputs owned by licensee; do NOT use the model to improve any other AI model. Governing law: Hong Kong SAR. | Open-source billion-parameter text-to-3D-motion model (DiT + Flow Matching): text prompt → skeleton animation on a unified SMPL-H skeleton; 200+ motion categories; CLI batch + Gradio app; exports FBX/BVH/GLTF/NPY. | Code cloned to `hy-motion/repo/` (40 MB, code only — **no weights**). Weights (~26 GB) NOT downloaded: `huggingface-cli download tencent/HY-Motion-1.0`. Needs 26 GB VRAM (full) / 24 GB (Lite 0.46B). Wire-in: install PyTorch, run `local_infer.py` / `gradio_app.py`, export, retarget. | GPU-dependent — proof owed only on a GPU machine |
+| **Motion Gen** | v1.2.0 | https://github.com/haseebahmed295/motion_gen · docs https://haseebahmed295.github.io/motion_gen/ | Add-on code GPL-3.0-or-later; setup requires agreeing to the Tencent Community License (HY-Motion) + Qwen License | Blender add-on: plain-English prompt → realistic humanoid animation inside Blender. Qwen3-8B → structured motion description → CLIP → HY-Motion diffusion → keyframed animation auto-mapped onto a bundled SMPL-X armature. Fully offline after setup. Draft 20 steps / Production 50–60 steps. Humanoid only; no fingers/face, no loops, physics degrades past ~10s. | Installable **built from source** (`motion-gen/motion_gen-v1.2.0.zip`, 109,340,342 B — docs-site zip is a dead 404, GitHub has no Releases). Install → in-addon Local Setup → Install Python Runtime (~3 GB) → download models in-panel: `latest.ckpt` (1.8 GB) + Qwen GGUF (5.8 GB) → prompt → Generate & Load Motion. Needs 8 GB VRAM min (24 GB+ recommended) or CPU-only with 32 GB RAM min (40–60× slower). 15–20 GB free disk. | Install+enable proof owed; model download + generation proof owed on a GPU machine |
+| **Retarget extension** (KBS-DEV) | v5.2.0, Blender ≥ 5.0.0 | https://extensions.blender.org/add-ons/retarget/ | GPL-3.0-or-later | Free retargeting for Blender 5.x — fork/combination of Expy Kit + Animaide: bone-mapping presets, Action Manager, animation tools. Source rig → target rig → Auto-Map → Retarget (new action on target). Presets verified in code: Mixamo, Mixamo_Control, Rigify_Controls, Rigify_Deform, Rigify_Metarig, Unreal_Mannequin, Unreal_Mannequin_5_0, Daz_Genesis_8, ActorCore, Auto_Rig_Pro, MMD, MMD_Deform, MocapOnline, RenderPeople, VRoid. | `retarget/add-on-retarget-v5.2.0.zip` (225,631 B; SHA-256 `521ec8ff…dcb7af3` — **matches Extensions API archive_hash**). Extensions install or Install from Disk. | Install+enable + retarget proof owed (Mixamo clip → VRM/Rigify target) |
+| **Live Link Face + receiver** | App v1.7.3 (26 Aug 2026); receiver v0.3 | App: https://apps.apple.com/us/app/live-link-face/id1495370836 · Receiver: https://github.com/shun126/livelinkface_arkit_receiver | Receiver GPL v3; app under Epic EULA | Epic's free iOS app streams 52 ARKit blendshape values from an iPhone TrueDepth camera over UDP (port 11111); the Blender receiver drives matching shape keys (~60 fps) on one or more target objects — live facial performance capture for the characters' faces. (No repo literally named "Applicator" exists — this receiver is the free GitHub equivalent. Blender Studio's free **Foscap** add-on is a second option.) | Receiver cloned + installable built: `livelink-applicator/livelinkface_arkit_receiver-v0.3.zip` (20,738 B). Install → sidebar LiveLinkFace panel → add target object(s) with ARKit-named shape keys → Start. iPhone: Mode = ARKit → Streaming → Live Link → Target = VM's IP, port 11111. | Install+enable proof owed; live-phone test needs the iPhone app installed from the App Store (free, iOS 16+, iPhone 12+) |
+| **Rokoko Vision** | Vision 3.0, Starter plan free forever | https://www.rokoko.com/ | Free Starter output commercially usable per Rokoko FAQ (re-verify on the live FAQ before shipping) | Browser AI mocap from one video/webcam, inside Rokoko Create; editing + skeleton presets + export in free Rokoko Studio desktop app (Win 10 64-bit / Apple silicon Mac). Text-to-motion included (unlimited generation; 5 Studio imports/month on Starter). | Browser service + free desktop app. Flow: upload video in Create → Vision processes in cloud → open in Studio → skeleton preset → export FBX → Blender → Retarget. **Free: 30 seconds of Vision AI video processing per month**; single clips up to 15s. Exports on free: **FBX only** (BVH from Basic $10/mo). | Account step owed: free Rokoko account at rokoko.com (no account created) |
+| **Plask** | Freemium plan | https://plask.ai/ | ⚠️ **Free tier is personal, non-commercial use only** (ToS) — confirm with Plask before shipping anything made on it | Browser AI mocap: full-body + hand tracking from webcam/uploaded video, cloud editor with keyframe cleanup, video rendering, scene sharing, Live Link into UE5. | Browser service. **Free: 15 seconds of motion capture per day**, 1 GB storage. Exports FBX, GLB, BVH on every plan including free. | Account step owed: free account at plask.ai (no account created) |
+| **DeepMotion Animate 3D** | Freemium | https://www.deepmotion.com/ | ⚠️ **Freemium is personal, non-commercial use only.** Licensed/commercial animation needs a paid plan | Browser AI mocap from video (MP4/MOV/AVI ≤100 MB, 1080p, 30 fps): body + face + hand tracking, retargeting onto default or up to 3 custom characters (rigged FBX/GLB/VRM in T-pose), plus text-to-motion (SayMotion). | Browser service. **Free amount in conflict — recorded both:** pricing page says **25 credits/month** (1 credit = 1 second; clips ≤20s; face/hand +0.5 credit/s each; no rollover) vs FAQ says **60 seconds/month**. Treat 25 credits/month as live (pricing page is newer/rechecked); re-verify at first use. Exports FBX, BVH, GLB (GLB only with custom characters), MP4. 1 free rerun/job. | Account step owed: free account, no card, at deepmotion.com (no account created) |
+| **PINOC (Viggle)** | Free to start | https://viggle.ai/pinoc | ⚠️ **Free accounts limited to non-commercial use**; paid users own inputs + outputs | Viggle's 3D creative engine: video→3D mocap (JST physics-aware model), text-to-motion (up to 4 variations), single-image→rigged Gaussian character, auto-rigging of uploaded meshes. | Browser service. **60 free credits ≈ 60 seconds of motion** (1 credit = 1s; a character from an image starts at 5 credits). Uploading a model, auto-rigging and retargeting consume NO credits. Exports **FBX and GLB on a 65-bone Mixamo-named skeleton** — drops onto any Mixamo-rigged character with no remapping. | Account step owed: free Viggle account, no card, at viggle.ai/pinoc (no account created) |
+| **Ensō Engine** (Mix 3D Design) | 1.1 beta (published 2026-11-13), built on Blender 5.3 | https://enso.mix3ddesign.com · https://mix3ddesign.com/posts/enso-engine-1-1-175245866 | **GPL** (free software, based on Blender) | Community Blender 5.3 build for anime/NPR: 25 Ensō nodes (Cel Bands, Light Select, Shade Info, Face Shadow, Face Map, Eye Parallax, Smooth Normals, Stylized Highlight, Light Rim, Hair Shadow/Hair Highlight/Hair Ring, Painterly Normals, Outline, Curvature, Ink Bleed, Brush Normals, Line Detect, Screen Rim, Hatching…), per-light cel shading, anime render passes, one-click Hair Strand Data, **Wiggle Bones built in**, MV Editor, Ensō Handoff Report. Installs alongside stock Blender. | **NOT downloaded** (brief: do not download a multi-hundred-MB Blender fork build). **Windows 10/11 64-bit only** — no Linux build listed; cannot run on this Linux VM as-is. **Free for everyone from 20 Nov 2026** (members-first until then; post price $1). Then: download `EnsoEngine-1.1-beta-windows-x64-portable.zip` from the post above. Parent decision: run on a Windows box, or take the GPL source/node ideas into stock Blender 5.2.4 LTS instead. | Record-only until 20 Nov 2026 + Windows route decided |
+| **Blender MCP — official (Blender Lab)** | v1.0.3 (2026-09-11) | https://www.blender.org/lab/mcp-server/ · code https://projects.blender.org/lab/blender_mcp | GPL-3.0-or-later | Blender Lab's MCP server + Blender add-on: scene analysis, renaming, docs lookup, debugging, running scripts against a live file. What Anthropic's Blender connector for Claude uses. Requires Blender 5.1+ (fits 5.2.4). | Repo cloned (`blender-mcp/blender-lab-mcp/`, 33 MB) + release assets: `blender-mcp/blender-1.0.3.mcpb` (5,500,672 B, server bundle) + `blender-mcp/mcp-1.0.3.zip` (17,975 B, Blender add-on) — sizes match Gitea API. Use the v1.0.3 files, not the clone (clone manifest still reads 1.0.0). ⚠️ **Security warning (Blender's own page):** "The MCP server will execute LLM generated code in Blender without any guards in place" — run only on a disposable VM/copy, never with live credentials or irreplaceable files in reach. | Install+enable proof owed |
+| **Blender MCP — community (MCP for Blender)** | v2.2.9 | https://github.com/ahujasid/mcp-for-blender · https://mcp-for-blender.com/ | MIT | Siddharth Ahuja's community project (Mar 2025) — the one most tutorials mean by "Blender MCP". Connects Blender to any LLM; adds free asset libraries (PolyHaven, Sketchfab, Hyper3D Rodin, Hunyuan3D) and AI model generation. Requires Blender 3.0+ and `uv`. Renamed from `blender-mcp` → `mcp-for-blender` 2026-09-16; `uvx blender-mcp` still works as a compatibility wrapper. | Repo cloned (`blender-mcp/mcp-for-blender/`, 4.6 MB). Wire-in: `uvx mcp-for-blender` (server) + install the add-on (`addon.py`). Same security warning as the official server. | Install+enable proof owed |
+
+**Paid record-only (do not download, do not buy — logged for the first-buy decision only):**
+- **Cascadeur** — free tier $0 forever, non-commercial, complete toolset, but exports **.casc only**; FBX/DAE/USD/glTF locked behind paid. Indie $8/mo billed annually ($19 month-to-month; Early Black Friday Nov 2026: $6/mo first 2 years) adds FBX export + commercial use while revenue/funding < $100k/yr. Free tier cannot get a single frame into Blender — record-only.
+- **Auto-Rig Pro** — first paid buy candidate. Lite $25 one-time (core rigging only) / Full $50 one-time (Smart + Remap + FBX/glTF export presets). GPL. Motion Gen's own docs tell you to retarget its SMPL-X output with Auto-Rig Pro Remap — the free Retarget extension (§5 above) is the no-cost stand-in.
+- **Marvelous Designer** — Personal $39/mo or $280/yr prepaid; 14-day free trial. Free equivalents: Blender built-in Cloth sim + Sewing tools.
+- **Substance 3D Painter** — the texture step in Kensyouen_Y's pipeline. No standalone plan: Texturing plan $24.99/mo; Collection $59.99/mo; Steam Painter 2026 $199.99 one-time. Free equivalents: Blender texture paint (built in); **ArmorPaint 1.0** (open source, zlib/libpng licence — GPU PBR texture painting; source free at https://github.com/armory3d/armorpaint, tagged 1.0 on 2026-09-03; prebuilt binaries $19 one-time on itch.io, building from source is free but needs a toolchain — not downloaded here, parent to decide); Material Maker / Mixos also noted.
+
+## 8. Staging manifest
+
+- **Branch:** `tools/anime-rig-pullin` in `mhvnsnt/dream-girl` — **NO MERGE** (owner's call). Worktree: `~/workspace/_anime-rig-pullin-20261114/repo-worktree`.
+- **Commit 8e89ffb** (2026-11-14 17:47 UTC): static kit — catalog (early version), README, LICENSES.md, SHA256SUMS, `install_anime_rig_kit.py`, cat1–4 add-on zips + VRM samples + tool notes. Static verification only at that point (hashes, bl_info, py_compile).
+- **Commit (this update, 2026-11-14 ~13:05 CT):** catalog §5 (Spine/DragonBones/Inochi) + §7 (Andy-stack) fully filled; proof results P8/P10/P13/P15; `proofs/` added (all proof scripts, renders read own-eyes, .blend files, dialogue TSV/JSON/WAV); cat5/cat6 TOOL-NOTES.md staged; **AnimAide zip removed from the kit** (P15 proved it unusable on 5.2.4) + install script updated; SHA256SUMS regenerated (107 files).
+- **In the branch:** `tools/anime-rig-kit/` — PULLIN-CATALOG.md, README.md, LICENSES.md, SHA256SUMS, install_anime_rig_kit.py, cat1-2d-rig/, cat2-3d-anime-look/, cat3-slight-movement/, cat4-character-creation/, cat5-spine2d/ (TOOL-NOTES.md only), cat6-andy-stack/ (TOOL-NOTES.md only), proofs/ (scripts + renders + blends; NOT the two oversize proof dirs below).
+- **Release `anime-rig-kit-20261114` — NOT YET CREATED.** Commit 8e89ffb's message said oversize files were on it — that was premature; `gh release view` returns "release not found". Creation is a staging job after the proofs finish (needs egress approvals while the owner is active; ~2 GB total). Oversize assets owed to it:
+  - MPFB2 system-assets pack `makehuman_system_assets_cc0.zip` (268 MB) — `downloads/cat4-character-creation/`
+  - Rhubarb Lip Sync 1.14.0 Linux zip (87 MB) — `downloads/cat1-2d-rig/`
+  - Cat5 downloads as archives (~974 MB: Spine Runtimes subset, DragonBonesJS/CPP/Godot, site repo, Inochi Creator/Session zips, nijigenerate zip, Umamo .deb, Synfig AppImage, Ayatsuri2D source)
+  - Cat6 downloads as archives (~414 MB: HY-Motion repo, Motion Gen repo + built zip, Retarget zip, LiveLink receiver zip, Blender MCP clones + release files)
+  - `proofs/mpfb-assets/` (286 MB extracted) and `proofs/rhubarb-cli/` (159 MB extracted) are superseded by the zips above — do NOT upload the extracted dirs, upload the zips.
+- **Download script:** to be added to the branch with the Release (manifest + `download_oversize.sh` pulling the Release assets into the kit dirs).
+
+## 9. Open items (for the parent)
+
+- **PD Toon Kit Lite** — needs one browser click (itch.io $0 flow). Only tool explicitly tested on 5.2.
+- **KinemIQ — TIME-SENSITIVE, before 18 Nov 2026:** free beta exports end then. Browser: open https://kinemiq.app/ + download the 35-clip CC0 pack at https://kinemiq.itch.io/free-game-animations (JS-gated).
+- **CEB SAM 3D Body Loader** — browser fetch from the public Patreon post (Cloudflare-blocked to curl) + Linux support verification + external Python 3.11 / PyTorch 2.0+ worker setup.
+- **Mixamo / Rokoko / Plask / DeepMotion / PINOC** — need the owner's go-ahead for a free account each (Mixamo: free Adobe ID; Rokoko: free Starter, 30 s/mo; Plask: free, 15 s/day, non-commercial; DeepMotion: free, no card, non-commercial, free amount 25 credits/mo vs FAQ 60 s/mo — re-verify live; PINOC: free, no card, 60 credits, non-commercial). No account created by any lane.
+- **Live Link Face iPhone app** — install from the App Store (free, iOS 16+, iPhone 12+); the Blender receiver is already downloaded (§7).
+- **Ensō Engine 1.1** — free for everyone from 20 Nov 2026; Windows-only; parent decision on the Windows route vs taking its GPL node ideas into stock Blender 5.2.4.
+- **HY-Motion weights** (~26 GB) + **Motion Gen models** (1.8 GB + 5.8 GB) — download only when a GPU machine is ready; respect the HY-Motion Territory exclusion (not EU/UK/South Korea).
+- **nijigenerate / Inochi Creator / Umamo smoke tests** — rig one cut piece, confirm they run on this Linux (see §5 proof decisions).
+- **Ayatsuri2D** — build from source (Rust) or hold until distribution returns.
+- **Retarget extension + Blender MCPs** — install+enable proofs owed.
+- **Spine runtime example playback** (optional, Godot/web) — only if a Godot/web playback route is wanted.
+- **GP Tween output** — owner-gated (see §1 flag). Never shipped as finished inbetweens until he eye-judges a real test.
+- **Goo Engine** — parent decision: separate 4.4-based build vs skip (free stack likely covers it).
+- **CharMorph character creation** — enable proved; full create-from-bases test still owed.
+- **MPFB2 gender + assets** — gender via panel (not operator); assets-pack application still owed.
+- **Sibling-lane flag:** the sibling lane pulled DEAD Cats 0.19.0 — if its work uses it, point it at NeoNeko 5.3.1.0 (proved here).
