@@ -1,0 +1,8 @@
+FIXB = ("The TOP image is a turnaround of an anime girl with long crimson-red hair — keep it EXACTLY as my design reference and do not redraw the girl. "
+"REDRAW ONLY the bottom strip of the sheet as panel '02 MODULAR CRIMSON RED HAIR LAYERS': show the girl's crimson-red hair as separate rig layers — a straight fringe bangs front layer and a long back hair drape layer, each draped over a blank featureless grey ghost head, matching the red hair pieces style of the SECOND reference image. "
+"No clothing in this panel, no heads with faces, no earrings anywhere, plain pale background, flat anime design-sheet style.")
+FIXC = ("The reference is a design-sheet panel of BALD anime base heads — bald heads with NO hair and BARE ears. Keep those bald heads EXACTLY (heads stay bald, ears stay bare, absolutely NO earrings, no hair added). "
+"RELABEL the panel title to '01 HEAD, FACE & BARE EARS' and add small clean labels 'Front', '3/4', 'Side', 'Back' under the heads. "
+"Warm brown skin, winged eyeliner, glossy lips, small cross tattoo under one eye on the front head. Plain pale background, flat anime design-sheet style, no other content.")
+FIXD = ("Take the garment pieces from the reference design-sheet panel (deconstructed body, separated hands, footwear) and REDRAW them as panel '03 SEPARATED RIG PIECES & PROPS' for a new outfit: a black strappy bra top with two HEART-SHAPED black lace cups and crisscross straps, a loose black off-shoulder cardigan, a black pleated mini skirt, tall black boots, a deconstructed warm-brown-skin body (torso, arms, legs as separate pieces), and two separated open hands with long nails and rings. "
+"No bikini pieces, no pink clothing, no heads, no earrings. Plain pale background, flat anime design-sheet style.")
