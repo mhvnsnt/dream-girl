@@ -55,12 +55,32 @@ of field, color grade, light flares, grain, paper-texture overlay where the mang
 language calls for it — applied in satsuei, never baked into BG or character
 layers). **CG-U is NOT in the stack.**
 
+**THE ONE-CAMERA RULE (owner verdict 2026-11-14):** every layer of one shot
+shares one camera, one angle, one light direction. A key is made FOR its
+shot. You NEVER paste a key shot/drawn at a mismatched angle into a room
+and grade it into place — measured placement does not rescue a wrong-angle
+key. **2D keys are NEVER cut out and pasted onto 3D backgrounds.** The 2D
+key IS the shot: its background is DRAWN for the key's own angle (the BG
+is drawn to match the key, never the other way around). If a key cannot be
+matched to a shot, the shot is re-planned (konte camera plan first), not
+the key pasted anyway. The proof that set this rule — and the corrected
+proof — are `tools/studio/satsuei/satsuei_stack_proof_v1_WRONG.png` (wrong
+example) and `satsuei_stack_proof_v2.png` (corrected).
+
 **3D polarity (one line per cut, written at layout, checked at H2):** every cut
 declares VISIBLE or UNDERLAY. VISIBLE (Ufotable) — the 3D environment is the
 image and stays visible in the final frame. UNDERLAY (Uzumaki) — the 3D is
 built, then re-drawn; the drawing is the image. Never mix the two without
-saying so. Our room plates (001R) are the visible case; our B&W manga beats
+saying so. Our room plates (001R) are built as the visible case; our B&W manga beats
 are the underlay case.
+
+**THE BUILD-≠-USE GATE (owner order 2026-11-14 ~15:04 CT, standing, ALL 3D
+work):** BUILD IS NOT USE. Approval to BUILD a 3D asset (room, rig, model,
+plate) is NOT approval to USE it in an episode. Every use in a cut needs
+his explicit per-use approval. The room's role right now is BUILD ONLY —
+reference/underlay for building, not episode content. A VISIBLE polarity
+line does not authorize the use: the cut still needs his explicit say that
+THIS 3D goes in THIS cut. Until then the 3D is built, not used.
 
 **Folder shape per cut:**
 ```
@@ -205,3 +225,9 @@ to every composite, every plate, every poster, every cut — not just G2.
    Blender/Krita/GIMP bench, and it only works if the layout sheet states the
    surface, the light direction, and the four corners BEFORE the paste is made.
    A placement defect is never waived as acceptable.
+
+   **What measured placement does NOT do:** homography places things that
+   BELONG in the shot — it does not rescue a wrong-angle key. A key shot at
+   a different angle from the background cannot be placed right at any
+   measurement; the fix is the ONE-CAMERA RULE (§2): build the shot around
+   the key's own angle, never force the key into a mismatched background.

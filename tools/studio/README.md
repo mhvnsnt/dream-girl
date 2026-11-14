@@ -21,7 +21,10 @@ here with proof it runs. A doc describing a tool is not the tool existing.
 a number, every number is written down, every number is checkable. The 5-point
 "sits on" gate (bounds → perspective → contact point → contact shadow →
 light direction) runs on every composite, plate, poster, and cut before it is
-called done.
+called done. **What measured placement does NOT do:** homography places
+things that BELONG in the shot — it does not rescue a wrong-angle key (see
+the ONE-CAMERA RULE in `PER-SCENE-TEMPLATE.md` §2 and the satsuei v1 wrong
+example).
 
 ## Timesheet / X-sheet (gap G3 — PARTIAL)
 
@@ -48,15 +51,31 @@ Tahoma2D install (same gate as G3).
 
 | File | What it does | Proof |
 |---|---|---|
-| `satsuei/build_satsuei_template.py` | bpy script that builds the satsuei .blend: BG → A-CHAR → B → C → FG → FX → Glare (fog glow) → Color Balance (grade) → Lens Distortion (grain feel) → Composite. CG-U deliberately NOT in the stack. | Syntax-checked (`py_compile`); first real render awaits a RAM gap (4.5GB free + quiet machine) |
-| `satsuei/satsuei_stack_proof.py` | Proves the stack order + look chain on the real 001R plates with PIL. | `satsuei/satsuei_stack_proof.png` (2304×1296, own-eyes verified — see the honest limit below) |
+| `satsuei/build_satsuei_template.py` | bpy script that builds the satsuei .blend: BG → A-CHAR → B → C → FG → FX → Glare (fog glow) → Color Balance (grade) → Lens Distortion (grain feel) → Composite. CG-U deliberately NOT in the stack. | Syntax-checked (`py_compile`); first real render awaits a RAM gap (4.5GB free + quiet machine) — and the .blend station is for 3D/VISIBLE shots ONLY, when the owner approves that specific use (BUILD-≠-USE gate, see below) |
+| `satsuei/satsuei_stack_proof_v2.py` | Proves the stack order + look chain on the 2D key as its own shot, with PIL. | `satsuei/satsuei_stack_proof_v2.png` (896×512, own-eyes gated PASS 2026-11-14) + `bg_drawn_v2.png` (drawn desk) + `composite_v2_nolook.png` (pre-look) |
+| `satsuei/satsuei_stack_proof_v1_WRONG.py` + `.png` | The v1 proof, kept on file as the wrong example. | **WRONG EXAMPLE:** G1 pasted onto the Blender room — rejected by the owner (wrong angle AND unapproved 3D use). Do not repeat. |
 
-**Honest limit on the proof:** the composite shows the G1 diary key pasted
-whole in the middle of the room — G1 is a full-frame key (896×512, own
-background), not a cut-out A-CHAR layer, so its background reads as a
-rectangle. That is the key's own background, not a stack failure: the proof
-demonstrates the stack mechanics (layer order + glow/grade/grain), not a
-finished composite. Real A-CHAR layers are cut out before they enter the stack.
+**The v1 proof was REJECTED by the owner (2026-11-14) and is kept on file as the
+wrong example** (`satsuei_stack_proof_v1_WRONG.png`): the G1 key — a downward
+3/4 shot — was pasted onto the Blender room render, a different angle, and the
+room itself was unapproved for the episode. His words: the arm and the book
+are FLOATING; there is NOWHERE to place that key in that room background that
+would make it right. Two errors: wrong angle AND unapproved 3D use.
+
+**The corrected v2 proof** (`satsuei_stack_proof_v2.png`, own-eyes gated PASS):
+the 2D key IS the shot — its background is DRAWN for the key's own angle (a
+PIL wood desk, same palette and light direction as the key), contact shadows
+under the diary, key at 1:1 in its natural position, then glow → grade →
+grain. The book sits ON the desk, no floating, no rectangle edge, no 3D
+anywhere in the frame. The rules that came out of it: the ONE-CAMERA RULE
+(every layer of one shot shares one camera/angle/light), 2D keys are NEVER
+cut out and pasted onto 3D backgrounds, and the BUILD-≠-USE GATE (approval
+to BUILD a 3D asset is NOT approval to USE it in an episode — every use in
+a cut needs his explicit per-use approval). Known proof imperfection,
+documented not hidden: the cutout leaves a thin sliver of G1's old desk at
+the frame's top edge; in PRODUCTION no cutout is ever needed — keys are
+DRAWN on separate layers (douga), so the key layer is clean by
+construction.
 
 ## Lip-sync — LATE stage only (gap G5 — WIRED)
 
@@ -81,6 +100,8 @@ finished composite. Real A-CHAR layers are cut out before they enter the stack.
 - **Rokoko Vision / Plask / Move AI accounts:** not created. Accounts need the
   owner's sign-in; standing approval covers Google/GitHub only. Rokoko
   account creation is an OWNER CALL.
-- **No Blender .blend is rendered by this lane.** The satsuei .blend is a
-  script awaiting a RAM gap; the stack is proven in PIL instead. A headless
-  Blender run right now risks the OOM killer taking a running lane's Blender.
+- **The corrected v2 proof uses no Blender at all — by design, not by RAM.**
+  The satsuei .blend is a script awaiting a RAM gap; its first real render
+  runs at the next 0-Blenders + ≥4500MB gap — and only for a 3D/VISIBLE shot
+  the owner has approved for use (BUILD-≠-USE gate). A headless Blender run
+  right now risks the OOM killer taking a running lane's Blender.

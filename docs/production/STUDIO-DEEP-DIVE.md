@@ -470,7 +470,7 @@ blocked — blocker named) · 📋 RECORD ONLY (paid/dead — named so nobody re
 | # | Real-studio practice | Our current equivalent | MISSING (exact gap) | Wire-in | Status |
 |---|---|---|---|---|---|
 | **G1 ★** | **Measured placement — field guide + numeric transforms + homography corner-matching + "sits on" gate** (layout, every studio: field graticule, field guide per scene, TV cut-off; digital: 4-corner homography) | Hand placement by eye. G2 photo gated PASS as "acceptable" with a visible tilt — owner caught it 2026-11-14 ~14:19 CT. Owner says placement/scaling gets done wrong 5–6 times by hand and he ends up giving pixel corrections. | Everything: no field guide on any cut, no measured transforms written down, no homography tool, no gate. No placement numbers exist for any composite. | `tools/studio/placement/` — `place_on_surface.py` (homography warp + contact shadow + JSON placement record), `measure_quad.py` (corner detection), `proof_g2.py`; `tools/studio/field-guide/make_field_guide.py` (12-field grid + Title Safe + Action Safe + overscan overlay, 1920×1080); the 5-point "sits on" gate as a mandatory step in the per-scene template. Proven on the real G2 case: `proof_g2_neat.png` (photo sits ON the page) + `proof_g2_slide.png` (the loose-photo slide, deliberate). [PROVEN on our own files — PLACEMENT-RESEARCH.md.] | ✅ WIRED |
-| **G2** | **Satsuei station — composite per timesheet** (After Effects / RETAS: BG + character layers + FG + FX + camera moves by time-remapping, + diffusion glow, DOF, grade, flares, grain) | No satsuei station. The 11-11 repo audit found compositing ❌ MISSING. The stack order exists on paper (template §2) but no compositor template, no node tree, no station. | The whole station: no .blend with the stack, no grade/glow/grain chain, no time-remap-per-timesheet workflow. | Blender 5.2 LTS Compositor + VSE as the satsuei hub (FREE-TOOLS.md §1.3: node Compositor, 35 new nodes in 5.2, VSE Compositor Effect strip, Glare/Color Balance/Lens Distortion nodes; halation + luma-grain hand-built from native nodes). `tools/studio/satsuei/` — `build_satsuei_template.py` (bpy script that builds the stack as a .blend: BG → A-CHAR → B → C → FG → FX → camera → glow/grade/grain) + `satsuei_stack_proof.py` + `satsuei_stack_proof.png` (the stack proven on the real 001R BG plate + G1/G2 drawings with PIL, since a headed Blender run is RAM-gated today). Natron 2.5.0 as the second compositor (BACKUP — stale, no stable release since Nov 2022). | 🟡 PARTIAL — stack proven on real plates; the .blend build is a script, not a rendered .blend (RAM gate — see §8) |
+| **G2** | **Satsuei station — composite per timesheet** (After Effects / RETAS: BG + character layers + FG + FX + camera moves by time-remapping, + diffusion glow, DOF, grade, flares, grain) | No satsuei station. The 11-11 repo audit found compositing ❌ MISSING. The stack order exists on paper (template §2) but no compositor template, no node tree, no station. | The whole station: no .blend with the stack, no grade/glow/grain chain, no time-remap-per-timesheet workflow. | Blender 5.2 LTS Compositor + VSE as the satsuei hub (FREE-TOOLS.md §1.3: node Compositor, 35 new nodes in 5.2, VSE Compositor Effect strip, Glare/Color Balance/Lens Distortion nodes; halation + luma-grain hand-built from native nodes). `tools/studio/satsuei/` — `build_satsuei_template.py` (bpy script that builds the stack as a .blend: BG → A-CHAR → B → C → FG → FX → camera → glow/grade/grain) + `satsuei_stack_proof_v2.py` + `satsuei_stack_proof_v2.png` (the stack proven on the 2D key as its own shot over a background DRAWN for the key's angle — v1, which pasted the key onto the Blender room, was REJECTED by the owner 2026-11-14: wrong angle + unapproved 3D use; kept on file as `satsuei_stack_proof_v1_WRONG.png`. See §7.4). Natron 2.5.0 as the second compositor (BACKUP — stale, no stable release since Nov 2022). | 🟡 PARTIAL — stack proven on the corrected v2 proof (2D key, drawn BG, no 3D); the .blend build is a script, not a rendered .blend (RAM gate — see §8) — and the .blend station is for approved 3D/VISIBLE shots only (BUILD-≠-USE gate, §7.8) |
 | **G3** | **Live X-sheet + paper timesheet per cut** (Tahoma2D/OpenToonz X-sheet drives timing; paper timesheet: 144 rows/page, A/B/C columns, camera + SFX/dialogue columns, genga starts AND ends on a keyframe) | Timesheets exist as written .md files (001R, 001R→002R). Blender Dope Sheet is not an X-sheet. The 11-11 audit found no timesheet for any cut (now partly stale — timesheets exist as docs, not as live sheets). | A live X-sheet (nothing drives timing — the .md is a record, not an engine) + a standard paper-timesheet template file the crew actually fills in. | `tools/studio/timesheet/` — `timesheet-template.csv` (144 rows = 6s @ 24fps, bold line every 24 rows, columns Title/Memo/Time/Genga/Frame/SFX+dialogue/Douga/Camera/Sheet + layer columns A/B/C/FG/FX) + `timesheet-template.md` (how to fill it, the keyframe rules). Tahoma2D 1.6.3 as the live X-sheet home — INSTALL PENDING the libturbojpeg fix (studio finisher lane owns it; the AppImage's bundled lib is corrupt). OpenToonz 1.8.0 Flatpak as the full-depth backup (no official Linux binary — community Flatpak only). | 🟡 PARTIAL — template staged; Tahoma2D install owed to the finisher lane |
 | **G4** | **Shiage — indexed palettes + colour models** (OpenToonz/Tahoma2D: palette of numbered styles, fill pours a style; change a style, every frame using it updates; colour model per character/prop = the per-cut spec) | The colour KEYS exist (color-keys lane, 2026-11-14: 34-poster library, 24-colour universe master palette, `color-keys.json`, Sailor Moon pink #FA00A7). But no indexed palette file, no colour-model sheet — the keys are a library, not a shiage system. The 11-11 audit found shiage ❌ MISSING. | The palette as a FILE the tools can load (.gpl/.tpl) + the colour-model sheet per character + the rule that a style change repaints every frame. | `tools/studio/shiage/` — `export_palette_gpl.py` (color-keys.json → `universe-palette.gpl`, GIMP/Krita-loadable, 24 colours) + `universe-palette.gpl` (generated, proven by file) + `colour-model-sheet.md` (the per-character/per-prop spec format: colour model image + palette file + written spec in the cut's 00-pre/). Krita Palette Docker for painted-work keys (FREE-TOOLS.md §4.2). OpenToonz/Tahoma2D indexed palettes as the shiage system once Tahoma2D is installed (same install gate as G3). | 🟡 PARTIAL — palette file staged; indexed-palette workflow waits on the Tahoma2D install |
 | **G5** | **Mouth-swap / lip-sync-LATER (Dream Girl method, §1)** — visuals first, voices last; Rhubarb Lip Sync 1.14.0 as the late-stage system | Rhubarb 1.14.0 already pulled in (pull-in catalog cat1) but not wired as a step anywhere — no driver, no late-stage slot in the template. The template's §4 pre-score bullet pointed the WRONG way (Goodville's method on a Dream Girl template). | The wiring: a late-stage step that takes a final line WAV and emits mouth cues, and the template saying so. | `tools/studio/lipsync/run_rhubarb_late.sh` (final line WAV → `rhubarb -f json` → mouth-cue JSON → mouth-library swap) + proof: real Rhubarb 1.14.0 run on a speech WAV producing A–H+X cues (`proof/rhubarb-cues.json`, run 2026-11-14). Template §4 corrected (Goodville pre-score vs Dream Girl visuals-first, named). | ✅ WIRED |
@@ -517,17 +517,49 @@ run and verified on 2026-11-14 — no claim here rests on a doc alone.
   `colour-model-sheet.md` (per-character/per-prop spec format).
 - Owed: the indexed-palette workflow (same Tahoma2D install gate as G3).
 
-### 7.4 Satsuei station — PARTIAL (gap G2)
+### 7.4 Satsuei station — PARTIAL (gap G2) — CORRECTED 2026-11-14 (owner verdict)
 
 - `tools/studio/satsuei/build_satsuei_template.py` (bpy, syntax-checked) —
   builds the .blend with the stack + look nodes; first real render awaits a
-  RAM gap.
-- `tools/studio/satsuei/satsuei_stack_proof.py` →
-  `satsuei_stack_proof.png` (2304×1296, own-eyes verified): BG plate v002 +
-  G1 at measured placement (472,259, scale 1.519, fit factor — not dragged) +
-  glow → grade → grain. Honest limit: G1 is a full-frame key, not a cut-out
-  layer, so its background reads as a rectangle in the proof — the proof
-  demonstrates the stack mechanics, not a finished composite.
+  RAM gap. The .blend station is for 3D/VISIBLE shots ONLY, and only when
+  the owner approves that specific use (BUILD-≠-USE gate, §7.8).
+- **v1 proof REJECTED (owner 2026-11-14 ~15:01 CT):**
+  `satsuei_stack_proof_v1_WRONG.png` (kept on file as the wrong example).
+  His words: the arm and the book are FLOATING. Even cut out, there is
+  NOWHERE to place that key in that room background that would make it
+  right. It is not the right angle, none of it is right. That is not
+  professional or industry-standard direction. Two errors, labelled on the
+  file: (1) WRONG ANGLE — the G1 key is a downward 3/4 shot, the Blender
+  room is a different angle; (2) UNAPPROVED 3D USE — the room is being
+  built, not approved for the episode (BUILD-≠-USE gate, §7.8).
+- **The correction (owner 2026-11-14 ~15:02 CT):** do NOT even cut that out
+  of the background to add it onto the Blender background. JUST USE THAT
+  (the 2D book+arm key) AS THE SHOW — for the animation, to make the show
+  with — instead of trying to cut it out and put it on the 3D Blender
+  background. The 2D key IS the shot; its background is DRAWN for the
+  key's own angle. The Blender room is UNDERLAY / REFERENCE ONLY — never
+  the composited background that 2D keys get pasted onto (Uzumaki rule:
+  CG is underlay, redraw all of it in 2D, CG is never the final frame).
+- **v2 proof (CORRECTED, own-eyes gated PASS, 2026-11-14):**
+  `satsuei_stack_proof_v2.py` → `satsuei_stack_proof_v2.png` (896×512):
+  drawn BG (PIL wood desk at the key's downward 3/4 angle, same palette
+  and light direction as the key) → contact shadows (darkest at contact,
+  softening away) → G1 key at 1:1, natural position (the key defines the
+  shot) → glow → grade → grain. The book sits ON the desk, no floating,
+  no rectangle edge, no 3D anywhere in the frame. Intermediates:
+  `bg_drawn_v2.png` (the drawn desk), `composite_v2_nolook.png`
+  (pre-look). Known proof imperfection, documented not hidden: the cutout
+  leaves a thin sliver of G1's old desk at the frame's top edge (the desk
+  wash passes the skin/sleeve rules where it touches the fingertips);
+  same warm palette as the drawn BG, at the frame edge. In PRODUCTION no
+  cutout is ever needed — keys are DRAWN on separate layers (douga), so
+  the key layer is clean by construction.
+- **Standing rules from this correction (also in PER-SCENE-TEMPLATE.md):**
+  the ONE-CAMERA RULE (every layer of one shot shares one camera/angle/
+  light — the fix for a mismatched key is to build the shot around the
+  key's own angle in 2D, never to force the key into a 3D room at a
+  different angle); 2D keys are NEVER cut out and pasted onto 3D
+  backgrounds; the BUILD-≠-USE GATE (§7.8).
 
 ### 7.5 Lip-sync, late-stage — WIRED (gap G5)
 
@@ -587,6 +619,37 @@ each named here, none silent (reconcile with that branch when both land):
 10. **H5 — sensatsu strengthened (Trigger, gap G7):** the sensatsu is the
     fallback version that gets shown if a cut slips, not a description of the
     cut. Assembler: `tools/studio/sensatsu/build_sensatsu.py`.
+11. **§2 + §7.4 — satsuei correction (owner verdict 2026-11-14, gap G2):**
+    the ONE-CAMERA RULE (every layer of one shot shares one camera/angle/
+    light); 2D keys are NEVER cut out and pasted onto 3D backgrounds —
+    the 2D key IS the shot, its BG is drawn for the key's own angle; the
+    v1 proof is kept on file as the wrong example (wrong angle AND
+    unapproved 3D use). Corrected proof: `tools/studio/satsuei/
+    satsuei_stack_proof_v2.png`.
+12. **§2 — BUILD-≠-USE GATE (owner order 2026-11-14, all 3D work):**
+    approval to BUILD a 3D asset is NOT approval to USE it in an episode;
+    every use in a cut needs his explicit per-use approval. The room's
+    role right now is BUILD ONLY (see §7.8).
+
+### 7.8 BUILD-≠-USE GATE — standing, ALL 3D work (owner order 2026-11-14 ~15:04 CT)
+
+BUILD IS NOT USE. The Blender room is a thing being BUILT — he never said
+to include it in the episode yet. Same mistake as the other day: he told us
+to build the 3D rigs, and we started trying to use them in the intro when
+he never said they were to be used yet — they were just being built until
+approved. NONE of the 3D stuff has been approved yet to be in the episode.
+So no compositing shots over the room, no putting 3D into any cut, until he
+explicitly approves that specific use.
+
+The rule, in one line: **approval to BUILD a 3D asset (room, rig, model,
+plate) is NOT approval to USE it in an episode. Every use in a cut needs
+his explicit per-use approval.** The room's role right now is BUILD ONLY —
+reference/underlay for building, not episode content. A lane that finds
+itself compositing over a room, or putting a 3D asset into a cut, stops
+and asks: was THIS use approved? If the answer is "he approved building
+it," that is a no — building approval is not use approval. The same gate
+applies to rigs, models, and plates: built until approved, used only when
+approved, per use.
 
 ---
 
@@ -598,11 +661,15 @@ each named here, none silent (reconcile with that branch when both land):
    the broken lib with the system libjpeg-turbo, or re-run the installer.
    Without Tahoma2D there is no live X-sheet and no indexed-palette shiage —
    the CSV template and the .gpl file are the paper halves, not the live halves.
-2. **The satsuei .blend render (gap G2).** Blocker: RAM. The .blend builder is
-   staged and syntax-checked, the stack is proven in PIL on real plates, but
-   no Blender render has run — the machine sits at ~1.6GB free and a headless
-   Blender run risks the OOM killer taking a running lane's Blender. First
-   render runs at the next 0-Blenders + ≥4500MB gap.
+2. **The satsuei .blend render (gap G2).** Blocker: RAM — AND scope. The
+   .blend builder is staged and syntax-checked, but the .blend station is
+   for 3D/VISIBLE shots ONLY, and only when the owner approves that
+   specific use (BUILD-≠-USE gate, §7.8). 2D keys never go through the
+   room — the corrected v2 proof uses no Blender at all (see §7.4). No
+   Blender render has run — the machine sits at ~1.6GB free and a
+   headless Blender run risks the OOM killer taking a running lane's
+   Blender. First render (for an approved 3D/VISIBLE shot) runs at the
+   next 0-Blenders + ≥4500MB gap.
 3. **First real sensatsu (gap G7).** Blocker: no douga exists yet to assemble.
    The assembler is staged; it runs when the 001R→002R lane's douga lands.
 4. **Mocap capture (gap G6).** Blocker: accounts + thin free tiers. Rokoko
@@ -665,8 +732,11 @@ each named here, none silent (reconcile with that branch when both land):
   (color-keys lane, 2026-11-14; branch `posters/ai-pack-v1` @ 22ee41b).
 - **Placement proofs:** `tools/studio/placement/proof_g2_neat.png` +
   `proof_g2_slide.png` (own-eyes PASS, 2026-11-14).
-- **Satsuei proof:** `tools/studio/satsuei/satsuei_stack_proof.png`
-  (2304×1296, own-eyes verified with the honest limit in §7.4).
+- **Satsuei proof (CORRECTED v2):** `tools/studio/satsuei/
+  satsuei_stack_proof_v2.png` (896×512, own-eyes gated PASS, 2026-11-14 —
+  the 2D key as its own shot over a background drawn for its angle; see
+  §7.4). The v1 proof is kept on file as the wrong example:
+  `satsuei_stack_proof_v1_WRONG.png` (wrong angle AND unapproved 3D use).
 - **Rhubarb proof:** `tools/studio/lipsync/proof/rhubarb-cues.json`
   (36 cues, Rhubarb 1.14.0, 2026-11-14).
 - Every URL behind the claims in §§2–5 lives in the source reports' Sources
