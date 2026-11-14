@@ -452,6 +452,15 @@ OWNER VERDICT 2026-11-10 10:17 CT: "way better" — and the MAIN
 (all-black) figure's face is her best likeness yet = LOCKED face
 reference for Janae.
 
+## JANAE + VALERIE — 2 SHEETS EACH (owner order, 2026-11-13)
+ORDER: two character sheets each for Janae Vanenburg II and Valerie, matching Tammy's two-sheet set, in the Tammy v2 style (cohesive, generated-style, all views, clean cutouts, no "owed" boxes, no rejected views). Janae is covered by v1 + v3 (v2 is a superseded intermediate — see below). Valerie still needs 2 NEW sheets in this style (v1 partial, v2 rejected collage).
+
+## JANAE BARE-BODY SHEET v2 — REJECTED (owner, 2026-11-13)
+Her second bare-body sheet (designs/janae-basebody-sheet-v2.jpg, branch basebody/janae-2d, commit 0056c3d6) was REJECTED — its bottom cut pieces were not actually cut cleaner and it still looked like the first sheet. It went back for a v3 redo, with pieces cut fresh from the full-body views. Do NOT present v2 as the sheet of record.
+
+## JANAE BARE-BODY SHEET v3 (branch basebody/janae-2d, commit 120cc01)
+Panel 03 rebuilt to the Tammy OWNER standard: pieces cut fresh from the top views with smooth cubic-bezier seam curves, barrier + flood-fill cutting, Gaussian-smoothed alpha; thighs + shins now separate pieces with complete feet; real hands with white stiletto nails; complete hoop earrings. Top + Panel 01 + Panel 02 pixel-identical from v1. Shown to owner ~10:26 CT — owner verdict owed. NO MERGE until he rules.
+
 ## TAMMY SHEET v3 (2026-11-10, per eye ruling + body + skin laws)
 Built from her close-up photo + the v1 sheet as eye reference:
 - EYES: v1 style restored — very large, round, glossy, sparkle
@@ -649,6 +658,14 @@ the Bible from a parent study of his actual photos today (branch
 mark under eye, septum, FULL neck piece with throat eye-symbol,
 lettered fingers, dreads-over-face silhouette). Every future
 drawing of him is checked against it before shipping.
+
+- DREAD TIPS (owner correction 2026-11-14 ~08:22 CT): bleached/faded
+  dread tips — white, blonde, pink, blue, multicolored — are canon,
+  part of his character and identity, per his original art. Full dark
+  hair is the drift; pieces without the bleached tips are off-model.
+  This supersedes the AMV v2 gate flag that treated the white dread
+  tips in the B2 shot as a likeness defect — AMV v2 stands as-is, no
+  re-generation on that point.
 
 - BOOCHIE FACE CLOSE-UP v1 (2026-11-10 ~13:15 CT): built via the
   built-in pipeline off his v1 sheet + his real portrait. Parent
@@ -1604,7 +1621,7 @@ Owner on the front + side renders: "that's not good at all, nothing like the she
 ## ZURIHART.MILK — RESEARCH LANDED (2026-11-11 14:26 CT)
 Dossier on main: docs/research/ZURIHART-MILK-2026-11-11.md + CAST section (e67e8e18) + 4 refs in cast-refs/. Zuri Hart, zurihart.milk, 16,178 followers; reel 2026-11-09 "Am I ur type?" 1,249 likes. Likely real, NOT proven: FV Verified badge on Fanvue @zurihart (bio "I am Zuri, 19", self-stated) is the strongest signal; against it: hair covers her eyes in every frame, both accounts brand-new (Nov 2026), no confirmed FB=Fanvue link, timeline 403-blocked. Look: voluminous curly black hair past shoulders, bangs over eyes, deep warm brown skin, very curvaceous (very large bust, cinched waist, wide hips, thick thighs), black satin corset + sheer lace bell sleeves + pleated mini + sheer thigh-highs + tall lace-up platform boots + spiked choker, anime catgirl persona. Proposal: show name ZURI, alias "Milk", goth-catgirl fan-service, later-episode entrant (EP2/EP3), rival/foil to Tammy. OWNER MUST confirm she is real and of age through his own contact before any likeness art starts. No contact made by the lane.
 ## VALERIE — CHARACTER NAME OF RECORD (owner 2026-11-11 14:31 CT)
-Owner named the character based on zurihart.milk / Zuri Hart: **VALERIE**. This supersedes the research lane's proposal (show name ZURI, alias "Milk"). She remains a later-episode entrant (EP2/EP3), goth-catgirl fan-service, rival/foil to Tammy — pending the owner's own confirmation that she is real and of age before any likeness art starts. Research dossier: docs/research/ZURIHART-MILK-2026-11-11.md; refs in cast-refs/zurihart-milk-*.
+Owner named the character based on zurihart.milk / Zuri Hart: **VALERIE**. This supersedes the research lane's proposal (show name ZURI, alias "Milk"). She remains a later-episode entrant (EP2/EP3), goth-catgirl fan-service, rival/foil to Tammy — AGE CONFIRMED by owner 2026-11-12 23:44 CT (all Dream Girl characters of age, all times; the prior confirmation gate is cleared, do not re-ask). Bare-body base v1/v2 REJECTED by owner 2026-11-12 23:59 CT (fat head/fat face) and deleted from main (516fe54e, 36ab7d9f); remake from cuts/valerie-007 round-2 videos; do not reuse v1/v2. Research dossier: docs/research/ZURIHART-MILK-2026-11-11.md; refs in cast-refs/zurihart-milk-*.
 ## VALERIE — DESIGN DIRECTION (owner 2026-11-11 14:33 CT)
 "make sure it's close to her body and hair and likeness but anime style and the mouth and nose will be her face focus since the eyes are covered by the hair it's hot and a nice character design and she's thick in all the right places." Binding spec: anime translation of her REAL body/hair/likeness (light touch); face focus = mouth + nose (broad smile, white teeth, lip + nose shape carry the likeness); eyes NEVER drawn — hair over eyes is the design, a feature, never a defect to fix; thick in all the right places (very large bust, cinched waist, wide hips, thick thighs — never slimmed). Character sheet v1 lane launched 14:33 CT (wardrobe format: 4 views + head/face panel + hair layers + pieces; reel look exactly as worn). No contact with her — permission is the owner's lane.
 ## JANAE v0 — OWNER'S SPECIFIC DEFECTS + CODE VERIFICATION (2026-11-11 14:40 CT)
@@ -1668,6 +1685,7 @@ Owner heart-reacted to designs/valerie-portraits/valerie-portrait-1-front.jpg (1
 "A couple things u did not get right about her was the nose and teeth and probably how plump the lips are and u definitely didn't get her ass from the back." Four named fixes, binding in every view, head panel, and both sheets: (1) NOSE — broad, rounded tip, PROMINENT, never minimized/anime-tinied; (2) TEETH — broad smile with DEFINED white teeth + yaeba fangs, not a generic white smile-shape; (3) LIPS — full and plump, never thin; (4) ASS FROM THE BACK — very large and round per her real back frame (new ref cast-refs/zurihart-milk-reel-back.jpg, from his screenshots) — the back view is redone from that frame. New refs: 5 real reel screenshots + the 2 lane renders being corrected. A view that passed its gate without these fixes is not a pass.
 ## INTRO VIGNETTES — CHARACTER MOMENTS (owner creative brief 22:22 CT)
 Each character gets a vignette in the intro that shows their canon, from different perspectives and angles. Ideas for going forward, NOT rushed. Built as their cuts come up in the fill-in order (CUT 000B cast first, then the character vignettes). Do NOT build them all now — record them, then build them in order. The style references (Aeon Flux, JoJo, Afro Samurai) still apply; different perspectives, different angles, moving cameras, orbiting cameras.
+- **CUT 000B — BOTH VERSIONS KEPT (owner, 2026-11-13):** both versions of CUT 000B are good and either may be used in the intro — he does not care which one is used. Both versions are kept/saved; do not delete either as a duplicate.
 - **TERICO** — lighthearted and wholesome. He is smiling, doing a COMEDIC SHRUG, the camera goes AROUND him and ZOOMS IN on him. Lighthearted, wholesome, funny. (Canon: comedy creator, heavy build, full beard, short fade, NO drag.)
 - **JANAE** — making the BELT BUCKLES, or doing the NAIL stuff. Then the NAILS and the BELT BUCKLES appear (as visual elements, in full color). (Canon: hand-sculpted glossy cartoon-face buckles + long stiletto nails.)
 - **VALERIE** — HINT at her, ONLY if her likeness is right (the approved portraits + the v3 heads, how we have been building it). SILHOUETTES of her WALKING ACROSS the screen, DOUBLE-O-SEVEN (James Bond) style — BLACK silhouettes on a PINK background, crazy and dramatic. A tease, not a full reveal. If the likeness is not right, she stays a silhouette only.
