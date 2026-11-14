@@ -1,0 +1,7 @@
+frame_start,frame_end,beat,rate,drawings,grid,action,vox_sfx
+1,96,A steps-on,twos,48,G01-G04,steps onto board wide-MS pan right,
+97,240,B stance-demo,twos,72,G05-G10,knees bent arms out grin builds,VOX-MONTRAY teacher-warm f097-240
+241,312,C push-off-rise,twos,36,G11-G13,pushes off board rolls CUT TO low angle pan up,SFX wheels f241-312
+313,384,D air,twos,36,G14-G16,airborne hold hair+board move kids watch,
+385,432,E landing,ones,48,G17-G20,impact knees absorb dust kids cheer,SFX kids cheer f385-432
+433,480,F roll-away,twos,24,G21-G22,rolls away tilt down,VOX-MONTRAY SEE?! f433-456
