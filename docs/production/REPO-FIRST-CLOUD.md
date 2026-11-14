@@ -181,7 +181,9 @@ LIVES" block into every new brief.
 END STATE (when all lanes migrate): one blobless clone per repo on the VM +
 one worktree per lane sharing that object store, each worktree sparse-checked-out
 to its own directories. Total disk for N lanes ≈ one skeleton (~1 MB) + the sum
-of the active working sets. The old pattern (one full clone + one staging dir
+of the active working sets. PROVEN 2026-11-14: a second worktree on the demo
+blobless clone cost 1.6 MB marginal disk and shared the object store (no second
+.git) — `git worktree list` showed both checkouts under the one repo. The old pattern (one full clone + one staging dir
 per lane) is what filled the disk.
 ROLL-OUT: new lanes start repo-first immediately. Running lanes do NOT migrate
 mid-flight (never interrupt in-progress work) — they finish on the old pattern
@@ -189,11 +191,19 @@ and their NEXT lane is repo-first. The main dream-girl clone stays as-is until
 its lanes drain; do not convert it in place while lanes are reading it.
 
 ## 6. Disk-clearing pass (this lane, 2026-11-14, ONE-STORE RULE)
-- `git gc` on the main dream-girl clone (~/workspace/dream-girl): [GC RESULT —
-  see checkpoint; .git was 4.1 GB with 473 MB loose garbage]. Plain `git gc`
-  (default prune, 2 weeks) — safe maintenance, touches only unreachable objects,
-  never the working tree or index. Logged to
-  ~/workspace/agent-ops/disk-cleanup-log.md.
+- `git gc` on the main dream-girl clone (~/workspace/dream-girl), 2026-11-14 ~14:08–
+  14:31 CT (23.5 min, plain `git gc`, default 2-week prune): consolidated 11 packs
+  → 2 packs and 5,330 loose objects → 0, but freed ~0 bytes by itself — the
+  cruft pack kept the unreachable objects, and .git stayed 4.1 GB. Honest result:
+  gc is maintenance, not a space saver, on this repo.
+- Stale git temp files removed after gc (6 files, 2–3 days old, Nov 11–13,
+  leftovers of interrupted git operations; no git process running in the repo
+  when removed): tmp_pack_kgsTyR (0 B), tmp_pack_WVpQzT (0 B),
+  tmp_pack_442j5j (205 MB), tmp_pack_9PeVTH (151 MB), tmp_pack_R1CWmn (90 MB),
+  tmp_obj_dojDc4 (50 MB) — ~496 MB total. .git 4.1 GB → 3.7 GB.
+  Verified after: `git count-objects` garbage 0, `git fsck --no-dangling`
+  exit 0, repo healthy. Logged to ~/workspace/agent-ops/disk-cleanup-log.md.
+  TOTAL FREED BY THIS PASS: ~0.5 GB.
 - Everything else checked and BLOCKED, with reasons (same findings as the
   disk-space-guardian's last three runs): all top consumers are active Nov 12–14
   lane work; the +7d old bulk is store-UNVERIFIED (cannot delete without a store
