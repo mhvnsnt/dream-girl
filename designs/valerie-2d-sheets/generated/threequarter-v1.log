@@ -1,0 +1,16 @@
+submitting...
+job id: 66e6475b-0f7e-42c1-ab58-6c2cf91cfbc6
+waiting: queue=257 wait=456s
+waiting: queue=229 wait=436s
+waiting: queue=201 wait=414s
+waiting: queue=165 wait=375s
+waiting: queue=129 wait=350s
+waiting: queue=108 wait=333s
+waiting: queue=93 wait=305s
+waiting: queue=84 wait=289s
+waiting: queue=73 wait=262s
+waiting: queue=61 wait=236s
+waiting: queue=0 wait=0s
+done, model: Grapefruit Hentai, img: https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com/stable-horde/1ed68f2e-2388-492a-b51d-5ef5ea2c3fed.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=246782cc9101762ba914350d8058cd83%2F20261113%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261113T073012Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=2f41019060f6b6a9283c991e15c43e940c342749fc6d4396720282b561ad4dfb
+downloading via curl (3 tries)...
+wrote generated/threequarter-v1.webp (30986 bytes)

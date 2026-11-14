@@ -1,0 +1,19 @@
+submitting...
+job id: ffca7f22-5a5f-49f9-8f2b-ed792bde3c33
+waiting: queue=254 wait=292s
+waiting: queue=221 wait=265s
+waiting: queue=190 wait=241s
+waiting: queue=147 wait=214s
+waiting: queue=114 wait=179s
+waiting: queue=88 wait=159s
+waiting: queue=75 wait=141s
+waiting: queue=61 wait=123s
+waiting: queue=58 wait=117s
+waiting: queue=55 wait=114s
+waiting: queue=46 wait=99s
+waiting: queue=41 wait=87s
+waiting: queue=0 wait=18s
+waiting: queue=0 wait=2s
+done, model: WAI-ANI-NSFW-PONYXL, img: https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com/stable-horde/f826e34e-5bf5-4a84-a902-acffee6ec0eb.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=246782cc9101762ba914350d8058cd83%2F20261113%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261113T072015Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=7a11693965ba7847a7c12b157e3463d55d517aa801f4d275154aa51baf01ef54
+downloading via curl (3 tries)...
+wrote generated/front-v2.webp (262990 bytes)

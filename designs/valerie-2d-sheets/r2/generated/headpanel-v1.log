@@ -1,0 +1,7 @@
+waiting: queue=325 wait=544s is_possible=True
+waiting: queue=291 wait=455s is_possible=True
+waiting: queue=268 wait=405s is_possible=True
+waiting: queue=233 wait=351s is_possible=True
+done, model: Grapefruit Hentai seed: 2112914096 worker: Neon_Nexus_3090_5070ti
+img: https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com/stable-horde/ef3dbc24-dded-4adb-a88d-0fa35c8d4704.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=246782cc9101762ba914350d8058cd83%2F20261113%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261113T083534Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=4f2884243ad3310ad903d17f650d34a29e7a64973974584aa10fc39181ff953f
+wrote generated/r2/headpanel-v1.webp (34848 bytes)

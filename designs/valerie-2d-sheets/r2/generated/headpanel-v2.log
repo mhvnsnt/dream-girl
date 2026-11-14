@@ -1,0 +1,5 @@
+waiting: queue=0 wait=0s is_possible=True
+waiting: queue=0 wait=0s is_possible=True
+done, model: Grapefruit Hentai seed: 719552803 worker: NothingDark-RTX3090
+img: https://a223539ccf6caa2d76459c9727d276e6.r2.cloudflarestorage.com/stable-horde/390a322a-da82-45eb-a77b-598006de9df9.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=246782cc9101762ba914350d8058cd83%2F20261113%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261113T083825Z&X-Amz-Expires=1800&X-Amz-SignedHeaders=host&X-Amz-Signature=3e532472e42ccd15358e2968bf490d326a2557ab2dd9ff43538f88036ca3a29c
+wrote generated/r2/headpanel-v2.webp (35598 bytes)
