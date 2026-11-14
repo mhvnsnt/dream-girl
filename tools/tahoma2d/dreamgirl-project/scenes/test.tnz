@@ -1,0 +1,31 @@
+<tnz framecount="1" version="71.1">
+<generator>Tahoma2D 1.6.3 (dream-girl wire-in)</generator>
+<properties>
+<cameras><camera><cameraSize>2.66667 2.66667</cameraSize><cameraRes>320 320</cameraRes><cameraXPrevalence>1</cameraXPrevalence><interestRect>0 0 -1 -1</interestRect></camera></cameras>
+<outputs><output name="main"><range>0 0</range><step>1</step><shrink>1</shrink><applyShrinkToViewer>0</applyShrinkToViewer><fps>24</fps><path>"+outputs/test..png"</path><bpp>32</bpp><multimedia>0</multimedia><threadsIndex>2</threadsIndex><maxTileSizeIndex>0</maxTileSizeIndex><subcameraPrev>0</subcameraPrev><stereoscopic>0 0.05</stereoscopic><resquality>0</resquality><fieldprevalence>0</fieldprevalence><gamma>1</gamma><timestretch>25 25</timestretch><formatsProperties></formatsProperties></output><output name="preview"><range>0 0</range><step>1</step><shrink>1</shrink><applyShrinkToViewer>0</applyShrinkToViewer><fps>24</fps><path>"+outputs/test..png"</path><bpp>32</bpp><multimedia>0</multimedia><threadsIndex>2</threadsIndex><maxTileSizeIndex>0</maxTileSizeIndex><subcameraPrev>0</subcameraPrev><stereoscopic>0 0.05</stereoscopic><resquality>0</resquality><fieldprevalence>0</fieldprevalence><gamma>1</gamma><timestretch>25 25</timestretch><formatsProperties></formatsProperties></output></outputs>
+<bgColor>255 220 233 255</bgColor>
+<markers>6 0</markers><subsampling>1 1</subsampling>
+<fieldguide>16 1</fieldguide>
+</properties>
+<levelSet><levels>
+<level id='1'>"test"<info dpix="120.000000" dpiy="120.000000"/><path>"+drawings/test..png"</path></level>
+</levels>
+<folder name="Cast" type="default"><levels>
+<level id='1'/>
+</levels></folder></levelSet>
+<xsheet><columns>
+<levelColumn id='2'><status>0</status><cells>
+<cell>0 1 <level id='1'/> 1 0</cell>
+</cells><fx><Toonz_columnFx id='3'><params></params><ports></ports><dagNodePos>-200 0</dagNodePos><numberId>1</numberId><fxId>""</fxId><opened>1</opened></Toonz_columnFx></fx></levelColumn>
+</columns>
+<pegbars>
+<pegbar id="Table"><parent id="None" handle="B" parentHandle="B"/><isOpened>0</isOpened><center>0 0 0 0</center><status>0</status><nodePos>0 0</nodePos></pegbar>
+<pegbar id="Camera1" activeboth="yes"><parent id="Table" handle="B" parentHandle="B"/><isOpened>0</isOpened><center>0 0 0 0</center><status>0</status><nodePos>0 0</nodePos><camera><cameraSize>2.66667 2.66667</cameraSize><cameraRes>320 320</cameraRes><cameraXPrevalence>1</cameraXPrevalence><interestRect>0 0 -1 -1</interestRect></camera></pegbar>
+<pegbar id="Col1"><parent id="Table" handle="B" parentHandle="B"/><name>"test"</name><isOpened>0</isOpened><center>0 0 0 0</center><status>0</status><nodePos>0 0</nodePos></pegbar>
+</pegbars>
+<fxnodes>
+<terminal><fxnode><Toonz_columnFx id='3'/></fxnode></terminal>
+<xsheet><Toonz_xsheetFx id='4'><params></params><ports></ports><numberId>1</numberId><fxId>""</fxId><opened>1</opened></Toonz_xsheetFx></xsheet>
+<output><Toonz_outputFx id='5'><params></params><ports><source><Toonz_xsheetFx id='4'/></source></ports><numberId>1</numberId><fxId>""</fxId><opened>1</opened></Toonz_outputFx></output>
+<grid_dimension>0</grid_dimension></fxnodes>
+</xsheet></tnz>
