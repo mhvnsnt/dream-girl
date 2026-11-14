@@ -13,8 +13,8 @@ future work) and in Release theme-song-v2-vocal.
 | dream-girl-theme-vocal-1x-jp | 1x (original v2) | JP | -33.5 / -46.3 / -49.6 dB | — | -14 / -1 dBTP |
 | dream-girl-theme-vocal-2x-en | 2x (v2.2) | EN | -5.4 / -8.6 / -8.4 dB | -1.1 dB | -15.18 / -1.09 dBTP |
 | dream-girl-theme-vocal-2x-jp | 2x (v2.2) | JP | -7.6 / -9.5 / -6.5 dB | -0.4 dB | -14.99 / -1.04 dBTP |
-| dream-girl-theme-vocal-3x-en | 3x (v2.1) | EN | -0.9 / -4.2 / -4.2 dB | +3.5 dB | -14.50 / -1.09 dBTP |
-| dream-girl-theme-vocal-3x-en-fadein | 3x + fade-in | EN | same as 3x EN after 1.6s | same as 3x EN | -14.51 / -1.09 dBTP |
+| dream-girl-theme-vocal-3x-en-ORIGINAL | 3x (v2.1) ORIGINAL | EN | -0.9 / -4.2 / -4.2 dB | +3.5 dB | -14.50 / -1.09 dBTP |
+| dream-girl-theme-vocal-3x-en-FADEIN | 3x + fade-in | EN | same as 3x EN after 1.6s | same as 3x EN | -14.51 / -1.09 dBTP |
 | dream-girl-theme-vocal-3x-jp-OWNER-ONLY | 3x (v2.1) | JP | -4.5 / -6.4 / -2.5 dB | +3.1 dB | -14.64 / -1.08 dBTP |
 
 Pop target (measured from 3,054 hits): vocal ~0 dB vs the track overall,
@@ -34,7 +34,7 @@ Pop target (measured from 3,054 hits): vocal ~0 dB vs the track overall,
   vocal +6 dB (EN) / +12 dB (JP), parallel compression blend 0.5, presence
   lift +2 dB @ 3 kHz, broadband sidechain duck (threshold 0.015, ratio 2,
   ~3–4 dB GR while singing), loudnorm -14 LUFS / -1 dBTP. Stronger lift.
-- **3x EN fade-in:** the 3x EN mix + a 1-bar (4 beats = 1.6s at 150 BPM)
+- **3x EN FADEIN:** the 3x EN mix + a 1-bar (4 beats = 1.6s at 150 BPM)
   equal-power (quarter-sine) fade-in on the VOCAL BUS ONLY, from silence to
   full at beat 5. The beat is untouched. See FADEIN-RESEARCH.md — the
   owner's "count 1-2-3-4 then on 5 it hits 100%" is exactly the standard:
@@ -44,8 +44,19 @@ Pop target (measured from 3,054 hits): vocal ~0 dB vs the track overall,
   industry-standard research (sources cited).
 
 ## VERDICTS (owner)
-- **3x ENGLISH is the current intro version** (with the fade-in). The intro
-  video uses it: dream-girl-intro-v2.1-with-vocal-fadein.mp4 (2391f).
+## 3x ENGLISH — ORIGINAL vs FADE-IN (both kept, owner order 2026-11-13)
+- **dream-girl-theme-vocal-3x-en-ORIGINAL** — the original 3x EN mix, vocal
+  comes in with a real strong loud note right at the start (harsher entrance).
+  This is the version the owner first heard and chose for the intro.
+- **dream-girl-theme-vocal-3x-en-FADEIN** — the SAME 3x EN mix with a 1-bar
+  (1.6s) equal-power fade-in on the vocal only, so it comes in smooth.
+  This is the CURRENT intro version.
+- The fade-in does NOT replace the original. Both stay, clearly labeled, so
+  the owner can choose between the hard entrance and the smooth fade-in
+  anytime. Same for the videos: dream-girl-intro-3x-en-ORIGINAL.mp4 vs
+  dream-girl-intro-3x-en-FADEIN.mp4 (both 2391f).
+- **3x ENGLISH FADE-IN is the current intro version.** The intro video uses
+  it: dream-girl-intro-3x-en-FADEIN.mp4 (2391f).
 - **3x JP — OWNER ONLY, use only when owner says.** Owner verdict
   (2026-11-13): too loud, sounds like "Japanese fight noises" /
   "expressions of a fight" rather than singing. Do NOT use as the default
@@ -62,8 +73,8 @@ Pop target (measured from 3,054 hits): vocal ~0 dB vs the track overall,
   the choruses (a render-level defect, fixed in 2x/3x by normalization).
 
 ## VIDEOS (Release theme-song-v2-vocal; all 2391f / 99.625s, verified)
-- dream-girl-intro-v2.1-with-vocal-fadein.mp4 — CURRENT INTRO (3x EN + fade-in)
-- dream-girl-intro-v2.1-with-vocal.mp4 — 3x EN, no fade-in
+- dream-girl-intro-3x-en-FADEIN.mp4 — CURRENT INTRO (3x EN + fade-in)
+- dream-girl-intro-3x-en-ORIGINAL.mp4 — 3x EN, no fade-in (original, harsher start)
 - dream-girl-intro-v2.2-with-vocal.mp4 — 2x EN
 - dream-girl-intro-v2.2-with-vocal-jp.mp4 — 2x JP
 - dream-girl-intro-v2.1-with-vocal-jp-OWNER-ONLY.mp4 — 3x JP, OWNER ONLY
