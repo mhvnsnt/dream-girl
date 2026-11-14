@@ -1,0 +1,43 @@
+{
+  "plate": "/home/hatch/workspace/_cut001r-002r-production-20261114/work/final/plate_diary_open.png",
+  "overlay": "/home/hatch/workspace/_cut001r-002r-production-20261114/work/refs/tammy-photo.png",
+  "corners": [
+    [
+      437.20001220703125,
+      213.0
+    ],
+    [
+      565.5999755859375,
+      160.5
+    ],
+    [
+      652.2999877929688,
+      307.0
+    ],
+    [
+      523.9000244140625,
+      359.5
+    ]
+  ],
+  "inset": 0,
+  "shadow": "10,0.35,5,8",
+  "output": "/home/hatch/workspace/_real-studios-deepdive-20261114/work/proof_g2_slide.png",
+  "sha256_16": "12a43f6997f8ada8",
+  "homography": [
+    [
+      0.34239990234375,
+      0.18847828740658967,
+      437.20001220703125
+    ],
+    [
+      -0.14,
+      0.3184782608695652,
+      213.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}
