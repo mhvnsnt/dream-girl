@@ -1,0 +1,194 @@
+# DREAM GIRL — PRODUCTION LINE V4+ (DESIGN DOC)
+**Owner order 2026-11-14 ~10:00 CT:** get the production line and the studio ready for a V4/V5-level show all the way through. Base V4 at 80–90% of the running show; push V5/V6; try to break a V7 if there is one. V1/V2/V3 (and V4) moments exist ONLY for transitions and universe language.
+**Status:** DESIGN (Steps 1–2 done: research + audit). Branch: `tools/production-line-v4` (NO MERGE).
+**Sources:** `research/BAR-STUDY.md` (research lane 2026-11-14) + `audit/LINE-AUDIT.md` (audit lane 2026-11-14). Every number below is cited to one of those two, or marked UNMEASURED.
+
+## 0. THE COUNTING RULE — DECIDED (this doc settles audit §0)
+
+**The problem:** the standing V3 floor says "42+ drawings/sec", but every deliverable plays at a 24 fps master, and at 24 fps the maximum distinct exposures per second is 24 drawings/sec (on ones). 42 unique drawings/sec is physically impossible on this timeline. Both lanes flagged it independently. Until it is settled, no cut can pass or fail V4 on dps.
+
+**The decision — DUAL-COUNT, master stays 24 fps:**
+1. **Unique dps** = distinct new drawings per second of screen time, counted PER LAYER, at 24 fps playback. Hard cap 24 per layer. This is the conventional anime count (on ones = 24, twos = 12, threes = 8).
+2. **Layer-summed drawings/sec** = the sum of unique drawings across all layers in the same second (body + hair/cloth secondary + FX + BG animation). This is what the "42" counts.
+3. **V3 floor, restated measurably:** unique body dps ≥12 sustained in action (≥8 dialogue/acting), faces held, likeness locked, no flicker, clean topology, composited — **AND layer-summed ≥42 in action cuts**. Worked example: 12 body + 12 hair + 12 cloth + 6 FX = 42. The owner's 42 survives as a layer sum; the physics survives as a per-layer cap.
+4. **48 fps is a real register, but NOT the episode master.** The scene-builder skill's "12 → 24 → 40/48+ dps" sketchbook-to-real ramp names a 48 fps top register; it stays for those ramp/transition moments only. The episode master stays 24 fps — every assembly, safety check, and gate assumes it, and changing it would rebuild the whole line for no gain (42 is reachable as a layer sum at 24 fps).
+5. **Every gate reports BOTH numbers, every time, counted the same way** (timing checker, §4.3). A gate that reports only one number is incomplete.
+
+**What this does NOT do:** it does not lower the bar. V4 still requires full secondary motion + clean effects + consistency in all three phases, and the layer-summed 42 still has to be drawn — it is drawn across layers that the line previously did not have at all (secondary motion, FX), which is exactly the work.
+
+## 1. THE BAR — WHAT V5/V6 ACTUALLY MEASURES (research)
+
+| Title | Overall rank | Why (measured) |
+|---|---|---|
+| Akira (1988) | **V6** | Baseline 12 dps (twos), peaks 24 (ones), 160,000+ cels / 2,212 shots, 327 colours. Density + pre-score + backgrounds as paintings. |
+| Demon Slayer TV / Infinity Castle film | **V5 / V6** | TV: mostly 12 dps, ones in peaks, camera shake at 24 fps over 12 fps animation. Film: >2,000 cuts, >680 with 3D cameras, 3.5 years, ~$20M. Compositing is the current ceiling. |
+| Jujutsu Kaisen (MAPPA) | **V5** (V6 peaks, V4 troughs) | S2E17 shipped at ~30% of the animators' vision — peaks do not rescue troughs. Consistency gate, negative proof. |
+| Frieren | **V5** | Quiet-scene grammar, background animation (crowds, horses, water, weather), camera holds on the tremble. dps UNMEASURED in print — measure from footage. |
+| Violet Evergarden | **V5** (V6-grade secondary motion/lighting) | Best secondary motion in the set: hair/fabric + animated shadows/highlights + breathing/weight-shift in static scenes. dps UNMEASURED in print. |
+| Ghost in the Shell (1995) | **Top-end V5** | Backgrounds that hold a wordless shot alone (boat-montage test). dps UNMEASURED in print. |
+| Spider-Verse | **V6** | fps-as-character (Miles 12, Peter/Miguel 24, Hobie 8); V6 = inventing a new grammar, not just more drawings. Cost: 4× labour (1 sec/artist/week vs 4 sec normal). |
+| **Aeon Flux** | **V4 overall** | Design + silent visual storytelling V6; motion density, backgrounds-as-system, compositing V3–V4 TV limited animation (dps UNMEASURED; contemporary accounts cite limited frames and off-model drift in the half-hour season). Steal the design courage and silent-storytelling discipline, NOT the dps economy. |
+
+**The V5/V6 bar as measurable targets (research §9):**
+- **Drawings:** V5 = 8 dps dialogue/acting, 12 dps action sustained, 24 dps peaks; sustained episode average 8–12. V6 = sustained ~15 dps episode average (Mob Psycho S3 derived) OR film-level 12-baseline + 24-peaks + Infinity Castle-grade compositing/camera. Hard cap 24 unique dps.
+- **Backgrounds:** V5 = finished painted/detailed background on every hero cut, parallax/depth in every moving-camera cut, background animation where the scene calls for it, art direction as a named role with a style bible. V6 = Akira/GITS bar — backgrounds as locatable paintings, graded detail by depth, location-derived reference for every hero environment.
+- **Secondary motion:** V5 = hair/robe/cloth animated on the same cadence as primary motion in every cut where visible, never held while the body moves (Violet bar). V6 = secondary motion with its own timing, carrying acting.
+- **Compositing:** V5 = credited compositing pass on every cut, 2D/3D lockstep tested BEFORE keys are finished, per-scene light, colour-coded light for readability in fights, camera shake at 24 fps over 12-fps animation. V6 = Infinity Castle bar — 3D camera in a majority of action cuts, composite that makes 12-dps animation read as film-grade.
+- **Effects:** V5 = hand-drawn/hand-directed effects on the same cadence as the action, prepare (long) / strike (1 frame) / relax (long), impact frames. V6 = effects as a system with its own language per power/emotion.
+- **Camera:** V5 = storyboarded camera grammar (centre-framed action, camera bump in the direction of each strike, slow push-ins and long holds trusted to carry quiet scenes). V6 = camera as character language, 3D-camera majority in action.
+- **Consistency (the gate that decides V5 vs V6):** V5 = no cut in an episode drops below V4. V6 = no cut drops below V5 AND at least one axis exceeds the ceiling sustained. The line's V-rank is its worst shipped cut, not its best.
+- **Cost honesty:** V6 at V5 cost/schedule without naming what is cut is a wish, not a plan. The audit prices V5 and V6 separately (§5).
+
+## 2. WHERE THE LINE STANDS — AUDIT SUMMARY (audit §2–§3, §6)
+
+**Current tier: V2, honestly graded** (the line's own gates say so). Strongest phase: pre-production law + likeness discipline + the safety checker (PASS on all four deliverables). Weakest phase: post-production, on every recent gate's own words.
+
+| Deliverable | Duration / fps | Unique dps (measured) | Compositing? | Gate tier |
+|---|---|---|---|---|
+| CUT101 V4 (best episode cut) | 20.000s / 24fps, 480f | **7.65** (153 unique / 20.0s) | NO — ffmpeg concat; square cells over blurred copies of themselves | V2 (weakest: post-production assembly) |
+| S1 intro v1 | 99.625s / 24fps, 2391f | Overall UNMEASURED; segments 3.93–6.92 (000F title card 19.00) | NO — ffmpeg concat, stream copy | Gate PASS (assembly only) |
+| AMV v1 | 150.000s / 24fps, 3600f | UNMEASURED as a whole | NO — edit assembly only | V2-level |
+| AMV v2 | 150.000s / 24fps, 3600f | UNMEASURED as a whole | NO — edit assembly + grade rework | V2 (weakest: post-production assembly) |
+
+**Gap list (condensed from audit §3 — full table with measurements in LINE-AUDIT.md):**
+
+| # | Gap | Caps at | Closes with |
+|---|---|---|---|
+| P1 | No timing checker (TIMING-STANDARD §11 is a spec, not a tool) | V2 | Build the checker (§4.3) |
+| P2 | One filled timing chart in the whole repo (000A + 000B only) | V2 | One xsheet per cut before production |
+| P3 | No beat map, no audio bed, no voice refs (0 of 8 held) | V2 | First beat map + audio bed; voice-weights lane delivery |
+| P4 | E-konte is text, not drawn manga pages; Part 2 has no e-konte | V3 | Drawn manga e-konte per part |
+| P5 | 42 dps bar undefined as a measurement | V3 | **Settled in §0 above (dual-count)** |
+| R1 | Density 40–64% of the 12 dps floor, 9–18% of the 42 bar | V2 | Throughput + method change (§5) |
+| R2 | No cleanup/shiage stage runs (no Tahoma2D pass, no flats/cel-shadow/highlight) | V2 | Wire Tahoma2D into the douga path (§4.2) |
+| R3 | No secondary motion designed or measured | V2 — V4 impossible by definition without it | Secondary-motion layer (§3, stage 7) |
+| R4 | Faces held by eye-gating only (no LoRA v2 trained; yield ~64%) | V2 | Train/land LoRA v2 or named equivalent; measure face-hold rate |
+| R5 | Rig fork unresolved as a line decision (douga vs GP cutout vs 3D-that-looks-2D) | V2 | **Ruled in §3:** douga-first for episode cuts; GP cutout for intro/packaging; 3D-that-looks-2D scoped to reference/turnaround only until owner rules otherwise |
+| R6 | Backgrounds are mid-quality layouts, not finished plates; no cut uses them | V3 | Paint-over pass per hero plate; first cut composited over its plate (§6) |
+| R7 | No per-cut layout sheets (no field chart, no camera plan) | V2 | Layout template + first layouts (§3, stage 2) |
+| O1 | **No compositing/satsuei stage exists** — the single most-missing piece | V2 | Stand up the compositing owner (§4.1) |
+| O2 | No effects stage (no FX design sheet, no FX timing) | V2 | FX design sheet + composited FX pass (§3, stage 11) |
+| O3 | No sound/music/voice on any episode cut | V2 | Voice-weights lane + per-cut spotting; temp bed labelled TEMP |
+| O4 | No delivery spec; three frame shapes in use (1280×1280, 1920×1080, 1240×1754) | V3 | Delivery spec (§7) |
+| O5 | Safety is reactive (AMV v2: CRF-24 recompression CREATED chained flashes; 3 rework rounds) | — (floor, passes) | Encode-grade safety re-check mandatory on the deliverable, not just the master |
+| O6 | No cut tracker / schedule | V3 | One tracker file (§8) |
+
+**What is genuinely working and must NOT be rebuilt:** the method docs (unusually honest — they record their own below-bar numbers), the safety checker, the BG plate pipeline (42 BG + 14 BOOK plates, real code), the grid method's throughput at the 12 dps floor, and the eye-gate discipline (gates disclose defects instead of hiding them).
+
+## 3. THE LINE — DEPARTMENTS, STAGES, GATES
+
+One cut moves left to right. No stage is skipped; a stage's gate is a measurement, not an opinion. "Tier cap if skipped" = the highest tier the cut can credibly claim while that stage is missing.
+
+| Stage | Department | Owner tool | Input → Output | Gate (measured) | Cap if skipped |
+|---|---|---|---|---|---|
+| 0. Series comp / script | Writing | Text (exists) | Script per part, locked | Script locked per part before boards | V3 |
+| 1. E-konte (drawn manga boards) | Boards | Krita template (exists); boards MISSING | Script → drawn board pages with timing per panel | Boarded cut list filed; every cut has panels + timing | V3 |
+| 2. Layout | Layout | Layout template (NEW — build lane) | Boards → layout sheet per cut (camera, placement, BG brief, field/frame guide, safe area) | Layout filed before keys; field standard applied | V2 |
+| 3. Timing chart + beat map | Timing | Xsheet template (1 exists); one per cut | Layout → timing chart + beat map + audio spotting | Chart filed before production; beat map names every beat's rate (8/12/24) and hold | V2 |
+| 4. Settei / likeness | Design | Sheets (exist) | References → locked settei per character | Likeness-lock check per character per cut (skin tone, body, face, hair) | V2 |
+| 5. Genga keys | Drawing | Grid method (working) | Layout + settei → key drawings | Keys on-model, eye-gated at full size | V2 |
+| 6. Douga inbetweens | Drawing | Grid method (working) | Keys + timing chart → inbetween drawings | Unique dps measured by timing checker; yield tracked per grid (target ≥64% and rising) | V2 |
+| 7. Secondary motion | Drawing | Secondary layer method (NEW — §4.4) | Keys + chart → hair/cloth layer, own timed layer | Secondary layer present in every cut where hair/cloth is visible; own cadence; settle 10–20f after action; layer count reported | **V4 impossible without it** |
+| 8. Cleanup / shiage | Cleanup | Tahoma2D (present, unused — §4.2) | Douga cells → cleaned lines, flats, cel shadow + highlight, palette vs settei hex (hex palette file NEW) | Line close, flat, shadow, highlight per drawing; colour lock vs palette | V2 |
+| 9. Backgrounds | Backgrounds | BG pipeline (42 BG + 14 BOOK exist) | Layout → painted plate + BOOK overlays | Hero plates painted (paint-over pass); BOOK overlays filed; plate graded per TOD | V3 |
+| 10. Compositing / satsuei | Photography | Blender compositor template (NEW — §4.1); Natron attempt | Cells + secondary + FX + BG + BOOK → composite shot | Layer stack present (BG + body + secondary + FX + BOOK + grade); multiplane/camera move; composite-vs-concat check; 2D/3D lockstep tested before keys finish on hero cuts | **V2 — V3 floor requires "composited"** |
+| 11. Effects | Effects | FX design sheet (NEW) + composited FX | Board → FX timed to frames (prepare/strike/relax, impact frames) | FX timed to frames; impact frame where boarded; effects change grade only where designed | V2 |
+| 12. Sound / music / voice | Sound | Voice-weights lane (owns delivery); temp bed allowed | Spotting sheet → voice + SFX + music bed + mix | Spotting sheet per cut; temp bed labelled TEMP, never passed off as final | V2 |
+| 13. Safety | QC | check_flash.py (proven) | Deliverable encode → flash report | PASS on the DELIVERABLE encode (not just the master) — mandatory re-check after any re-encode | Fail = do not ship |
+| 14. Delivery gate | QC | delivery_gate.py (exists; run record UNVERIFIED) + timing checker (§4.3) | Final cut → gate report with both dps numbers published per cut | Both tools run on every deliverable; numbers published; tier named honestly with weakest phase | V2 (ungated = unproven) |
+| 15. Final / master | Delivery | Delivery spec (§7) | Gated cut → master file | Spec conformance (res/codec/colour/audio) | V3 |
+
+**Method ruling (settles audit R5):** douga-first is the method of record for episode cuts (CUT101 V4 proved it by owner order). GP cutout (Harmony/FLA pieces) is the method for intro/packaging and banked reusable moments. 3D-that-looks-2D is scoped to reference/turnaround work until the owner rules otherwise. One method per cut, named on its timing chart — no cut mixes methods without the chart saying so.
+
+## 4. TOOLING — WHAT GETS WIRED, AND WHO OWNS EACH MISSING PIECE
+
+### 4.1 Compositing / satsuei — PRIMARY: Blender compositor template (build lane)
+- **Owner:** Blender compositor node-tree template + driver script (`tools/comp/v4_comp_template.py` + `tools/comp/comp_cut.py`, new). Blender 5.2.4 is on disk and proven; its compositor is a real node compositor, scriptable headless under `xvfb-run`. The template: image inputs per layer (BG plate, body cells, secondary layer, FX layer, BOOK overlays) → transform/multiplane moves → grade (per-TOD LUT) → light wrap / glow → output. The driver takes a frame map + layer folders and renders the composite at 24 fps.
+- **Why not Natron first:** Natron is the industry-standard free compositor and remains the named alternate, but it is NOT installed on this VM and the build lane's first job is a proof, not an install quest. The build lane attempts the Natron install in parallel; if it installs cleanly and the proof comp runs through it, Natron becomes co-owner. If it does not, the Blender template is the owner and Natron is logged as deferred, not as a gap left open. Either way the line has a compositing owner by the end of the build.
+- **Proof:** one douga cut re-composited (CUT101 V4 material over its BG plate) + the new V4 test cut (§6) composited through the same template, both gated own-eyes against their concat versions.
+
+### 4.2 Cleanup / shiage — Tahoma2D (present, unused → wired)
+- Tahoma2D 1.6.3 is on disk (`~/workspace/tools/tahoma2d/`); a CUT 001R `.tnz` proof exists. The build lane wires it into the douga path as the cleanup/composite stage for the test cut: line cleanup + flats + cel shadow/highlight in a `.tnz` scene, absolute paths only (tcomposer hangs on relative scene paths — recorded in TOOLS.md). If Tahoma2D cannot be driven headless inside the build lane's run, the fallback is a documented manual shiage checklist run in Krita + the palette check — recorded honestly in the lane's report, never silently skipped. Either way a hex palette file per character is created (no hex palette file exists yet — audit R2).
+
+### 4.3 Timing checker — BUILD (spec exists, tool does not)
+- TIMING-STANDARD §11 specifies it; the build lane builds it: `docs/production/tooling/timing_check.py` (new). Input: frame map + video file. Output: unique dps, layer-summed drawings/sec, hold distribution, longest near-static run, interpolation/uniform-rate flags. It runs on every deliverable at stage 14 alongside `delivery_gate.py`. No cut is gated on dps without this tool's output attached.
+
+### 4.4 Secondary motion — METHOD (new layer, not a new install)
+- Hair/cloth/robe are drawn as their OWN timed layer with their own timing, not as redraw variance inside body cells. Rules: secondary layer follows through after the primary action (settle 10–20f after an action per ANIME-FPS §2); never held while the body moves; counted as its own layer in the dual-count (§0). The test cut (§6) is the first cut built with this layer, and its throughput is the first measured secondary-layer throughput — until then, secondary throughput is UNMEASURED and no staffing plan may assume it.
+
+### 4.5 What is NOT being built in this pass (named, not hidden)
+- **LoRA v2 training** (face-hold system): staged, not trained; needs a Kaggle T4 + 15–25 approved portraits. Owned by the likeness lane, not this build. Until it lands, face-hold stays eye-gated and the ~64% yield stands.
+- **Voice / sound delivery:** owned by the voice-weights lane. This line takes a temp bed and spotting sheets only.
+- **Natron install:** attempted in parallel (§4.1); deferred if it does not land cleanly.
+- **Drawn e-konte pages for all of EP1:** the template and the first boards are part of the line, but boarding the whole episode is a separate lane's volume, not this build.
+
+## 5. THROUGHPUT MATH — FLAT MATH (AUDIT) + MODULATED PLAN (DESIGN)
+
+### 5.1 Flat math (audit §4 — cited, not re-derived)
+| Target | Drawings needed |
+|---|---|
+| 11-min part at 42 dps (flat) | 27,720 (42 × 660s) |
+| 11-min part at 12 dps (flat) | 7,920 (12 × 660s) |
+| 32-min episode at 42 dps (flat) | 80,640 (81,480 at EP1's actual 32:20) |
+| 32-min episode at 12 dps (flat) | 23,040 |
+
+Reality check: real TV anime runs ~3,500–5,000 drawings per episode. Flat 42 dps demands 16–23× real TV; flat 12 dps demands 4.6–6.6×. The difference is holds + bank + modulation, which the flat bar does not account for. **Any plan built on the flat 42 without a holds/banks economy over-provisions by an order of magnitude — or gets declared impossible.**
+
+### 5.2 Modulated plan (this design — the line's actual rate plan)
+Real TV buys density with holds, bank material, and modulation — not by drawing every second at full rate. The line's rate plan, per cut, by beat type:
+- Dialogue / acting: **8 unique dps** (threes); 12 where face/hands move.
+- Everyday motion (walk, daily life): **8–12 unique dps**.
+- Action / fight: **12 unique dps sustained**; peaks **24** (ones) for rotations, slow-mo, impacts.
+- Holds: capped at **24f (1s)** unless a charted dramatic choice on the timing chart.
+- Bank reuse: banked material (guardian formation, point variations, turnaround, talking shots) is reused with logged bank use and counts at its original drawing cost, never re-drawn.
+- Layer-summed 42 applies in **action cuts** (body + secondary + FX layers summed); dialogue cuts are gated on unique dps + secondary presence, not on a flat 42.
+
+**Modulated demand per 11-minute part (arithmetic from research §9.1, not measured production figures):** at a V5 profile (50% action / 50% dialogue-acting, ~10 unique dps average) → **~6,600 unique character drawings per part** before secondary/effects layers. At V6 sustained 15 dps → ~9,900. Secondary-layer throughput is UNMEASURED until the test cut (§6) measures it.
+
+### 5.3 Lane staffing plan (planning figures — corrected by the test cut's measurements)
+- Current grid method: **~230 usable drawings/lane-hour peak** (4-parallel batching), **~92 conservative** (sequential), yield **63.75%** (audit §4.2).
+- One 11-min part per week at the 12 dps floor: **0.9–2.2 parallel lanes** (audit §4.3). At flat 42: 3.0–7.5 lanes.
+- **V4 line staffing: 3 parallel lanes minimum for one part/week** (one drawing lane, one secondary/FX lane, one compositing + QC lane), with a fourth lane for cleanup/shiage as volume grows. This is a planning figure: it assumes the modulated profile (§5.2), not the flat 42, and it will be corrected once the test cut measures secondary-layer throughput. Sustained pace sits closer to the conservative column; the yield falls further if face-hold is not fixed (audit R4).
+- **Pricing V5 vs V6 separately (research §9.7):** V5 sustained is the line's target at the staffing above. V6 (sustained ~15 dps avg or Infinity Castle-grade compositing/camera) costs more — more lanes, more time per cut, or narrower scope per episode — and the design doc does not promise V6 at V5 staffing. What costs what is measured by the test cut and priced in the line's first production plan, not asserted here.
+
+## 6. THE V4 TEST CUT — PROOF SPEC (build lane executes this)
+
+**Purpose:** prove the line can hit V4 in every phase on real show material — or say exactly which piece is missing and what the route is. No hand-patching, no faking, no re-labelling a lower tier as V4.
+
+- **Material:** a short beat from the existing CUT101 board (Quezada morning scene — the boarded beats already exist, so pre-production is real, not invented). Recommended: Beat D (eye-widening, staged not snapped) or the head-tilt-and-point beat — 4–6 seconds. The build lane picks the beat and names it on the timing chart.
+- **Bar (all must be measured, not claimed):** unique body dps ≥12 sustained in the action portion (24 peaks where boarded); layer-summed ≥42 in action seconds (body + secondary + FX, dual-count §0); secondary-motion layer present with its own cadence (hair/dreads follow-through, settle after the action); cleanup/shiage pass run (or fallback documented per §4.2); composited over the dark-room BG plate (bg-room-v2, the guardian/mirror room) with multiplane + grade + FX layer through the §4.1 template; timing chart + layout filed before production; safety PASS on the deliverable encode; timing checker + delivery_gate.py outputs attached.
+- **Audio:** no voice exists (0 of 8 refs held). The test cut carries the CUT101 V2 room-tone/sfx bed as a TEMP BED, labelled TEMP in the gate report — never passed off as final audio. Voice is the voice-weights lane's delivery, not this cut's.
+- **Gates:** own-eyes gate (boundary + midpoint reads), safety pass, timing checker output, tier named honestly with weakest phase. If any phase cannot hit V4, the lane reports EXACTLY which piece is missing and the route to it — the cut is staged at the tier it honestly hits, never labelled V4 unless it measures V4.
+- **Staging:** branch `tools/production-line-v4`, path `episodes/ep01/cut101-v4-proof/` (or the beat's own cut folder), with gate report + timing chart + layout + frame map. NO MERGE.
+
+## 7. DELIVERY SPEC — EPISODE MASTER (decided here, first enforced by the test cut)
+- **Episode master:** 1920×1080, 24 fps, H.264 video + AAC audio (48 kHz stereo), sRGB / Rec.709 colour.
+- **Intro packaging (grandfathered, not the episode standard):** the S1 intro stays 1280×1280 square as approved; multi-aspect derivatives (16:9 / 9:16) use the blur-fill pattern already staged on `cuts/intro-assembly` (foreground 100% visible, nothing cropped).
+- **Frame shapes:** no new aspect ratios without a delivery-spec amendment. The three-shape situation on disk (1280×1280, 1920×1080, 1240×1754) ends with this spec — new cuts are 1920×1080 unless their timing chart says otherwise and the owner agrees.
+- **Safety re-check:** the deliverable encode is checked with check_flash.py after ANY re-encode (AMV v2 proved re-encoding can create flashes the master did not have).
+
+## 8. TRACKER — ONE CUT LIST (build lane creates it)
+- File: `episodes/ep01/CUT-TRACKER.md` on branch `tools/production-line-v4`. One table, one row per cut: cut, status, unique dps, layer-summed dps, gate tier + weakest phase, branch, owner verdict. The test cut (§6) is row 1. Updated per cut by the lane that ships it. This replaces CHECKPOINT.md files as the line's status view (checkpoints remain per-lane working notes).
+
+## 9. V7 STATEMENT — UNCHARTED, NOT DEFINED (research §10, carried verbatim in substance)
+**V6 is the defined ceiling; V7 is uncharted territory to define by exceeding V6. This doc does not invent a V7.**
+- "More dps" cannot define V7: unique drawings/sec cannot exceed 24 at 24 fps playback, so any V7 defined as "30 dps" or "50 dps" would be a counting error or a different playback rate — a different medium decision, not a higher tier of the same one.
+- No title in the study set demonstrates a V7. The strongest candidates for "beyond V6" (Spider-Verse, Akira, Infinity Castle) are all ranked V6 precisely because they exceed the *previous* ceiling; none exceeds the V6 ceiling defined by the others simultaneously.
+- **Hypotheses (labelled, NOT definitions) for the design lane to test:** (a) simultaneous V6 on every axis, sustained episodically at TV schedule; (b) a new grammar axis (the Spider-Verse move repeated); (c) a playback/medium break (true 48 fps full animation, real-time/interactive episode); (d) sustained V6 at V5 cost/schedule — a production-line breakthrough. (d) is arguably Dream Girl's real V7 bet: if the line ships V6 episode after episode where ufotable needed 3.5 years for one film, that IS exceeding the ceiling — on the production axis, not the drawing axis.
+- **The owner's order ("try to break a V7 if there is one") is honoured by TESTING for it, not by declaring it.** Keep V7 as UNCHARTED. Define it only when a test cut demonstrably exceeds V6 on a named axis — with the measurement attached.
+
+## 10. WHAT HAPPENS NEXT (build order)
+1. **Branch + stage this doc** (`tools/production-line-v4`, NO MERGE).
+2. **Build lane:** compositing template (§4.1) + timing checker (§4.3) + layout template + hex palettes + tracker (§8) + Natron install attempt — then the V4 test cut (§6).
+3. **First production plan** (separate lane, after the test cut measures secondary throughput): price V5 and V6 separately; staff per §5.3; board EP1 Part 1 cut by cut.
+4. **V7 test:** only after the line sustains V5 with V6 peaks — a test cut that demonstrably exceeds V6 on a named axis, measurement attached, or V7 stays uncharted.
+
+## APPENDIX — SOURCES
+- Research: `research/BAR-STUDY.md` (§0 counting conflict; §9 measurable targets; §10 V7 statement; §13 source URLs grouped by title).
+- Audit: `audit/LINE-AUDIT.md` (§0 measurement conflict; §2 measured deliverables; §3 phase gaps; §4 throughput math; §5 tooling inventory; §6 verdict).
+- Repo docs (as audited): `docs/ANIME-PRODUCTION-STANDARDS.md`; `docs/production/ANIME-FPS-AND-CONSISTENCY.md`; `docs/production/PIPELINE-V2-DRAWN.md`; `docs/production/TIMING-STANDARD.md`; `docs/production/REAL-STUDIO-GAP-AUDIT.md`; `docs/production/STUDIO-TOOLCHAIN.md`; `docs/production/BG-PIPELINE.md`; `docs/production/EPISODE-PRODUCTION-CHECKLIST.md`; `docs/PIPELINE-TOOLS.md`; `skills/dream-girl-scene-builder/SKILL.md`.
+
+## STANDING RULES (carried)
+- Checkpoint-and-save law. No merge without owner say. Never use rejected/unapproved material. Skin-tone and likeness locks.
+- Quezada dread tips are BLEACHED (white/blonde/pink/blue/multicolored ends) — fully dark dreads are drift.
+- Never guess a number he could check — measure from files or cite sources.
