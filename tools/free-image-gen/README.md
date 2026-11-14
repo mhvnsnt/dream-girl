@@ -49,16 +49,20 @@ crashes parsing them. The egress proxy itself stays set.
 - `--steps` 20–30 is typical. Fewer steps = faster, rougher.
 - Keep `--width`/`--height` small on CPU (512×768 is a good default).
 
-## Speed — honest numbers
+## Speed — honest numbers (measured 2026-11-13)
 
-This VM has **no GPU** and only ~1.6 GB RAM free, so CPU generation here is
-slow and tight:
+This VM has **no GPU** and a shared/throttled CPU — only ~20–33% of a
+core is actually available to a generation process. Measured:
 
-- Model load (SD 1.5, fp32, sequential CPU offload): measured below.
-- Generation at 512×768, 25 steps: measured below.
-- Expect **minutes per image on CPU** (roughly 5–20 min at 512×768,
-  depending on load). This is usable for occasional sheets, not for
-  rapid iteration.
+- Model load (SD 1.5, fp16, low_cpu_mem_usage): 22–70 s.
+- 512×512, 25 steps, img2img: **40–60+ min wall clock** per image.
+  Three CPU proof attempts all failed to finish: 512×768/15 steps and
+  384×512/10 steps each timed out at 28 min (only ~5–7 min of CPU
+  accumulated in 28 min of wall clock), and a 256×384/6-step attempt
+  died during model load. A full multi-panel character sheet would
+  take HOURS on CPU.
+- CPU is usable only for an occasional single image, never for volume.
+  For real use, run the same script on a free GPU (below).
 
 ### Free GPU (much faster) — the primary route for volume
 
@@ -73,7 +77,7 @@ The same code runs unchanged on a free GPU. The owner's free GPU options:
   `--model` at the downloaded weights, and run `generate.py`.
 - **Hugging Face Spaces (ZeroGPU)** — quota exhausted as of 2026-11-13.
 
-On a T4 GPU the same 512×768, 25-step generation takes **~10–30 seconds**
+On a T4 GPU the same 512×768, 25-step generation takes **~10–20 seconds**
 (typical for SD 1.5; measure on first run, do not take this as a promise).
 
 ## SDXL (GPU-only)
