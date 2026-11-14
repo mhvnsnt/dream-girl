@@ -1,0 +1,35 @@
+# Managed by spawnd. Static runtime-cell /etc/hosts, rendered from install-time
+# constants and bind-mounted read-only into the cell (and privsep workers).
+# This file is authoritative and complete: it is NOT merged with any inherited
+# rootfs entry. All values are static render constants, so the content is stable
+# across boots and identical on every VM of a given image.
+127.0.0.1 localhost
+::1 localhost ip6-localhost ip6-loopback
+# Map the cell's own hostname to loopback in both families so sudo/systemctl
+# hostname canonicalization resolves via NSS files instead of stalling ~30s on a
+# DNS query to the egress gateway, which cannot resolve the internal machine name.
+127.0.1.1 htch-runtime
+::1 htch-runtime
+# Egress proxy aliases. The cell (and GWS privsep workers that inherit the cell
+# proxy env) resolve hatch-egress-proxy to the veth gateway address.
+198.19.0.1 hatch-egress-proxy
+fd8b:4f84:7d32:99::1 hatch-egress-proxy
+
+# --- SNI-PROXY OVERRIDE (2026-11-14) ---------------------------------------
+# NetFoundry edge-router hostnames for the zrok environment, pointed at the
+# local SNI proxy (127.0.0.1:443) so the ziti SDK's router dials go through
+# the egress proxy instead of direct (direct dials die on the gateway).
+# Union of hostnames seen in zrok-share.log (5) + the prior lane's list (9).
+# If the controller returns a router NOT listed here, that dial goes direct
+# and fails — the share needs only 1 listener, so partial coverage still works.
+# Refresh this list from the share log if new router UUIDs appear.
+127.0.0.1 2a112305-3f35-488d-8212-495a575939ba.production.netfoundry.io
+127.0.0.1 1ba54d52-ffdb-4ac1-8e32-dc39ca0f89a1.production.netfoundry.io
+127.0.0.1 f12da3a5-c651-4dbe-ace0-67723a5dda65.production.netfoundry.io
+127.0.0.1 8e55f926-faa1-4bdd-97fa-3a4338b408dc.production.netfoundry.io
+127.0.0.1 ad2b1ffe-8cee-465d-b3fc-8d1100bb5f32.production.netfoundry.io
+127.0.0.1 60042e42-5eef-4378-9ade-538b5cde57a0.production.netfoundry.io
+127.0.0.1 92c34dbe-a505-48d8-81f9-ae47bdcad1fe.production.netfoundry.io
+127.0.0.1 e1f3a989-daca-4ae9-8613-6046ea778240.production.netfoundry.io
+127.0.0.1 a74eb470-6aaf-4bb2-9ba0-f128fe03b753.production.netfoundry.io
+127.0.0.1 cc7da54f-8086-4ff9-b96d-6137124f6380.production.netfoundry.io
