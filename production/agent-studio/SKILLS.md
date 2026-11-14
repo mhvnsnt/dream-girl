@@ -94,3 +94,11 @@ Each entry names the doc or code that IS the skill — read it before use.
   tiers / SageMaker — when one is down, the next starts in the same run
   (Bible: ROUTE-SWITCHING LAW). Kaggle auth = OAuth/access-token ONLY;
   never mint a legacy key (single-active — minting kills the live one).
+
+## dream-girl-scene-builder (Sanji method, Dream Girl bible — owner 10:47 + 10:48 CT Nov 12)
+- `skills/dream-girl-scene-builder/SKILL.md` + `skills/dream-girl-scene-builder/project-bible.md`
+- The director skill for building Dream Girl scenes. Use it whenever anyone asks to make a scene, build a prompt for a scene, do the next scene, or start a new episode. Trigger phrasings: "make a scene where…", "next scene:", "build the prompt for this scene", "new episode".
+- Chain: Idea → shots → timestamps → camera → actions → dialogue → references → final prompt. Principle: whatever the prompt leaves undefined, the model invents. Likeness lock is the visual-lock field (body/face/hairstyle locked unless the owner orders a style change; Boochie's dreads stay dreads, NOT like Tammy/Janae's interchangeable wigs; a mid-beat likeness change is the AI-slop tell).
+- World: `docs/BIBLE.md` + `docs/CAST.md` (the skill's project-bible.md is the working copy; the repo Bible is the canon). Default scene = one cut, 12s when no cut spec; 24fps, twos 12 dps, ones for action peaks. Dialogue ~2 words/sec. Max two active characters per shot. One location per generation. Voice refs are PLACEHOLDER (0/8 held — never invent a voice).
+- Method source: Sanji Nai-Chien, "AI Animation Pipeline: How I Make Cartoons 100% With AI" (YouTube JFTe5fbERGg) + his free skill file — adapted clean-room, not copied verbatim. Higgsfield/Seedance/SeedAudio are credit/paid: the METHOD is pulled in, the service is not.
+- Per-show skills for the other shows live in their own repos under the same `skills/<show>-scene-builder/` shape, each customized to that show's Bible.
