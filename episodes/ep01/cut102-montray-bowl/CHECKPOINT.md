@@ -77,9 +77,29 @@ route per CUT101 v4 assembly lesson; -vsync cfr -r 24; exactly 480f).
 - [x] Step 3 (partial): Douga Beat A — grids G01–G04 generated (built-in route),
   eye-gated (GATE-REPORT-DOUGA-A.md), cropped to 48 cells (464x408).
   LANDED 39/48 Beat A drawings; 7 Beat B spares banked (G04 c05–c11).
-  OWED Beat A: 9 drawings (f079–f096) → replacement grid G-A-r2.
-- [ ] Step 3 (owed): G-A-r2 + G05–G10 (B, 72) + G11–G13 (C, 36) + G14–G16 (D, 36)
-  + G17–G20 (E landing ones, 48) + G21–G22 (F, 24) = 18 grids owed.
+  G-A-r2 generated 2026-11-14 ~23:05 CT, eye-gated 10/12 usable (c03–c11 →
+  f079–f096, c12 banked spare; c01–c02 UNUSED — board not under both feet).
+  BEAT A COMPLETE: 48/48.
+- [x] Step 3 (partial): Douga Beat B — G05–G08 generated, eye-gated
+  (GATE-REPORT-DOUGA-B-partial.md), cropped to 464x408 cells.
+  G05 10/12 (c03–c12), G06 12/12, G07 10/12 (c03–c12), G08 10/12 (c03–c12).
+  Beat B LANDED 49/72 (f097–f194). OWED: f195–f240 (23 drawings) → G09 + G10.
+  FAILURE MODE: full-grid reference reproduces its c01–c02 step-on panels in
+  every new grid. FIX (applied for G09/G10): single good stance cell
+  (grids/cells/g06/c03.png) as reference.
+  Total usable cells: 97 (48 A + 49 B) + 8 spares banked.
+- [ ] Step 3 (BLOCKED — see below): G09 + G10 (B, f195–f240, 23 drawings).
+  BLOCKER 2026-11-14 ~23:20 CT: both media.generate_image calls failed at
+  spool-open: O_TMPFILE in grids/ → Errno 122 Disk quota exceeded (28G free
+  on disk; quota wall currently ACTIVE in grids/ only — O_TMPFILE works in
+  ~/workspace and in the workdir root, fails in grids/). No G09/G10 output
+  exists anywhere. Per failure notice, G09/G10 requests must NOT be re-issued
+  by this lane (not even with changed output_dir / another endpoint) — they
+  await coordinator re-authorization. Independent grids (G11–G22) MAY still
+  be generated, using output_dir = workdir root (spool-OK) and moving the
+  result into grids/ afterwards.
+- [ ] Step 3 (owed): G11–G13 (C, 36) + G14–G16 (D, 36) + G17–G20 (E, 48)
+  + G21–G22 (F, 24) = 16 grids owed + G09/G10 blocked (2 grids).
 - [ ] Step 4: Line/color + BG plates + effects (dust, motion lines).
 - [ ] Step 5: Satsuei composite → 480f/20.0s/24fps 1920x1080 mp4 → safety check → own-eyes gate.
 - [ ] Step 6: Stage to cuts/panels-fill (episodes/ep01/cut102-montray-bowl/), commit + push, NO MERGE.
@@ -104,3 +124,30 @@ route per CUT101 v4 assembly lesson; -vsync cfr -r 24; exactly 480f).
   eye-gated, cropped to 48 cells (464x408, 4x3 layout measured). Beat A 39/48
   landed; G03 c01–c02 UNUSED (black-pants wardrobe break); G04 c05–c11 banked
   as Beat B spares. GATE-REPORT-DOUGA-A.md written. Staging WIP to branch now.
+- 2026-11-14 ~16:50 CT: WIP 1 committed (43d15dc) + PUSHED to origin/cuts/panels-fill
+  (verified: 66 files under episodes/ep01/cut102-montray-bowl on origin).
+  NO MERGE. Cut NOT finished: Beat A 39/48, 19 grids owed (G-A-r2 + G05–G22),
+  no assembly yet, drawings/sec not measurable until the 480f file exists.
+  RESUME POINT: generate G-A-r2 first (prompt must stress WHITE JUMPSUIT FULLY
+  + board under feet in EVERY panel + hold MS framing), then G05–G10 (Beat B,
+  7 spares banked), G11–G22, DIFF-REPORT, assembly, safety check, own-eyes gate.
+
+- 2026-11-14 ~23:05 CT: G-A-r2 generated (built-in), eye-gated 10/12 (c03–c11 →
+  f079–f096). BEAT A COMPLETE 48/48. PIPELINE NOTE: media tool's local_path
+  webp is a phantom dir entry (open() fails ENOENT) — recover via the CDN URL
+  in the JSON sidecar (curl -o <NAME>.webp), then convert to PNG for crop.py.
+- 2026-11-14 ~23:15 CT: G05–G08 generated, eye-gated (GATE-REPORT-DOUGA-B-
+  partial.md), cropped. Beat B 49/72 (f097–f194). G06 returned 1792x1344 —
+  cropped via detected gutters (height center-crop 408 + width resize 464).
+  Step-on repeat failure mode logged; fix = single-cell reference for G09/G10.
+- 2026-11-14 ~23:20 CT: G09 + G10 generation FAILED (both) — media spool
+  O_TMPFILE in grids/ → Errno 122, quota wall ACTIVE in grids/ only (28G free;
+  spool-OK in ~/workspace + workdir root). No output exists. Per failure
+  notice, G09/G10 must NOT be re-issued by this lane — awaiting coordinator
+  re-authorization. Independent grids (G11–G22) may proceed with output_dir =
+  workdir root, then move result into grids/.
+- SHOW-HIM-EVERYTHING LAW (owner 2026-11-14 ~17:07 CT, landed in AGENTS.md):
+  rejected/unused cells are RETAINED and must be SHOWN to the owner with an
+  honest read — never silently discarded. Unused cells stay in grids/cells/
+  and are listed in DIFF-REPORT for coordinator handoff.
+- 2026-11-14 ~23:30 CT: WIP 2 staged (Beat A complete + G05–G08 + gate reports).
