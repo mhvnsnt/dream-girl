@@ -1,9 +1,18 @@
-# PACK TWO — V2 AI POSTER PACK (Dream Girl)
+# AI POSTER PACK V1 — V4 level (Dream Girl)
 
-Second swappable wall pack. 34 posters, 600x850 PNG. AI generative art —
+First AI swappable wall pack. 34 posters, 600x850 PNG. AI generative art —
 custom, never-before-seen compositions of the inspiration-show characters
 (likeness must read) plus Dream Girl logo + Quickie Mart + Tammy posters.
 Styles: Shonen / Shonen Jump manga-cover OR our universe language (diary-pink, B&W manga).
+
+## Naming — owner call 2026-11-14
+
+This is **AI Poster Pack V1, quality level V4**. Pack number = which pack it is
+(1st AI pack); V = the quality level. The per-poster tier column in the manifest
+below keeps the production-phase record from the gate (V2 = clean AI base,
+V3 = AI base + hand finish) — those are honest phase labels, not the pack level.
+The pack's quality level is V4 per the owner's call, which overrides the
+one-rung-at-a-time rule in `docs/production/POSTER-TIERS.md` for this pack.
 
 ## Gate
 
@@ -100,8 +109,17 @@ used (proven dead for volume). No card, no purchase, no new account.
 ## Swap method
 
 Same as Pack One: the room takes a pack, not a fixed set. Swap Pack One (V1
-procedural PIL, 36 posters) for Pack Two (this AI pack, 34 posters) by pointing
+procedural PIL, 36 posters) for this AI pack (34 posters) by pointing
 the wall-poster slots at the other pack's directory. See `docs/production/POSTER-PACKS.md`.
+
+## Color keys
+
+Every color in every poster in this pack is keyed in `COLOR-KEYS.md` (next to
+this file) with `color-keys.json` (machine-readable) and `color-keys/swatches/`
+(one swatch sheet per poster + the universe master sheet). The Sailor Moon pink
+background key is `#FA00A7`. Layers for every poster (line work, flat color,
+background, character) live in `color-keys/layers/` — see COLOR-KEYS.md §5 for
+the layer standard and the proven background-key swap.
 
 ## Contact sheet
 
