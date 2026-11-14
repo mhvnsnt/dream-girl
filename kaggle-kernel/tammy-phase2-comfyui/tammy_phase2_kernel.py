@@ -49,6 +49,23 @@ def sh(cmd, **kw):
     print("+", " ".join(cmd)[:160], flush=True)
     return subprocess.run(cmd, check=True, **kw)
 
+def try_clone(url, dest):
+    """Clone a custom node; return False (warn, continue) instead of dying.
+    The per-image fallback ladder in main() already tolerates a missing node,
+    so a dead repo degrades the stack instead of killing the whole run.
+    (2026-11-14: cubiq/ComfyUI_PuLID 404'd — real repo is cubiq/PuLID_ComfyUI.)"""
+    if os.path.isdir(dest):
+        return True
+    try:
+        sh(["git", "clone", "--depth", "1", url, dest])
+        return True
+    except subprocess.CalledProcessError as e:
+        print(f"WARNING: clone failed for {url} ({e}); continuing without it", flush=True)
+        return False
+
+PULID_OK = False
+CN_OK = False
+
 def dl(url, dest):
     if os.path.exists(dest) and os.path.getsize(dest) > 1_000_000:
         print("cached", dest); return
@@ -56,15 +73,15 @@ def dl(url, dest):
     sh(["wget", "-q", "-O", dest, url])
 
 def setup():
+    global PULID_OK, CN_OK
     os.chdir(WORK)
     if not os.path.isdir("ComfyUI"):
         sh(["git", "clone", "--depth", "1", "https://github.com/comfyanonymous/ComfyUI.git"])
     sh([sys.executable, "-m", "pip", "install", "-q", "-r", "ComfyUI/requirements.txt"])
     cn = "ComfyUI/custom_nodes"
-    if not os.path.isdir(cn + "/ComfyUI_PuLID"):
-        sh(["git", "clone", "--depth", "1", "https://github.com/cubiq/ComfyUI_PuLID.git", cn + "/ComfyUI_PuLID"])
-    if not os.path.isdir(cn + "/comfyui_controlnet_aux"):
-        sh(["git", "clone", "--depth", "1", "https://github.com/Fannovel16/comfyui_controlnet_aux.git", cn + "/comfyui_controlnet_aux"])
+    PULID_OK = try_clone("https://github.com/cubiq/PuLID_ComfyUI.git", cn + "/ComfyUI_PuLID")
+    CN_OK = try_clone("https://github.com/Fannovel16/comfyui_controlnet_aux.git", cn + "/comfyui_controlnet_aux")
+    print(f"nodes available: pulid={PULID_OK} controlnet_aux={CN_OK}", flush=True)
     sh([sys.executable, "-m", "pip", "install", "-q", "insightface", "onnxruntime-gpu", "ftfy", "regex"])
     for sub in ["checkpoints", "controlnet", "pulid"]:
         os.makedirs(f"ComfyUI/models/{sub}", exist_ok=True)
@@ -153,7 +170,13 @@ def main():
     start_server()
     comfy_in = "ComfyUI/input"
     manifest = []
-    stacks = [(True, True, "pulid+cn"), (False, True, "cn-only"), (False, False, "img2img-only")]
+    stacks = []
+    if PULID_OK and CN_OK:
+        stacks.append((True, True, "pulid+cn"))
+    if CN_OK:
+        stacks.append((False, True, "cn-only"))
+    stacks.append((False, False, "img2img-only"))
+    print("stack ladder:", [s[2] for s in stacks], flush=True)
     for src in sorted(glob.glob(INPUT_DIR + "/*.png")):
         key = os.path.splitext(os.path.basename(src))[0]
         if key not in PROMPTS:
