@@ -23,6 +23,29 @@ needs a 48 fps master.
 | **Cut total (fresh drawings)** | **80** | **20 layer-summed dps** | BG plates are painted, not redrawn — 0 |
 | BG | 2 plates (BG-1 far, BG-2 near) | held | Camera drift is the move, not redraws |
 
+### 1A. GENERATED 001R CHARACTER SET — LANDED (2026-11-14, generation lane)
+The planned 48 character drawings now exist as generated files (Horde img2img,
+reference-driven from the approved V4 sheet, own-eyes gated). Staged at
+`episodes/ep01/cut001r-002r/char/` on branch `cuts/001r-002r-production` (NO MERGE).
+- **Genga (6):** G1c, G2, G3, G4b, G5, G6b — all PASS (conditional V3). G4/G6 first
+  attempts failed (asymmetric eyes / close-up framing + sheet-text hallucination)
+  and were re-probed; the failures are kept under `char/rejected/` as records.
+- **Douga (48):** C-01–C-46 + H-01/H-02 — all PASS (conditional V3). 12 dps measured
+  from files (48 drawings / 4 s, on twos). Blink confirmed (C-36 open → C-37
+  half-closed → C-38 half-open → C-39+ open). Mouths closed pre-f61, moving f61–84
+  ("oh. you're here."), closed f85+. End pose C-46 held f93–96.
+- **Eye color (owner rule, voice call 2026-11-14 ~17:16 CT):** NOT locked; variation
+  is NOT a defect. Default brown/amber (reference: C-15); blue is an accepted
+  variant; never fail a drawing on eye color alone. Batch 3 (C-36–C-46, H-01/H-02)
+  is all brown-default; earlier batches are mostly blue (accepted variants).
+- **No zoompan (owner law, AGENTS.md 2026-11-14 ~16:38 CT):** real drawings on twos,
+  no stills with pans/zooms anywhere. The 4% truck-in is a satsuei camera move
+  over the BG plate, not a still standing in for motion.
+- **Still owed for this cut:** FX layer (24 petals + 8 sparkles, §1) — separate layer,
+  not part of the 48. Compositing waits for the satsuei step (post-production).
+- **AI share:** character layer 100% AI base (48/48 generated, own-eyes gated);
+  cut overall 48/80 = 60% so far (FX 0/32 pending).
+
 ## 2. TRANSITION STYLE ONE — INCEPTION ZOOM — 5 s | 168 f (LANE PROPOSAL)
 
 The owner gave the ramp (12 → 24 → 36 → 48 dps, tier ramp V2 → V3 → V4,
@@ -86,6 +109,6 @@ drawing, the drawings are Tammy moving inside it).
 
 | Cut | Seconds | Frames | fps | Char drawings | FX drawings | Total fresh | Unique dps | Layer-summed dps | AI share % |
 |---|---|---|---|---|---|---|---|---|---|
-| 001R | 4 | 96 | 24 | 48 | 32 | 80 | 12 | 20 | (counted when the proof lands) |
+| 001R | 4 | 96 | 24 | 48 | 32 | 80 | 12 | 20 | char 100% AI base (48/48 landed); FX 0/32 — cut 60% so far |
 | TRANSITION 001R→101 | 5 | 168 | 24→48 | 132 | TBD | 132+ | 12→48 | 26.4 | (first AI-share measurement) |
 | 101 | 20 | 480 | 24 | 240 | 48+ | 288+ | 12 | 14.4 | (counted when the cut is built) |
