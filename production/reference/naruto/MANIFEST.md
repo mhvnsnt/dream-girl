@@ -53,7 +53,10 @@ Downloaded in full from the direct file paths (the site's PHP thumb endpoint and
 
 - `boruto-naruto-the-movie` — 29 sheets, 726.7 MB — https://setteidreams.net/settei/boruto-naruto-the-movie
 - `naruto` — 127 sheets, 133.4 MB — https://setteidreams.net/settei/naruto
+- `naruto-shippuden-ep-537` — 108 sheets, 139.2 MB — https://setteidreams.net/storyboards/naruto-shippuden-ep-537
 - `naruto-shippuden-the-movie` — 95 sheets, 141.8 MB — https://setteidreams.net/settei/naruto-shippuden-the-movie
+
+- `naruto-the-movie-blood-prison` — 97 sheets, 181.3 MB — https://setteidreams.net/settei/naruto-the-movie-blood-prison
 
 Other galleries for this show on the same site (not pulled — see the site's settei index): listed in the lane CHECKPOINT.md if any.
 ## Gaps (honest log)
