@@ -659,6 +659,14 @@ mark under eye, septum, FULL neck piece with throat eye-symbol,
 lettered fingers, dreads-over-face silhouette). Every future
 drawing of him is checked against it before shipping.
 
+- DREAD TIPS (owner correction 2026-11-14 ~08:22 CT): bleached/faded
+  dread tips — white, blonde, pink, blue, multicolored — are canon,
+  part of his character and identity, per his original art. Full dark
+  hair is the drift; pieces without the bleached tips are off-model.
+  This supersedes the AMV v2 gate flag that treated the white dread
+  tips in the B2 shot as a likeness defect — AMV v2 stands as-is, no
+  re-generation on that point.
+
 - BOOCHIE FACE CLOSE-UP v1 (2026-11-10 ~13:15 CT): built via the
   built-in pipeline off his v1 sheet + his real portrait. Parent
   eye-check: design holds across all 7 faces - tall curly mohawk

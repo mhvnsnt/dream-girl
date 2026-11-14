@@ -299,9 +299,13 @@ starts after a character's settei locks (pipeline order).
 Checked against every drawing of him before it ships. Sources:
 quezada-christopher-1.jpg (close-up), -2.jpg, -3.jpg, fullbodies.
 - FACE: light skin (locked), slim face, light stubble, dark eyes
-  usually half-covered by hair. HAIR: thick dark dreadlocks,
-  shoulder length, several locks ALWAYS hang in front of the face
-  over the eyes — his silhouette signature.
+  usually half-covered by hair. HAIR: thick dreadlocks with
+  BLEACHED/FADED TIPS (white, blonde, pink, blue, multicolored —
+  canon, part of his character and identity, per owner correction
+  2026-11-14 ~08:22 CT; full dark hair is the drift, pieces
+  without the bleached tips are off-model), shoulder length,
+  several locks ALWAYS hang in front of the face over the eyes —
+  his silhouette signature.
 - PIERCING: septum ring (worn at all times).
 - **BRANCH MARK: a thin black branch/twig-like tattoo under one
   eye** (under his right eye in the primary close-up ref; selfie
