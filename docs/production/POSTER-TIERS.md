@@ -39,4 +39,6 @@ A poster is never graded above its weakest phase.
 ## Packs on this ladder
 
 - Pack One (V1 flat procedural) — see `POSTER-PACKS.md`.
-- Pack Two (V2 AI generated) — see `POSTER-PACKS.md`.
+- AI Poster Pack V1 (V4 level, owner call 2026-11-14) — see `POSTER-PACKS.md`.
+  Owner call: pack number V1, quality level V4. That call overrides the
+  one-rung-at-a-time rule above for this pack — the owner outranks the doc.

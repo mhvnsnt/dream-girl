@@ -22,11 +22,12 @@ fixed set. The owner changes the wall by swapping packs. Every pack lives in
   via contact sheet — all 36 visually distinct, no duplicates.
 - **Tier:** V1 (flat procedural) — see `POSTER-TIERS.md`.
 
-## Pack Two — V2 AI Poster Pack (AI generated)
+## AI Poster Pack V1 — V4 level (AI generated)
 
-- **Style:** V2 AI generated — generative art, real characters with likeness,
+- **Style:** AI generated — generative art, real characters with likeness,
   Shonen Jump / manga-cover styles or our universe language (diary-pink,
-  B&W manga). AI base, own-eyes gated, text checked.
+  B&W manga). AI base, own-eyes gated, text checked. **Pack number V1,
+  quality level V4** (owner call 2026-11-14).
 - **Count:** 34 posters, 600×850 PNG (`v2_*.png`).
 - **Contents:** inspiration-show posters — Dragon Ball Z (Goku, Vegeta,
   Piccolo), Naruto (Naruto, Sasuke, Kakashi), Sailor Moon (Sailor Moon, Sailor
@@ -38,18 +39,23 @@ fixed set. The owner changes the wall by swapping packs. Every pack lives in
   diary posters ×2 (img2img from the V4 sheet of record).
 - **Route:** AI Horde (free, crowdsourced; WAI-NSFW-illustrious-SDXL primary,
   Nova Anime XL for the two Tammy posters), per-poster route recorded in the
-  pack manifest (`work/PACK-V2.md` in the lane workdir).
+  pack manifest (`PACK-V1.md` in the pack directory).
 - **Status:** COMPLETE + own-eyes gated 2026-11-14 (lane
-  `_ai-posters-v2-20261114`, branch `posters/ai-pack-v2`). 26x V2 (clean AI
-  base), 8x V3 (AI base + hand finish — garbled AI text painted out, correct
-  wordmarks PIL-composited). No garbled text, no duplicates, no copies of
-  existing posters. Contact sheet: `work/contact-sheet.jpg`.
-- **Tier:** V2 (AI generated) — see `POSTER-TIERS.md`. Each poster is labelled
-  with its tier + weakest phase in the manifest below. The 8 V3 posters are
-  labelled V3 honestly (their finish phase was hand-finished, so their tier
-  is V3, not V2).
+  `_ai-posters-v2-20261114`, branch `posters/ai-pack-v1`, renamed from
+  `posters/ai-pack-v2` 2026-11-14). 26x V2 (clean AI base), 8x V3 (AI base +
+  hand finish — garbled AI text painted out, correct wordmarks
+  PIL-composited). No garbled text, no duplicates, no copies of existing
+  posters. Contact sheet: `work/contact-sheet.jpg`.
+- **Color keys:** every color in every poster keyed — `COLOR-KEYS.md` +
+  `color-keys.json` + `color-keys/swatches/` + `color-keys/layers/` in the
+  pack directory (lane `_poster-color-keys-20261114`). Sailor Moon pink key:
+  `#FA00A7`.
+- **Tier:** V4 level (owner call 2026-11-14 — pack number V1, quality level
+  V4). Per-poster production-phase tiers (V2 base / V3 finish) are recorded
+  honestly in the manifest below; the pack level is V4 per the owner's call,
+  which overrides the one-rung rule in `POSTER-TIERS.md` for this pack.
 
-## Pack manifest (Pack Two — gated 2026-11-14)
+## Pack manifest (AI Poster Pack V1 — gated 2026-11-14)
 
 | File | Subject | Show / style | Route | Tier / weakest phase |
 |---|---|---|---|---|
@@ -101,4 +107,4 @@ a CENSORED placeholder for this prompt; the content is fully clothed.
 The room's poster loop (`tools/bg/sets.py`) assigns one poster per wall slot,
 unique per slot, with a hard error on overflow. Swapping packs = pointing the
 loop at a different pack directory; the slot count stays the same, so any pack
-with ≥ the slot count works. V1 is the default; V2 swaps in the same way.
+with ≥ the slot count works. V1 is the default; the AI pack swaps in the same way.
