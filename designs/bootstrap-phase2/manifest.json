@@ -1,0 +1,866 @@
+[
+ {
+  "source": "body-black-2",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-black-2",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-black-2",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-black-2",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-black-2",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-black-2",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-black-2__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "body-ref-blue-birthday",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "body-ref-blue-birthday__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-black-goth-2022",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-black-goth-2022__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blonde-2023",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blonde-2023__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-blue-1",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-blue-1__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-face-source-closeup",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-face-source-closeup__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-lead-1",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-lead-1__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2023",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2023__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-bunny-2024",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-bunny-2024__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-pink-catears-2022",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-pink-catears-2022__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-blue-closeup",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-blue-closeup__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.45,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d45__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.45,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d45__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.52,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d52__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.52,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d52__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.6,
+  "seed": 111,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d60__s111__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ },
+ {
+  "source": "crop-ref-pink",
+  "denoise": 0.6,
+  "seed": 222,
+  "errors": [
+   "pulid+cn: HTTP Error 400: Bad Request",
+   "cn-only: HTTP Error 400: Bad Request"
+  ],
+  "file": "crop-ref-pink__d60__s222__img2img-only.png",
+  "stack": "img2img-only",
+  "ok": true
+ }
+]
