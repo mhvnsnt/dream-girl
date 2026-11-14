@@ -81,11 +81,12 @@ Real cuts from real episodes, pulled from sakugabooru (community archive of key 
 
 The largest public archive of animation production materials (settei, color designs, artbooks, storyboards, production sketches).
 Site rule: intended as reference for animation practice / fan art / 3D models / cosplay — do not print and resell.
-Download status: round 3 pull in progress at lane time — galleries below are the verified retrievable sources; files land in `settei/` as they complete.
+Downloaded in full from the direct file paths (the site's PHP thumb endpoint and RARs are Cloudflare-blocked; the plain image files are not). Files live in `settei/<gallery-slug>/`.
 
-- Dragon Ball Super settei — https://setteidreams.net/settei/dragon-ball-super
-- DBZ Movie 13 settei (67 sheets) — https://setteidreams.net/settei/dragon-ball-z-movie-13-ryuuken-bakuhatsu-gokuu-ga-yaraneba-dare-ga-yaru
+- `dragon-ball-super` — 77 sheets, 335.8 MB — https://setteidreams.net/settei/dragon-ball-super
+- `dragon-ball-z-movie-13-ryuuken-bakuhatsu-gokuu-ga-yaraneba-dare-ga-yaru` — 67 sheets, 40.5 MB — https://setteidreams.net/settei/dragon-ball-z-movie-13-ryuuken-bakuhatsu-gokuu-ga-yaraneba-dare-ga-yaru
 
+Other galleries for this show on the same site (not pulled — see the site's settei index): listed in the lane CHECKPOINT.md if any.
 ## Gaps (honest log)
 
 - **Show bible / series bible:** no public copy exists for this show. Anime studios do not publish series bibles; the public equivalents are the settei/artbooks above, the production-notes articles, and the fandom wiki (which acts as the de-facto bible).
