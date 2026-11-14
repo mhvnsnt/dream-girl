@@ -1,0 +1,8 @@
+[1:a]volume=12dB,atrim=duration=99.6[v0];
+[v0]asplit=2[vdry][vcomp];
+[vcomp]acompressor=threshold=0.01:ratio=4:attack=5:release=100:makeup=2,volume=0.5[vc];
+[vdry][vc]amix=inputs=2:normalize=0[vpar];
+[vpar]equalizer=f=3000:width_type=o:width=1:g=2[voc];
+[voc]asplit=2[vocm][vocsc];
+[0:a][vocsc]sidechaincompress=threshold=0.015:ratio=2:attack=5:release=150:detection=rms[ducked];
+[vocm][ducked]amix=inputs=2:normalize=0[mix]
