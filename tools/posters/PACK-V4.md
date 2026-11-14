@@ -6,6 +6,22 @@ V4 figures come from `make_figures_v4.py` (V3 mannequin base + 8 detail
 passes). V3 motif bodies are imported from `make_posters_v3.py`, never
 copied. V1/V2/V3 packs and the AI pack untouched.
 
+## OWNER VERDICT 2026-11-14 ~14:31 CT — THE PACK IS SPLIT
+
+- **APPROVED: all 18 motif posters** (poster_v4_12 … poster_v4_29).
+  Do not touch them.
+- **DENIED: all 12 character posters** (poster_v4_00 … poster_v4_11).
+  The V4 "upgrade" did NOT change the anatomy — it just put black lines
+  over the same V3 mannequin, and the lines do not look good. Not an
+  upgrade, a downgrade. They are SUPERSEDED by the V4 REDO pack below
+  and are kept on file only as the denied record.
+- The 12 redone character posters are in the **V4 REDO pack** (generator
+  `tools/posters/make_posters_v4r.py`, figures from
+  `make_figures_v4r.py`) — **PENDING OWNER VERDICT**. See the V4 REDO
+  section at the end of this file. Comparison sheet:
+  `comparison-sheet-v4r.jpg` (V3 mannequin | DENIED V4 lines | NEW V4r
+  shapes | real-art cutout).
+
 Framing (owner canon): Tammy is an artist in the show; these poster
 figure styles are HER self-portraits. V4 = her next art style — same
 family as the V3 mannequin, drawn with more care (see
@@ -28,24 +44,26 @@ elements — 50 + 5 point-hand on the guardian. Motif posters: V4 adds
 3 per motif (cel shadow + highlight + rim), 5 on sakura/choker/platforms.
 Pack total: **1,904 layers, avg 63 per poster** (V3 pack: 1,147, avg 38).
 
-## Figure posters (12) — V3 designs, V4 figures
+## Figure posters (12) — V3 designs, V4 figures — **DENIED / SUPERSEDED**
+(Owner verdict 2026-11-14 ~14:31 CT: black lines over the same V3
+mannequin. Superseded by the V4 REDO pack below. Kept on file only.)
 
-| File | Design | Seed | Layers | Technique | Wall |
-|---|---|---|---|---|---|
-| poster_v4_00 | TAMMY — night diary | 400 | 121 | V4 figure (cel shade + rim + line weight + fingers) | WALL |
-| poster_v4_01 | TAMMY — spotlight | 401 | 128 | V4 figure, arms out | WALL |
-| poster_v4_02 | TAMMY — rainy day | 402 | 138 | V4 figure | WALL |
-| poster_v4_03 | VALERIE — moonlight | 403 | 104 | V4 figure | WALL |
-| poster_v4_04 | VALERIE — red stage | 404 | 103 | V4 figure | WALL |
-| poster_v4_05 | VALERIE — mirror | 405 | 111 | V4 figure | WALL |
-| poster_v4_06 | JANAE — gold rush | 406 | 121 | V4 figure, label JANAE | WALL |
-| poster_v4_07 | JANAE — neon night | 407 | 117 | V4 figure, label JANAE | WALL |
-| poster_v4_08 | JANAE — close-up | 408 | 112 | V4 figure, over-scaled, label JANAE | WALL |
-| poster_v4_09 | QUEZADA — nigi blue | 409 | 111 | V4 figure, PALE skin | WALL |
-| poster_v4_10 | QUEZADA — ara red | 410 | 111 | V4 figure, PALE skin | WALL |
-| poster_v4_11 | QUEZADA — guardian | 411 | 110 | V4 figure + foreshortened point, PALE skin | WALL |
+| File | Design | Seed | Layers | Technique | Wall | Verdict |
+|---|---|---|---|---|---|---|
+| poster_v4_00 | TAMMY — night diary | 400 | 121 | V4 figure (cel shade + rim + line weight + fingers) | WALL | **DENIED** |
+| poster_v4_01 | TAMMY — spotlight | 401 | 128 | V4 figure, arms out | WALL | **DENIED** |
+| poster_v4_02 | TAMMY — rainy day | 402 | 138 | V4 figure | WALL | **DENIED** |
+| poster_v4_03 | VALERIE — moonlight | 403 | 104 | V4 figure | WALL | **DENIED** |
+| poster_v4_04 | VALERIE — red stage | 404 | 103 | V4 figure | WALL | **DENIED** |
+| poster_v4_05 | VALERIE — mirror | 405 | 111 | V4 figure | WALL | **DENIED** |
+| poster_v4_06 | JANAE — gold rush | 406 | 121 | V4 figure, label JANAE | WALL | **DENIED** |
+| poster_v4_07 | JANAE — neon night | 407 | 117 | V4 figure, label JANAE | WALL | **DENIED** |
+| poster_v4_08 | JANAE — close-up | 408 | 112 | V4 figure, over-scaled, label JANAE | WALL | **DENIED** |
+| poster_v4_09 | QUEZADA — nigi blue | 409 | 111 | V4 figure, PALE skin | WALL | **DENIED** |
+| poster_v4_10 | QUEZADA — ara red | 410 | 111 | V4 figure, PALE skin | WALL | **DENIED** |
+| poster_v4_11 | QUEZADA — guardian | 411 | 110 | V4 figure + foreshortened point, PALE skin | WALL | **DENIED** |
 
-## Motif posters (18) — V3 motifs + V4 detail
+## Motif posters (18) — V3 motifs + V4 detail — **APPROVED** (owner 2026-11-14 ~14:31 CT)
 
 | File | Design | Seed | Layers | Technique | Wall |
 |---|---|---|---|---|---|
@@ -96,3 +114,115 @@ changed (the intentional fix).
 - posters_v4/poster_v4_00.png … poster_v4_29.png (30 posters)
 - posters_v4/contact-sheet-v4.jpg (556,339 bytes)
 - PACK-V4.md — this file
+
+---
+
+# V4 REDO PACK — the 12 character posters rebuilt from shapes
+(Owner order 2026-11-14 ~14:31–14:32 CT. Successor to the denied V4
+characters. Method: `SHAPE-LANGUAGE-V4-REDO.md` in the lane workdir.)
+
+## Why the V4 characters failed (owner's words)
+
+There is only so far you can go with simple characters. Trying to make
+simplicity look good, you have to start going for DIFFERENT SHAPES —
+more complex shapes, more complex lines. You cannot just add lines to a
+circle and have it become better. You have to start ADDING shapes —
+ovals, heart shapes, triangles — to give it more than just being a
+circle. That is where the V4 portraits failed.
+
+## What the redo does (researched, not guessed)
+
+Watched Kumo Blender "How to make Anime girl in Blender" (YouTube
+Zypg4G1UKtQ, 9:59) frame by frame (120 frames extracted, 3 full-size
+frames read own-eyes) + Kensyouen_Y animator-craft notes + the
+character-design-study lane's checkpoint. The videos teach the
+CONSTRUCTION; our characters supply the identity. Canon wins wherever
+it conflicts with a video (never slim a character to match one).
+
+- **Face built from features first** (Kumo): one eye (a circle
+  extruded into a sphere), then the nose, then the mouth, then the jaw
+  connects everything. The eye is a HOLE and a stack of CONCENTRIC
+  SHAPES — almond → iris disc → rings → pupil → two hard highlights —
+  plus a thick upper-lash band. The head is a cranium + a jaw (anime
+  atari: circle + jaw triangle), with cheek ovals and a chin.
+- **Body built base-first** (Kumo + 2AM): real hourglass — ribcage
+  oval + waist trapezoid + hip heart, two separate bust ovals (radial
+  breast flow), shoulder capsules, segmented limbs with visible elbow
+  and knee circles, hands with fingers, feet with shape.
+- **Hair KEPT** (owner: the hair is the best part) — V3's hair verbatim.
+- **No heavy black shell** — the denied V4 outline pass is NOT reused.
+  Each shape gets its own thin outline in its own dark tone (a light
+  edge on dark fills, so the shapes separate).
+- **Shading as shapes** — cel shadows are patches (wedges/ellipses/
+  strips), not lines.
+
+## Redo figure posters (12) — same designs as V4, REDO figures — **PENDING OWNER VERDICT**
+
+Generator: `tools/posters/make_posters_v4r.py`. Figures:
+`tools/posters/make_figures_v4r.py`. "Layers" = V3 poster total +
+redo shapes + redo detail elements (the V4 pack's base + additions
+convention). Pack total: **1,649 layers, avg 137 per poster**.
+
+| File | Design | Seed | Layers | Technique | Wall | Verdict |
+|---|---|---|---|---|---|---|
+| poster_v4r_00 | TAMMY — night diary | 400 | 142 | REDO figure (shape language) | WALL | **PENDING** |
+| poster_v4r_01 | TAMMY — spotlight | 401 | 149 | REDO figure, arms out | WALL | **PENDING** |
+| poster_v4r_02 | TAMMY — rainy day | 402 | 159 | REDO figure | WALL | **PENDING** |
+| poster_v4r_03 | VALERIE — moonlight | 403 | 118 | REDO figure | WALL | **PENDING** |
+| poster_v4r_04 | VALERIE — red stage | 404 | 117 | REDO figure | WALL | **PENDING** |
+| poster_v4r_05 | VALERIE — mirror | 405 | 125 | REDO figure | WALL | **PENDING** |
+| poster_v4r_06 | JANAE — gold rush | 406 | 150 | REDO figure, label JANAE | WALL | **PENDING** |
+| poster_v4r_07 | JANAE — neon night | 407 | 146 | REDO figure, label JANAE | WALL | **PENDING** |
+| poster_v4r_08 | JANAE — close-up | 408 | 141 | REDO figure, over-scaled, label JANAE | WALL | **PENDING** |
+| poster_v4r_09 | QUEZADA — nigi blue | 409 | 132 | REDO figure, PALE skin | WALL | **PENDING** |
+| poster_v4r_10 | QUEZADA — ara red | 410 | 132 | REDO figure, PALE skin | WALL | **PENDING** |
+| poster_v4r_11 | QUEZADA — guardian | 411 | 138 | REDO figure + foreshortened point, PALE skin | WALL | **PENDING** |
+
+Shapes per figure (construction shapes, not detail): Tammy 68,
+Valerie 45, Janae 64, Quezada 64. Detail elements per figure: 14–31
+(Janae highest — hip-hands + over-scaled close-up).
+
+## Canon held in the redo
+
+- **JANAE, not Jae.** All three Janae posters say JANAE.
+- **Quezada is light-skinned.** Pale skin (208, 172, 140).
+- Tammy/Janae thick, never slimmed, skin tone held (the hip heart is
+  WIDE, the bust ovals are FULL, the waist pinch is gentler than
+  Kumo's slim base — canon wins over the video's proportions).
+- Valerie: eyes covered by her hair, yaeba fangs where the mouth
+  shows (bigger in the redo), thick, never slimmed.
+- Bleached dread tips canon (coloured tip segments on the front locks).
+- No garbled text, no duplicates.
+
+## Own-eyes gate — PASS (3 fix rounds)
+
+Round 1 defects found and fixed, not waived: (1) eyes were dark blobs
+— iris too big/dark, lash too heavy, brows merged with the lash;
+(2) torso was one black column — the shapes never separated on dark
+outfits (fixed with tone steps: ribcage lighter, waist darkest, hips
+mid, bust a subtle lighter step, and the bust drawn ON the garment);
+(3) the rim light was a stray squiggle — V4's torso-profile trace
+bulges outside straight-edged shapes (rewritten to follow only real
+edges: hair + leg); (4) shoulder ovals read as floating dots (Tammy
+gets skin capsules neck→shoulder; clothed characters get none);
+(5) legs were sticks (thickened); (6) Janae's choker read as a white
+mouth bar (lowered, thinned); (7) hands on hips read as claws
+(hip-hands: short fingers fanning down-inward). Round 2: the bust
+ovals read as two grey balls (tone step softened, smaller, lower) and
+the rim light still zigzagged across the chest/hip (ribcage arc + hip
+spline dropped — hair + leg only). Round 3 re-gated full-size: all 4
+demos + the full 12-poster contact sheet + the close-up (over-scaled
+figure holds) + the guardian (foreshortened point reads — extended
+index toward the viewer, folded fingers). Determinism: re-run
+md5-identical 12/12 posters + 4/4 demos.
+
+## Redo files
+
+- make_figures_v4r.py — the shape-language figure builder
+- make_posters_v4r.py — the 12-poster redo pack generator
+- make_comparison_v4r.py — the comparison-sheet generator
+- figures_v4r/figure_v4r_tammy.png … figure_v4r_quezada.png (4 demos)
+- figures_v4r/contact-sheet-v4r-demos.jpg
+- posters_v4r/poster_v4r_00.png … poster_v4r_11.png (12 posters)
+- posters_v4r/contact-sheet-v4r.jpg
+- comparison-sheet-v4r.jpg (V3 | DENIED V4 | NEW V4r | real art)
