@@ -51,6 +51,7 @@ The largest public archive of animation production materials (settei, color desi
 Site rule: intended as reference for animation practice / fan art / 3D models / cosplay — do not print and resell.
 Downloaded in full from the direct file paths (the site's PHP thumb endpoint and RARs are Cloudflare-blocked; the plain image files are not). Files live in `settei/<gallery-slug>/`.
 
+- `boruto-naruto-the-movie` — 29 sheets, 726.7 MB — https://setteidreams.net/settei/boruto-naruto-the-movie
 - `naruto` — 127 sheets, 133.4 MB — https://setteidreams.net/settei/naruto
 - `naruto-shippuden-the-movie` — 95 sheets, 141.8 MB — https://setteidreams.net/settei/naruto-shippuden-the-movie
 
