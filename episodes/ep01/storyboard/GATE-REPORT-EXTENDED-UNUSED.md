@@ -74,3 +74,9 @@ Total 3959f / 164.958s (~2:45).
   targeted at that commit. Byte-exact verify: release-asset download re-hashed against the
   sha256 above (recorded in workdir CHECKPOINT.md §13).
 - NO MERGE, no PR — the owner judges first.
+- **Byte-exact verification (done 2026-11-13 ~18:12 CT):** `gh api` read-back of release
+  `intro-extended-unused-20261113` — asset size 125,803,797 B, target commit c8f7688.
+  Asset downloaded back from the release URL and re-hashed:
+  sha256 `3f425d88048e219fa0f301705c460d8adbbc5511b02c9dae4119a35b4f03b1ab` — IDENTICAL
+  to the local file. Branch commit c8f7688 (docs) + this verification record commit, both on
+  `cuts/intro-assembly` on top of 0b58b88.

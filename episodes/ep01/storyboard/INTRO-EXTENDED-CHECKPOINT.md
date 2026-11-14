@@ -159,3 +159,11 @@ TOTAL: 3959f / 164.958s (~2:45)
 - git-lfs is NOT installed on this VM (`git: 'lfs' is not a git command`) and this repo does not use LFS (S1 mp4 is a raw blob) — LFS route dead without new tooling + a new metered dependency. NOT pursued.
 - ROUTE-SWITCH (workspace standing oversize pattern): clip staged as a GitHub Release asset on mhvnsnt/dream-girl — tag `intro-extended-unused-20261113`, asset `dream-girl-intro-EXTENDED-UNUSED.mp4`, URL https://github.com/mhvnsnt/dream-girl/releases/download/intro-extended-unused-20261113/dream-girl-intro-EXTENDED-UNUSED.mp4. gh authed as mhvnsnt; releases are the established pattern in this repo (theme songs, workdir archives).
 - Restructure: f3e2ca2 reset (blob stays in local object store as a backup); docs-only commit pushed to cuts/intro-assembly; release created targeting that commit; asset uploaded; byte-exact verify = download asset back via API + sha256 compare to 3f425d88…; then a second small commit records the hashes/URL/verification on the branch. NO MERGE.
+
+## 14. STAGING COMPLETE — BYTE-EXACT VERIFIED (2026-11-13 ~18:12 CT, this lane)
+- Branch commit (docs): c8f76881f2403c62df68b52ec7f9257b9b44bb65 — pushed to origin/cuts/intro-assembly, on top of 0b58b88. Contains GATE-REPORT-EXTENDED-UNUSED.md + INTRO-EXTENDED-CHECKPOINT.md. S1 intro mp4 blob unchanged.
+- Release: https://github.com/mhvnsnt/dream-girl/releases/tag/intro-extended-unused-20261113 — asset dream-girl-intro-EXTENDED-UNUSED.mp4, targeted at c8f7688.
+- BYTE-EXACT VERIFY: gh api read-back — asset size 125,803,797 B, target c8f7688. Asset downloaded back and re-hashed: sha256 3f425d88048e219fa0f301705c460d8adbbc5511b02c9dae4119a35b4f03b1ab — IDENTICAL to local. /tmp/verify-ext + /tmp/lum* scans deleted after verify.
+- Rejected local commit f3e2ca2 (clip as git blob) remains in the local object store only, unpushed — local backup of the staged clip.
+- Second branch commit records this verification on the branch (hash below).
+- NO MERGE, no PR. Owner judges first. DONE — all 7 steps complete.
