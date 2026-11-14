@@ -7,7 +7,7 @@ PROOFS = os.path.join(WD, "proofs")
 sys.path.insert(0, PROOFS)
 from install_helper import install_zip, enable_mod
 
-VRM = os.path.join(WD, "downloads/cat4-character-creation/HairSample_Female/HairSample_Female.vrm")
+VRM = os.path.join(WD, "downloads/cat4-character-creation/vrm-sample-models/HairSample_Female.vrm")
 
 def log(m):
     print("[P7IN]", m, flush=True)
@@ -15,11 +15,12 @@ def log(m):
 try:
     bpy.ops.object.select_all(action='SELECT')
     bpy.ops.object.delete(use_global=False)
-    install_zip(os.path.join(WD, "downloads/cat4-character-creation/VRM_Addon_for_Blender-Extension-4_10_5.zip"))
+    install_zip(os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-Extension-4_10_5.zip"))
     enable_mod("vrm")
     bpy.ops.import_scene.vrm(filepath=VRM)
     meshes = [o.name for o in bpy.context.scene.objects if o.type == 'MESH']
     log(f"meshes: {meshes}")
+    assert meshes, "VRM IMPORT PRODUCED NO MESHES — check the VRM path"
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(PROOFS, "p7-input.blend"))
     log("PROOF P7IN DONE")
 except Exception:

@@ -8,7 +8,7 @@ PROOFS = os.path.join(WD, "proofs")
 sys.path.insert(0, PROOFS)
 from install_helper import install_zip, enable_mod
 MOCHI = os.path.join(WD, "downloads/cat2-3d-anime-look/mochitoon/mochitoon-0.3.3.zip")
-VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-4_10_5.zip")
+VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-Extension-4_10_5.zip")
 FEMALE = os.path.join(WD, "downloads/cat4-character-creation/vrm-sample-models/HairSample_Female.vrm")
 
 def log(m):

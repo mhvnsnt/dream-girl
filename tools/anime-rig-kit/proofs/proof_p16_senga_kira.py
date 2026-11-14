@@ -12,7 +12,7 @@ from install_helper import install_zip, enable_mod
 
 SENGA = os.path.join(WD, "downloads/cat2-3d-anime-look/senga-sketch/senga_sketch-1.0.0.zip")
 KIRA = os.path.join(WD, "downloads/cat2-3d-anime-look/kirapaint/kirapaint-0.2.0.zip")
-VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-4_10_5.zip")
+VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-Extension-4_10_5.zip")
 FEMALE = os.path.join(WD, "downloads/cat4-character-creation/vrm-sample-models/HairSample_Female.vrm")
 
 def log(m):

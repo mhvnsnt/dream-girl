@@ -18,18 +18,24 @@ def log(m):
 try:
     bpy.ops.object.select_all(action='SELECT')
     bpy.ops.object.delete(use_global=False)
-    bpy.ops.preferences.addon_enable(module='io_import_images_as_planes')
+    # 5.2: Import Images as Planes is the BUILT-IN image.import_as_mesh_planes
+    # (the old io_import_images_as_planes add-on module does not exist in 5.2)
     # head part as a static reference plane
-    bpy.ops.import_image.to_plane(files=[{"name": os.path.basename(HEAD)}],
-                                  directory=os.path.dirname(HEAD) + "/")
+    bpy.ops.image.import_as_mesh_planes(files=[{"name": os.path.basename(HEAD)}],
+                                        directory=os.path.dirname(HEAD) + "/")
     head = bpy.context.active_object
     head.location = (0, 0, 0)
+    # built-in import makes the plane in the XY plane (facing +Z) — edge-on to
+    # a camera on -Y. Rotate 90 deg about X so it lies in the XZ plane facing
+    # +Y (the camera), same orientation as COA's import_sprite.
+    head.rotation_euler[0] = 1.5708
     log(f"head plane: {head.name} {head.dimensions.x:.2f}x{head.dimensions.y:.2f}")
     # hair part: the mesh-deform part
-    bpy.ops.import_image.to_plane(files=[{"name": os.path.basename(HAIR)}],
-                                  directory=os.path.dirname(HAIR) + "/")
+    bpy.ops.image.import_as_mesh_planes(files=[{"name": os.path.basename(HAIR)}],
+                                        directory=os.path.dirname(HAIR) + "/")
     hair = bpy.context.active_object
     hair.location = (0.35, 0, 0)
+    hair.rotation_euler[0] = 1.5708
     log(f"hair plane: {hair.name} verts={len(hair.data.vertices)}")
 
     # subdivide the hair plane into a real mesh (vertices/triangles per part)
@@ -73,12 +79,15 @@ try:
     rest_pos = eval_vert(hair, mid_idx)
     log(f"mid vertex at rest: {tuple(round(c, 3) for c in rest_pos)}")
 
-    # pose: tip bone rotates 25 deg -> hair must BEND, not swing rigid
+    # pose: tip bone rotates 25 deg -> hair must BEND, not swing rigid.
+    # Bone-local Y is the length axis, so rotation_euler[1] would only ROLL
+    # the hair in place; the bend is local Z (swings the tip sideways in the
+    # camera's view).
     bpy.context.view_layer.objects.active = arm
     bpy.ops.object.mode_set(mode='POSE')
     tip = arm.pose.bones["HairTip"]
     tip.rotation_mode = 'XYZ'
-    tip.rotation_euler[1] = 0.44
+    tip.rotation_euler[2] = 0.44
     bpy.context.view_layer.objects.active = hair
     bpy.ops.object.mode_set(mode='OBJECT')
     posed_pos = eval_vert(hair, mid_idx)
@@ -89,9 +98,9 @@ try:
     # renders: rest vs posed (toggle pose by keyframing the tip bone)
     bpy.context.view_layer.objects.active = arm
     bpy.ops.object.mode_set(mode='POSE')
-    tip.rotation_euler[1] = 0.0
+    tip.rotation_euler[2] = 0.0
     tip.keyframe_insert(data_path="rotation_euler", frame=1)
-    tip.rotation_euler[1] = 0.44
+    tip.rotation_euler[2] = 0.44
     tip.keyframe_insert(data_path="rotation_euler", frame=12)
     bpy.ops.object.mode_set(mode='OBJECT')
     scene.frame_start, scene.frame_end = 1, 12

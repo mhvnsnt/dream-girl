@@ -8,7 +8,7 @@ PROOFS = os.path.join(WD, "proofs")
 sys.path.insert(0, PROOFS)
 from install_helper import install_zip, enable_mod
 PAINT = os.path.join(WD, "downloads/cat2-3d-anime-look/painterly-25d/painterly_25d-1.1.1.zip")
-VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-4_10_5.zip")
+VRM_ZIP = os.path.join(WD, "downloads/cat4-character-creation/vrm-addon-for-blender/VRM_Addon_for_Blender-Extension-4_10_5.zip")
 FEMALE = os.path.join(WD, "downloads/cat4-character-creation/vrm-sample-models/HairSample_Female.vrm")
 
 def log(m):
@@ -29,6 +29,10 @@ try:
         log("p25d.apply_all ran")
     except Exception as e:
         log(f"p25d.apply_all: {e}")
+    # save FIRST: the EEVEE render under software GL can abort (SIGBUS seen
+    # 2026-11-14); the apply proof must survive a render crash
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(PROOFS, "p6b-painterly.blend"))
+    log("saved p6b-painterly.blend after apply (render may still crash)")
     scene = bpy.context.scene
     scene.render.engine = 'BLENDER_EEVEE'
     scene.render.resolution_x = 256

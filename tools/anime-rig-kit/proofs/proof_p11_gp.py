@@ -42,24 +42,35 @@ try:
     log(f"gp_tween enabled: {enable_mod('gp_tween')}")
 
     # Grease Pencil stroke test: an arc stroke, keyframed at f1 and f12 (moved)
+    # GPv3 API (5.2): strokes live on the frame's DRAWING, not the frame;
+    # modifiers live in the unified obj.modifiers, not grease_pencil_modifiers.
     gp_data = bpy.data.grease_pencils.new("TweenTest")
     gp_obj = bpy.data.objects.new("TweenTest", gp_data)
     bpy.context.scene.collection.objects.link(gp_obj)
+    gp_mat = bpy.data.materials.new("GPMat")
+    bpy.data.materials.create_gpencil_data(gp_mat)
+    gp_mat.grease_pencil.color = (1.0, 1.0, 1.0, 1.0)
+    gp_mat.grease_pencil.show_stroke = True
+    gp_data.materials.append(gp_mat)
     layer = gp_data.layers.new("StrokeLayer")
     frame1 = layer.frames.new(1)
-    stroke = frame1.strokes.new()
-    stroke.points.add(5)
+    frame1.drawing.add_strokes([5])
+    stroke = frame1.drawing.strokes[0]
+    stroke.material_index = 0
     import math
     for i, pt in enumerate(stroke.points):
         a = i * 0.5
-        pt.co = (math.cos(a) * 0.5, math.sin(a) * 0.5, 0.0)
+        pt.position = (math.cos(a) * 0.5, math.sin(a) * 0.5, 0.0)
+        pt.radius = 0.05
     log(f"GP stroke created: {len(stroke.points)} points at frame 1")
     frame12 = layer.frames.new(12)
-    stroke2 = frame12.strokes.new()
-    stroke2.points.add(5)
+    frame12.drawing.add_strokes([5])
+    stroke2 = frame12.drawing.strokes[0]
+    stroke2.material_index = 0
     for i, pt in enumerate(stroke2.points):
         a = i * 0.5
-        pt.co = (math.cos(a) * 0.5 + 0.4, math.sin(a) * 0.5, 0.2)
+        pt.position = (math.cos(a) * 0.5 + 0.4, math.sin(a) * 0.5, 0.2)
+        pt.radius = 0.05
     log("GP stroke keyed at frame 12 (moved)")
 
     # GP Tween modifier on the GP object
@@ -69,7 +80,7 @@ try:
         log("gpencil.add_tween_modifier ran")
     except Exception as e:
         log(f"add_tween_modifier: {e}")
-    mods_gp = [m.type for m in gp_obj.grease_pencil_modifiers]
+    mods_gp = [m.type for m in gp_obj.modifiers]
     log(f"GP modifiers now: {mods_gp}")
 
     scene = bpy.context.scene
@@ -77,8 +88,13 @@ try:
     scene.render.engine = 'BLENDER_EEVEE'
     scene.render.resolution_x = 320
     scene.render.resolution_y = 320
-    bpy.ops.object.camera_add(location=(0, -3.0, 0.0), rotation=(1.5708, 0, 0))
-    scene.camera = bpy.context.active_object
+    # data-API camera (operator poll fails after the tween-modifier step)
+    cam_data = bpy.data.cameras.new("P11Cam")
+    cam_obj = bpy.data.objects.new("P11Cam", cam_data)
+    scene.collection.objects.link(cam_obj)
+    cam_obj.location = (0, -3.0, 0.0)
+    cam_obj.rotation_euler = (1.5708, 0, 0)
+    scene.camera = cam_obj
     scene.frame_set(6)
     scene.render.filepath = os.path.join(PROOFS, "p11-gp-tween-f6.png")
     bpy.ops.render.render(write_still=True)

@@ -59,7 +59,7 @@ try:
     bpy.ops.object.modifier_add(type='CLOTH')
     cm = cloth.modifiers["Cloth"]
     cm.settings.quality = 5
-    cm.settings.pin_group = "Pin"
+    cm.settings.vertex_group_mass = "Pin"
     cm.settings.mass = 0.3
     log("cloth modifier added (pinned top edge)")
     # bake the cache (24 frames, small sim)
