@@ -89,7 +89,7 @@ def setup():
        "ComfyUI/models/checkpoints/Illustrious-XL-v2.0.safetensors")
     dl("https://huggingface.co/xinsir/controlnet-union-sdxl-1.0/resolve/main/diffusion_pytorch_model.safetensors",
        "ComfyUI/models/controlnet/controlnet-union-sdxl.safetensors")
-    dl("https://huggingface.co/guozinan/PuLID/resolve/main/pulid_sdxl_fp16.safetensors",
+    dl("https://huggingface.co/huchenlei/ipadapter_pulid/resolve/main/ip-adapter_pulid_sdxl_fp16.safetensors",
        "ComfyUI/models/pulid/pulid_sdxl_fp16.safetensors")
 
 def start_server():
