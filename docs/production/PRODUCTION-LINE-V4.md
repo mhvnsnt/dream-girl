@@ -16,6 +16,26 @@
 
 **What this does NOT do:** it does not lower the bar. V4 still requires full secondary motion + clean effects + consistency in all three phases, and the layer-summed 42 still has to be drawn — it is drawn across layers that the line previously did not have at all (secondary motion, FX), which is exactly the work.
 
+## 0.5. THE OWNER'S LADDER — THE BAR, IN HIS OWN TERMS (2026-11-14 ~10:23 CT)
+
+This ladder supersedes any generic tier framing. The bar is NOT photorealism. It is the MOVEMENT looking real — the animation looks real no matter how many movements are happening. Simple scenes showcase it.
+
+- **V3 = a talking scene:** a character just standing there talking, no other movements, no head tilt, nothing.
+- **MORE THAN V3 = the talking plus hair movement in the wind that looks kind of real,** casual beats like "hey there, god damn, yeah me too".
+- **V4 = slight hand movements, head tilt, expressions actually changing, and 48fps stuff like that.**
+- **The model simple scenes:** the Quezada point + head tilt, and the Ozzie mouth opening with ooze coming out — simple scenes, no fighting, no big talking, just one real movement. That is the bar.
+
+**How the ladder relates to the standing tier definitions:** the ladder is what the VIEWER sees at each rung; the phase requirements (§3) are how the line reaches each rung. The secondary-motion requirement maps directly onto the hair-in-wind rung. The standing definitions are not discarded — the ladder is the bar they are measured against in simple scenes. The test cut (§6) demonstrates the ladder, not just action.
+
+**48fps note:** the owner's V4 includes "48fps stuff". What true 48fps drawn movement is — and whether any anime actually ships it — is under research (research/ladder-techniques.md, rung 6). Until it reports, the line's position is: V4 slight movement is authored on ones (24 unique drawings/sec, the smoothest register at 24fps playback), and true 48fps is produced as a separate experiment segment, not assumed into the 24fps master. The delivery question (24fps master vs 48fps moments) is open — see §6.
+
+## 0.6. THE GOVERNING RULE — DEFAULT V4+ EVERYWHERE (2026-11-14 ~10:25 CT)
+
+- Even action/fighting sequences must be good — and the slight stuff too. But once we are in the actual anime, the actual show viewers watch, it runs V4/V5/V6 AND UP most of the time.
+- **V1/V2/V3 appear ONLY for (a) transitions into a scene, or (b) mid-scene dramatic moments where the universe language is used** — moments that slow the world down, turn it into frames, turn it into anime pages, or make it choppier/flipbook-style, just for dramatic effect or for universe-language purposes.
+- **RULE: default V4+ everywhere (action AND slight movement); V1–V3 are deliberate, marked universe-language/dramatic moments, never the default and never an accident of low production value.**
+- **ENFORCEMENT:** any V1–V3 moment must be marked UNIVERSE-LANGUAGE on its timing chart with the reason named (transition-in, or dramatic moment + what it does). A sub-V4 beat that is NOT marked is a gate failure, not a style choice. The timing checker (§4.3) flags unmarked sub-V4 beats. The test cut (§6) demonstrates the rule: V4+ by default, one marked dip done on purpose.
+
 ## 1. THE BAR — WHAT V5/V6 ACTUALLY MEASURES (research)
 
 | Title | Overall rank | Why (measured) |
@@ -145,6 +165,8 @@ Real TV buys density with holds, bank material, and modulation — not by drawin
 
 **Modulated demand per 11-minute part (arithmetic from research §9.1, not measured production figures):** at a V5 profile (50% action / 50% dialogue-acting, ~10 unique dps average) → **~6,600 unique character drawings per part** before secondary/effects layers. At V6 sustained 15 dps → ~9,900. Secondary-layer throughput is UNMEASURED until the test cut (§6) measures it.
 
+**Governing rule (§0.6) applied to the rate plan:** the plan above assumes V4 as the DEFAULT rate for every cut. V1–V3 moments are marked exceptions (transition-in or deliberate dramatic universe-language), never the default rate and never an accident — a cut boarded below V4 without the UNIVERSE-LANGUAGE mark fails its gate.
+
 ### 5.3 Lane staffing plan (planning figures — corrected by the test cut's measurements)
 - Current grid method: **~230 usable drawings/lane-hour peak** (4-parallel batching), **~92 conservative** (sequential), yield **63.75%** (audit §4.2).
 - One 11-min part per week at the 12 dps floor: **0.9–2.2 parallel lanes** (audit §4.3). At flat 42: 3.0–7.5 lanes.
@@ -155,8 +177,14 @@ Real TV buys density with holds, bank material, and modulation — not by drawin
 
 **Purpose:** prove the line can hit V4 in every phase on real show material — or say exactly which piece is missing and what the route is. No hand-patching, no faking, no re-labelling a lower tier as V4.
 
-- **Material:** a short beat from the existing CUT101 board (Quezada morning scene — the boarded beats already exist, so pre-production is real, not invented). Recommended: Beat D (eye-widening, staged not snapped) or the head-tilt-and-point beat — 4–6 seconds. The build lane picks the beat and names it on the timing chart.
-- **Bar (all must be measured, not claimed):** unique body dps ≥12 sustained in the action portion (24 peaks where boarded); layer-summed ≥42 in action seconds (body + secondary + FX, dual-count §0); secondary-motion layer present with its own cadence (hair/dreads follow-through, settle after the action); cleanup/shiage pass run (or fallback documented per §4.2); composited over the dark-room BG plate (bg-room-v2, the guardian/mirror room) with multiplane + grade + FX layer through the §4.1 template; timing chart + layout filed before production; safety PASS on the deliverable encode; timing checker + delivery_gate.py outputs attached.
+- **Material — LADDER REEL (revised per owner orders 2026-11-14 ~10:23 + ~10:25 CT):** a short reel, ~15–20s total, 5 beats, each ~3–4s (dip ~2–3s), built from the existing CUT101 board + Ozzie transformation material (pre-production is real, not invented):
+  1. **V3 — standing talking** (~3s, Quezada or Tammy, whoever's likeness is most locked): talking, NO other movement. Labelled RUNG V3.
+  2. **V3+ — talking + hair in the wind** (~3s): same character talking, hair/dreads moving in wind as its own layer, looking kind of real. Labelled RUNG V3+.
+  3. **V4 — Quezada point + head tilt** (~3–4s): slight hand movement (the point) + head tilt + expression actually changing. Labelled RUNG V4.
+  4. **V4 — Ozzie mouth opening with black ooze** (~3–4s): mouth opens, ooze pours, mouth closes — one real movement, no fighting, no big talking. Labelled RUNG V4.
+  5. **UNIVERSE-LANGUAGE DIP — deliberate V1–V3 moment** (~2–3s): mid-scene, the world slows down into frames / turns into anime pages / goes choppier flipbook-style, for dramatic effect — labelled on the timing chart AND in the gate report as DELIBERATE UNIVERSE-LANGUAGE DIP with the reason named (transition-in or dramatic moment + what it does). Done on purpose, never by accident. This beat proves the governing rule (§0.6): the dip is a choice, not a failure.
+  The reel is V4+ by default (beats 3–4 carry the default); beats 1–2 are ladder demonstrations labelled with their rung; beat 5 is the marked dip. The 48fps element: author the V4 beats' slight movement on ones AND produce a 48fps version of one V4 beat as an experiment if the pipeline supports it; flag in the gate report what the 48fps version took and the delivery question (24fps master vs 48fps moments) — do not silently drop it and do not fake it with interpolation.
+- **Bar (all must be measured, not claimed):** V4 beats — slight movement authored on ones; layer-summed ≥42 per V4-beat second (body + secondary + FX, dual-count §0); V3 beat — talking reads real with no other movement; V3+ beat — hair layer present with its own cadence (follow-through, settle after the action). Secondary-motion layer present in beats 2–4 with its own cadence; cleanup/shiage pass run (or fallback documented per §4.2); composited over the dark-room BG plate (bg-room-v2, the guardian/mirror room) with multiplane + grade + FX layer through the §4.1 template; timing chart + layout filed before production; safety PASS on the deliverable encode; timing checker + delivery_gate.py outputs attached. Each beat gated on ITS rung; the dip gated on being deliberate and marked.
 - **Audio:** no voice exists (0 of 8 refs held). The test cut carries the CUT101 V2 room-tone/sfx bed as a TEMP BED, labelled TEMP in the gate report — never passed off as final audio. Voice is the voice-weights lane's delivery, not this cut's.
 - **Gates:** own-eyes gate (boundary + midpoint reads), safety pass, timing checker output, tier named honestly with weakest phase. If any phase cannot hit V4, the lane reports EXACTLY which piece is missing and the route to it — the cut is staged at the tier it honestly hits, never labelled V4 unless it measures V4.
 - **Staging:** branch `tools/production-line-v4`, path `episodes/ep01/cut101-v4-proof/` (or the beat's own cut folder), with gate report + timing chart + layout + frame map. NO MERGE.
