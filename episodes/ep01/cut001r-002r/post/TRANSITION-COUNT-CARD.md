@@ -79,10 +79,13 @@ that return the CENSORED placeholder; content fully clothed).
 
 ## 5. KNOWN LIMITS — OWED, NOT HIDDEN
 
-1. **T1 is a dissolve open, not a drawn cover lift.** The cover never lifts as a
-   drawn motion — the closed diary cross-dissolves into the open diary. It reads as
-   a dreamy opening (fits the diary-dream language), but a true cover-lift redraw
-   is owed if the owner wants a mechanical open.
+1. **T1 dissolve open — RESOLVED 2026-11-14 (commit 3, G2 rebuild lane).** The cover
+   lift is now DRAWN: TR-002–TR-004, the pink cover foreshortening open as a rigid
+   rotation around the spine (own-eyes gated — it reads as the diary opening itself).
+   The loose-photo flip/slide is also drawn now: TR-005–TR-012, the photo revealed
+   face-down, lifting, flipping edge-on, floating down and settling sticking off
+   the left page. The old T1 contact sheet is kept as `post/contact-T1-v1.jpg`;
+   `post/contact-T1.jpg` is the rebuilt sheet. Rebuild tooling: `tools/rebuild_g2.py`.
 2. **T2 scale jump TR-030 → TR-031.** The zoom into the photo jumps scale at the
    cut into the full-bleed portrait (a jump into the photo, not a smooth zoom).
 3. **Dissolve ghosting.** Mid-blend frames (TR-053/54, TR-083/84, TR-094–100, T4 wipe)
@@ -95,7 +98,16 @@ that return the CENSORED placeholder; content fully clothed).
 7. **Face gems:** only the cross tattoo was hand-added; the keys already carry
    gem-like dots from generation — no separate gem pass was done.
 8. **Q2 dread tips read blue-teal** in TR-115–TR-120 (canon allows blue tips).
-9. **Rejected alternates (kept in the lane workdir, NOT staged as TR frames):**
+9. **G2 placement defect — RESOLVED 2026-11-14 (commit 3, G2 rebuild lane).** The
+   original G2's photo was tilted ~4–5° off the page's perspective and floated with
+   no contact shadow (owner's own-eyes catch, 2026-11-14 ~14:19 CT). The photo is
+   rebuilt: edges parallel to the page's edges (same vanishing point), contact
+   shadow so it sits on the page, sticking off the left/bottom edge DELIBERATELY —
+   it is a loose photo that flipped and floated down there (owner's story, ~14:20
+   CT), not a paste error. New photo quad [(78,172),(305,143),(312,486),(83,470)].
+   G3 (TR-024), TR-014–TR-023, TR-025–TR-030, G6 (TR-052), TR-053/54 were
+   re-derived from the new G2 by the same method. Count unchanged: 132 drawings.
+10. **Rejected alternates (kept in the lane workdir, NOT staged as TR frames):**
    G1 v1 (dark abstract), G5/G7/G8 v1 (blue/rainbow eye drift), plate_diary_open v1/v2,
    plate_page_lift v1/v2 (no diary / no lift), T1 anchors a1/a2/a3 (no opening
    progression), a5 (duplicate of a4), plate_page_lift v3 (Horde faulted),
@@ -106,10 +118,12 @@ that return the CENSORED placeholder; content fully clothed).
 
 - Drawings: `episodes/ep01/cut001r-002r/prod/transition/{T-BG,T-HANDS,T-PHOTO,T-CHAR,T-PAGE,T-FX}/`
   — 132 × `TR-NNN_<layer>_<origin>.png` (896×512) + 2 held plates.
-- Contact sheets (gate record): `post/contact-T1.jpg`, `contact-T2.jpg`,
+- Contact sheets (gate record): `post/contact-T1.jpg` (rebuilt 2026-11-14, commit 3;
+  the old sheet is `post/contact-T1-v1.jpg`), `contact-T2.jpg`,
   `contact-T3.jpg`, `contact-T4.jpg` + `post/contact-batchA.jpg`,
   `contact-batchB.jpg`, `contact-batchD1.jpg`.
 - Tooling (reproducibility): `episodes/ep01/cut001r-002r/tools/horde_transition.py`
-  (Horde driver), `tools/build_douga.py` (compositor), `tools/jobs-batch*.json`.
+  (Horde driver), `tools/build_douga.py` (compositor), `tools/jobs-batch*.json`,
+  `tools/rebuild_g2.py` (G2 loose-photo rebuild, commit 3).
 - Method + counts: `HYBRID-METHOD.md`, `DRAWING-COUNTS.md`,
   `TRANSITION-001R-002R-TIMESHEET.md` (same dir).
