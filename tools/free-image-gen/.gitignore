@@ -1,0 +1,11 @@
+# Model weights (downloaded once via README instructions; ~5 GB, never commit)
+models/
+# Python virtualenv
+venv/
+__pycache__/
+# Generated outputs (proof images live in the workdir, not the repo)
+proof/
+*.png
+*.jpg
+*.jpeg
+*.webp
