@@ -51,9 +51,9 @@ Real cuts from real episodes, pulled from sakugabooru (community archive of key 
 
 The largest public archive of animation production materials (settei, color designs, artbooks, storyboards, production sketches).
 Site rule: intended as reference for animation practice / fan art / 3D models / cosplay — do not print and resell.
-Download status: round 3 pull in progress at lane time — galleries below are the verified retrievable sources; files land in `settei/` as they complete.
+Downloaded in full from the direct file paths (the site's PHP thumb endpoint and RARs are Cloudflare-blocked; the plain image files are not). Files live in `settei/<gallery-slug>/`. Counted lines below are staged; plain lines are verified sources still pulling.
 
-- Sailor Moon (original) settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon
+- `bishoujo-senshi-sailor-moon` — 400 sheets, 468.1 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon
 - Sailor Moon S settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-s
 - Sailor Moon R settei (Aquantis, 82 sheets) — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-aquantis
 - Sailor Moon SuperS settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-supers
