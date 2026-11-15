@@ -13,7 +13,14 @@ from PIL import Image
 BASE = os.path.dirname(os.path.abspath(__file__))
 GRIDS = os.path.join(BASE, "grids")
 CELLS = os.path.join(BASE, "grids", "cells")
-CW, CH = 400, 400
+# BEAT C NOTE (2026-11-15): Beat C grids came back at MIXED sizes
+# (g33 1792x1344, g34 1536x1408, g35 1920x1280) with min cell interior 362px
+# (g34 col width) — below the A+B 400px standard. Each grid is cropped to its
+# OWN min-interior square (g33 381, g34 362, g35 396) — a uniform 360 crop
+# was too tight for ECU cells and cut the hair top + necklace. The full-cut
+# build script resizes every cell to 1080x1080 at composite, so on-screen size
+# is identical to A+B cells.
+CW = CH = None  # per-grid, computed in crop_grid
 TRIM = 4
 
 def gutter_bands(scores, thresh=0.60, min_w=3):
@@ -90,10 +97,30 @@ def short_name(path):
     m = re.search(r"media-generation-grid-(.+?)-0-[0-9a-f-]+\.webp$", path)
     return m.group(1) if m else None
 
+# Uniform-pitch overrides: grids where gutter detection bloats (white paper
+# between the drawing and the true gutter reads as one bright run — G37's
+# rowbands came back 77px/94px wide, eating the necklaces). For these grids
+# the panels are visibly evenly pitched; use exact pitch with a 4px trim.
+# Format: name -> (width, height, cols, rows)
+UNIFORM_PITCH = {"g37": (1920, 1280, 4, 3), "g38": (1920, 1280, 4, 3)}
+
+def uniform_rects(w, h, cols, rows, trim=4):
+    xs = [(c * w // cols + trim, (c + 1) * w // cols - trim)
+          for c in range(cols)]
+    ys = [(r * h // rows + trim, (r + 1) * h // rows - trim)
+          for r in range(rows)]
+    return xs, ys
+
 def crop_grid(path, probe=False):
     name = short_name(path)
     im = Image.open(path).convert("RGB")
-    xs, ys, cb, rb = detect(im)
+    if name in UNIFORM_PITCH:
+        w, h, cols, rows = UNIFORM_PITCH[name]
+        assert im.size == (w, h), f"{name}: size {im.size} != override {(w, h)}"
+        xs, ys = uniform_rects(w, h, cols, rows)
+        cb = rb = [("uniform", "override")]
+    else:
+        xs, ys, cb, rb = detect(im)
     assert len(xs) == 4, f"{name}: {len(xs)} col cells {xs} bands {cb}"
     assert len(ys) == 3, f"{name}: {len(ys)} row cells {ys} bands {rb}"
     rects = []
@@ -103,8 +130,9 @@ def crop_grid(path, probe=False):
             rects.append((x0 + TRIM, y0 + TRIM, x1 - TRIM, y1 - TRIM))
     ws = [x1 - x0 for x0, _, x1, _ in rects]
     hs = [y1 - y0 for _, y0, _, y1 in rects]
+    sq = min(min(ws), min(hs))  # per-grid uniform square (Beat C mixed sizes)
     print(f"{name}: {im.size} colbands={cb} rowbands={rb} "
-          f"cellw {min(ws)}-{max(ws)} cellh {min(hs)}-{max(hs)}")
+          f"cellw {min(ws)}-{max(ws)} cellh {min(hs)}-{max(hs)} square={sq}")
     if probe:
         return 0
     outdir = os.path.join(CELLS, name)
@@ -112,8 +140,8 @@ def crop_grid(path, probe=False):
     n = 0
     for i, (x0, y0, x1, y1) in enumerate(rects):
         cell = im.crop((x0, y0, x1, y1))
-        l = (cell.width - CW) // 2; t = (cell.height - CH) // 2
-        cell = cell.crop((l, t, l + CW, t + CH))
+        l = (cell.width - sq) // 2; t = (cell.height - sq) // 2
+        cell = cell.crop((l, t, l + sq, t + sq))
         cell.save(os.path.join(outdir, f"c{i+1:02d}.png"))
         n += 1
     return n
@@ -124,5 +152,16 @@ if __name__ == "__main__":
                    if f.startswith("media-generation-grid-") and f.endswith(".webp"))
     total = 0
     for f in files:
+        # Resume-safe: skip grids whose 12 cells already exist (quota wall
+        # flicker killed a mid-run rewrite on 2026-11-15; re-cropping is
+        # deterministic, so existing cells are identical).
+        name = short_name(os.path.join(GRIDS, f))
+        celldir = os.path.join(CELLS, name) if name else None
+        if (not probe and celldir and os.path.isdir(celldir)
+                and len([x for x in os.listdir(celldir)
+                         if x.endswith(".png")]) == 12):
+            print(f"{name}: cells exist, skipped")
+            total += 12
+            continue
         total += crop_grid(os.path.join(GRIDS, f), probe=probe)
     print(f"TOTAL cells: {total}" + (" (probe)" if probe else ""))

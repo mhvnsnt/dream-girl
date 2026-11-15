@@ -1,8 +1,8 @@
-# DIFF REPORT — CUT 108 (MONTRAY, THE KIDS DRAW HER)
+# DIFF REPORT — CUT 108 (MONTRAY, THE KIDS DRAW HER) — FULL CUT
 
-Show-him-everything: every generated grid and cell is retained in `grids/` — nothing silently discarded. This is the honest read on what passed, what failed, and what was banked but not used.
+Show-him-everything: every generated grid and cell is retained in `grids/` — nothing silently discarded. This is the honest read on what passed, what failed, and what was banked but not used. Beats A+B rows are the A+B lane's record (commit `a6da6fa`); Beat C rows (G33–G40) are this lane's record.
 
-## Grids (30 generated, 1792x1344 webp, 4x3, 12 cells each — except G11, 1920x1280)
+## Grids — Beats A+B (30 generated, 1792x1344 webp, 4x3, 12 cells each — except G11, 1920x1280)
 
 | Grid | Result | Notes |
 |---|---|---|
@@ -32,19 +32,34 @@ Show-him-everything: every generated grid and cell is retained in `grids/` — n
 | G22 | 12/12 PASS | THE acting beat — grin fades across the grid, kids look up talking → **Beat B** |
 | G23 | 0/12 | Acting perfect (chin-rub curiosity) BUT a plus mark bled onto Montray's cheek in EVERY cell + pink plus on girl's cheek — retained as spares |
 | G24 | 12/12 PASS | Montray points, grin → thoughtful → warm smile → **Beat B** |
-| G25–G28 | 0/48 — NO FILES | **Beat C ECU grids: all failed on output write (quota wall). See GATE-REPORT §7. Nothing to show — the failure is the report.** |
+| G25–G28 | 0/48 — NO FILES | **Beat C ECU grids (A+B lane batch 8): all failed on output write (quota wall). The runtime barred re-issuing those requests. Beat C was produced FRESH in the follow-up lane (G33–G40 below) — never a re-issue.** |
 | G29 | 12/12 PASS | Kids draw, Montray grins, smiley grows to full face w/ necklace + plus → A |
 | G30 | 12/12 PASS | Montray leans in pointing, grin fading to quiet curiosity → **Beat B** (c11,c12 slotted; c01–c10 B spares) |
 | G31 | 6/12 | c01–05 slotted (A) · c06 pink scribble over faces, c07 plus marks on kids' cheeks, c08–11 blue swirl halo around girl's head — drawing escaped the page · c12 spare |
 | G32 | 9/12 | c01,02,03,04,06,07,09,10,12 slotted (A) · c04,c06,c07,c09,c10 tiny cheek smudges = PASS-WITH-NOTE · c05 plus on girl's cheek, c08,c11 blue scribble on boy's face FAIL |
 
-## Totals
-- **Blue-family banked: 216 cells. Slotted: 192 (A 144 + B 48). Spares: 24** (A spares 5: G01-r2 c12, G02-r2 c12, G10 c09, G13 c06, G31 c12 · B spares 19: G19 c04–c12, G30 c01–c10).
-- **Non-blue spares (never mixed into the cut):** G06 brown 12, G07 grey 12, G08 grey 12, G05 black 0 usable (12 failed cells retained).
-- **Failed/rejected cells:** retained in `grids/cells/` (all 360 cells cropped, including failed-grid cells) and in the source grid webps. Nothing deleted.
+## Grids — Beat C (8 generated, ECU crayon Tammy, this lane — fresh prompts, fresh requests)
 
-## Prompt fixes learned (do not repeat the early mistakes)
-Cropped single-figure Montray teacher ref (full sheet has 2 figures → duplicate Montray); NO Tammy sheet image in Beat A/B (it bleeds blue hair + cross onto the girl kid); never "two big eyes" (blue eye-rings bleed onto kids' faces); never "ALL hair BLACK" repeated (bleeds black/grey onto the boy's hoodie); blue = crayon on paper only + boy's blue hoodie, never on hair/faces; "ONE boy, one girl — never two girls, never two boys" (boy flips to a second girl in laughing grids). Winning formula (G29/G30, 12/12): CUT 102 cell first, cropped Montray teacher ref second, "smiling crayon face" (no eyes wording), explicit one-boy-one-girl.
+Strict slotting bar for Beat C: pale face (matches the A+B drawing as last seen) + full bead necklace visible + tiny cross under one eye + pink cheeks + BLUE loopy-scribble hair (never a sunburst halo) + no hands/people in shot. Cells failing any of these are spares, retained and listed.
 
-## Honest read for the owner
-The cut plays: the kids really draw, the drawing really grows, and Montray's grin really fades into curiosity in Beat B. The weakest cells in the cut are the early ones — the drawing's hair colour flips and the page count (one vs two pages) wobbles — but it reads as kids mid-drawing, not as a mistake. The thing that is NOT here is the ending: the ECU of the crayon Tammy and the quiet "… everybody?" turn. That is Beat C, and it is owed, not hidden.
+| Grid | Result | Notes |
+|---|---|---|
+| G33 | 8/12 usable as a family, 0 slotted | Rows 2–3 (c05–c12): BROWN-fill face, loopy blue hair, cross, pink cheeks, full necklace — banked as spares. Row 1 (c01–c03): pale face BUT spiky sunburst hair FAIL; c04: blue cheeks + white face + spiky hair FAIL. Family decision: Beat C stays PALE to match the A+B drawing (G30/c12) — a brown fill at the CUT TO would be a continuity break, not shimmer. Prompt said "warm brown crayon skin" — the generator obeyed it; prompt fixed for G34+. |
+| G34 | 0/12 | Pale face held in all 12, cross + pink cheeks + necklace present, BUT hands holding crayons bleed into EVERY cell (bottom corners + dark shape top-left) — the fingertip in ref v1 was the bleed vector. Also the 12 panels are near-identical (shimmer too weak). Retained as spares, none slotted. Fix: ref re-cropped finger-free (ref-ecu-face2.png). |
+| G35 | 3/12 slotted | c04, c08, c12 slotted (face ~3/4 of panel, FULL necklace, loopy hair). Cols 1–3 (c01–03, c05–07, c09–11): over-framed — face fills the whole panel, bead necklace cut off at the panel edges (beads peek at corners only) — spares. Cause: the G35 prompt said "fills the whole panel" — the generator obeyed it. Fix for G36+: "about three-quarters of the panel, full bead necklace visible, margin of white paper". |
+| G36 | 9/12 slotted | c03, c04, c06, c07, c08, c09, c10, c11, c12 slotted (full necklace, pale face, cross, loopy hair, no hands; row 3 is the target family). c01, c02 FAIL (necklace off-frame + spiky radiating hair = sunburst); c05 spare (necklace off-frame, hair loopy). Pink inner ears in rows 1–2 = PASS-WITH-NOTE. |
+| G37 | 12/12 PASS | All pale, full necklace, loopy hair, cross, pink cheeks, no hands. Bead colours mixed pink/purple/blue vs blue in G35/G36 = PASS-WITH-NOTE. Crop: gutter detection bloated (77–94px bands) and cut the necklaces on first crop — uniform-pitch override, re-cropped 410², verified c01/c09/c12. |
+| G38 | 12/12 PASS | All pale, full necklace, cross, pink cheeks, loopy hair, no hands; beads blue/pink. c12 PASS-WITH-NOTE (right-side hair strands straighter than the family norm, hanging down, not radiating). Crop: detection bloated again (92px colbands) → uniform-pitch override, re-cropped 410², verified c01/c12. |
+| G39 | 9/12 slotted | c03–c11 slotted (full necklace, pale face, cross, loopy hair, no hands). c01, c02 FAIL (spiky radiating hair); c12 FAIL (dense straight strokes radiating outward — spiky halo, held to the same bar as G36 c01/c02). Bead colours vary more (yellow/blue c05, green/teal c06, tan c09/c11) = PASS-WITH-NOTE. |
+| G40 | 3/12 slotted | c03, c07, c11 slotted (full necklace, pale face, cross, dense crosshatch hair reading as a scribbled mass at crop level). c01, c02 FAIL (spiky radiating hair). c04, c05, c06, c08, c09, c10, c12 = in-family spares (grid-level gated, not crop-verified, not needed — 48 reached). c03/c07/c11 pink smile accent under the black smile line = PASS-WITH-NOTE. |
+
+## Beat C slotting (48 cells, grouped by grid)
+G35 c04, c08, c12 (3) · G36 c03, c04, c06, c07, c08, c09, c10, c11, c12 (9) · G37 c01–c12 (12) · G38 c01–c12 (12) · G39 c03–c11 (9) · G40 c03, c07, c11 (3) = **48**.
+
+## Beat C spares banked (48 cells, retained in `grids/cells/`)
+- G33 c05–c12 (8, brown-fill family) + c01–c03 (pale, spiky hair) + c04 (blue cheeks)
+- G34 c01–c12 (12, hands in every cell + near-identical panels)
+- G35 c01–03, c05–07, c09–11 (9, necklace off-frame)
+- G36 c01, c02 (spiky hair), c05 (necklace off-frame)
+- G39 c01, c02 (spiky hair), c12 (spiky halo)
+- G40 c01, c02 (spiky hair), c04, c05, c06, c08, c09, c10, c12 (in-family, unneeded)
