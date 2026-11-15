@@ -1,0 +1,4 @@
+beat,frame_start,frame_end,drawings,exposure
+A,1,288,144,twos
+B,289,384,48,twos
+C,385,480,0,BLOCKED
