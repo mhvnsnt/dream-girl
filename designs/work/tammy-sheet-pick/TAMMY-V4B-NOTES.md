@@ -1,10 +1,23 @@
 # Tammy v4b cutout — NOTES
 
-**File:** `designs/cutout-tammy-v4b.png` — 742×1073, opaque 50.8%, semi 4.9%.
-SHA-256: `25af9c8ef2074f7c949ab7b9dcdd9c30c545baed42bdd87aa284699712369467`
+**File:** `designs/cutout-tammy-v4b.png` — 742×1073, opaque 53.1%, semi 2.6%.
+SHA-256: `8e32b94b25ba25407bb6430fa7a03a2804d3caeaed7c195b10998dff80da265b`
 **Status:** Tammy version **1** — Jay's pick (2026-11-15 ~12:35 EST: "go with v4b").
 Rebuild script: `designs/work/tammy-sheet-pick/rebuild_tammy_v4b.py` — verified
 byte-identical (re-run SHA matches the landed file).
+
+## Thigh fix (2026-11-15, Jay: "the cut out on her thigh is kind of faded")
+
+isnet gave partial alpha across the big flat thigh skin, so the pink showed
+through and her warm brown skin read pale/washed. Fixed in the rebuild
+script: inside the measured thigh band (cutout y 850–1073), where the SOURCE
+panel pixel is NOT pink (it is her skin/dress) AND the model's alpha is
+already > 10, alpha is forced to 255 — 98,917 pixels. Pink-source pixels
+stay 0 and model-0 pixels stay 0, so the clean cut edge and background are
+untouched. Thigh-band semi pixels dropped from ~17,300 to 2,011 (soft edges
+only). New SHA above; the old file (SHA `25af9c8e…`) is superseded. The cut
+001 v2 layout board was rebuilt from the fixed cutout
+(`build_layout_v4b.py`).
 
 ## Source
 

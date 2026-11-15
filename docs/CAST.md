@@ -397,7 +397,29 @@ chain belt; her room is a plush shelf (Powerpuff Girls, Care Bears,
 Hello Kitty). Cut with rembg, edges followed, no square crops
 (owner rule 2026-11-15) — the man leaning in at the top-right of
 the hallway photo is cropped out cleanly; the sheet works from her
-figure. KNOWN GAPS (honest, in the sheet's NOTES file): her black
+figure. ROLE — SETTLED (owner, 2026-11-15 ~13:03 EST): she is one
+of the Dream Girls — the girl the characters have a hyperfixation on
+/ want to know more about / get to know; most female characters in
+the show are kind of a love interest, but not of anyone specifically,
+of the atmosphere; she HAS a boyfriend in the show, and people still
+find her attractive. HER BOYFRIEND is a new character (owner,
+2026-11-15): the man from the hallway photo — his name is **DANTE**
+(full name Dante Marlowe, owner picked 2026-11-15 ~13:30 EST from
+Riku / Kaito / Dante / Ren). **His real name is Clay Phillips**
+(owner, 2026-11-15 ~13:33 EST — Facebook "is with Clay Phillips",
+Oct 2025; photos 19–21). In the show he is Dante. His sheet
+(`designs/media-generation-dante-character-sheet-v1.png`) is a fresh
+generation with his name on it; the "???" sheet
+(`designs/media-generation-boyfriend-character-sheet-v1.png`) is the
+pre-name original. His real look (Beautiful Martyr cap + tee,
+spiderweb pants, short dark hair) goes into his work as an alt
+outfit / v2. **Akafuyu's SON** (the little boy in photos 19–21)
+gets his OWN sheet (owner, 2026-11-15 ~13:33 EST) — he is NOT in
+Dante's sheet and NOT in Akafuyu's sheets. Anime sheet v2
+(`designs/media-generation-akafuyu-anime-sheet-v2.png`) is the
+show-style one (text description only, no photo references — the way
+Quezada/Tammy/Janae were made); anime sheet v1 is reclassified as
+the real-life reference. KNOWN GAPS (honest, in the sheet's NOTES file): her black
 bag is a separate detail piece, owed, not in the MAIN cutout (it
 hangs against the man's leg, no clean composite box); the Dec 2022
 pink-face cutout failed (hair blends into the red room); the skirt

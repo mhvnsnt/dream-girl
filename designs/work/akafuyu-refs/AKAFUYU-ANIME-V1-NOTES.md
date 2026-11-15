@@ -1,5 +1,16 @@
 # Akafuyu ANIME sheet v1 — notes (2026-11-15)
 
+## RECLASSIFIED — real-life reference, NOT the show style (Jay, 2026-11-15)
+
+Jay's verdict: v1 still reads as her real images, not the show's
+anime — so it is SAVED AS the real-life reference, with all the
+pictures it was made from (see `AKAFUYU-REAL-LIFE-REFERENCE.md`).
+The show-style anime sheet is v2
+(`designs/media-generation-akafuyu-anime-sheet-v2.png`, text
+description only). The DREAM GIRL wordmark at the top of THIS sheet
+is saved separately as logo alternate #2
+(`designs/logo/logo-alt-2-akafuyu-wordmark.png`).
+
 Anime-style character sheet for Akafuyu ("Cherry Frost"), generated
 with the media image generator (media.generate_image), NOT hand-drawn.
 File: `designs/media-generation-akafuyu-anime-sheet-v1.png`
