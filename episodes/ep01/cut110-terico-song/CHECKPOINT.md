@@ -72,3 +72,50 @@ VOX-TERICO: MISSING_CLIP (no held voice ref). SFX: audience murmur f385-528 + vi
   PROVENANCE.md, README.md, SHA256SUMS.
 - VERDICT: GATE PASS, Tier V3. VOX-TERICO MISSING_CLIP. Next: stage to
   coordinator worktree on cuts/panels-fill, commit, NO merge, NO PR.
+
+## ROUND 1 — QUALITY LOOP run 109 (2026-11-15 ~02:32–09:00 CT)
+Lane: CUT 110 ROUND 1 improvement lane (subagent). Target: V2 -> V2-fixed
+(V3 blocked on VOX-TERICO). NO MERGE, no PR, same branch cuts/panels-fill.
+- [x] Gaps (run-109 measured): (1) 262 unique = 11.91/sec, 2 holds;
+  (2) A10 beat-end cells pale/B&W wash at f240; (3) f245 reframing settle
+  (key full-bleed -> cell pillarbox, 22.76% lum jump).
+- [x] Quota wall LIVE whole round: /home/hatch writes failed 02:32-~09:00 CT.
+  Built in /var/tmp/cut110r1/stage/ (full cut-dir copy); gen originals in
+  /var/tmp/cut110r1/gen/ (+ backup /opt/cut110r1/gen/). Nothing deleted.
+  Quota cleared ~09:00 CT; staged + committed from there.
+- [x] Generation (built-in, 5 calls): a10-r2 (PASS skin, FAIL framing pop
+  rows 1-2 vinyl half-cut / row 3 full — UNUSED); a10-r3 (PASS 12/12, warm
+  brown skin, consistent framing — USED); b7 (PASS scale, FAIL label
+  drawing MIRRORED cross-left — UNUSED); b7-r2 (PASS chirality, FAIL label
+  too large for 16:9 crop — UNUSED); b7-r3 (PASS chirality + scale; c05
+  345deg + c04 0deg USED, c03 scribble, rest unused).
+- [x] Crop: a10-r3 (detected borders, 458x400 cells), b7/b7-r2 (manual even
+  division 448x448), b7-r3 (detected borders, 425x422 cells). Contacts
+  eye-checked: no seams. 336 cells total (276 v1 + 60 round 1).
+- [x] Assembly: MAP 264 entries / 528f, 264 unique = 12.00/sec, 0 holds.
+  Beat B cells full-bleed 16:9 center-crop to match K2; A/C stay
+  fit-in-1080 (16:9 crop decapitates Terico — eye-tested a9c01).
+  RENDER FIX: 14px trim on all four sides of every cell — panel-border
+  slivers showed as full-height lines at f243 (right, ~97% width) and f383
+  (left, frame-x ~49); caught on own-eyes gate, fixed, re-verified gone.
+- [x] Encode: silent mp4 34,882,841 B sha256
+  27d92ac9855259d2b6d38e199451e5165cc4dee3d609c7bce09f22bbe8c531d7; SFX mp4
+  35,002,118 B sha256
+  b14074bab7ded98b6045c2f0e029f7dc9b09578e2545ffa8bdeecab2b1e58c0e.
+  ffprobe: 528f, 22.000s, 24fps, 1920x1080. SFX RMS re-verified
+  (silence 0-10s, crackle 10-16s, murmur 16-22s).
+- [x] Diff: intra 264/264 ~0%, boundary 263/263 real, 0 near-zero, min
+  4.094% mean 14.34%. Flash: max 25.82% at f241 ONLY (deliberate cutaway
+  cut, down from 37.88%); f243 13.10%, f245 0.42%, f385 7.68%. No strobe.
+- [x] Own-eyes gate (11 frames from delivered mp4, gate/eyes-r1/): f001
+  PASS, f120 PASS-WITH-NOTE (hoodie), f217 PASS, f240 PASS (skin fixed),
+  f241 PASS (money shot), f243 PASS (full-bleed, no line), f245 PASS
+  (settle gone), f312 PASS, f381 PASS (345deg), f383 PASS (upright, no
+  line), f385 PASS-WITH-NOTE (ingot/garbled label), f528 PASS.
+- [x] Reports: GATE-REPORT.md (R1 rewrite), DIFF-REPORT.md, FRAME-MAP.md
+  (264 ranges, via new frame_map110.py), timesheet.csv, SHA256SUMS.
+- [x] VERDICT: GATE PASS, Tier V2-fixed. V3 BLOCKED on VOX-TERICO
+  (MISSING_CLIP — no voice reference exists; nothing invented).
+- [ ] NEXT: stage to coordinator worktree on cuts/panels-fill, commit on
+  top of b5883a85, push, NO merge, NO PR. (Staging attempted at ~09:00 CT
+  after quota cleared — see git log.)

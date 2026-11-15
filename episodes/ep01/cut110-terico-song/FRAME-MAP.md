@@ -1,23 +1,35 @@
 # FRAME-MAP — CUT 110 TERICO, THE SONG (dream girl EP01)
 
-22.0s | 528f @ 24fps | twos | 264 exposures | 262 unique drawings |
-11.91 unique/sec | 2 holds (both Beat B). Generated from timesheet.csv
-(assemble110.py MAP is the single source of truth; this map is its print).
+22.0s | 528f @ 24fps | twos | 264 exposures | 264 unique drawings |
+12.00 unique/sec | 0 holds. ROUND 1 (quality-loop run 109 gaps): A10
+re-generated as a10-r3 (warm brown skin, full color); Beat B turn
+completed to upright with b7-r3 c05 (345deg) + c04 (0deg); K2 and b1c07
+holds removed. Generated from timesheet.csv (assemble110.py MAP is
+the single source of truth; this map is its print).
 
 ## Beat A — INTRO (f001–f240, MS eye-level, warm host mouth shapes)
-K1 + 119 cells, grid order a1–a10 (a2 c01 skipped — angry face, UNUSED).
+K1 + 119 cells, grid order a1–a10-r3 (a2 c01 skipped — angry face,
+UNUSED). a10-r3 replaces the v1 a10 B&W wash: warm brown skin held,
+full color, quiet landing mouths. A10-r3 framing is slightly tighter
+than a1–a9 (vinyl half-cut at the bottom edge, label not visible) —
+disclosed; the label CU is Beat B's job.
 Line (konte, [ASSUMED] wording): "this one's for the girl nobody
 knows — and everybody knows." VOX-TERICO: MISSING_CLIP (no voice ref).
 
 ## Beat B — LABEL CU (f241–f384, cutaway insert, vinyl label turns)
-K2 (4f hold, f241–244) + 69 cells ANGLE-ORDERED, not row-major:
-U (0deg, 22 cells) -> R45 (13) -> R90 (5) -> X (upside-down, 22;
-first X cell b1c07 held 4f at the turn's peak) -> L135 (4) -> L90 (1)
--> L45 (2). The label turns 0deg -> 315deg clockwise in 7 visible steps
-over 6s — STEPPED, not a smooth spin: the generated angle pool clusters
-at upright/upside-down and has no 135deg intermediates, so a smooth 360deg
-turn would jump; the stepped turn is the honest reading of the material.
-The beat ends mid-turn at 315deg; Beat C cuts back to MS.
+K2 (2f) + 71 cells ANGLE-ORDERED, not row-major:
+U (0deg, 22 cells) -> R45 (13) -> R90 (5) -> X (upside-down, 22)
+-> L135 (4) -> L90 (1) -> L45 (2) -> 345deg (1, b7-r3 c05)
+-> 0deg upright (1, b7-r3 c04). The label turns 0deg -> 360deg clockwise
+in 9 visible steps over 6s — STEPPED, not a smooth spin: the generated
+angle pool clusters at upright/upside-down and has no 135deg
+intermediates, so a smooth 360deg turn would jump; the stepped turn is
+the honest reading of the material. The turn now ENDS UPRIGHT; Beat C
+cuts back to MS. All Beat B cells render FULL-BLEED 16:9 center-crop
+to match K2 — the v1 f245 key->cell reframing step is gone (f243 lum
+jump 14.62%, f245 0.97%). A/C MS cells stay fit-in-1080 (a 16:9 crop
+decapitates Terico — eye-tested); the framing split between MS
+(pillarbox) and CU (full-bleed) remains, disclosed.
 
 ## Beat C — SMILE (f385–f528, MS, vinyl up, smile builds then eases)
 K3 + 71 cells: c1 (soft hold) -> c2 (grin builds) -> c4 (broad-grin peak)
@@ -136,88 +148,90 @@ Audience murmur (synthesized walla) f385–528.
 | f211–f212 | a9 c10 | A-intro |
 | f213–f214 | a9 c11 | A-intro |
 | f215–f216 | a9 c12 | A-intro |
-| f217–f218 | a10 c01 | A-intro |
-| f219–f220 | a10 c02 | A-intro |
-| f221–f222 | a10 c03 | A-intro |
-| f223–f224 | a10 c04 | A-intro |
-| f225–f226 | a10 c05 | A-intro |
-| f227–f228 | a10 c06 | A-intro |
-| f229–f230 | a10 c07 | A-intro |
-| f231–f232 | a10 c08 | A-intro |
-| f233–f234 | a10 c09 | A-intro |
-| f235–f236 | a10 c10 | A-intro |
-| f237–f238 | a10 c11 | A-intro |
-| f239–f240 | a10 c12 | A-intro |
-| f241–f244 | K2-f241-label-start | B-label |
-| f245–f246 | b1 c01 | B-label |
-| f247–f248 | b1 c02 | B-label |
-| f249–f250 | b1 c04 | B-label |
-| f251–f252 | b1 c05 | B-label |
-| f253–f254 | b1 c09 | B-label |
-| f255–f256 | b1 c12 | B-label |
-| f257–f258 | b2 c01 | B-label |
-| f259–f260 | b2 c09 | B-label |
-| f261–f262 | b2 c12 | B-label |
-| f263–f264 | b3 c01 | B-label |
-| f265–f266 | b3 c12 | B-label |
-| f267–f268 | b4 c01 | B-label |
-| f269–f270 | b4 c02 | B-label |
-| f271–f272 | b5 c01 | B-label |
-| f273–f274 | b5 c02 | B-label |
-| f275–f276 | b5 c05 | B-label |
-| f277–f278 | b5 c09 | B-label |
-| f279–f280 | b5 c12 | B-label |
-| f281–f282 | b6 c01 | B-label |
-| f283–f284 | b6 c02 | B-label |
-| f285–f286 | b6 c05 | B-label |
-| f287–f288 | b6 c12 | B-label |
-| f289–f290 | b1 c06 | B-label |
-| f291–f292 | b2 c02 | B-label |
-| f293–f294 | b2 c03 | B-label |
-| f295–f296 | b2 c04 | B-label |
-| f297–f298 | b2 c06 | B-label |
-| f299–f300 | b3 c04 | B-label |
-| f301–f302 | b3 c05 | B-label |
-| f303–f304 | b3 c08 | B-label |
-| f305–f306 | b3 c10 | B-label |
-| f307–f308 | b5 c04 | B-label |
-| f309–f310 | b5 c06 | B-label |
-| f311–f312 | b5 c10 | B-label |
-| f313–f314 | b6 c09 | B-label |
-| f315–f316 | b3 c09 | B-label |
-| f317–f318 | b4 c04 | B-label |
-| f319–f320 | b4 c06 | B-label |
-| f321–f322 | b4 c09 | B-label |
-| f323–f324 | b4 c10 | B-label |
-| f325–f328 | b1 c07 | B-label |
-| f329–f330 | b1 c08 | B-label |
-| f331–f332 | b1 c10 | B-label |
-| f333–f334 | b1 c11 | B-label |
-| f335–f336 | b2 c07 | B-label |
-| f337–f338 | b2 c08 | B-label |
-| f339–f340 | b2 c11 | B-label |
-| f341–f342 | b3 c03 | B-label |
-| f343–f344 | b3 c07 | B-label |
-| f345–f346 | b4 c05 | B-label |
-| f347–f348 | b4 c07 | B-label |
-| f349–f350 | b4 c08 | B-label |
-| f351–f352 | b4 c11 | B-label |
-| f353–f354 | b5 c03 | B-label |
-| f355–f356 | b5 c07 | B-label |
-| f357–f358 | b5 c08 | B-label |
-| f359–f360 | b5 c11 | B-label |
-| f361–f362 | b6 c03 | B-label |
-| f363–f364 | b6 c04 | B-label |
-| f365–f366 | b6 c07 | B-label |
-| f367–f368 | b6 c08 | B-label |
-| f369–f370 | b6 c11 | B-label |
-| f371–f372 | b3 c06 | B-label |
-| f373–f374 | b3 c11 | B-label |
-| f375–f376 | b4 c03 | B-label |
-| f377–f378 | b6 c10 | B-label |
-| f379–f380 | b3 c02 | B-label |
-| f381–f382 | b2 c10 | B-label |
-| f383–f384 | b6 c06 | B-label |
+| f217–f218 | a10-r3 c01 | A-intro |
+| f219–f220 | a10-r3 c02 | A-intro |
+| f221–f222 | a10-r3 c03 | A-intro |
+| f223–f224 | a10-r3 c04 | A-intro |
+| f225–f226 | a10-r3 c05 | A-intro |
+| f227–f228 | a10-r3 c06 | A-intro |
+| f229–f230 | a10-r3 c07 | A-intro |
+| f231–f232 | a10-r3 c08 | A-intro |
+| f233–f234 | a10-r3 c09 | A-intro |
+| f235–f236 | a10-r3 c10 | A-intro |
+| f237–f238 | a10-r3 c11 | A-intro |
+| f239–f240 | a10-r3 c12 | A-intro |
+| f241–f242 | K2-f241-label-start | B-label |
+| f243–f244 | b1 c01 | B-label |
+| f245–f246 | b1 c02 | B-label |
+| f247–f248 | b1 c04 | B-label |
+| f249–f250 | b1 c05 | B-label |
+| f251–f252 | b1 c09 | B-label |
+| f253–f254 | b1 c12 | B-label |
+| f255–f256 | b2 c01 | B-label |
+| f257–f258 | b2 c09 | B-label |
+| f259–f260 | b2 c12 | B-label |
+| f261–f262 | b3 c01 | B-label |
+| f263–f264 | b3 c12 | B-label |
+| f265–f266 | b4 c01 | B-label |
+| f267–f268 | b4 c02 | B-label |
+| f269–f270 | b5 c01 | B-label |
+| f271–f272 | b5 c02 | B-label |
+| f273–f274 | b5 c05 | B-label |
+| f275–f276 | b5 c09 | B-label |
+| f277–f278 | b5 c12 | B-label |
+| f279–f280 | b6 c01 | B-label |
+| f281–f282 | b6 c02 | B-label |
+| f283–f284 | b6 c05 | B-label |
+| f285–f286 | b6 c12 | B-label |
+| f287–f288 | b1 c06 | B-label |
+| f289–f290 | b2 c02 | B-label |
+| f291–f292 | b2 c03 | B-label |
+| f293–f294 | b2 c04 | B-label |
+| f295–f296 | b2 c06 | B-label |
+| f297–f298 | b3 c04 | B-label |
+| f299–f300 | b3 c05 | B-label |
+| f301–f302 | b3 c08 | B-label |
+| f303–f304 | b3 c10 | B-label |
+| f305–f306 | b5 c04 | B-label |
+| f307–f308 | b5 c06 | B-label |
+| f309–f310 | b5 c10 | B-label |
+| f311–f312 | b6 c09 | B-label |
+| f313–f314 | b3 c09 | B-label |
+| f315–f316 | b4 c04 | B-label |
+| f317–f318 | b4 c06 | B-label |
+| f319–f320 | b4 c09 | B-label |
+| f321–f322 | b4 c10 | B-label |
+| f323–f324 | b1 c07 | B-label |
+| f325–f326 | b1 c08 | B-label |
+| f327–f328 | b1 c10 | B-label |
+| f329–f330 | b1 c11 | B-label |
+| f331–f332 | b2 c07 | B-label |
+| f333–f334 | b2 c08 | B-label |
+| f335–f336 | b2 c11 | B-label |
+| f337–f338 | b3 c03 | B-label |
+| f339–f340 | b3 c07 | B-label |
+| f341–f342 | b4 c05 | B-label |
+| f343–f344 | b4 c07 | B-label |
+| f345–f346 | b4 c08 | B-label |
+| f347–f348 | b4 c11 | B-label |
+| f349–f350 | b5 c03 | B-label |
+| f351–f352 | b5 c07 | B-label |
+| f353–f354 | b5 c08 | B-label |
+| f355–f356 | b5 c11 | B-label |
+| f357–f358 | b6 c03 | B-label |
+| f359–f360 | b6 c04 | B-label |
+| f361–f362 | b6 c07 | B-label |
+| f363–f364 | b6 c08 | B-label |
+| f365–f366 | b6 c11 | B-label |
+| f367–f368 | b3 c06 | B-label |
+| f369–f370 | b3 c11 | B-label |
+| f371–f372 | b4 c03 | B-label |
+| f373–f374 | b6 c10 | B-label |
+| f375–f376 | b3 c02 | B-label |
+| f377–f378 | b2 c10 | B-label |
+| f379–f380 | b6 c06 | B-label |
+| f381–f382 | b7-r3 c05 | B-label |
+| f383–f384 | b7-r3 c04 | B-label |
 | f385–f386 | K3-f385-smile-start | C-smile |
 | f387–f388 | c1 c02 | C-smile |
 | f389–f390 | c1 c03 | C-smile |
@@ -291,15 +305,3 @@ Audience murmur (synthesized walla) f385–528.
 | f525–f526 | c6 c11 | C-smile |
 | f527–f528 | c6 c12 | C-smile |
 
-## Holds (4f)
-
-- K2-f241-label-start: f241–f244 (beat-start settle, Beat B opens on the key).
-- b1 c07: 4f at the upside-down peak (turn's midpoint pause).
-
-## Unused / spare cells (SHOW-HIM-EVERYTHING — retained in grids/ + cells/)
-
-- A1 v1 c01–c12: pale/grey skin, fails skin-tone lock (12).
-- A2 c01: angry/shouting face (1).
-- B1 c03, B2 c05, B4 c12: scribbled/melted faces at the turn (3).
-- C1 c01: spare, K3 is the beat-start (1).
-- Total unused: 17 cells. All retained, listed in DIFF-REPORT.md.

@@ -19,6 +19,14 @@ not a smooth spin — disclosed in FRAME-MAP.md / GATE-REPORT.md. The two
 holds land at the turn's beats: K2 4f at the start, b1c07 4f at the
 upside-down peak.
 No interpolation, no zoompan, no re-generation — crop only.
+ROUND 1 (2026-11-15, quality-loop run 109 gaps): A10 re-generated as a10-r3
+(warm brown skin, full color — the v1 A10 B&W wash is replaced, 12 cells
+1:1); Beat B gains 2 new drawings (b7-r3 c05 @345deg, c04 @0deg) completing
+the label turn to upright, both 4f holds removed (K2 2f, b1c07 2f) -> 264
+unique drawings = 12.00/sec, 0 holds. Beat B cells (all b-grids) render
+FULL-BLEED 16:9 center-crop to match K2 (v1 f245 key->cell reframing step
+is gone); A/C MS cells stay fit-in-1080 over blurred surround (a 16:9 crop
+decapitates Terico — eye-tested, disclosed in GATE-REPORT.md).
 No drift translation (flat cells have no BG/FG separation; a translation
 would be a pan, not parallax — NO-STILLS-WITH-PANS-AND-ZOOMS law).
 Run: python3 assemble110.py
@@ -68,12 +76,14 @@ for src, dur in (
     + cells("a7", list(range(1, 13)))
     + cells("a8", list(range(1, 13)))
     + cells("a9", list(range(1, 13)))
-    + cells("a10", list(range(1, 13)))
+    + cells("a10-r3", list(range(1, 13)))  # ROUND 1: re-gen, warm skin (v1 a10 B&W wash replaced)
 ):
     MAP.append((src, dur))
 
-# --- BEAT B LABEL CU (f241-f384, 70 drawings + 2 holds = 72 exposures) ---
-add(K("K2-f241-label-start.png"), 4)  # HOLD: beat-start settle (4f)
+# --- BEAT B LABEL CU (f241-f384, 72 drawings, 0 holds = 72 exposures) ---
+# ROUND 1: 264 unique / 12.00 per sec. Turn now U -> R45 -> R90 -> X ->
+# L135 -> L90 -> L45 -> 345deg -> 0deg (upright). All B cells full-bleed.
+add(K("K2-f241-label-start.png"), 2)  # ROUND 1: hold removed (was 4f)
 # angle-ordered: U (0deg)
 for g, n in [("b1", 1), ("b1", 2), ("b1", 4), ("b1", 5), ("b1", 9), ("b1", 12),
              ("b2", 1), ("b2", 9), ("b2", 12), ("b3", 1), ("b3", 12),
@@ -89,7 +99,7 @@ for g, n in [("b1", 6), ("b2", 2), ("b2", 3), ("b2", 4), ("b2", 6),
 for g, n in [("b3", 9), ("b4", 4), ("b4", 6), ("b4", 9), ("b4", 10)]:
     MAP.append((C(g, f"c{n:02d}"), 2))
 # X (upside-down) — first X cell held 4f (turn's peak pause)
-MAP.append((C("b1", "c07"), 4))  # HOLD: upside-down peak (4f)
+MAP.append((C("b1", "c07"), 2))  # ROUND 1: hold removed (was 4f, upside-down peak)
 for g, n in [("b1", 8), ("b1", 10), ("b1", 11), ("b2", 7), ("b2", 8), ("b2", 11),
              ("b3", 3), ("b3", 7), ("b4", 5), ("b4", 7), ("b4", 8), ("b4", 11),
              ("b5", 3), ("b5", 7), ("b5", 8), ("b5", 11),
@@ -103,6 +113,10 @@ MAP.append((C("b3", "c02"), 2))
 # L45
 for g, n in [("b2", 10), ("b6", 6)]:
     MAP.append((C(g, f"c{n:02d}"), 2))
+# ROUND 1: turn completion — 345deg ease-out then upright 0deg (turn ends
+# upright now, not mid-turn at 315deg). Both new drawings from b7-r3.
+MAP.append((C("b7-r3", "c05"), 2))  # 345deg step
+MAP.append((C("b7-r3", "c04"), 2))  # 0deg upright, turn complete
 
 # --- BEAT C SMILE (f385-f528, 72 drawings, twos) ---
 add(K("K3-f385-smile-start.png"), 2)
@@ -133,12 +147,32 @@ def render_still(src, out):
     elif w == 2048 and h == 1152:  # K2/K3, 16:9
         frame = im.resize((1920, 1080), Image.LANCZOS)
     else:  # douga cell, native aspect
-        bg = im.resize((1920, 1080), Image.LANCZOS).filter(ImageFilter.GaussianBlur(8))
-        scale = min(1080 / w, 1080 / h)
-        fw, fh = int(w * scale), int(h * scale)
-        fg = im.resize((fw, fh), Image.LANCZOS)
-        frame = bg.copy()
-        frame.paste(fg, ((1920 - fw) // 2, (1080 - fh) // 2))
+        # ROUND 1: trim 14px on all four sides FIRST. Every cropped cell
+        # carries a sliver of its panel border lines (border pairs straddle
+        # the crop lines: ~10px at the right edge, ~1-4px at the left, same
+        # top/bottom). V1's pillarbox render hid them; full-bleed exposes
+        # them as full-height lines (caught on the f243 + f383 own-eyes
+        # gates: right line at ~97% width, left line at frame-x ~49). The
+        # trim costs ~3% of edge content (background/audience slivers) and
+        # removes the lines from both the sharp cell and the blurred
+        # surround. Applied to ALL cells (A/C too — the same slivers show
+        # at the f528/f240 frame edges in v1's own renders).
+        im = im.crop((14, 14, w - 14, h - 14))
+        w, h = im.size
+        grid = os.path.basename(os.path.dirname(src))
+        if grid.startswith("b"):  # Beat B label CU — FULL-BLEED 16:9
+            # center-crop to 16:9 (label ~72-77% of frame height, matches K2).
+            ch = int(w * 9 / 16)
+            top = (h - ch) // 2
+            frame = im.crop((0, top, w, top + ch)).resize((1920, 1080), Image.LANCZOS)
+        else:  # A/C MS cells — fit-in-1080 over blurred surround (16:9 crop
+            # decapitates Terico; eye-tested, disclosed in GATE-REPORT.md)
+            bg = im.resize((1920, 1080), Image.LANCZOS).filter(ImageFilter.GaussianBlur(8))
+            scale = min(1080 / w, 1080 / h)
+            fw, fh = int(w * scale), int(h * scale)
+            fg = im.resize((fw, fh), Image.LANCZOS)
+            frame = bg.copy()
+            frame.paste(fg, ((1920 - fw) // 2, (1080 - fh) // 2))
     frame.save(out, quality=95)
 
 

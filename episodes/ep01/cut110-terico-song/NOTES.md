@@ -55,3 +55,24 @@ DIFF-REPORT.md.
   f1-240, [ASSUMED] wording) needs a v2 mux.
 - If the owner wants the Beat B turn smoother, the fix is a targeted
   re-generation for the missing 135deg intermediates — not interpolation.
+
+## ROUND 1 (2026-11-15, quality-loop run 109)
+- The three run-109 gaps are fixed and re-measured (see GATE-REPORT.md).
+  Nothing else in the cut moved: K1/K2/K3, all v1 A1–A9/C1–C6 cells, the
+  261/261 real boundary changes, the f241 hard cut, and the SFX placement
+  are all untouched and re-verified.
+- Generation lottery log: a10 needed 2 tries (r2 framing pop, r3 clean);
+  b7 needed 3 tries (v1 mirrored, r2 label too large, r3 chirality+scale
+  right). The chirality lock ("cross under her LEFT eye = RIGHT side of
+  the label") only held when stated explicitly; the scale lock ("label
+  about two-fifths of the panel height") only held when stated numerically.
+  Both are now prompt patterns for future label work.
+- Render lesson (new, for all cuts): cropped cells carry panel-border
+  slivers on all four sides (border pairs straddle the crop lines). The
+  v1 pillarbox render hid them; any full-bleed render exposes them as
+  full-height lines. Fix: trim ~14px per side in render_still before any
+  fit/crop. The A/C pillarbox renders had the same slivers at the frame
+  edges (visible in v1's f528) — trimmed there too.
+- Quota wall: live 02:32–~09:00 CT, every /home/hatch write failed. The
+  round ran entirely in /var/tmp + /tmp and staged only after the wall
+  cleared. Nothing was deleted to make room, per the brief.

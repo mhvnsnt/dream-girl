@@ -39,3 +39,18 @@
   (JPEG q95); ffmpeg image2 -framerate 24, -vsync cfr -r 24, -frames:v 528,
   crf 18, yuv420p. Keys: K1 center-cropped 3:2->16:9, K2/K3 resized.
   Cells: fit within 1080x1080 over a blurred copy of the same cell.
+
+## ROUND 1 (2026-11-15, quality-loop run 109)
+- Generation: 5 built-in media generations — a10-r2, a10-r3 (Terico refs:
+  terico-v3.webp, terico-face-ref.webp, terico-vega-fullbody-1.jpg, a9
+  grid warm-skin ref, a10 grid composition ref), b7, b7-r2, b7-r3 (refs:
+  K2 + b1 grid). Used: a10-r3 (12 cells), b7-r3 c05 + c04 (2 cells).
+  Originals: /var/tmp/cut110r1/gen/media-generation-*.png (backup
+  /opt/cut110r1/gen/). No Horde attempt this round; no purchase, no card.
+- Assembly: assemble110.py updated (MAP 264, 0 holds; B cells full-bleed
+  16:9; 14px four-side cell trim). frame_map110.py added (FRAME-MAP.md
+  generator). diff_report110.py updated (264/12.00/0 holds; unused list).
+- Audio: SFX wavs reused unchanged (sfx/*.wav, v1 synthesis); re-muxed
+  with the same adelay values (crackle 10042ms, murmur 16042ms); placement
+  re-verified by per-second RMS.
+- VOX-TERICO: still MISSING_CLIP. Nothing invented.
