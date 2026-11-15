@@ -62,7 +62,7 @@ Downloaded in full from the direct file paths (the site's PHP thumb endpoint and
 - `bishoujo-senshi-sailor-moon-r-movie` — 15 sheets staged (21.8 MB) — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-movie
 - Sailor Moon Eternal Pt 1 settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-eternal-part-1
 - `bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-c` — 84 storyboard pages staged (181.8 MB) — https://setteidreams.net/storyboards/bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-c
-- Sailor Moon Eternal Pt 1 storyboard D — https://setteidreams.net/storyboards/bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-d
+- `bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-d` — 128 storyboard pages staged (522.4 MB) — https://setteidreams.net/storyboards/bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-d
 
 ## Gaps (honest log)
 
