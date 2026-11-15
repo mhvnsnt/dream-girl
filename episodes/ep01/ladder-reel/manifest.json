@@ -1,0 +1,9 @@
+{
+  "deliverable": "dreamgirl_ep01_ladder_reel.mp4",
+  "sha256": "7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d",
+  "kind": "video",
+  "register": "scene",
+  "character_work": true,
+  "claims_file": "/home/hatch/workspace/_dg-production-line-v4-20261114/reel/GATE-CLAIMS.md",
+  "timing_record": "reel-timing.json"
+}
