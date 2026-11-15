@@ -56,7 +56,7 @@ Downloaded in full from the direct file paths (the site's PHP thumb endpoint and
 - `bishoujo-senshi-sailor-moon` — 400 sheets, 468.1 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon
 - `bishoujo-senshi-sailor-moon-s` — 261 sheets, 469.5 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-s
 - `bishoujo-senshi-sailor-moon-r-aquantis` — 82 sheets, 43.7 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-aquantis
-- Sailor Moon SuperS settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-supers
+- `bishoujo-senshi-sailor-moon-supers` — 80 sheets, 404.7 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-supers
 - Sailor Moon Sailor Stars settei (311 sheets, scanned by Lin) — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-sailor-stars
 - Sailor Moon Crystal S1 settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-crystal-season-1
 - Sailor Moon R Movie settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-movie
