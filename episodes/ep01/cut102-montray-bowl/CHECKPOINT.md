@@ -88,20 +88,44 @@ route per CUT101 v4 assembly lesson; -vsync cfr -r 24; exactly 480f).
   every new grid. FIX (applied for G09/G10): single good stance cell
   (grids/cells/g06/c03.png) as reference.
   Total usable cells: 97 (48 A + 49 B) + 8 spares banked.
-- [ ] Step 3 (BLOCKED — see below): G09 + G10 (B, f195–f240, 23 drawings).
-  BLOCKER 2026-11-14 ~23:20 CT: both media.generate_image calls failed at
-  spool-open: O_TMPFILE in grids/ → Errno 122 Disk quota exceeded (28G free
-  on disk; quota wall currently ACTIVE in grids/ only — O_TMPFILE works in
-  ~/workspace and in the workdir root, fails in grids/). No G09/G10 output
-  exists anywhere. Per failure notice, G09/G10 requests must NOT be re-issued
-  by this lane (not even with changed output_dir / another endpoint) — they
-  await coordinator re-authorization. Independent grids (G11–G22) MAY still
-  be generated, using output_dir = workdir root (spool-OK) and moving the
-  result into grids/ afterwards.
-- [ ] Step 3 (owed): G11–G13 (C, 36) + G14–G16 (D, 36) + G17–G20 (E, 48)
-  + G21–G22 (F, 24) = 16 grids owed + G09/G10 blocked (2 grids).
-- [ ] Step 4: Line/color + BG plates + effects (dust, motion lines).
-- [ ] Step 5: Satsuei composite → 480f/20.0s/24fps 1920x1080 mp4 → safety check → own-eyes gate.
+- [x] Step 3 (partial): Douga Beats C + D — G11–G16 eye-gated
+  (GATE-REPORT-DOUGA-CD.md): C 32/36, D 33/36. Top-ups G-C-r2 + G-D-r2
+  generated, cropped, eye-gated (GATE-REPORT-DOUGA-EF.md): C COMPLETE 36/36
+  (G-C-r2 c01–c04 → f305–f312), D COMPLETE 36/36 (G-D-r2 c01–c03 → f379–f384).
+  Spares banked: G-C-r2 c05–c12 (8), G-D-r2 c04–c12 (9).
+- [x] Step 3 (partial): Douga Beats E + F — G17–G22 cropped (G19 1920x1280 via
+  crop.py; G20–G22 1792x1344 via crop1344.py, new) + eye-gated
+  (GATE-REPORT-DOUGA-EF.md): G17 12/12, G18 11/12 (c01 UNUSED "WHOAH!" text),
+  G19 12/12, G20 12/12, G21 12/12, G22 11/12 (c11 UNUSED back view).
+  E 47/48 (owed f432, 1), F 23/24 (owed f479–f480, 1) → G-EF-r2 (12 cells,
+  use 2). DRAWINGS SO FAR: 239 unique.
+- [x] Step 3 (RESUME 3, 2026-11-15 ~00:05 CT): G09 + G10 recovered from
+  resume-2 workdir (webps generated ~00:00 CT before the sqlx-pool death),
+  converted to PNG, cropped via crop1344.py (1792x1344), eye-gated
+  (GATE-REPORT-DOUGA-B-complete.md). G09 PASS 12/12 (single-cell reference
+  fix WORKED — no step-on repeat). G10 drawn well BUT cap PLAIN WHITE in
+  all 12 (no CHAMPIONS text) vs legible text everywhere else — NOT used for
+  the cut, retained per SHOW-HIM-EVERYTHING. G-B-r2 top-up generated
+  (ref g09/c03, CHAMPIONS stressed) PASS 12/12, c01–c11 used. G-EF-r2
+  generated (refs g19/c06 + g21/c06) PASS; c01 → E f432, c09 → F f479–f480.
+  BEAT B COMPLETE 72/72, E COMPLETE 48/48, F COMPLETE 24/24.
+  DRAWINGS: 264 UNIQUE — ALL BEATS COMPLETE.
+  COUNT CORRECTION (assembly, 2026-11-15): CD + EF gate reports both list
+  10 usable G14 cells but count 9 and map G14 to f313–f330 (9 drawings at
+  twos). G14 c12 BANKED as spare; D = 9+12+12+3 = 36 holds. See assemble.py.
+- [x] Step 4: Line/color + BG plates + effects — cells are complete
+  line+color full-scene drawings (own BG per CUT101 v4, one-camera rule);
+  dust drawn in landing cells (G17 + G-EF-r2 c01); dreads/board motion
+  drawn per cell in P-019. GAP FLAGGED (not a gate fail): spec fx layer
+  asked for drawn motion/speed lines on board roll f241–f312 — C-beat
+  cells carry no explicit speed lines; roll reads via pose/progression.
+  NOT hand-added (no PIL composite frames per lane rules) — flagged for
+  coordinator/owner.
+- [x] Step 5: Satsuei composite — assembly v3 DONE + LANE-GATE PASS
+  (GATE-REPORT-SATSUEI.md). cut102.mp4: 480f / 20.000s / 24fps / 1920x1080 /
+  h264, 27,772,358 bytes, sha256 8fa193082452977ba6f637ff086524e1cfd95ecf5cd0d3b153c782845047311a.
+  264 drawings = 13.2 drawings/sec MEASURED. Safety check PASS.
+  Two own-eyes defects caught + fixed (G-EF-r2 re-crop; G-B-r2b swap).
 - [ ] Step 6: Stage to cuts/panels-fill (episodes/ep01/cut102-montray-bowl/), commit + push, NO MERGE.
 - [ ] Step 7: Report to coordinator with drawing count + drawings/sec MEASURED.
 
@@ -150,4 +174,57 @@ route per CUT101 v4 assembly lesson; -vsync cfr -r 24; exactly 480f).
   rejected/unused cells are RETAINED and must be SHOWN to the owner with an
   honest read — never silently discarded. Unused cells stay in grids/cells/
   and are listed in DIFF-REPORT for coordinator handoff.
+- OWNER DIRECTION (2026-11-14 ~17:56 CT, coordinator relay — recorded here):
+  the AMV v4.1 round-2 generation method (2D anime true-motion clips, style
+  named in every prompt, likeness locked to the reference) is APPROVED for
+  episode use too. His words: "we can also use stuff like this for the show,
+  for the episodes, as long as we can use it to create accurate scenes and
+  likenesses and stuff." So where a panel can be filled accurately with this
+  generated-clip method (accurate scene + accurate likeness), that is a valid
+  method ALONGSIDE the GENERATED (CUT 101 v4) and DRAWN (G1/G2) methods.
+  THE BAR IS ACCURACY + LIKENESS — if a clip cannot hold the scene or the
+  likeness, do NOT use it for that panel. Round-2 clips were approved with
+  trims (A cut last 2s, F cut first 2s) and called "way better for the
+  likeness." This does NOT change episode-order work or the 12 dps minimum
+  measured from files. Additional approved option, NOT an order to switch
+  mid-flight — keep the current method where it is working; use the clip
+  method only where it holds accuracy + likeness. (This lane: CUT 101 v4
+  generated-way is working — 162+ drawings landed — so the lane stays on it;
+  clip method held in reserve for any beat the grid method cannot fill.)
 - 2026-11-14 ~23:30 CT: WIP 2 staged (Beat A complete + G05–G08 + gate reports).
+- 2026-11-14 ~23:35–23:40 CT: G11–G22 + G-C-r2 + G-D-r2 generated (built-in,
+  output_dir = workdir root). G11–G16 eye-gated (GATE-REPORT-DOUGA-CD.md):
+  C 32/36, D 33/36. G-C-r2/G-D-r2 generated as top-ups, cropped to cells.
+- 2026-11-14 ~17:48 CT (RESUME 2): WIP 2 VERIFIED pushed (origin
+  cuts/panels-fill = 09e2f02, ls-remote match). G19 cropped via crop.py
+  (1920x1280); G20–G22 cropped via NEW crop1344.py (1792x1344 gutters:
+  rows 449-456/900-908, cols 446-454/894-902/1344-1351; height center-crop
+  408 + width resize 464). G17–G22 + G-C-r2 + G-D-r2 eye-gated
+  (GATE-REPORT-DOUGA-EF.md): C COMPLETE 36/36, D COMPLETE 36/36,
+  E 47/48 (G18 c01 "WHOAH!" text UNUSED), F 23/24 (G22 c11 back view
+  UNUSED). DRAWINGS: 239 unique. Owed: B 23 (G09+G10) + E 1 + F 1 (G-EF-r2).
+- 2026-11-14 ~17:56 CT OWNER DIRECTION recorded (see above): AMV v4.1 round-2
+  generated-clip method APPROVED for episode use where it holds accuracy +
+  likeness — additional option, NOT a switch order. This lane stays on CUT 101
+  v4 generated-way (working); clip method held in reserve.
+- 2026-11-14 ~17:48 CT: G09/G10 RE-AUTHORIZED by coordinator (output_dir =
+  workdir root, single-cell reference grids/cells/g06/c03.png). G-EF-r2 also
+  owed (E f432 + F f479–f480).
+- 2026-11-15 ~00:00 CT (RESUME 2): lane generated G09 + G10 webps (workdir
+  root), then DIED on a transport error (sqlx pool timeout) — infrastructure,
+  not a task failure. New work stayed in lane workdir only; branch still at
+  09e2f02.
+- 2026-11-15 ~00:05–00:15 CT (RESUME 3): G09/G10 recovered from workdir,
+  cropped (crop1344.py), eye-gated (GATE-REPORT-DOUGA-B-complete.md):
+  G09 PASS 12/12; G10 blank-cap — 0/12 used, retained. G-B-r2 + G-EF-r2
+  generated, cropped, eye-gated. ALL BEATS COMPLETE: 264 drawings.
+  G14 count correction logged (c12 banked spare; D = 36 holds).
+  assemble.py written (full 264-draw frame map, blurred-fill pillarbox,
+  twos/ones); first run killed by tool timeout at 51/480 frames — rerun
+  with half-res blur + JPG intermediates, detached (pid 21499).
+- 2026-11-15 ~00:34 CT (RESUME 3): assembly v1 encoded + ffprobe-verified
+  (480f / 20.000s / 24fps / 1920x1080; 264 drawings = 13.2 dps MEASURED).
+  Own-eyes gate on extracted frames CAUGHT a defect: G-EF-r2 cells cropped
+  with crop.py's G01 gutters carried the title-header margin (white band on
+  f432, clipped board). Fixed with crop_ef.py (measured gutters); c01/c09
+  re-verified clean at full size. Assembly re-running (pid 42554).
