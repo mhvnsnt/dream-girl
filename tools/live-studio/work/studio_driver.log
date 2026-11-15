@@ -1,0 +1,29 @@
+18:58:55 STUDIO: opened /home/hatch/workspace/_tammy-rig-live-20261114/work/tammy_live_copy.blend, 53 objects
+18:58:55 STUDIO: viewport subsurf levels -> 1 on 5 modifiers
+19:54:42 STUDIO: opened /home/hatch/workspace/_tammy-rig-live-20261114/work/tammy_live_copy.blend, 53 objects
+19:54:42 STUDIO: viewport subsurf levels -> 1 on 5 modifiers
+19:54:42 STUDIO: startup script loaded; UI setup deferred to timer
+19:54:46 STUDIO: framed TAMMY_rig, front 3/4
+19:54:46 STUDIO: layout split: image editor on the right
+19:54:46 STUDIO: STUDIO-READY pid=169642 jobs_dir=/home/hatch/workspace/_live-studio-20261114/work/jobs
+19:54:51 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:54:51 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:54:55 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:54:55 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:00 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:00 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:05 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:05 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:09 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:09 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:12 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:12 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:16 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:16 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:20 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:20 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:24 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:24 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:28 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+19:55:28 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+19:55:33 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py

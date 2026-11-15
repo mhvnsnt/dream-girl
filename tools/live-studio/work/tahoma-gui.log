@@ -1,0 +1,7 @@
+DIR: /tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4
+CAMLIBS: /tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4/usr/lib/libgphoto2/2.5.34
+IOLIBS: /tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4/usr/lib/libgphoto2_port/0.12.2
+QT_PLUGIN_PATH=/tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4/usr/plugins
+QT_QPA_PLATFORM is not set. Defaulting...
+QT_QPA_PLATFORM=xcb
+/tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4/usr/bin/Tahoma2D: error while loading shared libraries: /tmp/appimage_extracted_4461b8cffcd89a0bb8872ac7e60773e4/usr/bin/../lib/libturbojpeg.so.0: file too short

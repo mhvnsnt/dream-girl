@@ -1,0 +1,19 @@
+GHOST/Wayland: error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x10e5fed]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x10e6153]
+/lib/x86_64-linux-gnu/libwayland-client.so.0(+0x598e) [0x70a1c58de98e]
+/lib/x86_64-linux-gnu/libwayland-client.so.0(wl_display_connect+0x36f) [0x70a1c58e3aef]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x1a7ae27]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x1a5a2dd]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x16ccb41]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x16a3fe5]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x75faab]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca) [0x70a1c5ab01ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b) [0x70a1c5ab028b]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x789b8e]
+00:00.416  ghost.system     | Failed to initialize display for back-end(s): ['WAYLAND', 'X11']
+                            |   'WAYLAND': unable to connect to display!
+                            |   'X11': unable to open a display!
+                            | 
+00:00.416  ghost.system     | ERROR Unable to initialize GHOST, exiting!
+Error: Not freed memory blocks: 4890, total unfreed memory 1.260754 MB

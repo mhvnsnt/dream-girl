@@ -1,0 +1,144 @@
+GHOST/Wayland: error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x10e5fed]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x10e6153]
+/lib/x86_64-linux-gnu/libwayland-client.so.0(+0x598e) [0x74d0837fe98e]
+/lib/x86_64-linux-gnu/libwayland-client.so.0(wl_display_connect+0x36f) [0x74d083803aef]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x1a7ae27]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x1a5a2dd]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x16ccb41]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x16a3fe5]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x75faab]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca) [0x74d0a62441ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b) [0x74d0a624428b]
+/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender() [0x789b8e]
+00:03.374  blend            | Read blend: "/home/hatch/workspace/_tammy-rig-live-20261114/work/tammy_live_copy.blend"
+[GuidedInbetween] Guided Inbetween v2 registered
+19:54:42 STUDIO: opened /home/hatch/workspace/_tammy-rig-live-20261114/work/tammy_live_copy.blend, 53 objects
+19:54:42 STUDIO: viewport subsurf levels -> 1 on 5 modifiers
+19:54:42 STUDIO: startup script loaded; UI setup deferred to timer
+19:54:46 STUDIO: framed TAMMY_rig, front 3/4
+19:54:46 STUDIO: layout split: image editor on the right
+19:54:46 STUDIO: STUDIO-READY pid=169642 jobs_dir=/home/hatch/workspace/_live-studio-20261114/work/jobs
+19:54:51 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:54:51 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:54:55 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:54:55 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:00 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:00 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:05 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:05 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:09 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:09 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:12 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:12 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:16 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:16 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:20 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:20 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:24 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:24 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:28 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+angle-test: disabled v4_smooth on TAMMY_body for the render
+19:55:28 STUDIO: job angle-test-001 FAILED: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_live-studio-20261114/work/studio_startup.py", line 139, in process_job
+    exec(compile(code, script, 'exec'), g)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py", line 27, in <module>
+    sc.render.engine = 'BLENDER_EEVEE_NEXT'
+    ^^^^^^^^^^^^^^^^
+TypeError: bpy_struct: item.attr = val: enum "BLENDER_EEVEE_NEXT" not found in ('BLENDER_EEVEE', 'BLENDER_WORKBENCH', 'CYCLES')
+
+19:55:33 STUDIO: job angle-test-001 START script=/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py
+/home/hatch/workspace/_tammy-rig-live-20261114/work/render_angle_test.py:51: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
