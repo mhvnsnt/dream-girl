@@ -1,0 +1,131 @@
+{
+  "id": "kyoani",
+  "studio": "Kyoto Animation",
+  "look": "The photographic composite: shadows-first grade, soft restrained bloom, clean smooth finish. The grade must not harm the art.",
+  "fits_shots": [
+    "Dialogue / acting cuts",
+    "Dark / night / candlelit cuts",
+    "Any cut where the shadows carry the feeling"
+  ],
+  "do_not_use_for": [
+    "Spectacle cuts that need visible effects \u2014 this preset will underplay them"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.03,
+    "brightness": 1.0,
+    "contrast": 1.02,
+    "lift_rgb": [
+      1,
+      1,
+      1
+    ],
+    "temperature": "neutral"
+  },
+  "glow": {
+    "type": "fog_glow",
+    "threshold": 200,
+    "radius": 10,
+    "amount": 0.2
+  },
+  "grain": {
+    "amount": 0.0,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Shadows FIRST \u2014 build the grade around how the shadows look; highlights tweaked slightly (city lights, sun on water). Candlelight/natural light logic",
+    "shadow": "soft",
+    "shadow_color": "detailed shadows, crisp blacks, smooth dark gradations \u2014 never crushed"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "Photographic depth of field; BGs painted in-house to the same house standard as the keys"
+  },
+  "camera": {
+    "moves": [
+      "restrained, motivated moves only",
+      "slow push on acting beats"
+    ],
+    "notes": "The camera serves the acting. One house standard, one pair of eyes."
+  },
+  "fx_stack": [
+    "special effects (credited department, sparing)",
+    "soft highlight bloom (light sources only)"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Twos hold the acting; ones only where the acting needs them."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.8,
+      "size": 8
+    },
+    "color_balance": {
+      "lift": [
+        1.01,
+        1.01,
+        1.01
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": false,
+      "dispersion": 0.0
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 5.6
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 10,
+    "glow_amount": 0.2,
+    "glow_threshold": 200,
+    "saturation": 1.03,
+    "brightness": 1.0,
+    "contrast": 1.02,
+    "warm_lift": [
+      1,
+      1,
+      1
+    ],
+    "grain_amount": 0.0
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "Shadows-first HDR grade, DaVinci Resolve, 'avoid harming the art / avoid the 4K look' (EIZO/Q-TEC, Ishidate + Imazuka interview Dec 2020)",
+      "Coloured outlines; BGs painted in-house (Sakuga Blog Violet Evergarden Production Notes 3)",
+      "Salaried staff + training school = one house standard (deep-dive \u00a74.5)"
+    ],
+    "inferred": [
+      "Grade/glow numbers; camera restraint is a read of the work"
+    ],
+    "sources": [
+      "https://www.eizoglobal.com/solutions/casestudies/creative-work/qtec-kyoto-animation/index.html",
+      "https://blog.sakugabooru.com/2018/01/28/violet-evergarden-production-notes-3/"
+    ]
+  }
+}

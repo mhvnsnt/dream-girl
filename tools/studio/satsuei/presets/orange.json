@@ -1,0 +1,133 @@
+{
+  "id": "orange",
+  "studio": "Studio Orange",
+  "look": "CG that reads as 2D: flat cel shadow shapes, stepped motion, restrained finish.",
+  "fits_shots": [
+    "Any cut where a built element must read as a drawing",
+    "3D-underlay cuts"
+  ],
+  "do_not_use_for": [
+    "Quiet diary cuts where the CG must disappear entirely \u2014 use dreamgirl-house instead"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "lift_rgb": [
+      2,
+      0,
+      0
+    ],
+    "temperature": "warm"
+  },
+  "glow": {
+    "type": "fog_glow",
+    "threshold": 200,
+    "radius": 6,
+    "amount": 0.15
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "One key light per shot; shadows are ONE clean flat shape per face/body \u2014 never a soft gradient",
+    "shadow": "flat",
+    "shadow_color": "cool grey, never black"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "Real 3D camera; depth from the camera, not from blur"
+  },
+  "camera": {
+    "moves": [
+      "truck-in (T.U.)",
+      "truck-back (T.B.)",
+      "pan",
+      "follow",
+      "3D rotational moves where the layout allows"
+    ],
+    "notes": "Stepped motion is the look: render/move on twos or threes."
+  },
+  "fx_stack": [
+    "gem light / eye shine (local, never a frame wash)",
+    "2D guide correction pass (face/expression, per shot per angle)"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "12 drawings/sec default; threes for slow moments; ones only for pans/cloth/ramp."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.8,
+      "size": 6
+    },
+    "color_balance": {
+      "lift": [
+        1.02,
+        1.0,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.0
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 8.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 6,
+    "glow_amount": 0.15,
+    "glow_threshold": 200,
+    "saturation": 1.0,
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "warm_lift": [
+      2,
+      0,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "Flat cel shadow shapes via pushed normals (Class Creatives / Hobbes Sakuga breakdown)",
+      "2D guide animation + per-shot face correction (SlashFilm Trigun piece)",
+      "Variable/stepped frame rate (deep-dive \u00a72.6)"
+    ],
+    "inferred": [
+      "Grade warmth, glow radius/amount, grain amount \u2014 set to keep the CG reading as drawn"
+    ],
+    "sources": [
+      "https://www.gianlucascattarella.it/blog/studio-orange-3d-anime-2d-look/",
+      "https://www.slashfilm.com/1184803/how-3d-anime-specialists-studio-orange-created-the-world-of-trigun-stampede/"
+    ]
+  }
+}

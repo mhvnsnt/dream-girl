@@ -1,0 +1,134 @@
+{
+  "id": "dreamgirl-house",
+  "studio": "Dream Girl (house)",
+  "look": "Our house look, derived from the v2 CORRECTED proof: warm diary-pink lift, fog glow on the key's light, low grain. The book sits ON the desk.",
+  "fits_shots": [
+    "Diary / pink-world cuts (default for Dream Girl)",
+    "Tammy's room, diary, and intimate cuts",
+    "Any cut where the feeling is warm, soft, and pink"
+  ],
+  "do_not_use_for": [
+    "Dark-pole cuts (Tokyo Ghoul / Psycho-Pass darkness) \u2014 use kyoani or madhouse for those",
+    "Spectacle cuts \u2014 use ufotable/trigger"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.06,
+    "brightness": 1.02,
+    "contrast": 1.0,
+    "lift_rgb": [
+      3,
+      0,
+      0
+    ],
+    "temperature": "warm"
+  },
+  "glow": {
+    "type": "fog_glow",
+    "threshold": 180,
+    "radius": 8,
+    "amount": 0.25
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "One warm key light per shot (top-left in the v2 proof); contact shadows darkest at contact, softening away; the key defines the shot",
+    "shadow": "soft",
+    "shadow_color": "warm brown-pink contact shadow; never black, never a floating drop shadow"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "BG drawn for the key's own angle; foreground elements only where the layout puts them"
+  },
+  "camera": {
+    "moves": [
+      "slow push on acting beats",
+      "gentle pan across a drawn BG",
+      "hold (a held drawing over a slow move is a complete shot)"
+    ],
+    "notes": "ONE-CAMERA RULE: every layer of one shot shares one camera/angle/light. The BG is drawn FOR the key's angle \u2014 never the reverse."
+  },
+  "fx_stack": [
+    "contact shadows",
+    "fog glow on the key's light",
+    "warm grade",
+    "grain"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "12 drawings/sec; twos default per the Dream Girl standard."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.8,
+      "size": 6
+    },
+    "color_balance": {
+      "lift": [
+        1.02,
+        1.0,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.0
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 8.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 8,
+    "glow_amount": 0.25,
+    "glow_threshold": 180,
+    "saturation": 1.06,
+    "brightness": 1.02,
+    "contrast": 1.0,
+    "warm_lift": [
+      3,
+      0,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "v2 corrected proof chain (satsuei_stack_proof_v2.py): drawn BG \u2192 contact shadows \u2192 key 1:1 \u2192 glow \u2192 grade \u2192 grain; own-eyes gated PASS 2026-11-14",
+      "ONE-CAMERA RULE + BUILD-\u2260-USE gate (STUDIO-DEEP-DIVE.md \u00a77.4/\u00a77.8)"
+    ],
+    "inferred": [
+      "This preset's numbers ARE the v2 proof numbers \u2014 the only preset whose values are measured, not inferred"
+    ],
+    "sources": [
+      "tools/studio/satsuei/satsuei_stack_proof_v2.py",
+      "docs/production/STUDIO-DEEP-DIVE.md \u00a77.4"
+    ]
+  }
+}

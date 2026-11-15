@@ -1,0 +1,135 @@
+{
+  "id": "bones",
+  "studio": "Bones",
+  "look": "The ordered-stack composite: one house standard, explicit layer order, digital glow on impact, simulated lens.",
+  "fits_shots": [
+    "Action cuts",
+    "Quirk/power-effect cuts",
+    "Any cut where the stack order itself must be visible and checkable"
+  ],
+  "do_not_use_for": [
+    "Quiet cuts \u2014 the punch will overpower them"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.08,
+    "brightness": 1.0,
+    "contrast": 1.1,
+    "lift_rgb": [
+      2,
+      1,
+      0
+    ],
+    "temperature": "warm"
+  },
+  "glow": {
+    "type": "bloom",
+    "threshold": 175,
+    "radius": 9,
+    "amount": 0.35
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Lighting and shadows added at the merge \u2014 BG merged with characters first, then light/shadow passes, then particles",
+    "shadow": "soft",
+    "shadow_color": "warm light / cool shade, punchy"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "Simulated lens characteristics \u2014 depth of field adjusted so the digital camera reads as a real lens; 3D BG may rotate around combatants"
+  },
+  "camera": {
+    "moves": [
+      "dynamic digital camera swoops",
+      "3D BG rotation around combatants",
+      "impact-frame punctuation"
+    ],
+    "notes": "Smear frames + impact bursts carry the motion; the camera carries the space."
+  },
+  "fx_stack": [
+    "light/shadow pass",
+    "particle effects (sparks, energy auras, debris)",
+    "digital glow on impact/debris",
+    "depth-of-field pass",
+    "final flourishes"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Impact frames on ones; the rest holds twos."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.7,
+      "size": 8
+    },
+    "color_balance": {
+      "lift": [
+        1.02,
+        1.01,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.04,
+        1.04,
+        1.04
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.01
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 4.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 9,
+    "glow_amount": 0.35,
+    "glow_threshold": 175,
+    "saturation": 1.08,
+    "brightness": 1.0,
+    "contrast": 1.1,
+    "warm_lift": [
+      2,
+      1,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "After Effects composite standard across sub-studios A\u2013F (deep-dive \u00a74.7)",
+      "Ordered stack: colour \u2192 BG merge \u2192 light/shadow \u2192 particles \u2192 grade \u2192 DOF (animepapa.com Bones)",
+      "Nakamura debris + speed lines enhanced with digital glow (same)"
+    ],
+    "inferred": [
+      "Exact grade/glow numbers; grain amount"
+    ],
+    "sources": [
+      "https://animepapa.com/article/how-bones-blends-traditional-and-digital-animation-for-modern-hits/",
+      "https://screenrant.com/studio-bones-secret-explained-anime-my-hero-academia-look-so-different/"
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "ghibli",
+  "studio": "Studio Ghibli",
+  "look": "The invisible composite: naturalistic grade, painted light, paper grain preserved, slow camera. The grade must never fight the paint.",
+  "fits_shots": [
+    "Quiet diary cuts",
+    "Landscape / place cuts",
+    "Any cut where the BG is a painting that must breathe"
+  ],
+  "do_not_use_for": [
+    "Action/spectacle cuts \u2014 this preset refuses to shout"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 0.98,
+    "brightness": 1.0,
+    "contrast": 0.98,
+    "lift_rgb": [
+      3,
+      2,
+      0
+    ],
+    "temperature": "warm"
+  },
+  "glow": {
+    "type": "none",
+    "threshold": 240,
+    "radius": 4,
+    "amount": 0.05
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Light is PAINTED in the BG \u2014 the composite adds no light of its own. Shadows are colour, not black; distant planes soften in contrast and hue (atmospheric falloff)",
+    "shadow": "soft",
+    "shadow_color": "warm colour shadows; never pure black"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "Classic multiplane feel, digital: layers sliding at different rates; sweeping pans across painted BGs"
+  },
+  "camera": {
+    "moves": [
+      "slow pan across a painted BG",
+      "long hold",
+      "gentle truck-in"
+    ],
+    "notes": "The camera rarely shows off. Holds let the BG breathe."
+  },
+  "fx_stack": [
+    "painted light (in the BG, not added)",
+    "atmospheric haze (painted falloff)",
+    "paper grain (preserved, not added)"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Holds are the language \u2014 a held drawing over a slow pan is a complete shot."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.95,
+      "size": 6
+    },
+    "color_balance": {
+      "lift": [
+        1.02,
+        1.01,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": false,
+      "dispersion": 0.0
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 8.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 4,
+    "glow_amount": 0.05,
+    "glow_threshold": 240,
+    "saturation": 0.98,
+    "brightness": 1.0,
+    "contrast": 0.98,
+    "warm_lift": [
+      3,
+      2,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "Poster colour / opaque gouache BGs, atmospheric falloff (fiheroe.com Ghibli Art Techniques)",
+      "Paper + OpenToonz, GTS scanning preserves pencil/paper texture; FX nodes incl. GlareFx developed for The Boy and the Heron (hackernoon.com)",
+      "Palette-swap per lighting condition (day/night/sunset) in Toonz (vectree.io)"
+    ],
+    "inferred": [
+      "Grade numbers; the 'no glow' call is a read of the films' visible look"
+    ],
+    "sources": [
+      "https://www.fiheroe.com/blogs/anime-drawing-all-things-animation/studio-ghiblis-art-techniques-the-craft-behind-the-magic",
+      "https://hackernoon.com/opentoonz-does-what-adobe-animate-cant-power-a-studio-ghibli-film",
+      "https://vectree.io/pdf/c/toonz"
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "ufotable",
+  "studio": "Ufotable",
+  "look": "Satsuei as cinematography: deep saturated grade, heavy deliberate bloom, volumetric light, particle FX choreographed with the movement.",
+  "fits_shots": [
+    "Spectacle/action cuts",
+    "Effect-heavy cuts (fire, water, energy, glow techniques)",
+    "Title-card / climax shots"
+  ],
+  "do_not_use_for": [
+    "Quiet diary cuts, dialogue cuts, anything where the lineart must stay clean \u2014 heavy bloom drowns drawings"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.12,
+    "brightness": 1.01,
+    "contrast": 1.08,
+    "lift_rgb": [
+      0,
+      0,
+      4
+    ],
+    "temperature": "cool shadows, warm bounce"
+  },
+  "glow": {
+    "type": "bloom",
+    "threshold": 150,
+    "radius": 12,
+    "amount": 0.55
+  },
+  "grain": {
+    "amount": 0.015,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Volumetric light with real falloff; every effect casts colour bounce onto skin/hair/clothes \u2014 an effect with no bounce is unfinished",
+    "shadow": "soft",
+    "shadow_color": "deep blue (Type-Moon Blue family) in shade, warm bounce in light"
+  },
+  "depth": {
+    "dof": "strong",
+    "multiplane": "Full 3D environments with hand-painted textures; atmospheric haze layers between planes"
+  },
+  "camera": {
+    "moves": [
+      "sweeping 3D rotational camera",
+      "spiralling tracks",
+      "dynamic 3D paths"
+    ],
+    "notes": "The camera is a character. Long, unbroken moves through dimensional space."
+  },
+  "fx_stack": [
+    "atmospheric haze",
+    "particle physics (sparks, embers, fluid)",
+    "volumetric light shafts",
+    "colour bounce pass (effect light onto characters)",
+    "bloom",
+    "depth of field"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Ones for the fastest effect beats; the composite carries the smoothness, not the frame rate."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.6,
+      "size": 9
+    },
+    "color_balance": {
+      "lift": [
+        1.0,
+        1.0,
+        1.04
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.04,
+        1.04,
+        1.02
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.02
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 2.8
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 12,
+    "glow_amount": 0.55,
+    "glow_threshold": 150,
+    "saturation": 1.12,
+    "brightness": 1.01,
+    "contrast": 1.08,
+    "warm_lift": [
+      0,
+      0,
+      4
+    ],
+    "grain_amount": 0.015
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "In-house Digital Department, Yuichi Terao (fiheroe.com; brandefy.com)",
+      "Heavy bloom + 3D + after-effects as a visible style choice (Gizmodo Powerhouse interview)",
+      "Effects designed as integral parts of the movement, not post-additions (Ufotable workflow summaries)",
+      "Type-Moon Blue sky pulled out in compositing (omonomono.com Fate/Zero)"
+    ],
+    "inferred": [
+      "Exact grade/glow numbers; grain amount"
+    ],
+    "sources": [
+      "https://brandefy.com/ufotable-anime-video-production-demon-slayer/",
+      "https://gizmodo.com/netflix-animation-anime-interview-power-house-sam-deats-adam-deats-david-how-2000517324",
+      "https://omonomono.com/2012/05/30/digital-composition-fatezero/",
+      "https://www.fiheroe.com/blogs/anime-drawing-all-things-animation/ufotable-in-2026-the-studio-that-turned-tv-anime-into-cinema"
+    ]
+  }
+}

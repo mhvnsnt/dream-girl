@@ -1,0 +1,135 @@
+{
+  "id": "mappa",
+  "studio": "MAPPA",
+  "look": "Cinematic hybrid: high contrast, expressive bloom, handheld camera, light baked in 3D.",
+  "fits_shots": [
+    "Action cuts",
+    "Domain/energy-effect cuts",
+    "Any cut that needs a handheld, physical camera"
+  ],
+  "do_not_use_for": [
+    "Quiet diary cuts \u2014 the contrast will shout over the acting"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.08,
+    "brightness": 1.0,
+    "contrast": 1.12,
+    "lift_rgb": [
+      0,
+      0,
+      0
+    ],
+    "temperature": "neutral"
+  },
+  "glow": {
+    "type": "bloom",
+    "threshold": 170,
+    "radius": 10,
+    "amount": 0.4
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Light is baked in 3D first, then painted over in 2D \u2014 the composite follows the bake, never invents a new light",
+    "shadow": "soft",
+    "shadow_color": "graded ambient shadows, warm in light / cool in shade"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "3D geometry embedded in the layout; hand-refined frames keep the 2D read"
+  },
+  "camera": {
+    "moves": [
+      "handheld shake",
+      "dynamic rotational layouts",
+      "wide-angle distortion moves",
+      "continuous tracking (no speed-line cheats)"
+    ],
+    "notes": "The virtual camera is a physical lens. If the move would make a viewer dizzy, it is too much."
+  },
+  "fx_stack": [
+    "3D layout pass",
+    "hand-painted texture overlay (removes clinical CG feel)",
+    "effect light pass (domain/energy gets its own lighting)",
+    "bloom"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Ones for the fastest hand-to-hand beats; twos hold the weight."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.65,
+      "size": 8
+    },
+    "color_balance": {
+      "lift": [
+        1.0,
+        1.0,
+        1.02
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.01
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 5.6
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 10,
+    "glow_amount": 0.4,
+    "glow_threshold": 170,
+    "saturation": 1.08,
+    "brightness": 1.0,
+    "contrast": 1.12,
+    "warm_lift": [
+      0,
+      0,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "High-contrast post-processing, graded ambient shadows, expressive bloom (fiheroe.com Inside MAPPA)",
+      "Hybrid 2D/3D pipeline, 3D in layouts, handheld virtual camera (same)",
+      "Light/shadow baked in 3D to inform cel painting (vanas.ca)"
+    ],
+    "inferred": [
+      "Exact grade numbers; grain amount; bloom threshold"
+    ],
+    "sources": [
+      "https://www.fiheroe.com/blogs/anime-drawing-all-things-animation/inside-mappa-the-studio-rewriting-the-rules-of-anime-production",
+      "https://www.vanas.ca/en/blog/inside-mappa-madhouse-animation"
+    ]
+  }
+}

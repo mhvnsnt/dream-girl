@@ -1,0 +1,135 @@
+{
+  "id": "toei",
+  "studio": "Toei (classic pipeline)",
+  "look": "The baseline: bright broadcast-stable grade, drawn effects, layout-is-match. Every other preset is a variation on this pipeline.",
+  "fits_shots": [
+    "Any cut \u2014 this is the default when no other preset is chosen",
+    "Long-running TV-style cuts",
+    "Cuts where the layout must carry the match"
+  ],
+  "do_not_use_for": [
+    "Nothing \u2014 but it is plain by design; reach for a studio preset when a cut needs a specific feeling"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.05,
+    "brightness": 1.01,
+    "contrast": 1.02,
+    "lift_rgb": [
+      2,
+      1,
+      0
+    ],
+    "temperature": "warm"
+  },
+  "glow": {
+    "type": "fog_glow",
+    "threshold": 210,
+    "radius": 6,
+    "amount": 0.1
+  },
+  "grain": {
+    "amount": 0.0,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Light is decided at layout and BG paint \u2014 the photography step adds almost no light of its own",
+    "shadow": "flat",
+    "shadow_color": "painted cel shadows; two-tone (base + shadow), no gradient"
+  },
+  "depth": {
+    "dof": "none",
+    "multiplane": "Rostrum/multiplane heritage: foreground out-of-focus planes and deep perspective where the layout calls for them"
+  },
+  "camera": {
+    "moves": [
+      "FIX",
+      "PAN",
+      "Follow",
+      "truck-in (T.U.)",
+      "truck-back (T.B.)"
+    ],
+    "notes": "The whole camera vocabulary comes from the rostrum stand. The timesheet drives the move."
+  },
+  "fx_stack": [
+    "drawn effects (speed lines, impact stars, drawn glow)",
+    "multiplane foreground pass where laid out"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "The 6-second timesheet is the sync document; cels served frame by frame."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.85,
+      "size": 6
+    },
+    "color_balance": {
+      "lift": [
+        1.02,
+        1.01,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": false,
+      "dispersion": 0.0
+    },
+    "defocus": {
+      "use_zbuffer": false,
+      "fstop": 8.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 6,
+    "glow_amount": 0.1,
+    "glow_threshold": 210,
+    "saturation": 1.05,
+    "brightness": 1.01,
+    "contrast": 1.02,
+    "warm_lift": [
+      2,
+      1,
+      0
+    ],
+    "grain_amount": 0.0
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "Cel-era stack: layout \u2192 key \u2192 douga \u2192 shiage \u2192 BG paint \u2192 satsuei (kanzenshuu.com Toei guide; somon.neocities.org)",
+      "Rostrum stand, T.U./T.B., multiplane + gondola photography, 45\u00b0 table lighting (Yamada memoir)",
+      "Layout is the match contract \u2014 BG painted from the layout, shot framed from the layout (kanzenshuu.com)"
+    ],
+    "inferred": [
+      "Grade/glow numbers \u2014 set for broadcast-stable brightness, not measured from a Toei frame"
+    ],
+    "sources": [
+      "https://www.kanzenshuu.com/animation-production/process/",
+      "https://somon.neocities.org/anime_guide/general_process",
+      "http://antifantasy2.blog01.linkclub.jp/index.php?blogid=1214&archive=2025-05-31"
+    ]
+  }
+}

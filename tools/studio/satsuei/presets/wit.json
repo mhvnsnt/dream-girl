@@ -1,0 +1,133 @@
+{
+  "id": "wit",
+  "studio": "Wit Studio",
+  "look": "The detail-spike composite: long-take 3D camera, 2D rough guides the build, makeup detail on FEW cuts only.",
+  "fits_shots": [
+    "Action cuts with 3D camera",
+    "The ONE detail-spike cut per sequence",
+    "Cuts where a character must feel organic inside a 3D space"
+  ],
+  "do_not_use_for": [
+    "Every cut \u2014 the makeup pass is FEW cuts only by definition; spreading it evenly is how every cut ends up V3"
+  ],
+  "stack_order": [
+    "BG",
+    "A-CHAR",
+    "B hair/face",
+    "C second character",
+    "FG",
+    "FX",
+    "camera moves",
+    "glow",
+    "grade",
+    "grain"
+  ],
+  "grade": {
+    "saturation": 1.05,
+    "brightness": 1.0,
+    "contrast": 1.08,
+    "lift_rgb": [
+      0,
+      0,
+      0
+    ],
+    "temperature": "neutral"
+  },
+  "glow": {
+    "type": "fog_glow",
+    "threshold": 190,
+    "radius": 8,
+    "amount": 0.2
+  },
+  "grain": {
+    "amount": 0.02,
+    "size": "fine"
+  },
+  "light": {
+    "direction_rule": "Light follows the 3D environment the characters move through; the 2D rough drawing defines the light before the 3D is built",
+    "shadow": "soft",
+    "shadow_color": "directional, dramatic; follows the environment"
+  },
+  "depth": {
+    "dof": "light",
+    "multiplane": "3D camera + 3D backgrounds the 2D characters interact with; 2D rough keys guide the 3D animators"
+  },
+  "camera": {
+    "moves": [
+      "long-take action with complicated rotational camera",
+      "high-speed tracking",
+      "3D manoeuvre-style moves"
+    ],
+    "notes": "Long takes are the house move. The 2D rough is drawn FIRST and guides the 3D."
+  },
+  "fx_stack": [
+    "makeup / detail pass (FEW cuts only \u2014 flag the cut, do not blanket it)",
+    "3D environment interaction pass"
+  ],
+  "frame_rate": {
+    "default": "twos",
+    "notes": "Ones for the fastest rotational beats."
+  },
+  "blender_nodes": {
+    "glare": {
+      "glare_type": "FOG_GLOW",
+      "threshold": 0.75,
+      "size": 7
+    },
+    "color_balance": {
+      "lift": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.03,
+        1.03,
+        1.03
+      ]
+    },
+    "lens_distortion": {
+      "use_jitter": true,
+      "dispersion": 0.01
+    },
+    "defocus": {
+      "use_zbuffer": true,
+      "fstop": 4.0
+    }
+  },
+  "pil_chain": {
+    "glow_radius": 8,
+    "glow_amount": 0.2,
+    "glow_threshold": 190,
+    "saturation": 1.05,
+    "brightness": 1.0,
+    "contrast": 1.08,
+    "warm_lift": [
+      0,
+      0,
+      0
+    ],
+    "grain_amount": 0.02
+  },
+  "status": "starting point \u2014 tune per shot at sensatsu. Numbers are INFERRED from the studio's documented look, calibrated to the v2 PIL chain (see SATSUEI-STUDY.md).",
+  "provenance": {
+    "proven": [
+      "Makeup animation: digital detail added AT in-betweening, few cuts only (Sakuga Blog AoT S2 Production Notes 1-2)",
+      "'Special Effects for Living Beings', Chie Yamazaki (same)",
+      "3D camera/backgrounds guided by 2D rough keys (ANN Behind the Action Animation, 2018)",
+      "Long-take complicated camera work (NamuWiki WIT STUDIO)"
+    ],
+    "inferred": [
+      "Grade/glow numbers; grain amount"
+    ],
+    "sources": [
+      "https://blog.sakugabooru.com/2017/04/13/attack-on-titan-season-2-production-notes-1-2/",
+      "https://www.animenewsnetwork.com/interest/2018-03-06/behind-the-action-animation-of-kabaneri-of-the-iron-fortress-and-attack-on-titan/.128546"
+    ]
+  }
+}
