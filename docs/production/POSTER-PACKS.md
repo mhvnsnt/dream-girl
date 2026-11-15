@@ -102,6 +102,74 @@ is baked into that reference, so the annotations were painted out by hand
 (V3 finish). Tammy jobs used `"nsfw": true` routing — SFW Horde workers return
 a CENSORED placeholder for this prompt; the content is fully clothed.
 
+## AI Poster Pack V2 — V3 level (AI generated, finished)
+
+- **Style:** AI generated — the Dream Girl cast (Tammy, Quezada, Janae,
+  Valerie), the show logo, universe motifs and two scene plates, all in the
+  universe language (diary-pink `#FA00A7`, B&W manga, dark guardian rooms).
+  AI base, own-eyes gated, text checked. **Pack number V2, quality level
+  V3** (finished AI — the cast posters are V3; no V4 claim, the owner's V4
+  call applied to Pack V1 only).
+- **Count:** 30 posters, 600×850 PNG (`v3_*.png`).
+- **Contents:** Tammy ×10 (portrait, diary-pink, sunrise, mirror, rain,
+  tablet, moon, library, plush, stars), Quezada ×3 (portrait, mirror room,
+  stage), Janae ×3 (portrait, buckles, gold), Valerie ×3 (portrait, moon,
+  stage), logo ×2 (bunny, lockup), motifs ×7 (moon-stars, star-buddy,
+  diary-book, boombox, sakura, night-town, mirror-oval), scenes ×2
+  (diary-open, mirror-room).
+- **Route:** AI Horde (free, crowdsourced; WAI-NSFW-illustrious-SDXL for
+  Quezada/logos/motifs/scenes, Nova Anime XL for Tammy/Janae/Valerie),
+  per-poster route recorded in the pack manifest (`PACK-V2.md` in the pack
+  directory).
+- **Status:** COMPLETE + own-eyes gated 2026-11-14 (lane
+  `_ai-posters-v2-20261114`, branch `posters/ai-pack-v2`). 22x V2 (clean AI
+  base), 8x V3 (AI base + hand finish — garbled AI text painted out, tee
+  graphics fixed, eye prints drawn, Quezada mirror/stage built as
+  figure + background composites). No garbled text, no duplicates, no
+  copies of existing posters. Contact sheet: `work/contact-sheet-v3.jpg`
+  in the lane workdir.
+- **Tier:** V3 (finished AI). Per-poster production-phase tiers (V2 base /
+  V3 finish) are recorded honestly in the manifest below.
+
+## Pack manifest (AI Poster Pack V2 — gated 2026-11-14)
+
+| File | Subject | Route | Tier / weakest phase |
+|---|---|---|---|
+| v3_tammy-portrait.png | Tammy — portrait | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-diary-pink.png | Tammy — diary at her desk | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-sunrise.png | Tammy — sunrise | Horde / Nova Anime XL | V3 / finish — garbled bottom-edge text painted out |
+| v3_tammy-mirror.png | Tammy — vanity mirror | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-rain.png | Tammy — rainy window | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-tablet.png | Tammy — tablet | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-moon.png | Tammy — balcony moon | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-library.png | Tammy — library | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-plush.png | Tammy — bed + plushie | Horde / Nova Anime XL | V2 / image |
+| v3_tammy-stars.png | Tammy — rooftop stars | Horde / Nova Anime XL | V2 / image |
+| v3_quezada-portrait.png | Quezada — portrait | Horde / WAI | V3 / finish — garbled tee letters inpainted out |
+| v3_quezada-mirror.png | Quezada — mirror room | Horde / WAI | V3 / finish — figure + background composite, eye print drawn |
+| v3_quezada-stage.png | Quezada — stage | Horde / WAI | V3 / finish — figure + background composite, eye print drawn |
+| v3_janae-portrait.png | Janae — portrait | Horde / Nova Anime XL | V2 / image |
+| v3_janae-buckles.png | Janae — buckles | Horde / Nova Anime XL | V2 / image |
+| v3_janae-gold.png | Janae — gold buckle | Horde / Nova Anime XL | V2 / image |
+| v3_valerie-portrait.png | Valerie — portrait | Horde / Nova Anime XL | V2 / image — accepted from a <30KB-rejected file |
+| v3_valerie-moon.png | Valerie — moon | Horde / Nova Anime XL | V2 / image — accepted from a <30KB-rejected file |
+| v3_valerie-stage.png | Valerie — stage | Horde / Nova Anime XL | V2 / image — accepted from a <30KB-rejected file |
+| v3_logo-bunny.png | Logo — bunny mark | Horde / WAI | V2 / image — accepted from a <30KB-rejected file |
+| v3_logo-lockup.png | Logo — lockup | Horde / WAI | V2 / image |
+| v3_motif-moon-stars.png | Motif — moon + stars + diary | Horde / WAI | V3 / finish — garbled title + side text inpainted out |
+| v3_motif-star-buddy.png | Motif — star buddy | Horde / WAI | V3 / finish — accepted from a <30KB-rejected file, face painted on the star |
+| v3_motif-diary-book.png | Motif — diary book | Horde / WAI | V2 / image |
+| v3_motif-boombox.png | Motif — boombox | Horde / WAI | V2 / image |
+| v3_motif-sakura.png | Motif — sakura | Horde / WAI | V2 / image |
+| v3_motif-night-town.png | Motif — night town | Horde / WAI | V2 / image — accepted from a <30KB-rejected file |
+| v3_motif-mirror-oval.png | Motif — mirror oval | Horde / WAI | V3 / finish — garbled bottom-strip text painted out |
+| v3_scene-diary-open.png | Scene — diary open | Horde / WAI | V3 / finish — garbled title inpainted out |
+| v3_scene-mirror-room.png | Scene — mirror room | Horde / WAI | V2 / image |
+
+Notes: `v3_janae-gold`'s buckle design is a spiral, not a cartoon face.
+`v3_motif-diary-book`'s girl is not a cast member (the model added her).
+`v3_scene-mirror-room`'s glowing opening is a window, not a mirror.
+
 ## How packs swap on the wall
 
 The room's poster loop (`tools/bg/sets.py`) assigns one poster per wall slot,
