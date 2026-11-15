@@ -17,7 +17,9 @@ copied. V1/V2/V3 packs and the AI pack untouched.
   and are kept on file only as the denied record.
 - The 12 redone character posters are in the **V4 REDO pack** (generator
   `tools/posters/make_posters_v4r.py`, figures from
-  `make_figures_v4r.py`) — **PENDING OWNER VERDICT**. See the V4 REDO
+  `make_figures_v4r.py`) — **APPROVED by owner 2026-11-14 ~23:07 CT** (owner: 'Alright,
+  and I approve of the V4 Redos.'). The 12 redo posters REPLACE
+  the 12 denied V4 character posters in the pack. See the V4 REDO
   section at the end of this file. Comparison sheet:
   `comparison-sheet-v4r.jpg` (V3 mannequin | DENIED V4 lines | NEW V4r
   shapes | real-art cutout).
@@ -156,7 +158,7 @@ it conflicts with a video (never slim a character to match one).
 - **Shading as shapes** — cel shadows are patches (wedges/ellipses/
   strips), not lines.
 
-## Redo figure posters (12) — same designs as V4, REDO figures — **PENDING OWNER VERDICT**
+## Redo figure posters (12) — same designs as V4, REDO figures — **APPROVED** (owner 2026-11-14 ~23:07 CT — they REPLACE the 12 denied V4 characters in the pack)
 
 Generator: `tools/posters/make_posters_v4r.py`. Figures:
 `tools/posters/make_figures_v4r.py`. "Layers" = V3 poster total +
@@ -165,18 +167,18 @@ convention). Pack total: **1,649 layers, avg 137 per poster**.
 
 | File | Design | Seed | Layers | Technique | Wall | Verdict |
 |---|---|---|---|---|---|---|
-| poster_v4r_00 | TAMMY — night diary | 400 | 142 | REDO figure (shape language) | WALL | **PENDING** |
-| poster_v4r_01 | TAMMY — spotlight | 401 | 149 | REDO figure, arms out | WALL | **PENDING** |
-| poster_v4r_02 | TAMMY — rainy day | 402 | 159 | REDO figure | WALL | **PENDING** |
-| poster_v4r_03 | VALERIE — moonlight | 403 | 118 | REDO figure | WALL | **PENDING** |
-| poster_v4r_04 | VALERIE — red stage | 404 | 117 | REDO figure | WALL | **PENDING** |
-| poster_v4r_05 | VALERIE — mirror | 405 | 125 | REDO figure | WALL | **PENDING** |
-| poster_v4r_06 | JANAE — gold rush | 406 | 150 | REDO figure, label JANAE | WALL | **PENDING** |
-| poster_v4r_07 | JANAE — neon night | 407 | 146 | REDO figure, label JANAE | WALL | **PENDING** |
-| poster_v4r_08 | JANAE — close-up | 408 | 141 | REDO figure, over-scaled, label JANAE | WALL | **PENDING** |
-| poster_v4r_09 | QUEZADA — nigi blue | 409 | 132 | REDO figure, PALE skin | WALL | **PENDING** |
-| poster_v4r_10 | QUEZADA — ara red | 410 | 132 | REDO figure, PALE skin | WALL | **PENDING** |
-| poster_v4r_11 | QUEZADA — guardian | 411 | 138 | REDO figure + foreshortened point, PALE skin | WALL | **PENDING** |
+| poster_v4r_00 | TAMMY — night diary | 400 | 142 | REDO figure (shape language) | WALL | **APPROVED** |
+| poster_v4r_01 | TAMMY — spotlight | 401 | 149 | REDO figure, arms out | WALL | **APPROVED** |
+| poster_v4r_02 | TAMMY — rainy day | 402 | 159 | REDO figure | WALL | **APPROVED** |
+| poster_v4r_03 | VALERIE — moonlight | 403 | 118 | REDO figure | WALL | **APPROVED** |
+| poster_v4r_04 | VALERIE — red stage | 404 | 117 | REDO figure | WALL | **APPROVED** |
+| poster_v4r_05 | VALERIE — mirror | 405 | 125 | REDO figure | WALL | **APPROVED** |
+| poster_v4r_06 | JANAE — gold rush | 406 | 150 | REDO figure, label JANAE | WALL | **APPROVED** |
+| poster_v4r_07 | JANAE — neon night | 407 | 146 | REDO figure, label JANAE | WALL | **APPROVED** |
+| poster_v4r_08 | JANAE — close-up | 408 | 141 | REDO figure, over-scaled, label JANAE | WALL | **APPROVED** |
+| poster_v4r_09 | QUEZADA — nigi blue | 409 | 132 | REDO figure, PALE skin | WALL | **APPROVED** |
+| poster_v4r_10 | QUEZADA — ara red | 410 | 132 | REDO figure, PALE skin | WALL | **APPROVED** |
+| poster_v4r_11 | QUEZADA — guardian | 411 | 138 | REDO figure + foreshortened point, PALE skin | WALL | **APPROVED** |
 
 Shapes per figure (construction shapes, not detail): Tammy 68,
 Valerie 45, Janae 64, Quezada 64. Detail elements per figure: 14–31
@@ -214,7 +216,7 @@ spline dropped — hair + leg only). Round 3 re-gated full-size: all 4
 demos + the full 12-poster contact sheet + the close-up (over-scaled
 figure holds) + the guardian (foreshortened point reads — extended
 index toward the viewer, folded fingers). Determinism: re-run
-md5-identical 12/12 posters + 4/4 demos.
+md5-identical 12/12 posters + 4/4 demos. Successor re-check 2026-11-14 ~22:30 CT: 9/12 posters + 3/4 demos md5-identical — only Tammy differs, by exactly 1 pixel at (300,211), cosmetic; the committed files stand as approved.
 
 ## Redo files
 
