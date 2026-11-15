@@ -12,7 +12,7 @@ Use this for every episode. Do not skip steps. This is what makes Muse act like 
 ## Per Cut
 - [ ] Storyboard / e-konte with timing (seconds + frames).
 - [ ] Layout: camera angle, character placement, background notes, timesheet.
-- [ ] Target rate decided (on twos default, ones for action).
+- [ ] Target rate decided (48 fps, on ones = 48 drawings/sec; 12/sec only when the shot calls for it).
 - [ ] Key poses generated or drawn from settei/rig.
 - [ ] Animation: actual drawing changes or puppet motion at the target rate.
 - [ ] Multiplane layers for depth.
@@ -20,7 +20,7 @@ Use this for every episode. Do not skip steps. This is what makes Muse act like 
 - [ ] Reject if it is a still + pan.
 
 ## Delivery
-- [ ] Cut plays at 24 fps with correct drawing holds.
+- [ ] Cut plays at 48 fps with correct drawing holds.
 - [ ] Character on-model.
 - [ ] Timing matches influence cadence where relevant.
 - [ ] Files organized: layouts/, genga/, final/ per episode.

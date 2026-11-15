@@ -5,12 +5,20 @@ Owner mandate 2026-11-10: This must be a **real anime**, not a Microsoft Word sl
 Research compiled from sakuga sources, studio pipelines (Shirobako-style, RETAS, modern digital), and influence shows (DBZ, Naruto, Sailor Moon, Yu Yu Hakusho, JoJo, MHA).
 
 ## Timing / Drawings Per Second (the core of the anime look)
-- Playback is 24 fps.
-- **On twos** (12 unique drawings/second) is the anime standard. Slight choppiness is part of the visual language.
-- **On threes** (8 drawings/second) for snappier or slower motion.
-- **On ones** (24 drawings/second) for high-speed action (Naruto run, impacts, JoJo poses, DBZ beams).
-- Framerate modulation is common: switch between ones/twos/threes inside a cut.
-- Timesheets (144 frames = 6 seconds) track every drawing hold. Keyframes (genga) + in-betweens (douga).
+- Playback is 48 fps.
+- **On ones (48 unique drawings/second) is the target.** Every frame
+  a new drawing. That is the bar for this show — the smooth, full-motion
+  look, not the cheap TV standard.
+- **On twos at 48 fps (24 drawings/second)** for normal dialogue and
+  everyday movement.
+- **On fours at 48 fps (12 drawings/second) is the floor, not the
+  rule** — only when a shot calls for it: a hold, a slow drift, a
+  quiet beat. 12 a second is never the default and never the standard.
+- Framerate modulation is common: switch between ones/twos/fours
+  inside a cut, but the cut never drops to the floor unless the shot
+  itself asks for it.
+- Timesheets (288 frames = 6 seconds at 48 fps) track every drawing
+  hold. Keyframes (genga) + in-betweens (douga).
 - Banned: single still held 3+ seconds with only Ken Burns pan/zoom/lighting. That is the named failure mode.
 
 ## Pipeline Stages (nothing missing)
@@ -44,7 +52,9 @@ Research compiled from sakuga sources, studio pipelines (Shirobako-style, RETAS,
 - Existing: cape-jones VFX, Mochiichao pipeline, Gumball cutout reference.
 
 ## Muse / Production Rules
-- Every cut must have actual drawing changes at anime rates (twos minimum for most motion).
+- Every cut must have actual drawing changes at the full rate (48
+  drawings per second on ones for hero motion; 12 per second only
+  when the shot calls for it).
 - Storyboards and key art feed into layouts with timesheets.
 - Backgrounds are multi-layer for parallax.
 - No slideshow outputs accepted.

@@ -5,7 +5,7 @@ These rules are law for Dream Girl and every other show that uses this system. M
 ## Hard Bans (slideshow failure mode)
 - Never deliver a still image held for more than 1–2 seconds with only camera pan/zoom, lighting, or effects.
 - Never deliver "slideshow with music."
-- Every cut must have actual drawing changes at anime rates (minimum on twos = 12 unique drawings/second for most motion).
+- Every cut must have actual drawing changes at the full rate (48 drawings per second on ones for hero motion; 12 per second only when the shot calls for it).
 - Character rigs must be proper cutout puppets (separate pieces on bones), not a single flat image that just moves.
 
 ## Required Outputs Per Episode Cut
