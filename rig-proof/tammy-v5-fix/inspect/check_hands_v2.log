@@ -1,0 +1,16 @@
+00:06.565  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix_v2.blend"
+[CHECK] blend: /home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix_v2.blend
+[CHECK] z=0.70 full-band x w=0.511 n=44
+[CHECK] z=0.75 full-band x w=0.022 n=27
+[CHECK] z=0.80 full-band x w=1.270 n=2440
+[CHECK] z=0.85 full-band x w=1.113 n=810
+[CHECK] z=0.90 full-band x w=1.027 n=177
+[CHECK] z=0.95 full-band x w=0.996 n=168
+[CHECK] z=1.00 full-band x w=0.924 n=206
+[CHECK] BODY waist torso-only z0.88-0.98: n=0 EMPTY
+[CHECK] hand-region dominant groups: {'Right': 1713, 'Left': 1699}
+[CHECK] hand-region verts=3412 hand-weight sum: min=0.00 mean=0.99 max=2.00 frac>0.5=0.94
+[CHECK] DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

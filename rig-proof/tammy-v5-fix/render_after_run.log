@@ -1,0 +1,19 @@
+00:05.128  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix_v3.blend"
+/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/render_after.py:25: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/render_after.py:33: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+01:23.850  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/after_front.png'
+STILL after_front: OK 537169B
+01:59.803  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/after_34.png'
+STILL after_34: OK 534512B
+02:32.687  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/after_face_front.png'
+STILL after_face_front: OK 561671B
+03:07.012  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/after_face_34.png'
+STILL after_face_34: OK 542982B
+03:47.642  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/after_hand_R.png'
+STILL after_hand_R: OK 582846B
+AFTER STILLS DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

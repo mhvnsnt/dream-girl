@@ -1,0 +1,28 @@
+00:14.082  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend"
+[RESHAPE] TAMMY_body matrix_world translation=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0)
+[RESHAPE] TAMMY_body vertex groups: ['DG_normal_from_proxy', 'DG_outline_width', 'Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R']... total 118
+[RESHAPE] TAMMY_dress matrix_world translation=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0)
+[RESHAPE] TAMMY_dress vertex groups: ['Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R']... total 116
+[RESHAPE] arms/shoulders/neck: chain radial-scaled 2042 verts on TAMMY_body
+[RESHAPE] trapezius narrowed 166 verts on TAMMY_body
+[RESHAPE] shoulder lift applied to 170 verts on TAMMY_body
+[RESHAPE] torso: z-band shaped 11845 verts on TAMMY_body
+[RESHAPE] nose widened/rounded 0 verts on TAMMY_body
+[RESHAPE] jaw/chin softened 109 verts on TAMMY_body
+[RESHAPE] dress sleeves/shoulders/neck: chain radial-scaled 1184 verts on TAMMY_dress
+[RESHAPE] shoulder lift applied to 0 verts on TAMMY_dress
+[RESHAPE] dress torso: z-band shaped 4170 verts on TAMMY_dress
+[RESHAPE] MEASURE BODY bust z1.02-1.12: x w=0.924 y d=0.414 n=438
+[RESHAPE] MEASURE BODY waist z0.88-0.98: x w=1.048 y d=0.359 n=480
+[RESHAPE] MEASURE BODY hip z0.70-0.82: x w=1.270 y d=0.517 n=982
+[RESHAPE] MEASURE BODY shoulder z1.26-1.32: x w=0.503 y d=0.315 n=173
+[RESHAPE] MEASURE DRESS bust z1.02-1.12: x w=0.950 y d=0.418 n=728
+[RESHAPE] MEASURE DRESS waist z0.88-0.98: x w=1.028 y d=0.382 n=821
+[RESHAPE] MEASURE DRESS hip z0.70-0.82: x w=0.606 y d=0.393 n=576
+[RESHAPE] MEASURE DRESS shoulder z1.26-1.32: x w=0.500 y d=0.169 n=53
+Info: Saved as "tammy_v5_fix_v1.blend"
+[RESHAPE] SAVED /home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix_v1.blend
+[RESHAPE] DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

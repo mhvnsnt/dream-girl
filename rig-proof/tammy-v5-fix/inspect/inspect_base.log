@@ -1,0 +1,764 @@
+00:09.871  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend"
+[INSPECT] BLEND: /home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend
+[INSPECT] OBJECTS:
+[INSPECT]   REF_BK_full type=MESH parent=None hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_foot_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_foot_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_full type=MESH parent=None hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_hair_back type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_hair_front type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_hand_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_hand_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_head type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_lowerarm_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_lowerarm_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_neck type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_pelvis type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_shin_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_shin_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_thigh_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_thigh_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_torso type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_upperarm_L type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_FR_upperarm_R type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   REF_SD_full type=MESH parent=None hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   TAMMY_body type=MESH parent=TAMMY_rig hide_render=False verts=11845 polys=11862 shape_keys=2
+[INSPECT]   TAMMY_body_bare_regions__ADULT type=MESH parent=TAMMY_rig hide_render=False verts=901 polys=830 shape_keys=2
+[INSPECT]   TAMMY_censor_lightbar_chest type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   TAMMY_censor_lightbar_groin type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   TAMMY_censor_lightbar_rear type=MESH parent=TAMMY_rig hide_render=True verts=4 polys=1 shape_keys=0
+[INSPECT]   TAMMY_censor_shroud_chest type=MESH parent=TAMMY_rig hide_render=True verts=77 polys=60 shape_keys=0
+[INSPECT]   TAMMY_censor_shroud_full_regions type=MESH parent=TAMMY_rig hide_render=True verts=901 polys=830 shape_keys=2
+[INSPECT]   TAMMY_censor_shroud_groin type=MESH parent=TAMMY_rig hide_render=True verts=77 polys=60 shape_keys=0
+[INSPECT]   TAMMY_censor_shroud_rear type=MESH parent=TAMMY_rig hide_render=True verts=77 polys=60 shape_keys=0
+[INSPECT]   TAMMY_censor_steam_chest type=MESH parent=TAMMY_rig hide_render=True verts=12 polys=3 shape_keys=0
+[INSPECT]   TAMMY_censor_steam_groin type=MESH parent=TAMMY_rig hide_render=True verts=12 polys=3 shape_keys=0
+[INSPECT]   TAMMY_censor_steam_rear type=MESH parent=TAMMY_rig hide_render=True verts=12 polys=3 shape_keys=0
+[INSPECT]   TAMMY_chest_cross_tattoos type=MESH parent=TAMMY_rig hide_render=False verts=16 polys=4 shape_keys=0
+[INSPECT]   TAMMY_choker_heart type=MESH parent=TAMMY_rig hide_render=False verts=41 polys=40 shape_keys=0
+[INSPECT]   TAMMY_chokers_black type=MESH parent=TAMMY_rig hide_render=False verts=368 polys=351 shape_keys=0
+[INSPECT]   TAMMY_chokers_metal type=MESH parent=TAMMY_rig hide_render=False verts=10244 polys=10222 shape_keys=0
+[INSPECT]   TAMMY_collider_body type=MESH parent=TAMMY_rig hide_render=True verts=12604 polys=12692 shape_keys=0
+[INSPECT]   TAMMY_dress type=MESH parent=TAMMY_rig hide_render=False verts=4170 polys=4058 shape_keys=0
+[INSPECT]   TAMMY_earrings_V4_right type=MESH parent=TAMMY_rig hide_render=False verts=40 polys=52 shape_keys=0
+[INSPECT]   TAMMY_hair type=MESH parent=TAMMY_rig hide_render=False verts=14515 polys=14440 shape_keys=2
+[INSPECT]   TAMMY_hair_normal_proxy type=MESH parent=TAMMY_rig hide_render=False verts=1490 polys=1536 shape_keys=0
+[INSPECT]   TAMMY_head_normal_proxy type=MESH parent=TAMMY_rig hide_render=False verts=1490 polys=1536 shape_keys=0
+[INSPECT]   TAMMY_nails_coffin type=MESH parent=TAMMY_rig hide_render=False verts=800 polys=760 shape_keys=0
+[INSPECT]   TAMMY_rig type=ARMATURE parent=None hide_render=False bones=399
+[INSPECT]   TAMMY_rings_silver type=MESH parent=TAMMY_rig hide_render=False verts=576 polys=576 shape_keys=0
+[INSPECT]   TAMMY_wind type=EMPTY parent=None hide_render=False 
+[INSPECT]   v4_fill type=LIGHT parent=None hide_render=False 
+[INSPECT]   v4_key type=LIGHT parent=None hide_render=False 
+[INSPECT]   v4_rim type=LIGHT parent=None hide_render=False 
+[INSPECT]   WGT_box type=MESH parent=None hide_render=False verts=4 polys=0 shape_keys=0
+[INSPECT]   WGT_circle type=MESH parent=None hide_render=False verts=32 polys=0 shape_keys=0
+[INSPECT]   WGT_master type=MESH parent=None hide_render=False verts=48 polys=0 shape_keys=0
+[INSPECT] ARMATURE BONES:
+[INSPECT]   CTRL_master head=(0.0, 0.0, 0.0) tail=(0.0, 0.35, 0.0) len=0.350 parent=None
+[INSPECT]   root head=(0.0, 0.1, 0.786) tail=(0.0, -0.042, 0.779) len=0.142 parent=CTRL_master
+[INSPECT]   pelvis.L head=(0.0, -0.042, 0.779) tail=(0.127, -0.038, 0.764) len=0.128 parent=root
+[INSPECT]   upperleg01.L head=(0.127, -0.038, 0.764) tail=(0.099, -0.058, 0.693) len=0.079 parent=pelvis.L
+[INSPECT]   upperleg02.L head=(0.099, -0.058, 0.693) tail=(0.12, -0.052, 0.43) len=0.264 parent=upperleg01.L
+[INSPECT]   lowerleg01.L head=(0.12, -0.052, 0.43) tail=(0.139, -0.05, 0.24) len=0.191 parent=upperleg02.L
+[INSPECT]   lowerleg02.L head=(0.139, -0.05, 0.24) tail=(0.135, -0.046, 0.069) len=0.171 parent=lowerleg01.L
+[INSPECT]   foot.L head=(0.135, -0.046, 0.069) tail=(0.137, -0.124, 0.042) len=0.082 parent=lowerleg02.L
+[INSPECT]   toe1-1.L head=(0.117, -0.209, 0.026) tail=(0.119, -0.238, 0.021) len=0.029 parent=foot.L
+[INSPECT]   toe1-2.L head=(0.119, -0.238, 0.021) tail=(0.122, -0.271, 0.016) len=0.033 parent=toe1-1.L
+[INSPECT]   toe2-1.L head=(0.135, -0.209, 0.024) tail=(0.136, -0.233, 0.021) len=0.025 parent=foot.L
+[INSPECT]   toe2-2.L head=(0.136, -0.233, 0.021) tail=(0.137, -0.248, 0.018) len=0.015 parent=toe2-1.L
+[INSPECT]   toe2-3.L head=(0.137, -0.248, 0.018) tail=(0.137, -0.269, 0.012) len=0.022 parent=toe2-2.L
+[INSPECT]   toe3-1.L head=(0.146, -0.206, 0.024) tail=(0.149, -0.227, 0.021) len=0.021 parent=foot.L
+[INSPECT]   toe3-2.L head=(0.149, -0.227, 0.021) tail=(0.149, -0.242, 0.017) len=0.015 parent=toe3-1.L
+[INSPECT]   toe3-3.L head=(0.149, -0.242, 0.017) tail=(0.149, -0.258, 0.013) len=0.017 parent=toe3-2.L
+[INSPECT]   toe4-1.L head=(0.158, -0.198, 0.024) tail=(0.161, -0.216, 0.02) len=0.019 parent=foot.L
+[INSPECT]   toe4-2.L head=(0.161, -0.216, 0.02) tail=(0.161, -0.23, 0.019) len=0.014 parent=toe4-1.L
+[INSPECT]   toe4-3.L head=(0.161, -0.23, 0.019) tail=(0.162, -0.241, 0.013) len=0.012 parent=toe4-2.L
+[INSPECT]   toe5-1.L head=(0.169, -0.186, 0.024) tail=(0.17, -0.196, 0.022) len=0.011 parent=foot.L
+[INSPECT]   toe5-2.L head=(0.17, -0.196, 0.022) tail=(0.169, -0.206, 0.018) len=0.010 parent=toe5-1.L
+[INSPECT]   toe5-3.L head=(0.169, -0.206, 0.018) tail=(0.17, -0.22, 0.014) len=0.014 parent=toe5-2.L
+[INSPECT]   pelvis.R head=(0.0, -0.042, 0.779) tail=(-0.127, -0.038, 0.764) len=0.128 parent=root
+[INSPECT]   upperleg01.R head=(-0.127, -0.038, 0.764) tail=(-0.099, -0.058, 0.693) len=0.079 parent=pelvis.R
+[INSPECT]   upperleg02.R head=(-0.099, -0.058, 0.693) tail=(-0.12, -0.052, 0.43) len=0.264 parent=upperleg01.R
+[INSPECT]   lowerleg01.R head=(-0.12, -0.052, 0.43) tail=(-0.139, -0.05, 0.24) len=0.191 parent=upperleg02.R
+[INSPECT]   lowerleg02.R head=(-0.139, -0.05, 0.24) tail=(-0.135, -0.046, 0.069) len=0.171 parent=lowerleg01.R
+[INSPECT]   foot.R head=(-0.135, -0.046, 0.069) tail=(-0.137, -0.124, 0.042) len=0.082 parent=lowerleg02.R
+[INSPECT]   toe1-1.R head=(-0.117, -0.209, 0.026) tail=(-0.119, -0.238, 0.021) len=0.029 parent=foot.R
+[INSPECT]   toe1-2.R head=(-0.119, -0.238, 0.021) tail=(-0.122, -0.271, 0.016) len=0.033 parent=toe1-1.R
+[INSPECT]   toe2-1.R head=(-0.135, -0.209, 0.024) tail=(-0.136, -0.233, 0.021) len=0.025 parent=foot.R
+[INSPECT]   toe2-2.R head=(-0.136, -0.233, 0.021) tail=(-0.137, -0.248, 0.018) len=0.015 parent=toe2-1.R
+[INSPECT]   toe2-3.R head=(-0.137, -0.248, 0.018) tail=(-0.137, -0.269, 0.012) len=0.022 parent=toe2-2.R
+[INSPECT]   toe3-1.R head=(-0.146, -0.206, 0.024) tail=(-0.149, -0.227, 0.021) len=0.021 parent=foot.R
+[INSPECT]   toe3-2.R head=(-0.149, -0.227, 0.021) tail=(-0.149, -0.242, 0.017) len=0.015 parent=toe3-1.R
+[INSPECT]   toe3-3.R head=(-0.149, -0.242, 0.017) tail=(-0.149, -0.258, 0.013) len=0.017 parent=toe3-2.R
+[INSPECT]   toe4-1.R head=(-0.158, -0.198, 0.024) tail=(-0.161, -0.216, 0.02) len=0.019 parent=foot.R
+[INSPECT]   toe4-2.R head=(-0.161, -0.216, 0.02) tail=(-0.161, -0.23, 0.019) len=0.014 parent=toe4-1.R
+[INSPECT]   toe4-3.R head=(-0.161, -0.23, 0.019) tail=(-0.162, -0.241, 0.013) len=0.012 parent=toe4-2.R
+[INSPECT]   toe5-1.R head=(-0.169, -0.186, 0.024) tail=(-0.17, -0.196, 0.022) len=0.011 parent=foot.R
+[INSPECT]   toe5-2.R head=(-0.17, -0.196, 0.022) tail=(-0.169, -0.206, 0.018) len=0.010 parent=toe5-1.R
+[INSPECT]   toe5-3.R head=(-0.169, -0.206, 0.018) tail=(-0.17, -0.22, 0.014) len=0.014 parent=toe5-2.R
+[INSPECT]   spine05 head=(0.0, -0.042, 0.779) tail=(0.0, 0.016, 0.858) len=0.098 parent=root
+[INSPECT]   spine04 head=(0.0, 0.016, 0.858) tail=(0.0, -0.012, 0.93) len=0.077 parent=spine05
+[INSPECT]   spine03 head=(0.0, -0.012, 0.93) tail=(0.0, 0.032, 1.031) len=0.111 parent=spine04
+[INSPECT]   spine02 head=(0.0, 0.032, 1.031) tail=(0.0, -0.028, 1.2) len=0.180 parent=spine03
+[INSPECT]   breast.L head=(0.0, -0.028, 1.2) tail=(0.151, -0.262, 1.105) len=0.294 parent=spine02
+[INSPECT]   breast.R head=(0.0, -0.028, 1.2) tail=(-0.151, -0.262, 1.105) len=0.294 parent=spine02
+[INSPECT]   spine01 head=(0.0, -0.028, 1.2) tail=(0.0, -0.016, 1.342) len=0.142 parent=spine02
+[INSPECT]   clavicle.L head=(0.02, -0.015, 1.283) tail=(0.079, -0.016, 1.3) len=0.061 parent=spine01
+[INSPECT]   shoulder01.L head=(0.079, -0.016, 1.3) tail=(0.131, -0.014, 1.271) len=0.059 parent=clavicle.L
+[INSPECT]   upperarm01.L head=(0.089, -0.048, 1.206) tail=(0.228, -0.036, 1.178) len=0.142 parent=shoulder01.L
+[INSPECT]   upperarm02.L head=(0.228, -0.036, 1.178) tail=(0.392, 0.014, 1.016) len=0.236 parent=upperarm01.L
+[INSPECT]   lowerarm01.L head=(0.392, 0.014, 1.016) tail=(0.449, -0.145, 0.961) len=0.178 parent=upperarm02.L
+[INSPECT]   lowerarm02.L head=(0.449, -0.145, 0.961) tail=(0.514, -0.247, 0.907) len=0.132 parent=lowerarm01.L
+[INSPECT]   wrist.L head=(0.514, -0.247, 0.907) tail=(0.526, -0.284, 0.886) len=0.044 parent=lowerarm02.L
+[INSPECT]   finger1-1.L head=(0.515, -0.291, 0.898) tail=(0.499, -0.313, 0.891) len=0.028 parent=wrist.L
+[INSPECT]   finger1-2.L head=(0.499, -0.313, 0.891) tail=(0.489, -0.345, 0.878) len=0.036 parent=finger1-1.L
+[INSPECT]   finger1-3.L head=(0.489, -0.345, 0.878) tail=(0.482, -0.363, 0.859) len=0.028 parent=finger1-2.L
+[INSPECT]   metacarpal1.L head=(0.523, -0.274, 0.891) tail=(0.534, -0.341, 0.86) len=0.074 parent=wrist.L
+[INSPECT]   finger2-1.L head=(0.534, -0.341, 0.86) tail=(0.538, -0.359, 0.845) len=0.023 parent=metacarpal1.L
+[INSPECT]   finger2-2.L head=(0.538, -0.359, 0.845) tail=(0.539, -0.373, 0.831) len=0.021 parent=finger2-1.L
+[INSPECT]   finger2-3.L head=(0.539, -0.373, 0.831) tail=(0.537, -0.391, 0.813) len=0.025 parent=finger2-2.L
+[INSPECT]   metacarpal2.L head=(0.523, -0.274, 0.891) tail=(0.554, -0.322, 0.856) len=0.066 parent=wrist.L
+[INSPECT]   finger3-1.L head=(0.554, -0.322, 0.856) tail=(0.568, -0.339, 0.838) len=0.029 parent=metacarpal2.L
+[INSPECT]   finger3-2.L head=(0.568, -0.339, 0.838) tail=(0.576, -0.355, 0.822) len=0.024 parent=finger3-1.L
+[INSPECT]   finger3-3.L head=(0.576, -0.355, 0.822) tail=(0.58, -0.37, 0.804) len=0.023 parent=finger3-2.L
+[INSPECT]   metacarpal3.L head=(0.53, -0.265, 0.875) tail=(0.566, -0.304, 0.855) len=0.057 parent=wrist.L
+[INSPECT]   finger4-1.L head=(0.566, -0.304, 0.855) tail=(0.581, -0.316, 0.837) len=0.025 parent=metacarpal3.L
+[INSPECT]   finger4-2.L head=(0.581, -0.316, 0.837) tail=(0.589, -0.327, 0.821) len=0.021 parent=finger4-1.L
+[INSPECT]   finger4-3.L head=(0.589, -0.327, 0.821) tail=(0.595, -0.338, 0.802) len=0.023 parent=finger4-2.L
+[INSPECT]   metacarpal4.L head=(0.53, -0.265, 0.875) tail=(0.57, -0.285, 0.849) len=0.051 parent=wrist.L
+[INSPECT]   finger5-1.L head=(0.57, -0.285, 0.849) tail=(0.579, -0.29, 0.835) len=0.018 parent=metacarpal4.L
+[INSPECT]   finger5-2.L head=(0.579, -0.29, 0.835) tail=(0.583, -0.296, 0.824) len=0.013 parent=finger5-1.L
+[INSPECT]   finger5-3.L head=(0.583, -0.296, 0.824) tail=(0.589, -0.302, 0.81) len=0.017 parent=finger5-2.L
+[INSPECT]   clavicle.R head=(-0.02, -0.015, 1.283) tail=(-0.079, -0.016, 1.3) len=0.061 parent=spine01
+[INSPECT]   shoulder01.R head=(-0.079, -0.016, 1.3) tail=(-0.131, -0.014, 1.271) len=0.059 parent=clavicle.R
+[INSPECT]   upperarm01.R head=(-0.103, -0.048, 1.197) tail=(-0.241, -0.033, 1.17) len=0.142 parent=shoulder01.R
+[INSPECT]   upperarm02.R head=(-0.241, -0.033, 1.17) tail=(-0.4, 0.005, 1.006) len=0.231 parent=upperarm01.R
+[INSPECT]   lowerarm01.R head=(-0.4, 0.005, 1.006) tail=(-0.459, -0.148, 0.949) len=0.174 parent=upperarm02.R
+[INSPECT]   lowerarm02.R head=(-0.459, -0.148, 0.949) tail=(-0.523, -0.25, 0.89) len=0.134 parent=lowerarm01.R
+[INSPECT]   wrist.R head=(-0.523, -0.25, 0.89) tail=(-0.534, -0.286, 0.871) len=0.042 parent=lowerarm02.R
+[INSPECT]   finger1-1.R head=(-0.523, -0.294, 0.882) tail=(-0.507, -0.316, 0.874) len=0.028 parent=wrist.R
+[INSPECT]   finger1-2.R head=(-0.507, -0.316, 0.874) tail=(-0.497, -0.345, 0.86) len=0.034 parent=finger1-1.R
+[INSPECT]   finger1-3.R head=(-0.497, -0.345, 0.86) tail=(-0.489, -0.363, 0.842) len=0.027 parent=finger1-2.R
+[INSPECT]   metacarpal1.R head=(-0.531, -0.277, 0.876) tail=(-0.541, -0.341, 0.848) len=0.070 parent=wrist.R
+[INSPECT]   finger2-1.R head=(-0.541, -0.341, 0.848) tail=(-0.545, -0.359, 0.837) len=0.022 parent=metacarpal1.R
+[INSPECT]   finger2-2.R head=(-0.545, -0.359, 0.837) tail=(-0.546, -0.374, 0.824) len=0.020 parent=finger2-1.R
+[INSPECT]   finger2-3.R head=(-0.546, -0.374, 0.824) tail=(-0.546, -0.392, 0.809) len=0.022 parent=finger2-2.R
+[INSPECT]   metacarpal2.R head=(-0.531, -0.277, 0.876) tail=(-0.562, -0.322, 0.848) len=0.061 parent=wrist.R
+[INSPECT]   finger3-1.R head=(-0.562, -0.322, 0.848) tail=(-0.573, -0.34, 0.831) len=0.027 parent=metacarpal2.R
+[INSPECT]   finger3-2.R head=(-0.573, -0.34, 0.831) tail=(-0.58, -0.356, 0.817) len=0.023 parent=finger3-1.R
+[INSPECT]   finger3-3.R head=(-0.58, -0.356, 0.817) tail=(-0.581, -0.371, 0.798) len=0.024 parent=finger3-2.R
+[INSPECT]   metacarpal3.R head=(-0.539, -0.266, 0.863) tail=(-0.572, -0.305, 0.846) len=0.054 parent=wrist.R
+[INSPECT]   finger4-1.R head=(-0.572, -0.305, 0.846) tail=(-0.584, -0.317, 0.83) len=0.024 parent=metacarpal3.R
+[INSPECT]   finger4-2.R head=(-0.584, -0.317, 0.83) tail=(-0.591, -0.328, 0.816) len=0.020 parent=finger4-1.R
+[INSPECT]   finger4-3.R head=(-0.591, -0.328, 0.816) tail=(-0.594, -0.339, 0.796) len=0.022 parent=finger4-2.R
+[INSPECT]   metacarpal4.R head=(-0.539, -0.266, 0.863) tail=(-0.574, -0.285, 0.841) len=0.046 parent=wrist.R
+[INSPECT]   finger5-1.R head=(-0.574, -0.285, 0.841) tail=(-0.582, -0.291, 0.828) len=0.016 parent=metacarpal4.R
+[INSPECT]   finger5-2.R head=(-0.582, -0.291, 0.828) tail=(-0.586, -0.297, 0.818) len=0.012 parent=finger5-1.R
+[INSPECT]   finger5-3.R head=(-0.586, -0.297, 0.818) tail=(-0.59, -0.303, 0.804) len=0.016 parent=finger5-2.R
+[INSPECT]   neck01 head=(0.0, -0.016, 1.342) tail=(0.0, -0.076, 1.385) len=0.074 parent=spine01
+[INSPECT]   neck02 head=(0.0, -0.076, 1.385) tail=(0.0, -0.065, 1.406) len=0.023 parent=neck01
+[INSPECT]   neck03 head=(0.0, -0.065, 1.406) tail=(0.0, -0.117, 1.427) len=0.055 parent=neck02
+[INSPECT]   head head=(0.0, -0.117, 1.427) tail=(0.0, -0.081, 1.608) len=0.185 parent=neck03
+[INSPECT]   CTRL_face head=(0.0, -0.269, 1.489) tail=(0.0, -0.269, 1.529) len=0.040 parent=head
+[INSPECT]   CTRL_eye_look head=(0.0, -0.289, 1.489) tail=(0.0, -0.289, 1.509) len=0.020 parent=CTRL_face
+[INSPECT]   CTRL_brow head=(0.0, -0.289, 1.524) tail=(0.0, -0.289, 1.539) len=0.015 parent=CTRL_face
+[INSPECT]   MCH_head_fwd head=(0.0, -0.119, 1.474) tail=(0.0, -0.219, 1.474) len=0.100 parent=head
+[INSPECT]   MCH_face_tip head=(0.0, -0.219, 1.474) tail=(0.0, -0.239, 1.474) len=0.020 parent=head
+[INSPECT]   HAIR_front_13_00 head=(-0.045, -0.086, 1.59) tail=(-0.082, -0.082, 1.527) len=0.073 parent=head
+[INSPECT]   HAIR_front_13_01 head=(-0.082, -0.082, 1.527) tail=(-0.104, -0.097, 1.459) len=0.073 parent=HAIR_front_13_00
+[INSPECT]   HAIR_front_13_02 head=(-0.104, -0.097, 1.459) tail=(-0.11, -0.127, 1.392) len=0.073 parent=HAIR_front_13_01
+[INSPECT]   HAIR_front_13_03 head=(-0.11, -0.127, 1.392) tail=(-0.088, -0.12, 1.323) len=0.073 parent=HAIR_front_13_02
+[INSPECT]   HAIR_front_13_04 head=(-0.088, -0.12, 1.323) tail=(-0.068, -0.105, 1.263) len=0.065 parent=HAIR_front_13_03
+[INSPECT]   HAIR_front_13_05 head=(-0.068, -0.105, 1.263) tail=(-0.087, -0.174, 1.271) len=0.072 parent=HAIR_front_13_04
+[INSPECT]   HAIR_front_13_06 head=(-0.087, -0.174, 1.271) tail=(-0.08, -0.233, 1.233) len=0.070 parent=HAIR_front_13_05
+[INSPECT]   HAIR_front_13_07 head=(-0.08, -0.233, 1.233) tail=(-0.068, -0.276, 1.175) len=0.074 parent=HAIR_front_13_06
+[INSPECT]   HAIR_front_13_08 head=(-0.068, -0.276, 1.175) tail=(-0.075, -0.294, 1.106) len=0.072 parent=HAIR_front_13_07
+[INSPECT]   HAIR_front_14_00 head=(-0.049, -0.075, 1.59) tail=(-0.082, -0.058, 1.535) len=0.067 parent=head
+[INSPECT]   HAIR_front_14_01 head=(-0.082, -0.058, 1.535) tail=(-0.105, -0.066, 1.474) len=0.065 parent=HAIR_front_14_00
+[INSPECT]   HAIR_front_14_02 head=(-0.105, -0.066, 1.474) tail=(-0.116, -0.101, 1.419) len=0.066 parent=HAIR_front_14_01
+[INSPECT]   HAIR_front_14_03 head=(-0.116, -0.101, 1.419) tail=(-0.113, -0.141, 1.367) len=0.066 parent=HAIR_front_14_02
+[INSPECT]   HAIR_front_14_04 head=(-0.113, -0.141, 1.367) tail=(-0.107, -0.178, 1.312) len=0.066 parent=HAIR_front_14_03
+[INSPECT]   HAIR_front_14_05 head=(-0.107, -0.178, 1.312) tail=(-0.107, -0.213, 1.255) len=0.067 parent=HAIR_front_14_04
+[INSPECT]   HAIR_front_14_06 head=(-0.107, -0.213, 1.255) tail=(-0.1, -0.25, 1.201) len=0.067 parent=HAIR_front_14_05
+[INSPECT]   HAIR_front_14_07 head=(-0.1, -0.25, 1.201) tail=(-0.105, -0.294, 1.156) len=0.063 parent=HAIR_front_14_06
+[INSPECT]   HAIR_front_15_00 head=(-0.051, -0.065, 1.59) tail=(-0.081, -0.035, 1.534) len=0.070 parent=head
+[INSPECT]   HAIR_front_15_01 head=(-0.081, -0.035, 1.534) tail=(-0.104, -0.044, 1.471) len=0.067 parent=HAIR_front_15_00
+[INSPECT]   HAIR_front_15_02 head=(-0.104, -0.044, 1.471) tail=(-0.118, -0.09, 1.42) len=0.070 parent=HAIR_front_15_01
+[INSPECT]   HAIR_front_15_03 head=(-0.118, -0.09, 1.42) tail=(-0.117, -0.122, 1.362) len=0.066 parent=HAIR_front_15_02
+[INSPECT]   HAIR_front_15_04 head=(-0.117, -0.122, 1.362) tail=(-0.067, -0.136, 1.323) len=0.065 parent=HAIR_front_15_03
+[INSPECT]   HAIR_front_15_05 head=(-0.067, -0.136, 1.323) tail=(-0.113, -0.151, 1.285) len=0.061 parent=HAIR_front_15_04
+[INSPECT]   HAIR_front_15_06 head=(-0.113, -0.151, 1.285) tail=(-0.122, -0.206, 1.247) len=0.067 parent=HAIR_front_15_05
+[INSPECT]   HAIR_front_15_07 head=(-0.122, -0.206, 1.247) tail=(-0.117, -0.243, 1.188) len=0.070 parent=HAIR_front_15_06
+[INSPECT]   HAIR_front_15_08 head=(-0.117, -0.243, 1.188) tail=(-0.123, -0.282, 1.134) len=0.067 parent=HAIR_front_15_07
+[INSPECT]   HAIR_front_15_09 head=(-0.123, -0.282, 1.134) tail=(-0.125, -0.296, 1.066) len=0.070 parent=HAIR_front_15_08
+[INSPECT]   HAIR_front_16_00 head=(0.045, -0.086, 1.59) tail=(0.081, -0.082, 1.529) len=0.071 parent=head
+[INSPECT]   HAIR_front_16_01 head=(0.081, -0.082, 1.529) tail=(0.103, -0.095, 1.464) len=0.070 parent=HAIR_front_16_00
+[INSPECT]   HAIR_front_16_02 head=(0.103, -0.095, 1.464) tail=(0.11, -0.123, 1.4) len=0.071 parent=HAIR_front_16_01
+[INSPECT]   HAIR_front_16_03 head=(0.11, -0.123, 1.4) tail=(0.097, -0.148, 1.335) len=0.070 parent=HAIR_front_16_02
+[INSPECT]   HAIR_front_16_04 head=(0.097, -0.148, 1.335) tail=(0.088, -0.189, 1.28) len=0.070 parent=HAIR_front_16_03
+[INSPECT]   HAIR_front_16_05 head=(0.088, -0.189, 1.28) tail=(0.079, -0.236, 1.228) len=0.070 parent=HAIR_front_16_04
+[INSPECT]   HAIR_front_16_06 head=(0.079, -0.236, 1.228) tail=(0.068, -0.277, 1.172) len=0.071 parent=HAIR_front_16_05
+[INSPECT]   HAIR_front_16_07 head=(0.068, -0.277, 1.172) tail=(0.075, -0.296, 1.106) len=0.069 parent=HAIR_front_16_06
+[INSPECT]   HAIR_front_17_00 head=(0.049, -0.075, 1.59) tail=(0.083, -0.057, 1.532) len=0.070 parent=head
+[INSPECT]   HAIR_front_17_01 head=(0.083, -0.057, 1.532) tail=(0.106, -0.068, 1.469) len=0.068 parent=HAIR_front_17_00
+[INSPECT]   HAIR_front_17_02 head=(0.106, -0.068, 1.469) tail=(0.117, -0.106, 1.412) len=0.070 parent=HAIR_front_17_01
+[INSPECT]   HAIR_front_17_03 head=(0.117, -0.106, 1.412) tail=(0.103, -0.128, 1.351) len=0.066 parent=HAIR_front_17_02
+[INSPECT]   HAIR_front_17_04 head=(0.103, -0.128, 1.351) tail=(0.074, -0.134, 1.288) len=0.070 parent=HAIR_front_17_03
+[INSPECT]   HAIR_front_17_05 head=(0.074, -0.134, 1.288) tail=(0.081, -0.153, 1.275) len=0.024 parent=HAIR_front_17_04
+[INSPECT]   HAIR_front_17_06 head=(0.081, -0.153, 1.275) tail=(0.107, -0.207, 1.258) len=0.062 parent=HAIR_front_17_05
+[INSPECT]   HAIR_front_17_07 head=(0.107, -0.207, 1.258) tail=(0.101, -0.248, 1.203) len=0.069 parent=HAIR_front_17_06
+[INSPECT]   HAIR_front_17_08 head=(0.101, -0.248, 1.203) tail=(0.105, -0.294, 1.156) len=0.066 parent=HAIR_front_17_07
+[INSPECT]   HAIR_front_18_00 head=(0.051, -0.065, 1.59) tail=(0.081, -0.035, 1.534) len=0.070 parent=head
+[INSPECT]   HAIR_front_18_01 head=(0.081, -0.035, 1.534) tail=(0.104, -0.044, 1.472) len=0.067 parent=HAIR_front_18_00
+[INSPECT]   HAIR_front_18_02 head=(0.104, -0.044, 1.472) tail=(0.118, -0.09, 1.42) len=0.070 parent=HAIR_front_18_01
+[INSPECT]   HAIR_front_18_03 head=(0.118, -0.09, 1.42) tail=(0.126, -0.136, 1.368) len=0.070 parent=HAIR_front_18_02
+[INSPECT]   HAIR_front_18_04 head=(0.126, -0.136, 1.368) tail=(0.127, -0.174, 1.309) len=0.070 parent=HAIR_front_18_03
+[INSPECT]   HAIR_front_18_05 head=(0.127, -0.174, 1.309) tail=(0.122, -0.207, 1.247) len=0.070 parent=HAIR_front_18_04
+[INSPECT]   HAIR_front_18_06 head=(0.122, -0.207, 1.247) tail=(0.116, -0.242, 1.187) len=0.070 parent=HAIR_front_18_05
+[INSPECT]   HAIR_front_18_07 head=(0.116, -0.242, 1.187) tail=(0.122, -0.281, 1.134) len=0.066 parent=HAIR_front_18_06
+[INSPECT]   HAIR_front_18_08 head=(0.122, -0.281, 1.134) tail=(0.125, -0.294, 1.066) len=0.070 parent=HAIR_front_18_07
+[INSPECT]   HAIR_back_19_00 head=(0.062, -0.044, 1.576) tail=(0.089, -0.039, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_19_01 head=(0.089, -0.039, 1.513) tail=(0.097, -0.04, 1.446) len=0.068 parent=HAIR_back_19_00
+[INSPECT]   HAIR_back_19_02 head=(0.097, -0.04, 1.446) tail=(0.095, -0.041, 1.38) len=0.066 parent=HAIR_back_19_01
+[INSPECT]   HAIR_back_19_03 head=(0.095, -0.041, 1.38) tail=(0.099, 0.015, 1.342) len=0.068 parent=HAIR_back_19_02
+[INSPECT]   HAIR_back_19_04 head=(0.099, 0.015, 1.342) tail=(0.104, 0.078, 1.316) len=0.068 parent=HAIR_back_19_03
+[INSPECT]   HAIR_back_19_05 head=(0.104, 0.078, 1.316) tail=(0.102, 0.135, 1.28) len=0.068 parent=HAIR_back_19_04
+[INSPECT]   HAIR_back_19_06 head=(0.102, 0.135, 1.28) tail=(0.108, 0.145, 1.217) len=0.064 parent=HAIR_back_19_05
+[INSPECT]   HAIR_back_19_07 head=(0.108, 0.145, 1.217) tail=(0.113, 0.155, 1.151) len=0.068 parent=HAIR_back_19_06
+[INSPECT]   HAIR_back_19_08 head=(0.113, 0.155, 1.151) tail=(0.115, 0.155, 1.083) len=0.068 parent=HAIR_back_19_07
+[INSPECT]   HAIR_back_19_09 head=(0.115, 0.155, 1.083) tail=(0.117, 0.146, 1.015) len=0.068 parent=HAIR_back_19_08
+[INSPECT]   HAIR_back_19_10 head=(0.117, 0.146, 1.015) tail=(0.118, 0.138, 0.948) len=0.068 parent=HAIR_back_19_09
+[INSPECT]   HAIR_back_19_11 head=(0.118, 0.138, 0.948) tail=(0.118, 0.141, 0.881) len=0.067 parent=HAIR_back_19_10
+[INSPECT]   HAIR_back_19_12 head=(0.118, 0.141, 0.881) tail=(0.119, 0.172, 0.821) len=0.068 parent=HAIR_back_19_11
+[INSPECT]   HAIR_back_19_13 head=(0.119, 0.172, 0.821) tail=(0.12, 0.178, 0.753) len=0.068 parent=HAIR_back_19_12
+[INSPECT]   HAIR_back_19_14 head=(0.12, 0.178, 0.753) tail=(0.12, 0.169, 0.686) len=0.068 parent=HAIR_back_19_13
+[INSPECT]   HAIR_back_20_00 head=(0.06, -0.032, 1.576) tail=(0.085, -0.021, 1.511) len=0.070 parent=head
+[INSPECT]   HAIR_back_20_01 head=(0.085, -0.021, 1.511) tail=(0.094, -0.026, 1.443) len=0.069 parent=HAIR_back_20_00
+[INSPECT]   HAIR_back_20_02 head=(0.094, -0.026, 1.443) tail=(0.093, -0.032, 1.378) len=0.065 parent=HAIR_back_20_01
+[INSPECT]   HAIR_back_20_03 head=(0.093, -0.032, 1.378) tail=(0.098, 0.028, 1.341) len=0.070 parent=HAIR_back_20_02
+[INSPECT]   HAIR_back_20_04 head=(0.098, 0.028, 1.341) tail=(0.102, 0.093, 1.315) len=0.070 parent=HAIR_back_20_03
+[INSPECT]   HAIR_back_20_05 head=(0.102, 0.093, 1.315) tail=(0.1, 0.152, 1.278) len=0.070 parent=HAIR_back_20_04
+[INSPECT]   HAIR_back_20_06 head=(0.1, 0.152, 1.278) tail=(0.107, 0.157, 1.21) len=0.068 parent=HAIR_back_20_05
+[INSPECT]   HAIR_back_20_07 head=(0.107, 0.157, 1.21) tail=(0.112, 0.168, 1.141) len=0.070 parent=HAIR_back_20_06
+[INSPECT]   HAIR_back_20_08 head=(0.112, 0.168, 1.141) tail=(0.114, 0.162, 1.072) len=0.070 parent=HAIR_back_20_07
+[INSPECT]   HAIR_back_20_09 head=(0.114, 0.162, 1.072) tail=(0.115, 0.153, 1.002) len=0.070 parent=HAIR_back_20_08
+[INSPECT]   HAIR_back_20_10 head=(0.115, 0.153, 1.002) tail=(0.116, 0.145, 0.932) len=0.070 parent=HAIR_back_20_09
+[INSPECT]   HAIR_back_20_11 head=(0.116, 0.145, 0.932) tail=(0.117, 0.159, 0.865) len=0.069 parent=HAIR_back_20_10
+[INSPECT]   HAIR_back_20_12 head=(0.117, 0.159, 0.865) tail=(0.118, 0.186, 0.8) len=0.070 parent=HAIR_back_20_11
+[INSPECT]   HAIR_back_20_13 head=(0.118, 0.186, 0.8) tail=(0.119, 0.181, 0.73) len=0.070 parent=HAIR_back_20_12
+[INSPECT]   HAIR_back_21_00 head=(0.055, -0.02, 1.576) tail=(0.078, -0.01, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_21_01 head=(0.078, -0.01, 1.513) tail=(0.085, 0.01, 1.448) len=0.068 parent=HAIR_back_21_00
+[INSPECT]   HAIR_back_21_02 head=(0.085, 0.01, 1.448) tail=(0.081, 0.034, 1.385) len=0.068 parent=HAIR_back_21_01
+[INSPECT]   HAIR_back_21_03 head=(0.081, 0.034, 1.385) tail=(0.082, 0.084, 1.338) len=0.068 parent=HAIR_back_21_02
+[INSPECT]   HAIR_back_21_04 head=(0.082, 0.084, 1.338) tail=(0.084, 0.138, 1.298) len=0.068 parent=HAIR_back_21_03
+[INSPECT]   HAIR_back_21_05 head=(0.084, 0.138, 1.298) tail=(0.089, 0.156, 1.237) len=0.063 parent=HAIR_back_21_04
+[INSPECT]   HAIR_back_21_06 head=(0.089, 0.156, 1.237) tail=(0.095, 0.158, 1.17) len=0.067 parent=HAIR_back_21_05
+[INSPECT]   HAIR_back_21_07 head=(0.095, 0.158, 1.17) tail=(0.098, 0.161, 1.102) len=0.068 parent=HAIR_back_21_06
+[INSPECT]   HAIR_back_21_08 head=(0.098, 0.161, 1.102) tail=(0.099, 0.153, 1.035) len=0.068 parent=HAIR_back_21_07
+[INSPECT]   HAIR_back_21_09 head=(0.099, 0.153, 1.035) tail=(0.1, 0.144, 0.967) len=0.068 parent=HAIR_back_21_08
+[INSPECT]   HAIR_back_21_10 head=(0.1, 0.144, 0.967) tail=(0.1, 0.141, 0.9) len=0.068 parent=HAIR_back_21_09
+[INSPECT]   HAIR_back_21_11 head=(0.1, 0.141, 0.9) tail=(0.101, 0.167, 0.837) len=0.068 parent=HAIR_back_21_10
+[INSPECT]   HAIR_back_21_12 head=(0.101, 0.167, 0.837) tail=(0.101, 0.178, 0.77) len=0.067 parent=HAIR_back_21_11
+[INSPECT]   HAIR_back_21_13 head=(0.101, 0.178, 0.77) tail=(0.102, 0.169, 0.703) len=0.068 parent=HAIR_back_21_12
+[INSPECT]   HAIR_back_22_00 head=(0.049, -0.01, 1.576) tail=(0.069, 0.006, 1.511) len=0.070 parent=head
+[INSPECT]   HAIR_back_22_01 head=(0.069, 0.006, 1.511) tail=(0.076, 0.027, 1.445) len=0.070 parent=HAIR_back_22_00
+[INSPECT]   HAIR_back_22_02 head=(0.076, 0.027, 1.445) tail=(0.074, 0.052, 1.38) len=0.069 parent=HAIR_back_22_01
+[INSPECT]   HAIR_back_22_03 head=(0.074, 0.052, 1.38) tail=(0.075, 0.105, 1.335) len=0.070 parent=HAIR_back_22_02
+[INSPECT]   HAIR_back_22_04 head=(0.075, 0.105, 1.335) tail=(0.077, 0.158, 1.29) len=0.070 parent=HAIR_back_22_03
+[INSPECT]   HAIR_back_22_05 head=(0.077, 0.158, 1.29) tail=(0.083, 0.167, 1.223) len=0.067 parent=HAIR_back_22_04
+[INSPECT]   HAIR_back_22_06 head=(0.083, 0.167, 1.223) tail=(0.088, 0.172, 1.154) len=0.070 parent=HAIR_back_22_05
+[INSPECT]   HAIR_back_22_07 head=(0.088, 0.172, 1.154) tail=(0.09, 0.167, 1.084) len=0.070 parent=HAIR_back_22_06
+[INSPECT]   HAIR_back_22_08 head=(0.09, 0.167, 1.084) tail=(0.091, 0.158, 1.015) len=0.070 parent=HAIR_back_22_07
+[INSPECT]   HAIR_back_22_09 head=(0.091, 0.158, 1.015) tail=(0.092, 0.149, 0.946) len=0.070 parent=HAIR_back_22_08
+[INSPECT]   HAIR_back_22_10 head=(0.092, 0.149, 0.946) tail=(0.092, 0.15, 0.877) len=0.069 parent=HAIR_back_22_09
+[INSPECT]   HAIR_back_22_11 head=(0.092, 0.15, 0.877) tail=(0.093, 0.183, 0.816) len=0.070 parent=HAIR_back_22_10
+[INSPECT]   HAIR_back_22_12 head=(0.093, 0.183, 0.816) tail=(0.094, 0.184, 0.747) len=0.069 parent=HAIR_back_22_11
+[INSPECT]   HAIR_back_23_00 head=(0.041, -0.001, 1.576) tail=(0.058, 0.019, 1.51) len=0.071 parent=head
+[INSPECT]   HAIR_back_23_01 head=(0.058, 0.019, 1.51) tail=(0.064, 0.039, 1.442) len=0.071 parent=HAIR_back_23_00
+[INSPECT]   HAIR_back_23_02 head=(0.064, 0.039, 1.442) tail=(0.064, 0.062, 1.376) len=0.070 parent=HAIR_back_23_01
+[INSPECT]   HAIR_back_23_03 head=(0.064, 0.062, 1.376) tail=(0.067, 0.113, 1.327) len=0.071 parent=HAIR_back_23_02
+[INSPECT]   HAIR_back_23_04 head=(0.067, 0.113, 1.327) tail=(0.068, 0.159, 1.276) len=0.069 parent=HAIR_back_23_03
+[INSPECT]   HAIR_back_23_05 head=(0.068, 0.159, 1.276) tail=(0.073, 0.156, 1.205) len=0.071 parent=HAIR_back_23_04
+[INSPECT]   HAIR_back_23_06 head=(0.073, 0.156, 1.205) tail=(0.077, 0.167, 1.135) len=0.071 parent=HAIR_back_23_05
+[INSPECT]   HAIR_back_23_07 head=(0.077, 0.167, 1.135) tail=(0.078, 0.159, 1.065) len=0.071 parent=HAIR_back_23_06
+[INSPECT]   HAIR_back_23_08 head=(0.078, 0.159, 1.065) tail=(0.079, 0.15, 0.994) len=0.071 parent=HAIR_back_23_07
+[INSPECT]   HAIR_back_23_09 head=(0.079, 0.15, 0.994) tail=(0.08, 0.142, 0.924) len=0.071 parent=HAIR_back_23_08
+[INSPECT]   HAIR_back_23_10 head=(0.08, 0.142, 0.924) tail=(0.08, 0.157, 0.855) len=0.070 parent=HAIR_back_23_09
+[INSPECT]   HAIR_back_23_11 head=(0.08, 0.157, 0.855) tail=(0.081, 0.178, 0.788) len=0.070 parent=HAIR_back_23_10
+[INSPECT]   HAIR_back_23_12 head=(0.081, 0.178, 0.788) tail=(0.081, 0.17, 0.717) len=0.071 parent=HAIR_back_23_11
+[INSPECT]   HAIR_back_24_00 head=(0.032, 0.006, 1.576) tail=(0.045, 0.029, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_24_01 head=(0.045, 0.029, 1.513) tail=(0.049, 0.047, 1.447) len=0.068 parent=HAIR_back_24_00
+[INSPECT]   HAIR_back_24_02 head=(0.049, 0.047, 1.447) tail=(0.047, 0.062, 1.381) len=0.068 parent=HAIR_back_24_01
+[INSPECT]   HAIR_back_24_03 head=(0.047, 0.062, 1.381) tail=(0.047, 0.112, 1.335) len=0.068 parent=HAIR_back_24_02
+[INSPECT]   HAIR_back_24_04 head=(0.047, 0.112, 1.335) tail=(0.049, 0.162, 1.29) len=0.067 parent=HAIR_back_24_03
+[INSPECT]   HAIR_back_24_05 head=(0.049, 0.162, 1.29) tail=(0.052, 0.159, 1.224) len=0.066 parent=HAIR_back_24_04
+[INSPECT]   HAIR_back_24_06 head=(0.052, 0.159, 1.224) tail=(0.055, 0.168, 1.158) len=0.067 parent=HAIR_back_24_05
+[INSPECT]   HAIR_back_24_07 head=(0.055, 0.168, 1.158) tail=(0.056, 0.168, 1.09) len=0.068 parent=HAIR_back_24_06
+[INSPECT]   HAIR_back_24_08 head=(0.056, 0.168, 1.09) tail=(0.057, 0.159, 1.023) len=0.068 parent=HAIR_back_24_07
+[INSPECT]   HAIR_back_24_09 head=(0.057, 0.159, 1.023) tail=(0.058, 0.15, 0.955) len=0.068 parent=HAIR_back_24_08
+[INSPECT]   HAIR_back_24_10 head=(0.058, 0.15, 0.955) tail=(0.058, 0.148, 0.888) len=0.067 parent=HAIR_back_24_09
+[INSPECT]   HAIR_back_24_11 head=(0.058, 0.148, 0.888) tail=(0.058, 0.178, 0.826) len=0.068 parent=HAIR_back_24_10
+[INSPECT]   HAIR_back_24_12 head=(0.058, 0.178, 0.826) tail=(0.059, 0.183, 0.759) len=0.067 parent=HAIR_back_24_11
+[INSPECT]   HAIR_back_25_00 head=(0.022, 0.011, 1.576) tail=(0.031, 0.037, 1.512) len=0.070 parent=head
+[INSPECT]   HAIR_back_25_01 head=(0.031, 0.037, 1.512) tail=(0.034, 0.054, 1.444) len=0.069 parent=HAIR_back_25_00
+[INSPECT]   HAIR_back_25_02 head=(0.034, 0.054, 1.444) tail=(0.033, 0.067, 1.377) len=0.069 parent=HAIR_back_25_01
+[INSPECT]   HAIR_back_25_03 head=(0.033, 0.067, 1.377) tail=(0.033, 0.115, 1.327) len=0.069 parent=HAIR_back_25_02
+[INSPECT]   HAIR_back_25_04 head=(0.033, 0.115, 1.327) tail=(0.035, 0.159, 1.274) len=0.068 parent=HAIR_back_25_03
+[INSPECT]   HAIR_back_25_05 head=(0.035, 0.159, 1.274) tail=(0.038, 0.157, 1.205) len=0.069 parent=HAIR_back_25_04
+[INSPECT]   HAIR_back_25_06 head=(0.038, 0.157, 1.205) tail=(0.04, 0.167, 1.137) len=0.070 parent=HAIR_back_25_05
+[INSPECT]   HAIR_back_25_07 head=(0.04, 0.167, 1.137) tail=(0.04, 0.159, 1.067) len=0.070 parent=HAIR_back_25_06
+[INSPECT]   HAIR_back_25_08 head=(0.04, 0.159, 1.067) tail=(0.041, 0.151, 0.998) len=0.070 parent=HAIR_back_25_07
+[INSPECT]   HAIR_back_25_09 head=(0.041, 0.151, 0.998) tail=(0.041, 0.142, 0.929) len=0.070 parent=HAIR_back_25_08
+[INSPECT]   HAIR_back_25_10 head=(0.041, 0.142, 0.929) tail=(0.041, 0.151, 0.861) len=0.069 parent=HAIR_back_25_09
+[INSPECT]   HAIR_back_25_11 head=(0.041, 0.151, 0.861) tail=(0.042, 0.176, 0.797) len=0.069 parent=HAIR_back_25_10
+[INSPECT]   HAIR_back_25_12 head=(0.042, 0.176, 0.797) tail=(0.042, 0.17, 0.727) len=0.070 parent=HAIR_back_25_11
+[INSPECT]   HAIR_back_26_00 head=(0.011, 0.014, 1.576) tail=(0.016, 0.043, 1.509) len=0.072 parent=head
+[INSPECT]   HAIR_back_26_01 head=(0.016, 0.043, 1.509) tail=(0.017, 0.061, 1.439) len=0.072 parent=HAIR_back_26_00
+[INSPECT]   HAIR_back_26_02 head=(0.017, 0.061, 1.439) tail=(0.017, 0.079, 1.371) len=0.071 parent=HAIR_back_26_01
+[INSPECT]   HAIR_back_26_03 head=(0.017, 0.079, 1.371) tail=(0.017, 0.129, 1.318) len=0.072 parent=HAIR_back_26_02
+[INSPECT]   HAIR_back_26_04 head=(0.017, 0.129, 1.318) tail=(0.019, 0.166, 1.26) len=0.069 parent=HAIR_back_26_03
+[INSPECT]   HAIR_back_26_05 head=(0.019, 0.166, 1.26) tail=(0.02, 0.152, 1.19) len=0.072 parent=HAIR_back_26_04
+[INSPECT]   HAIR_back_26_06 head=(0.02, 0.152, 1.19) tail=(0.021, 0.167, 1.12) len=0.071 parent=HAIR_back_26_05
+[INSPECT]   HAIR_back_26_07 head=(0.021, 0.167, 1.12) tail=(0.021, 0.159, 1.048) len=0.072 parent=HAIR_back_26_06
+[INSPECT]   HAIR_back_26_08 head=(0.021, 0.159, 1.048) tail=(0.021, 0.149, 0.976) len=0.073 parent=HAIR_back_26_07
+[INSPECT]   HAIR_back_26_09 head=(0.021, 0.149, 0.976) tail=(0.022, 0.142, 0.904) len=0.072 parent=HAIR_back_26_08
+[INSPECT]   HAIR_back_26_10 head=(0.022, 0.142, 0.904) tail=(0.022, 0.167, 0.837) len=0.072 parent=HAIR_back_26_09
+[INSPECT]   HAIR_back_26_11 head=(0.022, 0.167, 0.837) tail=(0.022, 0.175, 0.766) len=0.072 parent=HAIR_back_26_10
+[INSPECT]   HAIR_back_27_00 head=(0.0, 0.016, 1.576) tail=(0.0, 0.043, 1.513) len=0.069 parent=head
+[INSPECT]   HAIR_back_27_01 head=(0.0, 0.043, 1.513) tail=(0.0, 0.061, 1.447) len=0.068 parent=HAIR_back_27_00
+[INSPECT]   HAIR_back_27_02 head=(0.0, 0.061, 1.447) tail=(0.0, 0.072, 1.38) len=0.068 parent=HAIR_back_27_01
+[INSPECT]   HAIR_back_27_03 head=(0.0, 0.072, 1.38) tail=(0.0, 0.111, 1.324) len=0.068 parent=HAIR_back_27_02
+[INSPECT]   HAIR_back_27_04 head=(0.0, 0.111, 1.324) tail=(0.0, 0.15, 1.269) len=0.067 parent=HAIR_back_27_03
+[INSPECT]   HAIR_back_27_05 head=(0.0, 0.15, 1.269) tail=(0.0, 0.149, 1.201) len=0.068 parent=HAIR_back_27_04
+[INSPECT]   HAIR_back_27_06 head=(0.0, 0.149, 1.201) tail=(0.0, 0.165, 1.135) len=0.068 parent=HAIR_back_27_05
+[INSPECT]   HAIR_back_27_07 head=(0.0, 0.165, 1.135) tail=(0.0, 0.157, 1.067) len=0.068 parent=HAIR_back_27_06
+[INSPECT]   HAIR_back_27_08 head=(0.0, 0.157, 1.067) tail=(0.0, 0.149, 0.999) len=0.069 parent=HAIR_back_27_07
+[INSPECT]   HAIR_back_27_09 head=(0.0, 0.149, 0.999) tail=(0.0, 0.14, 0.931) len=0.069 parent=HAIR_back_27_08
+[INSPECT]   HAIR_back_27_10 head=(0.0, 0.14, 0.931) tail=(0.0, 0.142, 0.863) len=0.068 parent=HAIR_back_27_09
+[INSPECT]   HAIR_back_27_11 head=(0.0, 0.142, 0.863) tail=(0.0, 0.164, 0.799) len=0.068 parent=HAIR_back_27_10
+[INSPECT]   HAIR_back_27_12 head=(0.0, 0.164, 0.799) tail=(0.0, 0.158, 0.731) len=0.068 parent=HAIR_back_27_11
+[INSPECT]   HAIR_back_28_00 head=(-0.011, 0.014, 1.576) tail=(-0.016, 0.043, 1.509) len=0.073 parent=head
+[INSPECT]   HAIR_back_28_01 head=(-0.016, 0.043, 1.509) tail=(-0.017, 0.061, 1.439) len=0.072 parent=HAIR_back_28_00
+[INSPECT]   HAIR_back_28_02 head=(-0.017, 0.061, 1.439) tail=(-0.017, 0.08, 1.371) len=0.071 parent=HAIR_back_28_01
+[INSPECT]   HAIR_back_28_03 head=(-0.017, 0.08, 1.371) tail=(-0.017, 0.129, 1.318) len=0.072 parent=HAIR_back_28_02
+[INSPECT]   HAIR_back_28_04 head=(-0.017, 0.129, 1.318) tail=(-0.018, 0.165, 1.259) len=0.069 parent=HAIR_back_28_03
+[INSPECT]   HAIR_back_28_05 head=(-0.018, 0.165, 1.259) tail=(-0.02, 0.149, 1.189) len=0.072 parent=HAIR_back_28_04
+[INSPECT]   HAIR_back_28_06 head=(-0.02, 0.149, 1.189) tail=(-0.02, 0.166, 1.12) len=0.071 parent=HAIR_back_28_05
+[INSPECT]   HAIR_back_28_07 head=(-0.02, 0.166, 1.12) tail=(-0.02, 0.158, 1.048) len=0.073 parent=HAIR_back_28_06
+[INSPECT]   HAIR_back_28_08 head=(-0.02, 0.158, 1.048) tail=(-0.021, 0.148, 0.976) len=0.073 parent=HAIR_back_28_07
+[INSPECT]   HAIR_back_28_09 head=(-0.021, 0.148, 0.976) tail=(-0.021, 0.141, 0.904) len=0.072 parent=HAIR_back_28_08
+[INSPECT]   HAIR_back_28_10 head=(-0.021, 0.141, 0.904) tail=(-0.021, 0.167, 0.837) len=0.072 parent=HAIR_back_28_09
+[INSPECT]   HAIR_back_28_11 head=(-0.021, 0.167, 0.837) tail=(-0.021, 0.175, 0.766) len=0.072 parent=HAIR_back_28_10
+[INSPECT]   HAIR_back_29_00 head=(-0.022, 0.011, 1.576) tail=(-0.031, 0.037, 1.512) len=0.070 parent=head
+[INSPECT]   HAIR_back_29_01 head=(-0.031, 0.037, 1.512) tail=(-0.034, 0.054, 1.444) len=0.069 parent=HAIR_back_29_00
+[INSPECT]   HAIR_back_29_02 head=(-0.034, 0.054, 1.444) tail=(-0.034, 0.067, 1.377) len=0.069 parent=HAIR_back_29_01
+[INSPECT]   HAIR_back_29_03 head=(-0.034, 0.067, 1.377) tail=(-0.034, 0.115, 1.327) len=0.069 parent=HAIR_back_29_02
+[INSPECT]   HAIR_back_29_04 head=(-0.034, 0.115, 1.327) tail=(-0.036, 0.158, 1.274) len=0.068 parent=HAIR_back_29_03
+[INSPECT]   HAIR_back_29_05 head=(-0.036, 0.158, 1.274) tail=(-0.039, 0.157, 1.205) len=0.069 parent=HAIR_back_29_04
+[INSPECT]   HAIR_back_29_06 head=(-0.039, 0.157, 1.205) tail=(-0.041, 0.168, 1.137) len=0.070 parent=HAIR_back_29_05
+[INSPECT]   HAIR_back_29_07 head=(-0.041, 0.168, 1.137) tail=(-0.042, 0.159, 1.067) len=0.070 parent=HAIR_back_29_06
+[INSPECT]   HAIR_back_29_08 head=(-0.042, 0.159, 1.067) tail=(-0.042, 0.151, 0.998) len=0.070 parent=HAIR_back_29_07
+[INSPECT]   HAIR_back_29_09 head=(-0.042, 0.151, 0.998) tail=(-0.042, 0.142, 0.929) len=0.070 parent=HAIR_back_29_08
+[INSPECT]   HAIR_back_29_10 head=(-0.042, 0.142, 0.929) tail=(-0.043, 0.151, 0.861) len=0.069 parent=HAIR_back_29_09
+[INSPECT]   HAIR_back_29_11 head=(-0.043, 0.151, 0.861) tail=(-0.043, 0.176, 0.797) len=0.069 parent=HAIR_back_29_10
+[INSPECT]   HAIR_back_29_12 head=(-0.043, 0.176, 0.797) tail=(-0.043, 0.17, 0.727) len=0.070 parent=HAIR_back_29_11
+[INSPECT]   HAIR_back_30_00 head=(-0.032, 0.006, 1.576) tail=(-0.045, 0.029, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_30_01 head=(-0.045, 0.029, 1.513) tail=(-0.049, 0.047, 1.447) len=0.068 parent=HAIR_back_30_00
+[INSPECT]   HAIR_back_30_02 head=(-0.049, 0.047, 1.447) tail=(-0.047, 0.062, 1.381) len=0.068 parent=HAIR_back_30_01
+[INSPECT]   HAIR_back_30_03 head=(-0.047, 0.062, 1.381) tail=(-0.046, 0.112, 1.335) len=0.068 parent=HAIR_back_30_02
+[INSPECT]   HAIR_back_30_04 head=(-0.046, 0.112, 1.335) tail=(-0.048, 0.162, 1.29) len=0.067 parent=HAIR_back_30_03
+[INSPECT]   HAIR_back_30_05 head=(-0.048, 0.162, 1.29) tail=(-0.052, 0.159, 1.225) len=0.066 parent=HAIR_back_30_04
+[INSPECT]   HAIR_back_30_06 head=(-0.052, 0.159, 1.225) tail=(-0.055, 0.168, 1.158) len=0.067 parent=HAIR_back_30_05
+[INSPECT]   HAIR_back_30_07 head=(-0.055, 0.168, 1.158) tail=(-0.056, 0.167, 1.09) len=0.068 parent=HAIR_back_30_06
+[INSPECT]   HAIR_back_30_08 head=(-0.056, 0.167, 1.09) tail=(-0.057, 0.158, 1.023) len=0.068 parent=HAIR_back_30_07
+[INSPECT]   HAIR_back_30_09 head=(-0.057, 0.158, 1.023) tail=(-0.058, 0.149, 0.955) len=0.068 parent=HAIR_back_30_08
+[INSPECT]   HAIR_back_30_10 head=(-0.058, 0.149, 0.955) tail=(-0.058, 0.148, 0.887) len=0.067 parent=HAIR_back_30_09
+[INSPECT]   HAIR_back_30_11 head=(-0.058, 0.148, 0.887) tail=(-0.058, 0.178, 0.826) len=0.068 parent=HAIR_back_30_10
+[INSPECT]   HAIR_back_30_12 head=(-0.058, 0.178, 0.826) tail=(-0.059, 0.183, 0.759) len=0.068 parent=HAIR_back_30_11
+[INSPECT]   HAIR_back_31_00 head=(-0.041, -0.001, 1.576) tail=(-0.058, 0.019, 1.51) len=0.071 parent=head
+[INSPECT]   HAIR_back_31_01 head=(-0.058, 0.019, 1.51) tail=(-0.064, 0.039, 1.442) len=0.071 parent=HAIR_back_31_00
+[INSPECT]   HAIR_back_31_02 head=(-0.064, 0.039, 1.442) tail=(-0.062, 0.062, 1.376) len=0.070 parent=HAIR_back_31_01
+[INSPECT]   HAIR_back_31_03 head=(-0.062, 0.062, 1.376) tail=(-0.063, 0.113, 1.327) len=0.071 parent=HAIR_back_31_02
+[INSPECT]   HAIR_back_31_04 head=(-0.063, 0.113, 1.327) tail=(-0.066, 0.159, 1.276) len=0.068 parent=HAIR_back_31_03
+[INSPECT]   HAIR_back_31_05 head=(-0.066, 0.159, 1.276) tail=(-0.071, 0.157, 1.206) len=0.071 parent=HAIR_back_31_04
+[INSPECT]   HAIR_back_31_06 head=(-0.071, 0.157, 1.206) tail=(-0.074, 0.167, 1.136) len=0.071 parent=HAIR_back_31_05
+[INSPECT]   HAIR_back_31_07 head=(-0.074, 0.167, 1.136) tail=(-0.076, 0.159, 1.065) len=0.071 parent=HAIR_back_31_06
+[INSPECT]   HAIR_back_31_08 head=(-0.076, 0.159, 1.065) tail=(-0.077, 0.15, 0.995) len=0.071 parent=HAIR_back_31_07
+[INSPECT]   HAIR_back_31_09 head=(-0.077, 0.15, 0.995) tail=(-0.077, 0.142, 0.924) len=0.071 parent=HAIR_back_31_08
+[INSPECT]   HAIR_back_31_10 head=(-0.077, 0.142, 0.924) tail=(-0.078, 0.158, 0.855) len=0.070 parent=HAIR_back_31_09
+[INSPECT]   HAIR_back_31_11 head=(-0.078, 0.158, 0.855) tail=(-0.078, 0.178, 0.788) len=0.070 parent=HAIR_back_31_10
+[INSPECT]   HAIR_back_31_12 head=(-0.078, 0.178, 0.788) tail=(-0.079, 0.17, 0.717) len=0.071 parent=HAIR_back_31_11
+[INSPECT]   HAIR_back_32_00 head=(-0.049, -0.01, 1.576) tail=(-0.069, 0.006, 1.511) len=0.070 parent=head
+[INSPECT]   HAIR_back_32_01 head=(-0.069, 0.006, 1.511) tail=(-0.076, 0.026, 1.444) len=0.070 parent=HAIR_back_32_00
+[INSPECT]   HAIR_back_32_02 head=(-0.076, 0.026, 1.444) tail=(-0.076, 0.05, 1.379) len=0.069 parent=HAIR_back_32_01
+[INSPECT]   HAIR_back_32_03 head=(-0.076, 0.05, 1.379) tail=(-0.078, 0.103, 1.334) len=0.070 parent=HAIR_back_32_02
+[INSPECT]   HAIR_back_32_04 head=(-0.078, 0.103, 1.334) tail=(-0.08, 0.157, 1.291) len=0.070 parent=HAIR_back_32_03
+[INSPECT]   HAIR_back_32_05 head=(-0.08, 0.157, 1.291) tail=(-0.086, 0.167, 1.224) len=0.067 parent=HAIR_back_32_04
+[INSPECT]   HAIR_back_32_06 head=(-0.086, 0.167, 1.224) tail=(-0.091, 0.171, 1.155) len=0.070 parent=HAIR_back_32_05
+[INSPECT]   HAIR_back_32_07 head=(-0.091, 0.171, 1.155) tail=(-0.093, 0.167, 1.085) len=0.070 parent=HAIR_back_32_06
+[INSPECT]   HAIR_back_32_08 head=(-0.093, 0.167, 1.085) tail=(-0.094, 0.158, 1.016) len=0.070 parent=HAIR_back_32_07
+[INSPECT]   HAIR_back_32_09 head=(-0.094, 0.158, 1.016) tail=(-0.095, 0.149, 0.946) len=0.070 parent=HAIR_back_32_08
+[INSPECT]   HAIR_back_32_10 head=(-0.095, 0.149, 0.946) tail=(-0.095, 0.151, 0.878) len=0.069 parent=HAIR_back_32_09
+[INSPECT]   HAIR_back_32_11 head=(-0.095, 0.151, 0.878) tail=(-0.096, 0.183, 0.816) len=0.070 parent=HAIR_back_32_10
+[INSPECT]   HAIR_back_32_12 head=(-0.096, 0.183, 0.816) tail=(-0.097, 0.184, 0.747) len=0.069 parent=HAIR_back_32_11
+[INSPECT]   HAIR_back_33_00 head=(-0.055, -0.02, 1.576) tail=(-0.078, -0.01, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_33_01 head=(-0.078, -0.01, 1.513) tail=(-0.085, 0.01, 1.448) len=0.068 parent=HAIR_back_33_00
+[INSPECT]   HAIR_back_33_02 head=(-0.085, 0.01, 1.448) tail=(-0.081, 0.034, 1.385) len=0.068 parent=HAIR_back_33_01
+[INSPECT]   HAIR_back_33_03 head=(-0.081, 0.034, 1.385) tail=(-0.082, 0.084, 1.339) len=0.068 parent=HAIR_back_33_02
+[INSPECT]   HAIR_back_33_04 head=(-0.082, 0.084, 1.339) tail=(-0.084, 0.138, 1.298) len=0.068 parent=HAIR_back_33_03
+[INSPECT]   HAIR_back_33_05 head=(-0.084, 0.138, 1.298) tail=(-0.089, 0.156, 1.237) len=0.064 parent=HAIR_back_33_04
+[INSPECT]   HAIR_back_33_06 head=(-0.089, 0.156, 1.237) tail=(-0.095, 0.158, 1.17) len=0.067 parent=HAIR_back_33_05
+[INSPECT]   HAIR_back_33_07 head=(-0.095, 0.158, 1.17) tail=(-0.097, 0.162, 1.102) len=0.068 parent=HAIR_back_33_06
+[INSPECT]   HAIR_back_33_08 head=(-0.097, 0.162, 1.102) tail=(-0.099, 0.153, 1.035) len=0.068 parent=HAIR_back_33_07
+[INSPECT]   HAIR_back_33_09 head=(-0.099, 0.153, 1.035) tail=(-0.099, 0.145, 0.967) len=0.068 parent=HAIR_back_33_08
+[INSPECT]   HAIR_back_33_10 head=(-0.099, 0.145, 0.967) tail=(-0.1, 0.141, 0.9) len=0.068 parent=HAIR_back_33_09
+[INSPECT]   HAIR_back_33_11 head=(-0.1, 0.141, 0.9) tail=(-0.101, 0.167, 0.837) len=0.068 parent=HAIR_back_33_10
+[INSPECT]   HAIR_back_33_12 head=(-0.101, 0.167, 0.837) tail=(-0.101, 0.178, 0.77) len=0.067 parent=HAIR_back_33_11
+[INSPECT]   HAIR_back_33_13 head=(-0.101, 0.178, 0.77) tail=(-0.102, 0.169, 0.703) len=0.068 parent=HAIR_back_33_12
+[INSPECT]   HAIR_back_34_00 head=(-0.06, -0.032, 1.576) tail=(-0.085, -0.021, 1.511) len=0.070 parent=head
+[INSPECT]   HAIR_back_34_01 head=(-0.085, -0.021, 1.511) tail=(-0.093, -0.026, 1.442) len=0.069 parent=HAIR_back_34_00
+[INSPECT]   HAIR_back_34_02 head=(-0.093, -0.026, 1.442) tail=(-0.091, -0.031, 1.378) len=0.065 parent=HAIR_back_34_01
+[INSPECT]   HAIR_back_34_03 head=(-0.091, -0.031, 1.378) tail=(-0.096, 0.03, 1.343) len=0.070 parent=HAIR_back_34_02
+[INSPECT]   HAIR_back_34_04 head=(-0.096, 0.03, 1.343) tail=(-0.101, 0.095, 1.318) len=0.070 parent=HAIR_back_34_03
+[INSPECT]   HAIR_back_34_05 head=(-0.101, 0.095, 1.318) tail=(-0.097, 0.155, 1.28) len=0.070 parent=HAIR_back_34_04
+[INSPECT]   HAIR_back_34_06 head=(-0.097, 0.155, 1.28) tail=(-0.104, 0.16, 1.213) len=0.068 parent=HAIR_back_34_05
+[INSPECT]   HAIR_back_34_07 head=(-0.104, 0.16, 1.213) tail=(-0.108, 0.169, 1.143) len=0.070 parent=HAIR_back_34_06
+[INSPECT]   HAIR_back_34_08 head=(-0.108, 0.169, 1.143) tail=(-0.111, 0.165, 1.073) len=0.070 parent=HAIR_back_34_07
+[INSPECT]   HAIR_back_34_09 head=(-0.111, 0.165, 1.073) tail=(-0.112, 0.156, 1.003) len=0.070 parent=HAIR_back_34_08
+[INSPECT]   HAIR_back_34_10 head=(-0.112, 0.156, 1.003) tail=(-0.113, 0.147, 0.934) len=0.070 parent=HAIR_back_34_09
+[INSPECT]   HAIR_back_34_11 head=(-0.113, 0.147, 0.934) tail=(-0.114, 0.16, 0.865) len=0.069 parent=HAIR_back_34_10
+[INSPECT]   HAIR_back_34_12 head=(-0.114, 0.16, 0.865) tail=(-0.114, 0.186, 0.801) len=0.070 parent=HAIR_back_34_11
+[INSPECT]   HAIR_back_34_13 head=(-0.114, 0.186, 0.801) tail=(-0.115, 0.182, 0.73) len=0.070 parent=HAIR_back_34_12
+[INSPECT]   HAIR_back_35_00 head=(-0.062, -0.044, 1.576) tail=(-0.088, -0.039, 1.513) len=0.068 parent=head
+[INSPECT]   HAIR_back_35_01 head=(-0.088, -0.039, 1.513) tail=(-0.098, -0.04, 1.446) len=0.068 parent=HAIR_back_35_00
+[INSPECT]   HAIR_back_35_02 head=(-0.098, -0.04, 1.446) tail=(-0.097, -0.041, 1.38) len=0.066 parent=HAIR_back_35_01
+[INSPECT]   HAIR_back_35_03 head=(-0.097, -0.041, 1.38) tail=(-0.102, 0.015, 1.342) len=0.068 parent=HAIR_back_35_02
+[INSPECT]   HAIR_back_35_04 head=(-0.102, 0.015, 1.342) tail=(-0.107, 0.078, 1.316) len=0.068 parent=HAIR_back_35_03
+[INSPECT]   HAIR_back_35_05 head=(-0.107, 0.078, 1.316) tail=(-0.105, 0.135, 1.28) len=0.068 parent=HAIR_back_35_04
+[INSPECT]   HAIR_back_35_06 head=(-0.105, 0.135, 1.28) tail=(-0.111, 0.142, 1.216) len=0.064 parent=HAIR_back_35_05
+[INSPECT]   HAIR_back_35_07 head=(-0.111, 0.142, 1.216) tail=(-0.117, 0.153, 1.15) len=0.068 parent=HAIR_back_35_06
+[INSPECT]   HAIR_back_35_08 head=(-0.117, 0.153, 1.15) tail=(-0.119, 0.154, 1.082) len=0.068 parent=HAIR_back_35_07
+[INSPECT]   HAIR_back_35_09 head=(-0.119, 0.154, 1.082) tail=(-0.12, 0.146, 1.015) len=0.068 parent=HAIR_back_35_08
+[INSPECT]   HAIR_back_35_10 head=(-0.12, 0.146, 1.015) tail=(-0.122, 0.137, 0.947) len=0.068 parent=HAIR_back_35_09
+[INSPECT]   HAIR_back_35_11 head=(-0.122, 0.137, 0.947) tail=(-0.122, 0.141, 0.88) len=0.067 parent=HAIR_back_35_10
+[INSPECT]   HAIR_back_35_12 head=(-0.122, 0.141, 0.88) tail=(-0.123, 0.173, 0.821) len=0.068 parent=HAIR_back_35_11
+[INSPECT]   HAIR_back_35_13 head=(-0.123, 0.173, 0.821) tail=(-0.123, 0.177, 0.753) len=0.067 parent=HAIR_back_35_12
+[INSPECT]   HAIR_back_35_14 head=(-0.123, 0.177, 0.753) tail=(-0.124, 0.169, 0.686) len=0.068 parent=HAIR_back_35_13
+[INSPECT]   CTRL_view_aim head=(0.0, -0.119, 1.474) tail=(0.0, -0.219, 1.474) len=0.100 parent=CTRL_master/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/inspect_base.py:58: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  log(f"  MAT {mat.name} use_nodes={mat.use_nodes}")
+/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/inspect_base.py:59: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat.use_nodes:
+
+[INSPECT]   IK_hand.L head=(0.514, -0.247, 0.907) tail=(0.526, -0.284, 0.886) len=0.044 parent=CTRL_master
+[INSPECT]   POLE_elbow.L head=(0.392, 0.364, 1.016) tail=(0.392, 0.414, 1.016) len=0.050 parent=CTRL_master
+[INSPECT]   IK_foot.L head=(0.135, -0.046, 0.069) tail=(0.137, -0.124, 0.042) len=0.082 parent=CTRL_master
+[INSPECT]   POLE_knee.L head=(0.12, -0.502, 0.43) tail=(0.12, -0.552, 0.43) len=0.050 parent=CTRL_master
+[INSPECT]   IK_hand.R head=(-0.523, -0.25, 0.89) tail=(-0.534, -0.286, 0.871) len=0.042 parent=CTRL_master
+[INSPECT]   POLE_elbow.R head=(-0.4, 0.355, 1.006) tail=(-0.4, 0.405, 1.006) len=0.050 parent=CTRL_master
+[INSPECT]   IK_foot.R head=(-0.135, -0.046, 0.069) tail=(-0.137, -0.124, 0.042) len=0.082 parent=CTRL_master
+[INSPECT]   POLE_knee.R head=(-0.12, -0.502, 0.43) tail=(-0.12, -0.552, 0.43) len=0.050 parent=CTRL_master
+[INSPECT] POSE BONE CONSTRAINTS/DRIVERS (non-empty only):
+[INSPECT]   lowerleg02.L constraints: [('IK', 1.0)]
+[INSPECT]   foot.L constraints: [('COPY_ROTATION', 1.0)]
+[INSPECT]   lowerleg02.R constraints: [('IK', 1.0)]
+[INSPECT]   foot.R constraints: [('COPY_ROTATION', 1.0)]
+[INSPECT]   lowerarm02.L constraints: [('IK', 0.0)]
+[INSPECT]   wrist.L constraints: [('COPY_ROTATION', 0.0)]
+[INSPECT]   lowerarm02.R constraints: [('IK', 0.0)]
+[INSPECT]   wrist.R constraints: [('COPY_ROTATION', 0.0)]
+[INSPECT]   CTRL_eye_look constraints: [('LIMIT_LOCATION', 1.0)]
+[INSPECT]   CTRL_brow constraints: [('LIMIT_LOCATION', 1.0)]
+[INSPECT]   CTRL_view_aim constraints: [('DAMPED_TRACK', 1.0)]
+[INSPECT]   DRIVER pose.bones["wrist.L"].constraints["Copy Rotation"].influence expr=v
+[INSPECT]   DRIVER pose.bones["foot.L"].constraints["Copy Rotation"].influence expr=v
+[INSPECT]   DRIVER pose.bones["wrist.R"].constraints["Copy Rotation"].influence expr=v
+[INSPECT]   DRIVER pose.bones["foot.R"].constraints["Copy Rotation"].influence expr=v
+[INSPECT]   DRIVER pose.bones["lowerarm02.L"].constraints["IK_ik_arm_L"].influence expr=v
+[INSPECT]   DRIVER pose.bones["lowerleg02.L"].constraints["IK_ik_leg_L"].influence expr=v
+[INSPECT]   DRIVER pose.bones["lowerarm02.R"].constraints["IK_ik_arm_R"].influence expr=v
+[INSPECT]   DRIVER pose.bones["lowerleg02.R"].constraints["IK_ik_leg_R"].influence expr=v
+[INSPECT] CUSTOM PROPS on armature object:
+[INSPECT]   dg_hair = {"chains": [{"bones": ["HAIR_front_13_00", "HAIR_front_13_01", "HAIR_front_13_02", "HAIR_front_13_03", "HAIR_front_13_04", "HAIR_front_13_05", "HAIR_front_13_06", "HAIR_front_13_07", "HAIR_front_13_08
+[INSPECT]   dg_rig = TAMMY_3D_ANIME v3
+[INSPECT]   dg_build = {"mouths": ["CLOSED", "A", "E", "I", "O", "U", "SMILE"], "eyes": ["OPEN", "HALF", "CLOSED", "HAPPY", "SURPRISED", "WINK"], "brows": ["NEUTRAL", "CONFIDENT", "RAISED"], "rhubarb": {"A": "CLOSED", "B": 
+[INSPECT]   dg_layers = {"body": "TAMMY_BODY__base_always_on", "bare_base_adult": "TAMMY_BASE_BODY_BARE__ADULT_off_by_default", "wardrobe": {"1": "TAMMY_WARDROBE_01__V4_sweater_dress_set"}, "hair": {"1": "TAMMY_HAIR_01__V4_c
+[INSPECT] CTRL_master custom props:
+[INSPECT]   CTRL_master[ik_arm_L] = 0.0
+[INSPECT]   CTRL_master[ik_arm_R] = 0.0
+[INSPECT]   CTRL_master[ik_leg_L] = 1.0
+[INSPECT]   CTRL_master[ik_leg_R] = 1.0
+[INSPECT]   CTRL_master[light_az] = 35.0
+[INSPECT]   CTRL_master[light_el] = 35.0
+[INSPECT]   CTRL_master[shadow_threshold] = 0.12
+[INSPECT]   CTRL_master[face_shadow] = 0.55
+[INSPECT]   CTRL_master[outline_px] = 1.0
+[INSPECT]   CTRL_master[view_fix] = 1.0
+[INSPECT]   CTRL_master[earrings] = 1
+[INSPECT]   CTRL_master[dg_outfit] = 1
+[INSPECT]   CTRL_master[dg_hair] = 1
+[INSPECT]   CTRL_master[dg_bare_base] = 0
+[INSPECT]   CTRL_master[dg_censor] = 1
+[INSPECT]   CTRL_master[dg_cover_chest] = 1
+[INSPECT]   CTRL_master[dg_cover_groin] = 1
+[INSPECT]   CTRL_master[dg_cover_rear] = 1
+[INSPECT] SHAPE KEYS (all meshes):
+[INSPECT]   TAMMY_body: Basis value=1.00
+[INSPECT]   TAMMY_body: DG_view_profile_nose value=0.00
+[INSPECT]   TAMMY_body_bare_regions__ADULT: Basis value=1.00
+[INSPECT]   TAMMY_body_bare_regions__ADULT: DG_view_profile_nose value=0.00
+[INSPECT]   TAMMY_censor_shroud_full_regions: Basis value=1.00
+[INSPECT]   TAMMY_censor_shroud_full_regions: DG_view_profile_nose value=0.00
+[INSPECT]   TAMMY_hair: Basis value=1.00
+[INSPECT]   TAMMY_hair: DG_view_profile_bangs value=0.00
+[INSPECT] MATERIALS + IMAGES:
+[INSPECT]   MAT MAT_REF_BK_full use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_BK_full.png size=471x618
+[INSPECT]   MAT MAT_REF_FR_foot_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_foot_L.png size=49x58
+[INSPECT]   MAT MAT_REF_FR_foot_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_foot_R.png size=48x65
+[INSPECT]   MAT MAT_REF_FR_full use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_full.png size=472x618
+[INSPECT]   MAT MAT_REF_FR_hair_back use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_hair_back.png size=178x217
+[INSPECT]   MAT MAT_REF_FR_hair_front use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_hair_front.png size=112x78
+[INSPECT]   MAT MAT_REF_FR_hand_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_hand_L.png size=80x83
+[INSPECT]   MAT MAT_REF_FR_hand_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_hand_R.png size=73x80
+[INSPECT]   MAT MAT_REF_FR_head use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_head.png size=90x122
+[INSPECT]   MAT MAT_REF_FR_lowerarm_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_lowerarm_L.png size=64x65
+[INSPECT]   MAT MAT_REF_FR_lowerarm_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_lowerarm_R.png size=59x71
+[INSPECT]   MAT MAT_REF_FR_neck use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_neck.png size=61x31
+[INSPECT]   MAT MAT_REF_FR_pelvis use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_pelvis.png size=192x97
+[INSPECT]   MAT MAT_REF_FR_shin_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_shin_L.png size=65x158
+[INSPECT]   MAT MAT_REF_FR_shin_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_shin_R.png size=63x158
+[INSPECT]   MAT MAT_REF_FR_thigh_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_thigh_L.png size=91x157
+[INSPECT]   MAT MAT_REF_FR_thigh_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_thigh_R.png size=94x175
+[INSPECT]   MAT MAT_REF_FR_torso use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_torso.png size=220x169
+[INSPECT]   MAT MAT_REF_FR_upperarm_L use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_upperarm_L.png size=119x141
+[INSPECT]   MAT MAT_REF_FR_upperarm_R use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_FR_upperarm_R.png size=116x150
+[INSPECT]   MAT MAT_REF_SD_full use_nodes=True
+[INSPECT]     TEX_IMAGE TAMMY_SD_full.png size=192x618
+[INSPECT]   MAT TAMMY_censor_lightbar use_nodes=True
+[INSPECT]   MAT TAMMY_censor_shadow_shroud use_nodes=True
+[INSPECT]   MAT TAMMY_censor_steam use_nodes=True
+[INSPECT]   MAT TAMMY_choker_leather_black use_nodes=True
+[INSPECT]   MAT TAMMY_dress_knit use_nodes=True
+[INSPECT]   MAT TAMMY_hair use_nodes=True
+[INSPECT]   MAT TAMMY_heart_gem_pink use_nodes=True
+[INSPECT]   MAT TAMMY_metal_chrome use_nodes=True
+[INSPECT]   MAT TAMMY_metal_silver use_nodes=True
+[INSPECT]   MAT TAMMY_nails_nude_pink use_nodes=True
+[INSPECT]   MAT TAMMY_outline use_nodes=True
+[INSPECT]   MAT TAMMY_skin use_nodes=True
+[INSPECT]     TEX_IMAGE marks.png size=2000x2960
+[INSPECT]     TEX_IMAGE nose.png size=528x368
+[INSPECT]     TEX_IMAGE mouths.png size=896x256
+[INSPECT]     TEX_IMAGE eye_white.png size=2010x960
+[INSPECT]     TEX_IMAGE iris.png size=368x368
+[INSPECT]     TEX_IMAGE eye_line.png size=2010x960
+[INSPECT]     TEX_IMAGE eye_white.png size=2010x960
+[INSPECT]     TEX_IMAGE iris.png size=368x368
+[INSPECT]     TEX_IMAGE eye_line.png size=2010x960
+[INSPECT]     TEX_IMAGE brows.png size=1680x240
+[INSPECT]     TEX_IMAGE brows.png size=1680x240
+[INSPECT]   MAT TAMMY_tattoo_ink use_nodes=True
+[INSPECT]   IMG blue_photo_studio_1k.hdr 1024x512 packed=True
+[INSPECT]   IMG brows.png 1680x240 packed=True
+[INSPECT]   IMG eye_line.png 2010x960 packed=True
+[INSPECT]   IMG eye_white.png 2010x960 packed=True
+[INSPECT]   IMG iris.png 368x368 packed=True
+[INSPECT]   IMG marks.png 2000x2960 packed=True
+[INSPECT]   IMG mouths.png 896x256 packed=True
+[INSPECT]   IMG nose.png 528x368 packed=True
+[INSPECT]   IMG studio_small_09_1k.hdr 1024x512 packed=True
+[INSPECT]   IMG TAMMY_BK_full.png 471x618 packed=True
+[INSPECT]   IMG TAMMY_FR_foot_L.png 49x58 packed=True
+[INSPECT]   IMG TAMMY_FR_foot_R.png 48x65 packed=True
+[INSPECT]   IMG TAMMY_FR_full.png 472x618 packed=True
+[INSPECT]   IMG TAMMY_FR_hair_back.png 178x217 packed=True
+[INSPECT]   IMG TAMMY_FR_hair_front.png 112x78 packed=True
+[INSPECT]   IMG TAMMY_FR_hand_L.png 80x83 packed=True
+[INSPECT]   IMG TAMMY_FR_hand_R.png 73x80 packed=True
+[INSPECT]   IMG TAMMY_FR_head.png 90x122 packed=True
+[INSPECT]   IMG TAMMY_FR_lowerarm_L.png 64x65 packed=True
+[INSPECT]   IMG TAMMY_FR_lowerarm_R.png 59x71 packed=True
+[INSPECT]   IMG TAMMY_FR_neck.png 61x31 packed=True
+[INSPECT]   IMG TAMMY_FR_pelvis.png 192x97 packed=True
+[INSPECT]   IMG TAMMY_FR_shin_L.png 65x158 packed=True
+[INSPECT]   IMG TAMMY_FR_shin_R.png 63x158 packed=True
+[INSPECT]   IMG TAMMY_FR_thigh_L.png 91x157 packed=True
+[INSPECT]   IMG TAMMY_FR_thigh_R.png 94x175 packed=True
+[INSPECT]   IMG TAMMY_FR_torso.png 220x169 packed=True
+[INSPECT]   IMG TAMMY_FR_upperarm_L.png 119x141 packed=True
+[INSPECT]   IMG TAMMY_FR_upperarm_R.png 116x150 packed=True
+[INSPECT]   IMG TAMMY_SD_full.png 192x618 packed=True
+[INSPECT] TAMMY_body bbox: x[-0.599,0.599] y[-0.393,0.143] z[0.000,1.611]
+[INSPECT] PROFILE TAMMY_body (z bands, x_min..x_max, y_min..y_max, n):
+[INSPECT]   z=0.00 x[-0.179,0.179] w=0.357 y[-0.270,0.008] d=0.278 n=2012
+[INSPECT]   z=0.05 x[-0.163,0.163] w=0.326 y[-0.135,0.005] d=0.140 n=154
+[INSPECT]   z=0.10 x[-0.162,0.162] w=0.324 y[-0.084,0.004] d=0.088 n=80
+[INSPECT]   z=0.15 x[-0.164,0.164] w=0.329 y[-0.092,0.012] d=0.105 n=54
+[INSPECT]   z=0.20 x[-0.190,0.190] w=0.380 y[-0.103,0.027] d=0.130 n=54
+[INSPECT]   z=0.25 x[-0.215,0.215] w=0.431 y[-0.105,0.052] d=0.156 n=64
+[INSPECT]   z=0.30 x[-0.208,0.208] w=0.416 y[-0.102,0.052] d=0.154 n=66
+[INSPECT]   z=0.35 x[-0.198,0.198] w=0.395 y[-0.112,0.047] d=0.159 n=108
+[INSPECT]   z=0.40 x[-0.182,0.182] w=0.364 y[-0.131,0.033] d=0.165 n=156
+[INSPECT]   z=0.45 x[-0.184,0.184] w=0.367 y[-0.145,0.038] d=0.183 n=102
+[INSPECT]   z=0.50 x[-0.197,0.197] w=0.395 y[-0.162,0.054] d=0.216 n=74
+[INSPECT]   z=0.55 x[-0.223,0.223] w=0.446 y[-0.183,0.066] d=0.249 n=76
+[INSPECT]   z=0.60 x[-0.231,0.231] w=0.463 y[-0.188,0.079] d=0.267 n=86
+[INSPECT]   z=0.65 x[-0.234,0.234] w=0.468 y[-0.192,0.107] d=0.299 n=140
+[INSPECT]   z=0.70 x[-0.239,0.239] w=0.477 y[-0.191,0.119] d=0.310 n=44
+[INSPECT]   z=0.75 x[-0.599,-0.579] w=0.020 y[-0.369,-0.332] d=0.038 n=27
+[INSPECT]   z=0.80 x[-0.599,0.599] w=1.199 y[-0.393,-0.225] d=0.168 n=2445
+[INSPECT]   z=0.85 x[-0.576,0.576] w=1.152 y[-0.366,-0.082] d=0.284 n=806
+[INSPECT]   z=0.90 x[-0.550,0.547] w=1.097 y[-0.307,-0.058] d=0.248 n=179
+[INSPECT]   z=0.95 x[-0.532,0.528] w=1.060 y[-0.249,0.058] d=0.307 n=167
+[INSPECT]   z=1.00 x[-0.459,0.481] w=0.941 y[-0.186,0.092] d=0.278 n=198
+[INSPECT]   z=1.05 x[-0.423,0.427] w=0.850 y[-0.264,0.118] d=0.381 n=191
+[INSPECT]   z=1.10 x[-0.387,0.392] w=0.780 y[-0.264,0.128] d=0.392 n=276
+[INSPECT]   z=1.15 x[-0.343,0.374] w=0.717 y[-0.248,0.122] d=0.370 n=253
+[INSPECT]   z=1.20 x[-0.289,0.297] w=0.587 y[-0.205,0.136] d=0.341 n=161
+[INSPECT]   z=1.25 x[-0.245,0.253] w=0.498 y[-0.153,0.143] d=0.296 n=172
+[INSPECT]   z=1.30 x[-0.177,0.200] w=0.378 y[-0.109,0.117] d=0.226 n=176
+[INSPECT]   z=1.35 x[-0.061,0.062] w=0.123 y[-0.154,0.030] d=0.184 n=290
+[INSPECT]   z=1.40 x[-0.107,0.109] w=0.216 y[-0.162,-0.006] d=0.157 n=951
+[INSPECT]   z=1.45 x[-0.123,0.123] w=0.246 y[-0.160,0.029] d=0.190 n=1825
+[INSPECT]   z=1.50 x[-0.102,0.103] w=0.205 y[-0.148,0.041] d=0.189 n=329
+[INSPECT]   z=1.55 x[-0.090,0.091] w=0.182 y[-0.145,0.020] d=0.165 n=107
+[INSPECT]   z=1.60 x[-0.046,0.047] w=0.094 y[-0.129,-0.046] d=0.083 n=22
+[INSPECT] DRESS MESH: TAMMY_dress
+[INSPECT]   bbox: x[-0.554,0.544] z[0.659,1.291]
+[INSPECT] PROFILE TAMMY_dress (z bands, x_min..x_max, y_min..y_max, n):
+[INSPECT]   z=0.65 x[-0.254,0.254] w=0.508 y[-0.196,0.133] d=0.329 n=256
+[INSPECT]   z=0.70 x[-0.270,0.270] w=0.539 y[-0.200,0.145] d=0.345 n=256
+[INSPECT]   z=0.75 x[-0.286,0.286] w=0.571 y[-0.215,0.157] d=0.372 n=256
+[INSPECT]   z=0.80 x[-0.286,0.286] w=0.572 y[-0.229,0.155] d=0.384 n=256
+[INSPECT]   z=0.85 x[-0.553,0.540] w=1.093 y[-0.300,0.126] d=0.426 n=328
+[INSPECT]   z=0.90 x[-0.554,0.544] w=1.098 y[-0.299,0.079] d=0.377 n=416
+[INSPECT]   z=0.95 x[-0.512,0.520] w=1.033 y[-0.249,0.082] d=0.331 n=418
+[INSPECT]   z=1.00 x[-0.471,0.473] w=0.945 y[-0.242,0.113] d=0.355 n=406
+[INSPECT]   z=1.05 x[-0.430,0.438] w=0.868 y[-0.268,0.128] d=0.396 n=352
+[INSPECT]   z=1.10 x[-0.397,0.401] w=0.797 y[-0.270,0.144] d=0.413 n=617
+[INSPECT]   z=1.15 x[-0.356,0.372] w=0.728 y[-0.271,0.145] d=0.415 n=413
+[INSPECT]   z=1.20 x[-0.298,0.308] w=0.606 y[-0.132,0.086] d=0.218 n=129
+[INSPECT]   z=1.25 x[-0.251,0.250] w=0.501 y[-0.100,0.057] d=0.157 n=67
+[INSPECT] FINGER BONES:
+[INSPECT]   finger1-1.L head=(0.515, -0.291, 0.898) tail=(0.499, -0.313, 0.891) len=0.0282 parent=wrist.L
+[INSPECT]   finger1-2.L head=(0.499, -0.313, 0.891) tail=(0.489, -0.345, 0.878) len=0.0358 parent=finger1-1.L
+[INSPECT]   finger1-3.L head=(0.489, -0.345, 0.878) tail=(0.482, -0.363, 0.859) len=0.0277 parent=finger1-2.L
+[INSPECT]   finger2-1.L head=(0.534, -0.341, 0.86) tail=(0.538, -0.359, 0.845) len=0.0232 parent=metacarpal1.L
+[INSPECT]   finger2-2.L head=(0.538, -0.359, 0.845) tail=(0.539, -0.373, 0.831) len=0.0209 parent=finger2-1.L
+[INSPECT]   finger2-3.L head=(0.539, -0.373, 0.831) tail=(0.537, -0.391, 0.813) len=0.0249 parent=finger2-2.L
+[INSPECT]   finger3-1.L head=(0.554, -0.322, 0.856) tail=(0.568, -0.339, 0.838) len=0.0288 parent=metacarpal2.L
+[INSPECT]   finger3-2.L head=(0.568, -0.339, 0.838) tail=(0.576, -0.355, 0.822) len=0.0240 parent=finger3-1.L
+[INSPECT]   finger3-3.L head=(0.576, -0.355, 0.822) tail=(0.58, -0.37, 0.804) len=0.0233 parent=finger3-2.L
+[INSPECT]   finger4-1.L head=(0.566, -0.304, 0.855) tail=(0.581, -0.316, 0.837) len=0.0254 parent=metacarpal3.L
+[INSPECT]   finger4-2.L head=(0.581, -0.316, 0.837) tail=(0.589, -0.327, 0.821) len=0.0214 parent=finger4-1.L
+[INSPECT]   finger4-3.L head=(0.589, -0.327, 0.821) tail=(0.595, -0.338, 0.802) len=0.0232 parent=finger4-2.L
+[INSPECT]   finger5-1.L head=(0.57, -0.285, 0.849) tail=(0.579, -0.29, 0.835) len=0.0178 parent=metacarpal4.L
+[INSPECT]   finger5-2.L head=(0.579, -0.29, 0.835) tail=(0.583, -0.296, 0.824) len=0.0127 parent=finger5-1.L
+[INSPECT]   finger5-3.L head=(0.583, -0.296, 0.824) tail=(0.589, -0.302, 0.81) len=0.0169 parent=finger5-2.L
+[INSPECT]   finger1-1.R head=(-0.523, -0.294, 0.882) tail=(-0.507, -0.316, 0.874) len=0.0278 parent=wrist.R
+[INSPECT]   finger1-2.R head=(-0.507, -0.316, 0.874) tail=(-0.497, -0.345, 0.86) len=0.0338 parent=finger1-1.R
+[INSPECT]   finger1-3.R head=(-0.497, -0.345, 0.86) tail=(-0.489, -0.363, 0.842) len=0.0271 parent=finger1-2.R
+[INSPECT]   finger2-1.R head=(-0.541, -0.341, 0.848) tail=(-0.545, -0.359, 0.837) len=0.0225 parent=metacarpal1.R
+[INSPECT]   finger2-2.R head=(-0.545, -0.359, 0.837) tail=(-0.546, -0.374, 0.824) len=0.0199 parent=finger2-1.R
+[INSPECT]   finger2-3.R head=(-0.546, -0.374, 0.824) tail=(-0.546, -0.392, 0.809) len=0.0225 parent=finger2-2.R
+[INSPECT]   finger3-1.R head=(-0.562, -0.322, 0.848) tail=(-0.573, -0.34, 0.831) len=0.0273 parent=metacarpal2.R
+[INSPECT]   finger3-2.R head=(-0.573, -0.34, 0.831) tail=(-0.58, -0.356, 0.817) len=0.0226 parent=finger3-1.R
+[INSPECT]   finger3-3.R head=(-0.58, -0.356, 0.817) tail=(-0.581, -0.371, 0.798) len=0.0235 parent=finger3-2.R
+[INSPECT]   finger4-1.R head=(-0.572, -0.305, 0.846) tail=(-0.584, -0.317, 0.83) len=0.0235 parent=metacarpal3.R
+[INSPECT]   finger4-2.R head=(-0.584, -0.317, 0.83) tail=(-0.591, -0.328, 0.816) len=0.0199 parent=finger4-1.R
+[INSPECT]   finger4-3.R head=(-0.591, -0.328, 0.816) tail=(-0.594, -0.339, 0.796) len=0.0225 parent=finger4-2.R
+[INSPECT]   finger5-1.R head=(-0.574, -0.285, 0.841) tail=(-0.582, -0.291, 0.828) len=0.0161 parent=metacarpal4.R
+[INSPECT]   finger5-2.R head=(-0.582, -0.291, 0.828) tail=(-0.586, -0.297, 0.818) len=0.0118 parent=finger5-1.R
+[INSPECT]   finger5-3.R head=(-0.586, -0.297, 0.818) tail=(-0.59, -0.303, 0.804) len=0.0161 parent=finger5-2.R
+[INSPECT] HAND/WRIST BONES:
+[INSPECT]   wrist.L head=(0.514, -0.247, 0.907) tail=(0.526, -0.284, 0.886) len=0.0444 parent=lowerarm02.L
+[INSPECT]   wrist.R head=(-0.523, -0.25, 0.89) tail=(-0.534, -0.286, 0.871) len=0.0418 parent=lowerarm02.R
+[INSPECT]   IK_hand.L head=(0.514, -0.247, 0.907) tail=(0.526, -0.284, 0.886) len=0.0444 parent=CTRL_master
+[INSPECT]   IK_hand.R head=(-0.523, -0.25, 0.89) tail=(-0.534, -0.286, 0.871) len=0.0418 parent=CTRL_master
+[INSPECT] BODY VERTEX GROUPS (finger/hand related):
+[INSPECT]   fingernails verts=168
+[INSPECT]   wrist.L verts=191
+[INSPECT]   finger1-1.L verts=90
+[INSPECT]   finger1-2.L verts=183
+[INSPECT]   finger1-3.L verts=134
+[INSPECT]   finger2-1.L verts=197
+[INSPECT]   finger2-2.L verts=208
+[INSPECT]   finger2-3.L verts=157
+[INSPECT]   finger3-1.L verts=232
+[INSPECT]   finger3-2.L verts=200
+[INSPECT]   finger3-3.L verts=158
+[INSPECT]   finger4-1.L verts=233
+[INSPECT]   finger4-2.L verts=185
+[INSPECT]   finger4-3.L verts=151
+[INSPECT]   finger5-1.L verts=235
+[INSPECT]   finger5-2.L verts=199
+[INSPECT]   finger5-3.L verts=202
+[INSPECT]   wrist.R verts=191
+[INSPECT]   finger1-1.R verts=90
+[INSPECT]   finger1-2.R verts=183
+[INSPECT]   finger1-3.R verts=134
+[INSPECT]   finger2-1.R verts=197
+[INSPECT]   finger2-2.R verts=206
+[INSPECT]   finger2-3.R verts=156
+[INSPECT]   finger3-1.R verts=229
+[INSPECT]   finger3-2.R verts=200
+[INSPECT]   finger3-3.R verts=158
+[INSPECT]   finger4-1.R verts=233
+[INSPECT]   finger4-2.R verts=185
+[INSPECT]   finger4-3.R verts=151
+[INSPECT]   finger5-1.R verts=235
+[INSPECT]   finger5-2.R verts=199
+[INSPECT]   finger5-3.R verts=202
+[INSPECT] BODY VERTEX GROUPS (arm/shoulder/neck/torso):
+[INSPECT]   pelvis.L verts=133
+[INSPECT]   pelvis.R verts=130
+[INSPECT]   spine05 verts=161
+[INSPECT]   spine04 verts=50
+[INSPECT]   spine03 verts=274
+[INSPECT]   spine02 verts=583
+[INSPECT]   spine01 verts=1212
+[INSPECT]   clavicle.L verts=325
+[INSPECT]   shoulder01.L verts=270
+[INSPECT]   upperarm01.L verts=456
+[INSPECT]   upperarm02.L verts=400
+[INSPECT]   lowerarm01.L verts=379
+[INSPECT]   lowerarm02.L verts=223
+[INSPECT]   clavicle.R verts=323
+[INSPECT]   shoulder01.R verts=270
+[INSPECT]   upperarm01.R verts=456
+[INSPECT]   upperarm02.R verts=405
+[INSPECT]   lowerarm01.R verts=382
+[INSPECT]   lowerarm02.R verts=223
+[INSPECT]   neck01 verts=643
+[INSPECT]   neck02 verts=602
+[INSPECT]   neck03 verts=233
+[INSPECT] FACE REGION (z 1.31-1.62):
+[INSPECT]   x[-0.177,0.200] w=0.378 y[-0.162,0.117] z[1.311,1.611] n=3700
+[INSPECT]   NOSE band: y front max=0.038 (frontmost), x extent -0.040..0.040, n=1165
+[INSPECT]   NECK z1.28-1.42: x w=0.448 y d=0.292 n=723
+[INSPECT]   EYE band z1.46-1.52 front: x range -0.108..0.109 n=1250
+[INSPECT]   MOUTH band z1.36-1.40 front: x[-0.061,0.062] w=0.123 n=171
+[INSPECT] INSPECT DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

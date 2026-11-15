@@ -1,0 +1,13 @@
+00:06.441  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend"
+/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/render_missing.py:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/scripts/render_missing.py:29: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+01:59.820  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/before_face_34.png'
+STILL before_face_34: OK 542496B
+02:59.061  render           | Saved: '/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/renders/before_hand_R.png'
+STILL before_hand_R: OK 577505B
+MISSING STILLS DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit

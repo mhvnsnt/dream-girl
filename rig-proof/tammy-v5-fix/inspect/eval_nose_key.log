@@ -1,0 +1,33 @@
+00:18.113  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend"
+[NOSEKEY] TAMMY_body: keys=['Basis', 'DG_view_profile_nose']
+[NOSEKEY] TAMMY_body::DG_view_profile_nose: affected=189 / 11845
+  max|d|=0.0046 mean|d|=0.0018
+  affected region: x[-0.013,0.015] y[-0.163,-0.152] z[1.438,1.465]
+  top 8 deltas (mag, vert_co, delta):
+    0.0046 at (0.0007, -0.1604, 1.4517) -> (0.0, -0.0045, 0.0009)
+    0.0044 at (0.0007, -0.159, 1.4539) -> (0.0, -0.0043, 0.0009)
+    0.0043 at (0.0008, -0.1614, 1.4497) -> (0.0, -0.0042, 0.0008)
+    0.0041 at (-0.0023, -0.1599, 1.4517) -> (0.0, -0.004, 0.0008)
+    0.0041 at (0.0038, -0.16, 1.4516) -> (0.0, -0.004, 0.0008)
+    0.0039 at (-0.0021, -0.161, 1.4497) -> (0.0, -0.0038, 0.0008)
+    0.0039 at (0.0036, -0.161, 1.4497) -> (0.0, -0.0038, 0.0008)
+    0.0039 at (-0.0027, -0.1586, 1.4538) -> (0.0, -0.0038, 0.0008)
+[NOSEKEY] TAMMY_body_bare_regions__ADULT: keys=['Basis', 'DG_view_profile_nose']
+[NOSEKEY] TAMMY_body_bare_regions__ADULT::DG_view_profile_nose: affected=0 / 901
+[NOSEKEY] TAMMY_hair: keys=['Basis', 'DG_view_profile_bangs']
+[NOSEKEY] TAMMY_hair::DG_view_profile_bangs: affected=930 / 14515
+  max|d|=0.0081 mean|d|=0.0028
+  affected region: x[-0.076,0.088] y[-0.168,-0.099] z[1.493,1.556]
+  top 8 deltas (mag, vert_co, delta):
+    0.0081 at (0.0133, -0.1666, 1.4927) -> (0.0, -0.0079, 0.002)
+    0.0077 at (-0.0055, -0.1658, 1.4959) -> (0.0, -0.0075, 0.0019)
+    0.0075 at (0.0321, -0.1658, 1.4979) -> (0.0, -0.0073, 0.0018)
+    0.0075 at (0.0103, -0.1652, 1.4981) -> (0.0, -0.0073, 0.0018)
+    0.0075 at (0.0101, -0.1657, 1.4982) -> (0.0, -0.0073, 0.0018)
+    0.0075 at (0.011, -0.1648, 1.4982) -> (0.0, -0.0073, 0.0018)
+    0.0075 at (0.0103, -0.1661, 1.4983) -> (0.0, -0.0072, 0.0018)
+    0.0075 at (0.0119, -0.1646, 1.4984) -> (0.0, -0.0072, 0.0018)
+[NOSEKEY] DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
