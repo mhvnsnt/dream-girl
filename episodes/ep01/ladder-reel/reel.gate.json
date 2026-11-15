@@ -1,0 +1,89 @@
+{
+  "gate": "delivery_gate.py v1-dg (2026-11-12)",
+  "recorded_at": "2026-11-15T10:54:28+00:00",
+  "manifest": "/var/tmp/reel-asm/manifest.json",
+  "deliverable": "/var/tmp/reel-asm/dreamgirl_ep01_ladder_reel.mp4",
+  "kind": "video",
+  "register": "scene",
+  "character_work": true,
+  "deliverable_sha256_measured": "7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d",
+  "checks": [
+    {
+      "check": "manifest-kind",
+      "ok": true,
+      "detail": "kind is 'video'; must be video, image-set, image or doc"
+    },
+    {
+      "check": "artifact-exists",
+      "ok": true,
+      "detail": "/var/tmp/reel-asm/dreamgirl_ep01_ladder_reel.mp4"
+    },
+    {
+      "check": "artifact-sha256",
+      "ok": true,
+      "detail": "manifest sha256 '7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d' vs measured 7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d"
+    },
+    {
+      "check": "self-judgment-first",
+      "ok": true,
+      "detail": "self-judgment is section 1; sections before it: ['LADDER REEL \u2014 DELIVERY-GATE CLAIMS (FINALISED 2026-11-15 ~05:00 CT)']"
+    },
+    {
+      "check": "judgment-before-measurements",
+      "ok": true,
+      "detail": "judgment section 1, measurements section 2"
+    },
+    {
+      "check": "self-judgment-body",
+      "ok": true,
+      "detail": "self-judgment body is 1835 chars; a real judgment statement is required, not a token line"
+    },
+    {
+      "check": "register-declared",
+      "ok": true,
+      "detail": "register is 'scene'; must be scene or credits"
+    },
+    {
+      "check": "timing-record-integrity",
+      "ok": true,
+      "detail": "timing record's clip sha256 '7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d' vs deliverable '7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d' \u2014 the record must measure THIS file"
+    },
+    {
+      "check": "timing-rate-measured",
+      "ok": true,
+      "detail": "effective new drawings/sec: 7.73"
+    },
+    {
+      "check": "timing-not-failed-class",
+      "ok": true,
+      "detail": "7.73 new drawings/sec \u2014 headline class: BELOW BAR"
+    },
+    {
+      "check": "timing-no-interpolation-signature",
+      "ok": true,
+      "detail": "verify_proof.py below-bar signature interpolation_profile=False (interpolation noise is the FAILED class, not authored drawings)"
+    },
+    {
+      "check": "timing-at-register-floor",
+      "ok": false,
+      "detail": "7.73 new drawings/sec vs the scene floor of 12.0/sec"
+    },
+    {
+      "check": "audit-checklist-readable",
+      "ok": false,
+      "detail": "cannot read checklist /home/hatch/workspace/dream-girl/docs/production/tooling/QC-AUDIT-CHECKLIST.json: [Errno 2] No such file or directory: '/home/hatch/workspace/dream-girl/docs/production/tooling/QC-AUDIT-CHECKLIST.json'"
+    },
+    {
+      "check": "likeness-run-complete",
+      "ok": false,
+      "detail": "no COMPLETE likeness-runs record whose clip_sha256 matches this deliverable (record_status must be COMPLETE \u2014 a run without a comparison sheet is INCOMPLETE and does not satisfy the delivery requirement)"
+    }
+  ],
+  "violations": [
+    "timing-at-register-floor: 7.73 new drawings/sec vs the scene floor of 12.0/sec",
+    "audit-checklist-readable: cannot read checklist /home/hatch/workspace/dream-girl/docs/production/tooling/QC-AUDIT-CHECKLIST.json: [Errno 2] No such file or directory: '/home/hatch/workspace/dream-girl/docs/production/tooling/QC-AUDIT-CHECKLIST.json'",
+    "likeness-run-complete: no COMPLETE likeness-runs record whose clip_sha256 matches this deliverable (record_status must be COMPLETE \u2014 a run without a comparison sheet is INCOMPLETE and does not satisfy the delivery requirement)"
+  ],
+  "verdict": "fail",
+  "note": "A passing gate means the delivery CARRIES what the working rules require: the artifact checked itself, its measurement, its judgment stated first, its audit complete and honest. The grade of the work itself remains the owner's eye (grading law) \u2014 the gate never promotes anything."
+}
