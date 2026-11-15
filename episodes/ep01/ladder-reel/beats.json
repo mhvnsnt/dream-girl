@@ -1,0 +1,42 @@
+[
+  {
+    "name": "L1-V3-talking",
+    "start": 1,
+    "end": 72,
+    "rung": "V3",
+    "mark": "ladder-rung",
+    "reason": "Ladder demonstration: talking only, no other movement"
+  },
+  {
+    "name": "L2-V3plus-talking-wind",
+    "start": 73,
+    "end": 144,
+    "rung": "V3+",
+    "mark": "ladder-rung",
+    "reason": "Ladder demonstration: talking + hair in wind"
+  },
+  {
+    "name": "L3-V4-point-tilt",
+    "start": 145,
+    "end": 288,
+    "rung": "V4",
+    "mark": null,
+    "reason": null
+  },
+  {
+    "name": "L4-V4-mouth-ooze",
+    "start": 289,
+    "end": 384,
+    "rung": "V4",
+    "mark": null,
+    "reason": null
+  },
+  {
+    "name": "L5-fourth-wall-break",
+    "start": 385,
+    "end": 444,
+    "rung": "UNIVERSE-LANGUAGE (fourth-wall break, V4+ quality)",
+    "mark": "universe-language",
+    "reason": "Fourth-wall break (\u00a70.6 form b): Tammy steps out of the manga page \u2014 the page (B&W manga grade + BOOK diary overlay) holds her still image while her full-colour head pushes up out of the diary book at bottom-left, growing 0.45x->1.15x over f25-48 and holding out of the frame. Deliberate universe-language moment at V4+ quality, gated on its own rung."
+  }
+]
