@@ -1,0 +1,1289 @@
+{
+  "fps": 24,
+  "frames": 444,
+  "tod": "mixed (see beats)",
+  "cut": "LADDER-REEL L1-L5",
+  "layers": {
+    "body": [
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 25,
+        "end": 26
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 29,
+        "end": 30
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 31,
+        "end": 32
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 33,
+        "end": 34
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 35,
+        "end": 36
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 37,
+        "end": 38
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 39,
+        "end": 40
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 41,
+        "end": 42
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 43,
+        "end": 44
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 45,
+        "end": 46
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-blink",
+        "start": 47,
+        "end": 48
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 49,
+        "end": 50
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 51,
+        "end": 52
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 53,
+        "end": 54
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 55,
+        "end": 56
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 57,
+        "end": 58
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 59,
+        "end": 60
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 61,
+        "end": 62
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 63,
+        "end": 64
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 65,
+        "end": 66
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 67,
+        "end": 68
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 69,
+        "end": 70
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 71,
+        "end": 72
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 73,
+        "end": 74
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 75,
+        "end": 76
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 77,
+        "end": 78
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 79,
+        "end": 80
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 81,
+        "end": 82
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 83,
+        "end": 84
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 85,
+        "end": 86
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 87,
+        "end": 88
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 89,
+        "end": 90
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 91,
+        "end": 92
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 93,
+        "end": 94
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 95,
+        "end": 96
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 97,
+        "end": 98
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 99,
+        "end": 100
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 101,
+        "end": 102
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 103,
+        "end": 104
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 105,
+        "end": 106
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 107,
+        "end": 108
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 109,
+        "end": 110
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 111,
+        "end": 112
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 113,
+        "end": 114
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 115,
+        "end": 116
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 117,
+        "end": 118
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-blink",
+        "start": 119,
+        "end": 120
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 121,
+        "end": 122
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 123,
+        "end": 124
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 125,
+        "end": 126
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 127,
+        "end": 128
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 129,
+        "end": 130
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 131,
+        "end": 132
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 133,
+        "end": 134
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 135,
+        "end": 136
+      },
+      {
+        "drawing": "tammy-mouth-Closed+eyes-open",
+        "start": 137,
+        "end": 138
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 139,
+        "end": 140
+      },
+      {
+        "drawing": "tammy-mouth-O+eyes-open",
+        "start": 141,
+        "end": 142
+      },
+      {
+        "drawing": "tammy-mouth-E+eyes-open",
+        "start": 143,
+        "end": 144
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K1-f001-wake.png",
+        "start": 145,
+        "end": 146
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c01.png",
+        "start": 147,
+        "end": 148
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c02.png",
+        "start": 149,
+        "end": 150
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c03.png",
+        "start": 151,
+        "end": 152
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c04.png",
+        "start": 153,
+        "end": 154
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c05.png",
+        "start": 155,
+        "end": 156
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c06.png",
+        "start": 157,
+        "end": 158
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c07.png",
+        "start": 159,
+        "end": 160
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c08.png",
+        "start": 161,
+        "end": 162
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c09.png",
+        "start": 163,
+        "end": 164
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c10.png",
+        "start": 165,
+        "end": 166
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c11.png",
+        "start": 167,
+        "end": 168
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c12.png",
+        "start": 169,
+        "end": 170
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c01.png",
+        "start": 171,
+        "end": 172
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c02.png",
+        "start": 173,
+        "end": 174
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c03.png",
+        "start": 175,
+        "end": 176
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c04.png",
+        "start": 177,
+        "end": 178
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c05.png",
+        "start": 179,
+        "end": 180
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c06.png",
+        "start": 181,
+        "end": 182
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c07.png",
+        "start": 183,
+        "end": 184
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c08.png",
+        "start": 185,
+        "end": 186
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c09.png",
+        "start": 187,
+        "end": 188
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3a/c01.png",
+        "start": 189,
+        "end": 190
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3a/c02.png",
+        "start": 191,
+        "end": 192
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K2-f048-arm-rising.png",
+        "start": 193,
+        "end": 194
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c04.png",
+        "start": 195,
+        "end": 196
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c05.png",
+        "start": 197,
+        "end": 198
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c06.png",
+        "start": 199,
+        "end": 200
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c07.png",
+        "start": 201,
+        "end": 202
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c08.png",
+        "start": 203,
+        "end": 204
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c09.png",
+        "start": 205,
+        "end": 206
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c10.png",
+        "start": 207,
+        "end": 208
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c11.png",
+        "start": 209,
+        "end": 210
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c12.png",
+        "start": 211,
+        "end": 212
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c12.png",
+        "start": 213,
+        "end": 214
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c04.png",
+        "start": 215,
+        "end": 216
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c05.png",
+        "start": 217,
+        "end": 218
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c03.png",
+        "start": 219,
+        "end": 220
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c04.png",
+        "start": 221,
+        "end": 222
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c05.png",
+        "start": 223,
+        "end": 224
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c07.png",
+        "start": 225,
+        "end": 226
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c08.png",
+        "start": 227,
+        "end": 228
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c07.png",
+        "start": 229,
+        "end": 230
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c12.png",
+        "start": 231,
+        "end": 232
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c11.png",
+        "start": 233,
+        "end": 234
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c08.png",
+        "start": 235,
+        "end": 236
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c11.png",
+        "start": 237,
+        "end": 238
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K3-f096-mid-arc.png",
+        "start": 239,
+        "end": 240
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c01.png",
+        "start": 241,
+        "end": 242
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c02.png",
+        "start": 243,
+        "end": 244
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c03.png",
+        "start": 245,
+        "end": 246
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c04.png",
+        "start": 247,
+        "end": 248
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c05.png",
+        "start": 249,
+        "end": 250
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c06.png",
+        "start": 251,
+        "end": 252
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c07.png",
+        "start": 253,
+        "end": 254
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c08.png",
+        "start": 255,
+        "end": 256
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c09.png",
+        "start": 257,
+        "end": 258
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c10.png",
+        "start": 259,
+        "end": 260
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c11.png",
+        "start": 261,
+        "end": 262
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c12.png",
+        "start": 263,
+        "end": 264
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c01.png",
+        "start": 265,
+        "end": 266
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c02.png",
+        "start": 267,
+        "end": 268
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c03.png",
+        "start": 269,
+        "end": 270
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c04.png",
+        "start": 271,
+        "end": 272
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c05.png",
+        "start": 273,
+        "end": 274
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c06.png",
+        "start": 275,
+        "end": 276
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c07.png",
+        "start": 277,
+        "end": 278
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c08.png",
+        "start": 279,
+        "end": 280
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c09.png",
+        "start": 281,
+        "end": 282
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c10.png",
+        "start": 283,
+        "end": 284
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c11.png",
+        "start": 285,
+        "end": 286
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K4-f144-point-end.png",
+        "start": 287,
+        "end": 288
+      },
+      {
+        "drawing": "ozzie-db-eyes-open+brows-NEUTRAL+mouth-REST",
+        "start": 289,
+        "end": 312
+      },
+      {
+        "drawing": "ozzie-db-eyes-blink+brows-RAISED+mouth-O",
+        "start": 313,
+        "end": 314
+      },
+      {
+        "drawing": "ozzie-db-eyes-open+brows-RAISED+mouth-O",
+        "start": 315,
+        "end": 360
+      },
+      {
+        "drawing": "ozzie-db-eyes-blink+brows-NEUTRAL+mouth-REST",
+        "start": 361,
+        "end": 362
+      },
+      {
+        "drawing": "ozzie-db-eyes-open+brows-NEUTRAL+mouth-REST",
+        "start": 363,
+        "end": 384
+      },
+      {
+        "drawing": "tammy-head-page (mouth Closed, brows NEUTRAL, held)",
+        "start": 385,
+        "end": 444
+      }
+    ],
+    "secondary": {
+      "kind": "transform-states",
+      "spans": [
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 73,
+          "end": 73
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 74,
+          "end": 74
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 75,
+          "end": 75
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 76,
+          "end": 76
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 77,
+          "end": 77
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 78,
+          "end": 78
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 79,
+          "end": 79
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 80,
+          "end": 80
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 81,
+          "end": 81
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 82,
+          "end": 82
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 83,
+          "end": 83
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 84,
+          "end": 84
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 85,
+          "end": 85
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 86,
+          "end": 86
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 87,
+          "end": 87
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 88,
+          "end": 88
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 89,
+          "end": 89
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 90,
+          "end": 90
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 91,
+          "end": 91
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 92,
+          "end": 92
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 93,
+          "end": 93
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 94,
+          "end": 94
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 95,
+          "end": 95
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 96,
+          "end": 96
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 97,
+          "end": 97
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 98,
+          "end": 98
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 99,
+          "end": 99
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 100,
+          "end": 100
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 101,
+          "end": 101
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 102,
+          "end": 102
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 103,
+          "end": 103
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 104,
+          "end": 104
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 105,
+          "end": 105
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 106,
+          "end": 106
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 107,
+          "end": 107
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 108,
+          "end": 108
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 109,
+          "end": 109
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 110,
+          "end": 110
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 111,
+          "end": 111
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 112,
+          "end": 112
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 113,
+          "end": 113
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 114,
+          "end": 114
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 115,
+          "end": 115
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 116,
+          "end": 116
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 117,
+          "end": 117
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 118,
+          "end": 118
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 119,
+          "end": 119
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 120,
+          "end": 120
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 121,
+          "end": 121
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 122,
+          "end": 122
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 123,
+          "end": 123
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 124,
+          "end": 124
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 125,
+          "end": 125
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 126,
+          "end": 126
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 127,
+          "end": 127
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 128,
+          "end": 128
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 129,
+          "end": 129
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 130,
+          "end": 130
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 131,
+          "end": 131
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 132,
+          "end": 132
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 133,
+          "end": 133
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 134,
+          "end": 134
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 135,
+          "end": 135
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 136,
+          "end": 136
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 137,
+          "end": 137
+        },
+        {
+          "drawing": "tammy-hairfront-sway+3",
+          "start": 138,
+          "end": 138
+        },
+        {
+          "drawing": "tammy-hairfront-sway+8",
+          "start": 139,
+          "end": 139
+        },
+        {
+          "drawing": "tammy-hairfront-sway+5",
+          "start": 140,
+          "end": 140
+        },
+        {
+          "drawing": "tammy-hairfront-sway+0",
+          "start": 141,
+          "end": 141
+        },
+        {
+          "drawing": "tammy-hairfront-sway-3",
+          "start": 142,
+          "end": 142
+        },
+        {
+          "drawing": "tammy-hairfront-sway-8",
+          "start": 143,
+          "end": 143
+        },
+        {
+          "drawing": "tammy-hairfront-sway-5",
+          "start": 144,
+          "end": 144
+        }
+      ]
+    },
+    "fx": {
+      "kind": "composite-plate",
+      "spans": [
+        {
+          "drawing": "ooze-off",
+          "start": 289,
+          "end": 312
+        },
+        {
+          "drawing": "ooze-drip-reveal",
+          "start": 313,
+          "end": 371
+        },
+        {
+          "drawing": "ooze-off",
+          "start": 372,
+          "end": 384
+        }
+      ]
+    },
+    "over-frame": {
+      "kind": "transform-states",
+      "spans": [
+        {
+          "drawing": "over-frame OFF (page only)",
+          "start": 385,
+          "end": 408
+        },
+        {
+          "drawing": "over-frame push s=0.45 y=1010",
+          "start": 409,
+          "end": 409
+        },
+        {
+          "drawing": "over-frame push s=0.45 y=1006",
+          "start": 410,
+          "end": 410
+        },
+        {
+          "drawing": "over-frame push s=0.46 y=997",
+          "start": 411,
+          "end": 411
+        },
+        {
+          "drawing": "over-frame push s=0.48 y=982",
+          "start": 412,
+          "end": 412
+        },
+        {
+          "drawing": "over-frame push s=0.51 y=963",
+          "start": 413,
+          "end": 413
+        },
+        {
+          "drawing": "over-frame push s=0.53 y=939",
+          "start": 414,
+          "end": 414
+        },
+        {
+          "drawing": "over-frame push s=0.57 y=912",
+          "start": 415,
+          "end": 415
+        },
+        {
+          "drawing": "over-frame push s=0.61 y=881",
+          "start": 416,
+          "end": 416
+        },
+        {
+          "drawing": "over-frame push s=0.65 y=848",
+          "start": 417,
+          "end": 417
+        },
+        {
+          "drawing": "over-frame push s=0.69 y=813",
+          "start": 418,
+          "end": 418
+        },
+        {
+          "drawing": "over-frame push s=0.73 y=776",
+          "start": 419,
+          "end": 419
+        },
+        {
+          "drawing": "over-frame push s=0.78 y=738",
+          "start": 420,
+          "end": 420
+        },
+        {
+          "drawing": "over-frame push s=0.82 y=701",
+          "start": 421,
+          "end": 421
+        },
+        {
+          "drawing": "over-frame push s=0.87 y=663",
+          "start": 422,
+          "end": 422
+        },
+        {
+          "drawing": "over-frame push s=0.91 y=626",
+          "start": 423,
+          "end": 423
+        },
+        {
+          "drawing": "over-frame push s=0.95 y=591",
+          "start": 424,
+          "end": 424
+        },
+        {
+          "drawing": "over-frame push s=0.99 y=558",
+          "start": 425,
+          "end": 425
+        },
+        {
+          "drawing": "over-frame push s=1.03 y=527",
+          "start": 426,
+          "end": 426
+        },
+        {
+          "drawing": "over-frame push s=1.07 y=500",
+          "start": 427,
+          "end": 427
+        },
+        {
+          "drawing": "over-frame push s=1.09 y=476",
+          "start": 428,
+          "end": 428
+        },
+        {
+          "drawing": "over-frame push s=1.12 y=457",
+          "start": 429,
+          "end": 429
+        },
+        {
+          "drawing": "over-frame push s=1.14 y=442",
+          "start": 430,
+          "end": 430
+        },
+        {
+          "drawing": "over-frame push s=1.15 y=433",
+          "start": 431,
+          "end": 431
+        },
+        {
+          "drawing": "over-frame push s=1.15 y=430",
+          "start": 432,
+          "end": 432
+        },
+        {
+          "drawing": "over-frame HOLD s=1.15 y=430",
+          "start": 433,
+          "end": 444
+        }
+      ],
+      "note": "L5 fourth-wall break: colour head rising out of the diary book, composited AFTER the manga grade"
+    }
+  },
+  "sources": {
+    "L1-L2": "Tammy kit pieces-v2 (approved cutout kit)",
+    "L3": "CUT101 v4 douga (assemble.py MAP f001-144)",
+    "L4": "Ozzie DB kit pieces + ooze-hem drip art (f253)",
+    "L5": "Tammy kit head (page: mouth Closed; break: mouth O, brows raised) + BOOK EP01_101_BOOK_v001",
+    "bg": "001R_BG_v001 (L1-L2, L5), bg-room-v2 (L3-L4)",
+    "audio_bed": "CUT101 V2 mix.wav, first 18.5s (TEMP)"
+  }
+}
