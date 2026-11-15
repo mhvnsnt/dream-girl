@@ -1,0 +1,196 @@
+DREAM GIRL — hyperpop topline (high male voice, almost female pitch)
+Key: C# minor | Tempo: 170 BPM | Bar = 1.4118s | Beat = 0.3529s
+Range: A4 (69) to D5 (74); mostly A4-C5 (69-72).
+Each phrase lists its lyric-syllable slot count (lyrics lane fills the words).
+
+bar | beat | time(s) | dur(beats) | MIDI | note | phrase | syllable-slots
+  0 | 0.00 |    0.00 | 1.00 |   71 | B4   | intro-tag | 4
+  0 | 2.00 |    0.71 | 1.00 |   72 | C5   | intro-tag | 
+  1 | 0.00 |    1.41 | 1.00 |   71 | B4   | intro-tag | 
+  1 | 2.00 |    2.12 | 2.00 |   69 | A4   | intro-tag | 
+  4 | 0.00 |    5.65 | 1.00 |   69 | A4   | verse1-phrase1 | 8
+  4 | 2.00 |    6.35 | 1.00 |   71 | B4   | verse1-phrase1 | 
+  5 | 0.00 |    7.06 | 1.00 |   72 | C5   | verse1-phrase1 | 
+  5 | 2.00 |    7.76 | 1.00 |   71 | B4   | verse1-phrase1 | 
+  6 | 0.00 |    8.47 | 1.00 |   69 | A4   | verse1-phrase1 | 
+  6 | 2.00 |    9.18 | 1.00 |   71 | B4   | verse1-phrase1 | 
+  7 | 0.00 |    9.88 | 1.00 |   72 | C5   | verse1-phrase1 | 
+  7 | 2.00 |   10.59 | 2.00 |   74 | D5   | verse1-phrase1 | 
+  8 | 0.00 |   11.29 | 1.00 |   69 | A4   | verse1-phrase2 | 8
+  8 | 2.00 |   12.00 | 1.00 |   71 | B4   | verse1-phrase2 | 
+  9 | 0.00 |   12.71 | 1.00 |   70 | A#4  | verse1-phrase2 | 
+  9 | 2.00 |   13.41 | 1.00 |   72 | C5   | verse1-phrase2 | 
+ 10 | 0.00 |   14.12 | 1.00 |   71 | B4   | verse1-phrase2 | 
+ 10 | 2.00 |   14.82 | 1.00 |   69 | A4   | verse1-phrase2 | 
+ 11 | 0.00 |   15.53 | 1.00 |   71 | B4   | verse1-phrase2 | 
+ 11 | 2.00 |   16.24 | 2.00 |   72 | C5   | verse1-phrase2 | 
+ 12 | 0.00 |   16.94 | 1.00 |   69 | A4   | verse1-phrase3 | 8
+ 12 | 2.00 |   17.65 | 1.00 |   71 | B4   | verse1-phrase3 | 
+ 13 | 0.00 |   18.35 | 1.00 |   72 | C5   | verse1-phrase3 | 
+ 13 | 2.00 |   19.06 | 1.00 |   71 | B4   | verse1-phrase3 | 
+ 14 | 0.00 |   19.76 | 1.00 |   69 | A4   | verse1-phrase3 | 
+ 14 | 2.00 |   20.47 | 1.00 |   71 | B4   | verse1-phrase3 | 
+ 15 | 0.00 |   21.18 | 1.00 |   72 | C5   | verse1-phrase3 | 
+ 15 | 2.00 |   21.88 | 2.00 |   74 | D5   | verse1-phrase3 | 
+ 16 | 0.00 |   22.59 | 1.00 |   69 | A4   | verse1-phrase4 | 8
+ 16 | 2.00 |   23.29 | 1.00 |   71 | B4   | verse1-phrase4 | 
+ 17 | 0.00 |   24.00 | 1.00 |   70 | A#4  | verse1-phrase4 | 
+ 17 | 2.00 |   24.71 | 1.00 |   72 | C5   | verse1-phrase4 | 
+ 18 | 0.00 |   25.41 | 1.00 |   71 | B4   | verse1-phrase4 | 
+ 18 | 2.00 |   26.12 | 1.00 |   69 | A4   | verse1-phrase4 | 
+ 19 | 0.00 |   26.82 | 1.00 |   71 | B4   | verse1-phrase4 | 
+ 19 | 2.00 |   27.53 | 2.00 |   72 | C5   | verse1-phrase4 | 
+ 20 | 0.00 |   28.24 | 1.00 |   71 | B4   | chorus-phrase1 | 11
+ 20 | 1.00 |   28.59 | 1.00 |   73 | C#5  | chorus-phrase1 | 
+ 20 | 2.00 |   28.94 | 1.00 |   74 | D5   | chorus-phrase1 | 
+ 20 | 3.00 |   29.29 | 1.00 |   73 | C#5  | chorus-phrase1 | 
+ 21 | 0.00 |   29.65 | 1.00 |   71 | B4   | chorus-phrase1 | 
+ 21 | 2.00 |   30.35 | 1.00 |   73 | C#5  | chorus-phrase1 | 
+ 22 | 0.00 |   31.06 | 1.00 |   74 | D5   | chorus-phrase1 | 
+ 22 | 2.00 |   31.76 | 1.00 |   73 | C#5  | chorus-phrase1 | 
+ 23 | 0.00 |   32.47 | 1.00 |   71 | B4   | chorus-phrase1 | 
+ 23 | 1.00 |   32.82 | 1.00 |   72 | C5   | chorus-phrase1 | 
+ 23 | 2.00 |   33.18 | 2.00 |   74 | D5   | chorus-phrase1 | 
+ 24 | 0.00 |   33.88 | 1.00 |   74 | D5   | chorus-phrase2 | 11
+ 24 | 2.00 |   34.59 | 1.00 |   73 | C#5  | chorus-phrase2 | 
+ 25 | 0.00 |   35.29 | 1.00 |   71 | B4   | chorus-phrase2 | 
+ 25 | 2.00 |   36.00 | 1.00 |   73 | C#5  | chorus-phrase2 | 
+ 26 | 0.00 |   36.71 | 1.00 |   74 | D5   | chorus-phrase2 | 
+ 26 | 2.00 |   37.41 | 1.00 |   72 | C5   | chorus-phrase2 | 
+ 27 | 0.00 |   38.12 | 1.00 |   73 | C#5  | chorus-phrase2 | 
+ 27 | 2.00 |   38.82 | 2.00 |   74 | D5   | chorus-phrase2 | 
+ 28 | 0.00 |   39.53 | 1.00 |   71 | B4   | chorus-phrase3 | 11
+ 28 | 1.00 |   39.88 | 1.00 |   73 | C#5  | chorus-phrase3 | 
+ 28 | 2.00 |   40.24 | 1.00 |   74 | D5   | chorus-phrase3 | 
+ 28 | 3.00 |   40.59 | 1.00 |   73 | C#5  | chorus-phrase3 | 
+ 29 | 0.00 |   40.94 | 1.00 |   71 | B4   | chorus-phrase3 | 
+ 29 | 2.00 |   41.65 | 1.00 |   73 | C#5  | chorus-phrase3 | 
+ 30 | 0.00 |   42.35 | 1.00 |   74 | D5   | chorus-phrase3 | 
+ 30 | 2.00 |   43.06 | 1.00 |   73 | C#5  | chorus-phrase3 | 
+ 31 | 0.00 |   43.76 | 1.00 |   71 | B4   | chorus-phrase3 | 
+ 31 | 1.00 |   44.12 | 1.00 |   72 | C5   | chorus-phrase3 | 
+ 31 | 2.00 |   44.47 | 2.00 |   74 | D5   | chorus-phrase3 | 
+ 32 | 0.00 |   45.18 | 1.00 |   74 | D5   | chorus-phrase4 | 11
+ 32 | 2.00 |   45.88 | 1.00 |   73 | C#5  | chorus-phrase4 | 
+ 33 | 0.00 |   46.59 | 1.00 |   71 | B4   | chorus-phrase4 | 
+ 33 | 2.00 |   47.29 | 1.00 |   73 | C#5  | chorus-phrase4 | 
+ 34 | 0.00 |   48.00 | 1.00 |   74 | D5   | chorus-phrase4 | 
+ 34 | 2.00 |   48.71 | 1.00 |   72 | C5   | chorus-phrase4 | 
+ 35 | 0.00 |   49.41 | 1.00 |   73 | C#5  | chorus-phrase4 | 
+ 35 | 2.00 |   50.12 | 2.00 |   74 | D5   | chorus-phrase4 | 
+ 36 | 0.00 |   50.82 | 1.00 |   69 | A4   | verse2-phrase1 | 8
+ 36 | 2.00 |   51.53 | 1.00 |   71 | B4   | verse2-phrase1 | 
+ 37 | 0.00 |   52.24 | 1.00 |   72 | C5   | verse2-phrase1 | 
+ 37 | 2.00 |   52.94 | 1.00 |   71 | B4   | verse2-phrase1 | 
+ 38 | 0.00 |   53.65 | 1.00 |   69 | A4   | verse2-phrase1 | 
+ 38 | 2.00 |   54.35 | 1.00 |   71 | B4   | verse2-phrase1 | 
+ 39 | 0.00 |   55.06 | 1.00 |   72 | C5   | verse2-phrase1 | 
+ 39 | 2.00 |   55.76 | 2.00 |   74 | D5   | verse2-phrase1 | 
+ 40 | 0.00 |   56.47 | 1.00 |   69 | A4   | verse2-phrase2 | 8
+ 40 | 2.00 |   57.18 | 1.00 |   71 | B4   | verse2-phrase2 | 
+ 41 | 0.00 |   57.88 | 1.00 |   70 | A#4  | verse2-phrase2 | 
+ 41 | 2.00 |   58.59 | 1.00 |   72 | C5   | verse2-phrase2 | 
+ 42 | 0.00 |   59.29 | 1.00 |   71 | B4   | verse2-phrase2 | 
+ 42 | 2.00 |   60.00 | 1.00 |   69 | A4   | verse2-phrase2 | 
+ 43 | 0.00 |   60.71 | 1.00 |   71 | B4   | verse2-phrase2 | 
+ 43 | 2.00 |   61.41 | 2.00 |   72 | C5   | verse2-phrase2 | 
+ 44 | 0.00 |   62.12 | 1.00 |   69 | A4   | verse2-phrase3 | 8
+ 44 | 2.00 |   62.82 | 1.00 |   71 | B4   | verse2-phrase3 | 
+ 45 | 0.00 |   63.53 | 1.00 |   72 | C5   | verse2-phrase3 | 
+ 45 | 2.00 |   64.24 | 1.00 |   71 | B4   | verse2-phrase3 | 
+ 46 | 0.00 |   64.94 | 1.00 |   69 | A4   | verse2-phrase3 | 
+ 46 | 2.00 |   65.65 | 1.00 |   71 | B4   | verse2-phrase3 | 
+ 47 | 0.00 |   66.35 | 1.00 |   72 | C5   | verse2-phrase3 | 
+ 47 | 2.00 |   67.06 | 2.00 |   74 | D5   | verse2-phrase3 | 
+ 48 | 0.00 |   67.76 | 1.00 |   69 | A4   | verse2-phrase4 | 8
+ 48 | 2.00 |   68.47 | 1.00 |   71 | B4   | verse2-phrase4 | 
+ 49 | 0.00 |   69.18 | 1.00 |   70 | A#4  | verse2-phrase4 | 
+ 49 | 2.00 |   69.88 | 1.00 |   72 | C5   | verse2-phrase4 | 
+ 50 | 0.00 |   70.59 | 1.00 |   71 | B4   | verse2-phrase4 | 
+ 50 | 2.00 |   71.29 | 1.00 |   69 | A4   | verse2-phrase4 | 
+ 51 | 0.00 |   72.00 | 1.00 |   71 | B4   | verse2-phrase4 | 
+ 51 | 2.00 |   72.71 | 2.00 |   72 | C5   | verse2-phrase4 | 
+ 52 | 0.00 |   73.41 | 1.00 |   69 | A4   | bridge-phrase1 | 6
+ 52 | 2.00 |   74.12 | 1.00 |   71 | B4   | bridge-phrase1 | 
+ 53 | 0.00 |   74.82 | 2.00 |   72 | C5   | bridge-phrase1 | 
+ 54 | 0.00 |   76.24 | 1.00 |   71 | B4   | bridge-phrase1 | 
+ 54 | 2.00 |   76.94 | 1.00 |   69 | A4   | bridge-phrase1 | 
+ 55 | 0.00 |   77.65 | 2.00 |   71 | B4   | bridge-phrase1 | 
+ 56 | 0.00 |   79.06 | 1.00 |   74 | D5   | drop-call1 | 3
+ 56 | 2.00 |   79.76 | 1.00 |   73 | C#5  | drop-call1 | 
+ 57 | 0.00 |   80.47 | 2.00 |   71 | B4   | drop-call1 | 
+ 60 | 0.00 |   84.71 | 1.00 |   71 | B4   | finalchorus-phrase1 | 11
+ 60 | 1.00 |   85.06 | 1.00 |   73 | C#5  | finalchorus-phrase1 | 
+ 60 | 2.00 |   85.41 | 1.00 |   74 | D5   | finalchorus-phrase1 | 
+ 60 | 3.00 |   85.76 | 1.00 |   73 | C#5  | finalchorus-phrase1 | 
+ 61 | 0.00 |   86.12 | 1.00 |   71 | B4   | finalchorus-phrase1 | 
+ 61 | 2.00 |   86.82 | 1.00 |   73 | C#5  | finalchorus-phrase1 | 
+ 62 | 0.00 |   87.53 | 1.00 |   74 | D5   | finalchorus-phrase1 | 
+ 62 | 2.00 |   88.24 | 1.00 |   73 | C#5  | finalchorus-phrase1 | 
+ 63 | 0.00 |   88.94 | 1.00 |   71 | B4   | finalchorus-phrase1 | 
+ 63 | 1.00 |   89.29 | 1.00 |   72 | C5   | finalchorus-phrase1 | 
+ 63 | 2.00 |   89.65 | 2.00 |   74 | D5   | finalchorus-phrase1 | 
+ 64 | 0.00 |   90.35 | 1.00 |   74 | D5   | finalchorus-phrase2 | 11
+ 64 | 2.00 |   91.06 | 1.00 |   73 | C#5  | finalchorus-phrase2 | 
+ 65 | 0.00 |   91.76 | 1.00 |   71 | B4   | finalchorus-phrase2 | 
+ 65 | 2.00 |   92.47 | 1.00 |   73 | C#5  | finalchorus-phrase2 | 
+ 66 | 0.00 |   93.18 | 1.00 |   74 | D5   | finalchorus-phrase2 | 
+ 66 | 2.00 |   93.88 | 1.00 |   72 | C5   | finalchorus-phrase2 | 
+ 67 | 0.00 |   94.59 | 1.00 |   73 | C#5  | finalchorus-phrase2 | 
+ 67 | 2.00 |   95.29 | 2.00 |   74 | D5   | finalchorus-phrase2 | 
+ 68 | 0.00 |   96.00 | 1.00 |   71 | B4   | finalchorus-phrase3 | 11
+ 68 | 1.00 |   96.35 | 1.00 |   73 | C#5  | finalchorus-phrase3 | 
+ 68 | 2.00 |   96.71 | 1.00 |   74 | D5   | finalchorus-phrase3 | 
+ 68 | 3.00 |   97.06 | 1.00 |   73 | C#5  | finalchorus-phrase3 | 
+ 69 | 0.00 |   97.41 | 1.00 |   71 | B4   | finalchorus-phrase3 | 
+ 69 | 2.00 |   98.12 | 1.00 |   73 | C#5  | finalchorus-phrase3 | 
+ 70 | 0.00 |   98.82 | 1.00 |   74 | D5   | finalchorus-phrase3 | 
+ 70 | 2.00 |   99.53 | 1.00 |   73 | C#5  | finalchorus-phrase3 | 
+ 71 | 0.00 |  100.24 | 1.00 |   71 | B4   | finalchorus-phrase3 | 
+ 71 | 1.00 |  100.59 | 1.00 |   72 | C5   | finalchorus-phrase3 | 
+ 71 | 2.00 |  100.94 | 2.00 |   74 | D5   | finalchorus-phrase3 | 
+ 72 | 0.00 |  101.65 | 1.00 |   74 | D5   | finalchorus-phrase4 | 11
+ 72 | 2.00 |  102.35 | 1.00 |   73 | C#5  | finalchorus-phrase4 | 
+ 73 | 0.00 |  103.06 | 1.00 |   71 | B4   | finalchorus-phrase4 | 
+ 73 | 2.00 |  103.76 | 1.00 |   73 | C#5  | finalchorus-phrase4 | 
+ 74 | 0.00 |  104.47 | 1.00 |   74 | D5   | finalchorus-phrase4 | 
+ 74 | 2.00 |  105.18 | 1.00 |   72 | C5   | finalchorus-phrase4 | 
+ 75 | 0.00 |  105.88 | 1.00 |   73 | C#5  | finalchorus-phrase4 | 
+ 75 | 2.00 |  106.59 | 2.00 |   74 | D5   | finalchorus-phrase4 | 
+ 76 | 0.00 |  107.29 | 1.00 |   71 | B4   | outro-tag | 4
+ 76 | 2.00 |  108.00 | 1.00 |   72 | C5   | outro-tag | 
+ 77 | 0.00 |  108.71 | 1.00 |   71 | B4   | outro-tag | 
+ 77 | 2.00 |  109.41 | 2.00 |   69 | A4   | outro-tag | 
+ 84 | 0.00 |  118.59 | 1.00 |   69 | A4   | outro-phrase | 8
+ 84 | 2.00 |  119.29 | 1.00 |   71 | B4   | outro-phrase | 
+ 85 | 0.00 |  120.00 | 1.00 |   70 | A#4  | outro-phrase | 
+ 85 | 2.00 |  120.71 | 1.00 |   72 | C5   | outro-phrase | 
+ 86 | 0.00 |  121.41 | 1.00 |   71 | B4   | outro-phrase | 
+ 86 | 2.00 |  122.12 | 1.00 |   69 | A4   | outro-phrase | 
+ 87 | 0.00 |  122.82 | 1.00 |   71 | B4   | outro-phrase | 
+ 87 | 2.00 |  123.53 | 2.00 |   72 | C5   | outro-phrase | 
+
+Phrase syllable-slot totals:
+  intro-tag: 4 syllables
+  verse1-phrase1: 8 syllables
+  verse1-phrase2: 8 syllables
+  verse1-phrase3: 8 syllables
+  verse1-phrase4: 8 syllables
+  chorus-phrase1: 11 syllables
+  chorus-phrase2: 11 syllables
+  chorus-phrase3: 11 syllables
+  chorus-phrase4: 11 syllables
+  verse2-phrase1: 8 syllables
+  verse2-phrase2: 8 syllables
+  verse2-phrase3: 8 syllables
+  verse2-phrase4: 8 syllables
+  bridge-phrase1: 6 syllables
+  drop-call1: 3 syllables
+  finalchorus-phrase1: 11 syllables
+  finalchorus-phrase2: 11 syllables
+  finalchorus-phrase3: 11 syllables
+  finalchorus-phrase4: 11 syllables
+  outro-tag: 4 syllables
+  outro-phrase: 8 syllables
+
+Total notes: 165 | Lowest: A4 (69) | Highest: D5 (74)
