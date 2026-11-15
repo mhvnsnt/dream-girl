@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""CUT 110 — DIFF-REPORT: measure the DELIVERED mp4, frame by frame.
+"""CUT 110 ROUND 1 — DIFF-REPORT: measure the DELIVERED mp4, frame by frame.
 Decodes the mp4 to small grayscale frames, computes mean |diff| (%) between
 consecutive frames. Ground truth comes from timesheet.csv (frame -> drawing):
 a pair (f_{i-1} -> f_i) is INTRA if both frames show the same drawing
 (should be ~0% by design — same still twice), BOUNDARY if the drawing
-changes. CUT 109 has 216 exposures over 432 frames, all twos: 215
-boundaries, 216 intra pairs.
+changes. CUT 110 R1 has 264 exposures over 528 frames, all twos: 263
+boundaries, 264 intra pairs.
 A boundary pair under 0.05% is a near-zero change: the drawing IS a distinct
 generated drawing (A9 near-identical pause cells), but the line art barely
 differs — listed separately and disclosed, NOT counted as a hold (0 holds).
@@ -60,12 +60,12 @@ bnd_min = min(diffs[i] for i in boundary) if boundary else 0.0
 bnd_mean = sum(diffs[i] for i in boundary) / len(boundary) if boundary else 0.0
 
 lines = []
-lines.append("# DIFF-REPORT — CUT 109 (measured from the delivered mp4)")
+lines.append("# DIFF-REPORT — CUT 110 ROUND 1 (measured from the delivered mp4)")
 lines.append("")
 lines.append("Method: mp4 decoded to 320x180 grayscale; mean |pixel diff| (%) between")
 lines.append("consecutive frames. Ground truth from timesheet.csv: a pair is INTRA if")
-lines.append("both frames show the same drawing (216 pairs, ~0% by design — same still")
-lines.append("twice), BOUNDARY if the drawing changes (215 pairs = 216 drawings - 1).")
+lines.append("both frames show the same drawing (264 pairs, ~0% by design — same still")
+lines.append("twice), BOUNDARY if the drawing changes (263 pairs = 264 drawings - 1).")
 lines.append("All twos: boundaries fall on odd frames only.")
 lines.append("A boundary pair under 0.05% is a NEAR-ZERO change: the drawing IS a")
 lines.append("distinct generated drawing (A9 near-identical pause cells), but the line")
@@ -75,7 +75,7 @@ lines.append("itself differs.")
 lines.append("")
 lines.append(f"Frames decoded: {len(files)} (528 expected)")
 lines.append(f"Intra-exposure pairs ~0%: {len(intra_zero)}/{len(intra)} (non-zero: {len(intra_nonzero)})")
-lines.append(f"Boundary pairs: {len(boundary)} (expected 215)")
+lines.append(f"Boundary pairs: {len(boundary)} (expected 263)")
 lines.append(f"  real drawing changes: {len(bnd_change)}")
 lines.append(f"  near-zero boundaries (<0.05%): {len(bnd_zero)} (near-identical redraws)")
 lines.append(f"  boundary diff min: {bnd_min:.3f}%  mean: {bnd_mean:.2f}%")
@@ -107,10 +107,10 @@ for t in triples:
 lines.append("")
 lines.append("## Counts")
 lines.append("")
-lines.append("- Unique drawings used in the cut: 262 (FRAME-MAP.md)")
+lines.append("- Unique drawings used in the cut: 264 (FRAME-MAP.md)")
 lines.append("- Exposures (slots): 264 = 12.00 exposures/sec")
-lines.append("- Unique drawings/sec: 262 / 22.0s = 11.91")
-lines.append(f"- Holds (4f): 2 (K2 beat-start f241-244; b1c07 upside-down peak)")
+lines.append("- Unique drawings/sec: 264 / 22.0s = 12.00")
+lines.append(f"- Holds (4f): 0 (ROUND 1: K2 and b1c07 holds removed; turn completed with b7-r3 c05/c04)")
 lines.append(f"- Near-zero boundaries: {len(bnd_zero)} (distinct drawings, ~0% diff)")
 lines.append(f"- Flash check: max luminance jump {max_lum:.2f}% — {'PASS (<20%)' if max_lum < 20 else 'FAIL'}")
 lines.append("")
@@ -129,7 +129,19 @@ lines.append("- B1 c03: UNUSED — scribbled/melted face at the ~90deg turn.")
 lines.append("- B2 c05: UNUSED — scribbled face.")
 lines.append("- B4 c12: UNUSED — scribbled upside-down face.")
 lines.append("- C1 c01: SPARE (K3 is the beat-start key at f385). Clean soft smile.")
-lines.append("Unused-but-generated totals: A1-v1 12 + A2 1 + B 3 + C1 1 = 17 cells.")
+lines.append("- A10 v1 c01–c12: ALL 12 UNUSED in ROUND 1 — replaced by a10-r3 (warm brown")
+lines.append("  skin, full color). The v1 grid was the near-B&W manga wash with pale skin;")
+lines.append("  retained as the before-state.")
+lines.append("- A10-r2 c01–c12: ALL 12 UNUSED — first re-gen attempt; warm skin holds but")
+lines.append("  the vinyl framing pops (rows 1–2 vinyl half-cut, row 3 full vinyl). r3 won.")
+lines.append("- B7 c01–c12: ALL 12 UNUSED — label-turn pool, correct scale, but the label")
+lines.append("  drawing is MIRRORED (cross under the viewer-left eye). r3 fixed chirality.")
+lines.append("- B7-r2 c01–c12: ALL 12 UNUSED — chirality correct, but the label is drawn too")
+lines.append("  large (fills the panel); a 16:9 full-bleed crop would cut the face.")
+lines.append("- B7-r3 c01–c03, c06–c12: 10 UNUSED (c04 upright + c05 345deg used). c03 is a")
+lines.append("  scribbled/melted face, same failure mode as B1 c03.")
+lines.append("Unused-but-generated totals: v1 17 + A10 v1 12 + A10-r2 12 + B7 12 + B7-r2 12")
+lines.append("+ B7-r3 10 = 75 cells.")
 lines.append("Also: the B grids contain label-redraw drift (the Tammy drawing is a fresh")
 lines.append("redraw per grid, anchors hold) and the MS grids show label variants")
 lines.append("(ingot emblem / UNFORTUNATELY HUMAN / blank) — see GATE-REPORT.md.")
