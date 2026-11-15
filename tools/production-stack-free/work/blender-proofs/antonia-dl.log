@@ -1,0 +1,14 @@
+ANTONIA_DONE 28619101
+46 files
+Antonia/
+Antonia/.gitattributes
+Antonia/assets/
+Antonia/assets/bra.blend
+Antonia/assets/panties.blend
+Antonia/assets/textures/
+Antonia/assets/textures/underwear.png
+Antonia/char.blend
+Antonia/config.yaml
+Antonia/faces.npy
+Antonia/hairstyles/
+Antonia/hairstyles/eyelashes0.npz

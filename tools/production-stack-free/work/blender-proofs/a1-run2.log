@@ -1,0 +1,128 @@
+[install_helper] install_zip: /home/hatch/workspace/_anime-rig-pullin-20261114/downloads/cat6-andy-stack/retarget/add-on-retarget-v5.2.0.zip (225631 bytes)
+[install_helper] extension install kwargs: {'filepath': '/home/hatch/workspace/_anime-rig-pullin-20261114/downloads/cat6-andy-stack/retarget/add-on-retarget-v5.2.0.zip', 'repo': 'user_default', 'enable_on_install': True}
+STATUS Reinstalled "retarget"
+[install_helper] extension install ok
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/scripts/modules/addon_utils.py", line 458, in enable
+    mod = importlib.import_module(module_name)
+  File "/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/5.2/python/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: Add-on not loaded: "retarget", cause: No module named 'retarget'
+Error: Add-on not loaded: "retarget", cause: No module named 'retarget'
+[install_helper] addon_enable retarget failed: Error: Add-on not loaded: "retarget", cause: No module named 'retarget'
+
+[A1] retarget enabled: True
+[A1] retarget ops present: constrain / bake / guess
+[A1] vrm modules found: ['bl_ext.user_default.vrm']
+[A1] VRM enabled: ['bl_ext.user_default.vrm']
+01:21:09 | INFO: Data are loaded, start creating Blender stuff
+01:21:10 | INFO: Blender create Mesh node Face.baked
+01:21:11 | INFO: Blender create Mesh node Body.baked
+01:21:11 | INFO: Blender create Mesh node BlenderVrmAddonImport048885002793790Temp_26_
+01:21:12 | INFO: Blender create Mesh node BlenderVrmAddonImport048885002793790Temp_29_
+01:21:12 | INFO: Blender create Mesh node Hair001.baked
+01:21:12 | INFO: glTF import finished in 2.79s
+[VRM Add-on:WARNING] Duplicated bone: "hips"
+[VRM Add-on:WARNING] Duplicated bone: "leftUpperLeg"
+[VRM Add-on:WARNING] Duplicated bone: "rightUpperLeg"
+[VRM Add-on:WARNING] Duplicated bone: "leftLowerLeg"
+[VRM Add-on:WARNING] Duplicated bone: "rightLowerLeg"
+[VRM Add-on:WARNING] Duplicated bone: "leftFoot"
+[VRM Add-on:WARNING] Duplicated bone: "rightFoot"
+[VRM Add-on:WARNING] Duplicated bone: "spine"
+[VRM Add-on:WARNING] Duplicated bone: "chest"
+[VRM Add-on:WARNING] Duplicated bone: "neck"
+[VRM Add-on:WARNING] Duplicated bone: "head"
+[VRM Add-on:WARNING] Duplicated bone: "leftShoulder"
+[VRM Add-on:WARNING] Duplicated bone: "rightShoulder"
+[VRM Add-on:WARNING] Duplicated bone: "leftUpperArm"
+[VRM Add-on:WARNING] Duplicated bone: "rightUpperArm"
+[VRM Add-on:WARNING] Duplicated bone: "leftLowerArm"
+[VRM Add-on:WARNING] Duplicated bone: "rightLowerArm"
+[VRM Add-on:WARNING] Duplicated bone: "leftHand"
+[VRM Add-on:WARNING] Duplicated bone: "rightHand"
+[VRM Add-on:WARNING] Duplicated bone: "leftToes"
+[VRM Add-on:WARNING] Duplicated bone: "rightToes"
+[VRM Add-on:WARNING] Duplicated bone: "leftEye"
+[VRM Add-on:WARNING] Duplicated bone: "rightEye"
+[VRM Add-on:WARNING] Duplicated bone: "leftThumbProximal"
+[VRM Add-on:WARNING] Duplicated bone: "leftThumbIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "leftThumbDistal"
+[VRM Add-on:WARNING] Duplicated bone: "leftIndexProximal"
+[VRM Add-on:WARNING] Duplicated bone: "leftIndexIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "leftIndexDistal"
+[VRM Add-on:WARNING] Duplicated bone: "leftMiddleProximal"
+[VRM Add-on:WARNING] Duplicated bone: "leftMiddleIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "leftMiddleDistal"
+[VRM Add-on:WARNING] Duplicated bone: "leftRingProximal"
+[VRM Add-on:WARNING] Duplicated bone: "leftRingIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "leftRingDistal"
+[VRM Add-on:WARNING] Duplicated bone: "leftLittleProximal"
+[VRM Add-on:WARNING] Duplicated bone: "leftLittleIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "leftLittleDistal"
+[VRM Add-on:WARNING] Duplicated bone: "rightThumbProximal"
+[VRM Add-on:WARNING] Duplicated bone: "rightThumbIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "rightThumbDistal"
+[VRM Add-on:WARNING] Duplicated bone: "rightIndexProximal"
+[VRM Add-on:WARNING] Duplicated bone: "rightIndexIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "rightIndexDistal"
+[VRM Add-on:WARNING] Duplicated bone: "rightMiddleProximal"
+[VRM Add-on:WARNING] Duplicated bone: "rightMiddleIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "rightMiddleDistal"
+[VRM Add-on:WARNING] Duplicated bone: "rightRingProximal"
+[VRM Add-on:WARNING] Duplicated bone: "rightRingIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "rightRingDistal"
+[VRM Add-on:WARNING] Duplicated bone: "rightLittleProximal"
+[VRM Add-on:WARNING] Duplicated bone: "rightLittleIntermediate"
+[VRM Add-on:WARNING] Duplicated bone: "rightLittleDistal"
+[VRM Add-on:WARNING] Duplicated bone: "upperChest"
+[A1] VRM import: 62 new objects, armatures=1, meshes=3
+[A1] bones: 119; meshes: ['Face', 'Body', 'Hair001']
+Info: Deleted 7 data-block(s)
+[A1] orphans purged after import
+01:24:09 | INFO: Data are loaded, start creating Blender stuff
+01:24:11 | INFO: Blender create Mesh node Face.baked
+01:24:12 | INFO: Blender create Mesh node Body.baked
+01:24:13 | INFO: Blender create Mesh node BlenderVrmAddonImport510425356108081Temp_26_
+01:24:14 | INFO: Blender create Mesh node BlenderVrmAddonImport510425356108081Temp_29_
+01:24:14 | INFO: Blender create Mesh node Hair001.baked
+01:24:15 | INFO: glTF import finished in 6.00s
+[A1] VRM import: 62 new objects, armatures=1, meshes=3
+[A1] bones: 119; meshes: ['Face.001', 'Body.001', 'Hair001.001']
+Info: Deleted 1 data-block(s)
+[A1] orphans purged after import
+[A1] source=Armature target=Armature.001
+[A1] source procedural pose keyed (frames 1/12/24: upper-arm rotX 0/1.0/0, head rotZ 0/0.35/0)
+[A1] object.retarget_guess ran on target
+[A1] target mapping filled entries: 20 e.g. ['spine.head=J_Bip_C_Head', 'spine.hips=J_Bip_C_Hips', 'spine.neck=J_Bip_C_Neck', 'spine.spine=J_Bip_C_Spine', 'spine.spine1=J_Bip_C_Chest', 'spine.spine2=J_Bip_C_UpperChest']
+[A1] src_preset items: []; trg_preset items: []
+Traceback (most recent call last):
+  File "/home/hatch/.config/blender/5.2/extensions/user_default/retarget/operators.py", line 10141, in execute
+    bpy.ops.object.mode_set(mode= self.current_m)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Converting py args to operator properties: expected a string enum, not NoneType
+05:41.039  bpy.rna          | ERROR Python script error in ARMATURE_OT_retarget_constrain_to_armature.execute
+Traceback (most recent call last):
+  File "/home/hatch/workspace/_free-equivalents-20261114/work/blender-proofs/proof_a1_retarget.py", line 99, in <module>
+    op(**kwargs)
+    ~~^^^^^^^^^^
+RuntimeError: Error: Python: Traceback (most recent call last):
+  File "/home/hatch/.config/blender/5.2/extensions/user_default/retarget/operators.py", line 10141, in execute
+    bpy.ops.object.mode_set(mode= self.current_m)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Converting py args to operator properties: expected a string enum, not NoneType
+Location: /home/hatch/workspace/_free-equivalents-20261114/work/blender-proofs/proof_a1_retarget.py:99
+
+Error: Python: Traceback (most recent call last):
+  File "/home/hatch/.config/blender/5.2/extensions/user_default/retarget/operators.py", line 10141, in execute
+    bpy.ops.object.mode_set(mode= self.current_m)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Converting py args to operator properties: expected a string enum, not NoneType
+Location: /home/hatch/workspace/_free-equivalents-20261114/work/blender-proofs/proof_a1_retarget.py:99
+[A1] PROOF A1 FAIL
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+A1-RUN2-EXIT=1
