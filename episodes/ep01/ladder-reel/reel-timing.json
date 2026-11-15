@@ -1,0 +1,793 @@
+{
+  "checker": "timing_check.py v1-v4 (2026-11-14, TIMING-STANDARD \u00a711)",
+  "checked_at": "2026-11-15T10:52:32+00:00",
+  "clip": "/var/tmp/reel-asm/dreamgirl_ep01_ladder_reel.mp4",
+  "sha256": "7aefd1b1fc339cc7a11cd588f6584fc12e69e56e91b8a282cd29c45b4af7d29d",
+  "register": "scene",
+  "register_floor_dps": 12.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24.0,
+  "duration_seconds": 18.5,
+  "frames_measured": 444,
+  "change_threshold_mean_abs_diff": 1.5,
+  "timing_profile": {
+    "headline": {
+      "effective_new_drawings_per_second": 7.73,
+      "class": "BELOW BAR",
+      "note": "Pixel-span count (spans/duration). Frame-map counts, where supplied, are the authoritative per-layer counts (dual-count \u00a70)."
+    },
+    "spans": {
+      "n_spans": 143,
+      "hold_length_distribution_frames": {
+        "1": 34,
+        "2": 102,
+        "3": 1,
+        "13": 1,
+        "22": 1,
+        "24": 2,
+        "46": 1,
+        "74": 1
+      },
+      "span_list": [
+        [
+          1,
+          74
+        ],
+        [
+          75,
+          2
+        ],
+        [
+          77,
+          2
+        ],
+        [
+          79,
+          2
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          83,
+          2
+        ],
+        [
+          85,
+          2
+        ],
+        [
+          87,
+          2
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          91,
+          2
+        ],
+        [
+          93,
+          2
+        ],
+        [
+          95,
+          2
+        ],
+        [
+          97,
+          2
+        ],
+        [
+          99,
+          2
+        ],
+        [
+          101,
+          2
+        ],
+        [
+          103,
+          2
+        ],
+        [
+          105,
+          2
+        ],
+        [
+          107,
+          2
+        ],
+        [
+          109,
+          2
+        ],
+        [
+          111,
+          2
+        ],
+        [
+          113,
+          2
+        ],
+        [
+          115,
+          2
+        ],
+        [
+          117,
+          2
+        ],
+        [
+          119,
+          2
+        ],
+        [
+          121,
+          2
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          125,
+          2
+        ],
+        [
+          127,
+          2
+        ],
+        [
+          129,
+          2
+        ],
+        [
+          131,
+          2
+        ],
+        [
+          133,
+          2
+        ],
+        [
+          135,
+          2
+        ],
+        [
+          137,
+          2
+        ],
+        [
+          139,
+          2
+        ],
+        [
+          141,
+          2
+        ],
+        [
+          143,
+          2
+        ],
+        [
+          145,
+          2
+        ],
+        [
+          147,
+          2
+        ],
+        [
+          149,
+          2
+        ],
+        [
+          151,
+          2
+        ],
+        [
+          153,
+          2
+        ],
+        [
+          155,
+          2
+        ],
+        [
+          157,
+          2
+        ],
+        [
+          159,
+          2
+        ],
+        [
+          161,
+          2
+        ],
+        [
+          163,
+          2
+        ],
+        [
+          165,
+          2
+        ],
+        [
+          167,
+          2
+        ],
+        [
+          169,
+          2
+        ],
+        [
+          171,
+          2
+        ],
+        [
+          173,
+          2
+        ],
+        [
+          175,
+          2
+        ],
+        [
+          177,
+          2
+        ],
+        [
+          179,
+          2
+        ],
+        [
+          181,
+          2
+        ],
+        [
+          183,
+          2
+        ],
+        [
+          185,
+          2
+        ],
+        [
+          187,
+          2
+        ],
+        [
+          189,
+          2
+        ],
+        [
+          191,
+          2
+        ],
+        [
+          193,
+          2
+        ],
+        [
+          195,
+          2
+        ],
+        [
+          197,
+          2
+        ],
+        [
+          199,
+          2
+        ],
+        [
+          201,
+          2
+        ],
+        [
+          203,
+          2
+        ],
+        [
+          205,
+          2
+        ],
+        [
+          207,
+          2
+        ],
+        [
+          209,
+          2
+        ],
+        [
+          211,
+          2
+        ],
+        [
+          213,
+          2
+        ],
+        [
+          215,
+          2
+        ],
+        [
+          217,
+          2
+        ],
+        [
+          219,
+          2
+        ],
+        [
+          221,
+          2
+        ],
+        [
+          223,
+          2
+        ],
+        [
+          225,
+          2
+        ],
+        [
+          227,
+          2
+        ],
+        [
+          229,
+          2
+        ],
+        [
+          231,
+          2
+        ],
+        [
+          233,
+          2
+        ],
+        [
+          235,
+          2
+        ],
+        [
+          237,
+          2
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          241,
+          2
+        ],
+        [
+          243,
+          2
+        ],
+        [
+          245,
+          2
+        ],
+        [
+          247,
+          2
+        ],
+        [
+          249,
+          2
+        ],
+        [
+          251,
+          2
+        ],
+        [
+          253,
+          2
+        ],
+        [
+          255,
+          2
+        ],
+        [
+          257,
+          2
+        ],
+        [
+          259,
+          2
+        ],
+        [
+          261,
+          2
+        ],
+        [
+          263,
+          2
+        ],
+        [
+          265,
+          1
+        ],
+        [
+          266,
+          1
+        ],
+        [
+          267,
+          1
+        ],
+        [
+          268,
+          1
+        ],
+        [
+          269,
+          1
+        ],
+        [
+          270,
+          1
+        ],
+        [
+          271,
+          1
+        ],
+        [
+          272,
+          1
+        ],
+        [
+          273,
+          1
+        ],
+        [
+          274,
+          1
+        ],
+        [
+          275,
+          1
+        ],
+        [
+          276,
+          1
+        ],
+        [
+          277,
+          1
+        ],
+        [
+          278,
+          1
+        ],
+        [
+          279,
+          2
+        ],
+        [
+          281,
+          2
+        ],
+        [
+          283,
+          2
+        ],
+        [
+          285,
+          2
+        ],
+        [
+          287,
+          2
+        ],
+        [
+          289,
+          24
+        ],
+        [
+          313,
+          2
+        ],
+        [
+          315,
+          46
+        ],
+        [
+          361,
+          2
+        ],
+        [
+          363,
+          22
+        ],
+        [
+          385,
+          24
+        ],
+        [
+          409,
+          3
+        ],
+        [
+          412,
+          1
+        ],
+        [
+          413,
+          1
+        ],
+        [
+          414,
+          1
+        ],
+        [
+          415,
+          1
+        ],
+        [
+          416,
+          1
+        ],
+        [
+          417,
+          1
+        ],
+        [
+          418,
+          1
+        ],
+        [
+          419,
+          1
+        ],
+        [
+          420,
+          1
+        ],
+        [
+          421,
+          1
+        ],
+        [
+          422,
+          1
+        ],
+        [
+          423,
+          1
+        ],
+        [
+          424,
+          1
+        ],
+        [
+          425,
+          1
+        ],
+        [
+          426,
+          1
+        ],
+        [
+          427,
+          1
+        ],
+        [
+          428,
+          1
+        ],
+        [
+          429,
+          1
+        ],
+        [
+          430,
+          1
+        ],
+        [
+          431,
+          1
+        ],
+        [
+          432,
+          13
+        ]
+      ],
+      "longest_hold_frames": 74,
+      "longest_hold_seconds": 3.083,
+      "longest_hold_start_frame": 1,
+      "longest_internal_hold_frames": 46,
+      "longest_internal_hold_start_frame": 315,
+      "accent_candidates_1f_spans": 34,
+      "modal_hold_length_frames": 2,
+      "modal_hold_share_of_spans": 0.7133
+    },
+    "sub_threshold_drift_pairs": 301,
+    "below_bar_signatures": {
+      "interpolation_profile": false,
+      "interpolation_detail": {
+        "changed_pairs": 142,
+        "total_pairs": 443,
+        "near_identical_pairs": 301,
+        "one_frame_spans": 34,
+        "total_spans": 143
+      },
+      "uniform_unmodulated_rate": false,
+      "uniform_detail": {
+        "modal_hold_length_frames": 2,
+        "modal_share_of_spans": 0.7133,
+        "one_frame_spans": 34,
+        "exempt_short_clip_under_4s": false
+      }
+    },
+    "pacing": {
+      "change_events_per_10s": 76.76,
+      "min_change_events_in_any_rolling_10s": 72,
+      "rolling_window_seconds": 10
+    },
+    "longest_near_static_run": {
+      "frames": 74,
+      "seconds": 3.083,
+      "start_frame": 1
+    }
+  },
+  "frame_map": {
+    "source": "/home/hatch/workspace/_dg-production-line-v4-20261114/reel/frame_map.json",
+    "fps": 24,
+    "map_frames": 444,
+    "per_layer_unique_dps": {
+      "body": {
+        "kind": "drawings",
+        "unique_drawings_or_states": 81,
+        "span_frames": 444,
+        "unique_per_second": 4.378
+      },
+      "secondary": {
+        "kind": "transform-states",
+        "unique_drawings_or_states": 7,
+        "span_frames": 72,
+        "unique_per_second": 2.333
+      },
+      "fx": {
+        "kind": "composite-plate",
+        "unique_drawings_or_states": 2,
+        "span_frames": 96,
+        "unique_per_second": 0.5
+      },
+      "over-frame": {
+        "kind": "transform-states",
+        "unique_drawings_or_states": 26,
+        "span_frames": 60,
+        "unique_per_second": 10.4
+      }
+    },
+    "layer_summed_dps": {
+      "per_second_windows_drawings_only": {
+        "0": 3,
+        "1": 4,
+        "2": 3,
+        "3": 3,
+        "4": 4,
+        "5": 3,
+        "6": 12,
+        "7": 12,
+        "8": 12,
+        "9": 12,
+        "10": 12,
+        "11": 12,
+        "12": 1,
+        "13": 2,
+        "15": 2,
+        "16": 1
+      },
+      "mean_layer_summed_drawings_per_second": 6.125,
+      "max_layer_summed_drawings_per_second": 12,
+      "per_second_windows_transform_states": {
+        "3": 7,
+        "4": 7,
+        "5": 7,
+        "12": 1,
+        "13": 1,
+        "15": 1,
+        "16": 1,
+        "17": 24,
+        "18": 1
+      },
+      "mean_transform_states_per_second": 5.556
+    }
+  },
+  "limits": "Whole-clip pixel measurement, not per-character or per-layer; does not detect smear/tween devices or verify the chart tween-bracket gate; accent candidates saturate in unheld footage; reports only, never grades.",
+  "beats": {
+    "source": "/home/hatch/workspace/_dg-production-line-v4-20261114/reel/beats.json",
+    "per_beat": [
+      {
+        "name": "L1-V3-talking",
+        "frames": [
+          1,
+          72
+        ],
+        "rung": "V3",
+        "mark": "ladder-rung",
+        "reason": "Ladder demonstration: talking only, no other movement",
+        "pixel_span_dps": 0.333,
+        "body_unique_dps": 1.333,
+        "sub_v4": true,
+        "marked": true
+      },
+      {
+        "name": "L2-V3plus-talking-wind",
+        "frames": [
+          73,
+          144
+        ],
+        "rung": "V3+",
+        "mark": "ladder-rung",
+        "reason": "Ladder demonstration: talking + hair in wind",
+        "pixel_span_dps": 11.667,
+        "body_unique_dps": 1.333,
+        "sub_v4": true,
+        "marked": true
+      },
+      {
+        "name": "L3-V4-point-tilt",
+        "frames": [
+          145,
+          288
+        ],
+        "rung": "V4",
+        "mark": null,
+        "reason": null,
+        "pixel_span_dps": 13.167,
+        "body_unique_dps": 12.0,
+        "sub_v4": false,
+        "marked": false
+      },
+      {
+        "name": "L4-V4-mouth-ooze",
+        "frames": [
+          289,
+          384
+        ],
+        "rung": "V4",
+        "mark": null,
+        "reason": null,
+        "pixel_span_dps": 1.25,
+        "body_unique_dps": 1.0,
+        "sub_v4": true,
+        "marked": false
+      },
+      {
+        "name": "L5-fourth-wall-break",
+        "frames": [
+          385,
+          444
+        ],
+        "rung": "UNIVERSE-LANGUAGE (fourth-wall break, V4+ quality)",
+        "mark": "universe-language",
+        "reason": "Fourth-wall break (\u00a70.6 form b): Tammy steps out of the manga page \u2014 the page (B&W manga grade + BOOK diary overlay) holds her still image while her full-colour head pushes up out of the diary book at bottom-left, growing 0.45x->1.15x over f25-48 and holding out of the frame. Deliberate universe-language moment at V4+ quality, gated on its own rung.",
+        "pixel_span_dps": 9.2,
+        "body_unique_dps": 0.4,
+        "sub_v4": true,
+        "marked": true
+      }
+    ],
+    "unmarked_sub_v4_beats": [
+      {
+        "beat": "L4-V4-mouth-ooze",
+        "rate_dps": 1.0,
+        "violation": "UNMARKED SUB-V4 BEAT (\u00a70.6) \u2014 a sub-V4 beat with no universe-language or ladder-rung mark + reason is a gate failure"
+      }
+    ],
+    "section_06_enforcement": "FAIL \u2014 unmarked sub-V4 beat(s) present"
+  }
+}
