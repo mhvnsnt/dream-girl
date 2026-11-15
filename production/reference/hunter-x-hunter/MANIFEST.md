@@ -49,7 +49,7 @@ Site rule: intended as reference for animation practice / fan art / 3D models / 
 Download status: round 3 pull in progress at lane time — galleries below are the verified retrievable sources; files land in `settei/` as they complete.
 
 - `hunter-x-hunter-2011` — 106 sheets staged (1.1 GB) — https://setteidreams.net/settei/hunter-x-hunter-2011
-- HxH Greed Island settei + production sketches — https://setteidreams.net/settei/hunter-x-hunter-greed-island
+- `hunter-x-hunter-greed-island` — 35 sheets staged (364.7 MB) — https://setteidreams.net/settei/hunter-x-hunter-greed-island
 - HxH Phantom Rouge settei — https://setteidreams.net/settei/hunter-x-hunter-phantom-rouge
 - HxH The Last Mission settei — https://setteidreams.net/settei/hunter-x-hunter-the-last-mission
 
