@@ -379,6 +379,36 @@ FLAG: one personality note invents an origin for the "Worm Ugly"
 alias ("early self-deprecating sketch handle") — sheet flavor, NOT
 canon, unless owner adopts it. Owner verdict pending.
 
+## AKAFUYU DESIGN SHEET v1 (built 2026-11-15, dream-girl repo designs/)
+New character from the owner's screenshots of the Facebook profile
+赤冬 ("red winter"). Real name **Akafuyu**; stage name **Cherry
+Frost** — some call her Cherry (owner, 2026-11-15). Sheet
+`designs/media-generation-akafuyu-character-sheet-v1.png` (1920x1280,
+show pink): ① MAIN full body — black zip top, "I ❤ NY" heart tee,
+black buckled mini skirt, huge tan furry boots, hallway night shot;
+② HEAD STUDY — Sep 28 straight-on, freckles, butterfly septum,
+winged liner, full glossy lips, red star sticker; ③ ALT HAIR PINK —
+May 2023 plush-shelf shot, bright pink/red wavy hair in buns, clown
+doll in her arms. NOTES box on the sheet: thick body + small head
+ARE the character ("always thick in those skirts with her lil head"
+— owner); Hello Kitty everywhere (chest tattoo, curtains, plushies,
+bag charms); alt footwear black platform boots + white leg warmers;
+chain belt; her room is a plush shelf (Powerpuff Girls, Care Bears,
+Hello Kitty). Cut with rembg, edges followed, no square crops
+(owner rule 2026-11-15) — the man leaning in at the top-right of
+the hallway photo is cropped out cleanly; the sheet works from her
+figure. KNOWN GAPS (honest, in the sheet's NOTES file): her black
+bag is a separate detail piece, owed, not in the MAIN cutout (it
+hangs against the man's leg, no clean composite box); the Dec 2022
+pink-face cutout failed (hair blends into the red room); the skirt
++ chain-belt detail and the platform-boots detail were dropped
+(bed ghost / faint right boot) — both listed on the sheet, not
+faked. Her left hand in the MAIN cutout is a composite from the
+wide panel (recorded). Cutouts: `designs/cutout-akafuyu-v1.png`,
+`designs/cutout-akafuyu-face-v1.png`,
+`designs/cutout-akafuyu-pinkroom-v1.png`; rebuild script +
+measurements in `designs/work/akafuyu-refs/`. Owner verdict pending.
+
 ## CORRECTIONS — OWNER, 2026-11-10 ~10:01-10:03 CT
 **TERICO RESEARCH ERROR (owner-corrected):** the "drag performer"
 material in his file was WRONG — those images on his page are MEME
