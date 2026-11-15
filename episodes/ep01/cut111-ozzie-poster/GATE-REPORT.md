@@ -1,65 +1,50 @@
-# CUT 111 — GATE REPORT (P-032, Ozzie, The Poster Moves)
+# CUT 111 — GATE REPORT, ROUND 1 (P-032, Ozzie, The Poster Moves)
 
-**Verdict: GATE PASS — self-grade V3 (panels-fill lane standard).**
-**Measured: 250 unique drawings / 20.0s = 12.50 unique/sec (floor 12.00). 480f, 1920x1080, 24fps.**
-Weakest phase: SOUND (VOX-OZZIE missing — no voice reference exists; line NOT in audio).
+**Verdict: GATE PASS — Tier V2-fixed (honest).**
+**Measured: 250 unique drawings / 20.0s = 12.50 unique/sec. 480f, 20.000s, 1920x1080, 24fps.**
+Tier before: V2. Tier after: V2-fixed. NOT V3 — the 42 drawings/sec floor and VOX-OZZIE (no voice ref exists; rustle stand-in stays) still block V3; both are owner calls.
+Weakest phase: SOUND (VOX-OZZIE missing — no voice reference exists; line "oh, you lookin' at me now? …good. look." NOT in audio).
 Owner approval: NOT YET (he judges by his eye; this cut is staged, not delivered).
+Round: 1 (Quality Loop Run 116 gaps; resume #3, second attempt — this lane completed the assembly the first resume #3 never started). NO MERGE, no PR.
 
-## Files (workdir `~/workspace/_cut111-fill-20261115/assembly/`)
-- `cut111-ozzie-poster-silent.mp4` — 17,539,624 B, sha256 d1cbccb65a4ec177314eefc20a6bea646e127d8d9fd1850ecef00c7a3fb17d47
-- `cut111-ozzie-poster-sfx.mp4` — 17,570,844 B, sha256 8de27fc8e5852d01b0799bf76c7e6fb19cb2152b82e0469fe7652927bd70e88f
-- `rustle-f193-216.wav` — synthesized paper-rustle stand-in (peak 0.43, rustle-window RMS 0.0571)
-- Both: 480f, 20.000s, 1920x1080, 24fps, H.264 + (AAC on SFX only).
+## Files (built in /var/tmp/cut111-r1/ — quota-wall route switch; workspace writes unreliable)
+- `cut111-ozzie-poster-silent.mp4` — 17,125,884 B, sha256 cef53433ab90917d692de8b9fa7dc78af9a8fd0b30aa445bbf2164bf37c2f5ba
+- `cut111-ozzie-poster-sfx.mp4` — 17,157,132 B, sha256 9ad1d1c922866b9da780a7fd9fa83f7bea6d85dfaf7121be988a5614bd1fb224
+- `rustle-f193-216.wav` — reused v1 wav, byte-identical (sha256 b4f17f01b0e8538218db36342f0346f92945e4f08a0fba1f5eb092121b316d8b)
+- Both: 480f, 20.000s, 1920x1080, 24fps, H.264 + (AAC 48kHz stereo on SFX only).
+- v1 SUPERSEDED: silent d1cbccb65a4ec177314eefc20a6bea646e127d8d9fd1850ecef00c7a3fb17d47, sfx 8de27fc8e5852d01b0799bf76c7e6fb19cb2152b82e0469fe7652927bd70e88f.
+- `*_silent.mp4` is gitignored — staged SFX mp4 only (same path as v1: `dreamgirl_ep01_cut111_v1.mp4`); silent copy lives at the staged path on disk, not in git.
 
-## Measured (from files, diff_check.py)
-- Unique drawings: 250 (A 96 + B 47 + C 24 + D 83). Holds: 2 (f217 b1-r3c3 4f; f387 d3-r4c3 4f).
-- Boundary diff: mean 8.38%, max 33.56% at f289 (K3 snap — deliberate hard cut into the double-take).
-- Pairs >20%: 15, ALL at grid/beat boundaries (reframing jumps, one per grid change, ~every 24f).
-  f69, f167, f169, f191, f193, f195, f219, f243, f289, f290, f302, f313, f315, f339, f459.
-- Luminance delta: mean 0.98%, max 25.20% (f193 K2 beat start).
-- Flash: PASS — zero true A-B-A strobe triples (the earlier luminance-sign detector false-positived
-  on the beat-boundary reframing cluster at f189–f195; corrected to an A-B-A test, which is clean).
-- Holds read 0.00% diff (exact repeats, as designed).
-- Audio (SFX version): silence 0–8s, rustle 8–9s (RMS 0.0233, peak 0.175), tail to 9.04s, silence after. Silent version has video only.
+## Round 1 fixes landed (all validated on disk before this assembly)
+1. Poster re-slot: wrong poster (spiky wild rainbow hair, hat detached/floating below chin, no tee, pseudo-text) corrected in ALL of B2/B3/B4/C1/C2 + K3-r2 key = 59 drawings, f219–f312. Poster now matches A/B everywhere: hat ON head, long straight rainbow hair, Ghostface tee, front face, no text.
+2. f289 pseudo-text cleaned as part of the C re-slot (own-eyes: no text on f289 poster).
+3. D7 reframe settle: v1 D7 f459–f467 (sliver) + no-lamp D7-r2 half-poster f469/f471/f473 + full-poster f475/f477/f479. End frame f479 = two faces, poster FULLY in frame. Lamp removed (no-lamp edit, gated).
+4. White-strip fix: 12px trim on all four sides of every PNG cell at assembly (max band was 10px). Own-eyes: no white strip on f400 left edge.
+5. KEEP (no regression): 12.50 unique/sec, C beat on ones (f289–312), flash pass, walk/notice/snap/grin beats, likeness lock (deep-brown skin, durag, piercings, chain, black tee, cargo pants — skin never lightened), f215–216 eye-shift hold, D profile poster (front→profile turn is the beat, not a defect).
 
-## Own-eyes (gate/sheet-walk.png + gate/sheet-beats.png)
-- Walk (f001–f192): reads — stride alternates, poster drifts across frame, framing tightens (push-in).
-  Slowing f169–f192 reads (stride breaks, stopped, looking up).
-- Notice (f193–f288): K2-r2 notice-start PASS (stride breaking, poster eyes forward/neutral).
-  Unease escalates through B2/B3; frozen stare + head-whip in B4.
-- Double-take (f289–f312, ones): K3-r2 snap-start PASS — wide-eyed shock + poster wide eyes locked
-  on him; the money shot. C1 speed-lines snap reads.
-- Grin (f313–f480): K4-r2 grin-start PASS — big delighted grin, poster eyes on him. Grin breathes
-  and settles through D5/D6/D7.
-- Poster face: PRESENT with eyes in every key and every grid (the eye-shift beat). No text on any poster.
-- Canon: deep-brown skin held; durag + piercings + Cuban chain + black tee + cargo pants throughout.
-- Eye shift: poster eyes forward through f214, locked on him from f217 (drawn, 2-frame shift at f215–216).
+## Diff / flash (diff_check.py, full output in DIFF-REPORT.md)
+- Frames 480, pairs 479. Boundary diff %: mean 4.40, median 3.00, p95 16.89, max 33.27.
+- Luminance delta %: mean 1.00, max 25.90.
+- Pairs >20%: 17 — all at drawing/beat boundaries (reframing jumps + deliberate hard cuts). Pairs >10%: 60.
+- Drawing-boundary pairs (249): mean 8.45%, max 33.27% at f289.
+- f193 K2 notice-start: 33.02% (lum 22.74%). f289 K3 snap-start: 33.27% (lum 16.19%) — hard cut KEPT exactly as v1. f313 K4 grin-start: 27.28% (lum 8.84%).
+- f215→f216 eye-shift hold: 0.00% / 0.00%. f387 D4 hold: 0.00% / 0.00%.
+- TRUE A-B-A strobe triples: NONE. Flash check: PASS.
 
-## Disclosed defects / carry-overs (owner will see these)
-1. f067 (A5-r3c4, 2f): background is briefly a DOORWAY/street, not the wall — he walks past a door.
-   Natural for a street, but the "same wall" continuity breaks for 2f.
-2. f479 (last frame): poster is half out of frame at the right edge (rainbow wig visible, face mostly out).
-   He is looking right at it, so it reads — but the poster is not fully in frame at the end.
-3. Poster face angle: FRONT in K2/K3/B/C grids; PROFILE in K4/D grids (beat-boundary change).
-   Eyes are on him in all of them — that is the beat.
-4. Portrait cells are pillarboxed on black (fit-within-1080, panels-fill method, same as CUTs 102–110).
-   Ozzie is smaller in the walk beat than in the landscape keys — the push-in is partly the cell size.
-5. 15 grid-boundary reframing jumps at 20–34% — the method (each grid = a new framing), not a strobe.
-6. VOX-OZZIE MISSING_CLIP — the line "oh, you lookin' at me now? …good. look." is NOT in the audio.
-   No Ozzie voice reference exists; nothing invented.
-7. Rustle SFX (f193–216) is a SYNTHESIZED stand-in (band-passed noise, crinkle envelope), not a real paper recording.
-8. A5 durag-tail cells (r1c4, r2c3) excluded as spares — durag tail streams long/flowing, inconsistent
-   with the short tied tail elsewhere.
-9. BG plate is REFERENCE ONLY (its poster face is a feminine anime face, not the cut's wigged-Dion face) —
-   it was NOT composited into any frame.
-10. K1: the walk-start key request was refused (integrity_check_failed) and was NOT re-issued in any form.
-    The f001 slot is covered by the A1 grid's best cell (a1-c01), per the CUT 105 K4 precedent.
-11. Horde attempt 1 timed out (job 1a24b733, never executed) — not chased, not re-issued. Built-in generation used.
-12. Keys K2/K3/K4 v1 (no-face poster) retained in keys/ per SHOW-HIM-EVERYTHING, never slotted.
+## Audio (per-second RMS, sfx mp4 vs source wav — identical)
+- Rustle exactly sec 8–9: RMS 0.0233 (−32.6 dBFS); tail sec 9–10: RMS 0.0031; silence all other seconds. Matches source wav per-second RMS exactly (wav sec 8: 0.0238, sec 9: 0.0031 — mux rounding only).
+- Overall: mean volume −38.5 dB, max volume −8.3 dB. Placement f193–216 = 8.04–9.0s as specified.
 
-## Method
-Panels-fill. 4 keys (K2-r2/K3-r2/K4-r2 + A1-c01 as the K1 slot) + 23 grids (269 cells, 250 slotted, 19 spares).
-No puppet, no 3D BG, no square crops, no zoompans. True motion only (owner standing law).
-Frame map: framemap.py (validated: 250 unique, 480f, holds f215/f385 4f, 12.50/sec).
-Crop: even division, 12px inset (gutter-blackness detection failed on 9 grids — Ozzie's black clothing
-makes false gutter bands; A8 is 3x3=9, not 12).
+## Own-eyes frame inspection (frames extracted from the R1 silent mp4)
+- f193: good poster (hat on, straight rainbow hair, Ghostface tee); Ozzie looking up at it; doorway coherent.
+- f215 / f217: eye-shift beat present — eyes move between the two frames; hold f215–f216 measured 0.00%. Poster correct in both.
+- f289: snap-start money shot; poster CORRECT (hat on, straight rainbow hair, Ghostface tee, no text); Ozzie wide-eyed shock; skin deep-brown, durag, piercings, chain.
+- f313: grin-start; D profile poster (profile turn = the beat); Ozzie big grin facing the poster.
+- f400: two-faces money shot, Ozzie profile smiling at profile poster; no white strip at left edge.
+- f479: END FRAME — poster FULLY in frame (full profile poster, hat on, rainbow hair), two faces facing each other; D7 settle plan worked.
+
+## Disclosures / notes
+- f475 expression step-back (smile → big grin renewing on the reveal) is as settled in the checkpoint; reads as the grin renewing, not a defect.
+- Hold labeling: framemap.py says holds f215/f385, FRAME-MAP.md says f217/f387 — same holds described from different sides (drawing start vs frame where the next drawing appears). Not a defect.
+- Render route: 140/250 unique frames reused from the workdir (verified 140/140 valid, 1920x1080); missing u140–u249 rendered to /var/tmp/cut111-r1/frames_unique/ (110 frames). /var/tmp + /tmp are RAM-backed tmpfs — a VM restart wipes the 110 new frames and both mp4s; the workdir's 140 frames and all R1 sources (cells-r1, grids-r1, framemap.py, timesheet.csv) survive on disk. Resume from this report + the workdir checkpoint.
+- R1 work files (framemap.py, timesheet.csv, cells-r1, grids-r1) live in the workdir `~/workspace/_cut111-round1-20261115/r1-cut/`; framemap.py + timesheet.csv staged alongside the mp4 so the branch reproduces it. cells-r1/grids-r1 remain workdir-only (see addendum).
