@@ -58,8 +58,7 @@ Downloaded in full from the direct file paths (the site's PHP thumb endpoint and
 - `bishoujo-senshi-sailor-moon-r-aquantis` — 82 sheets, 43.7 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-aquantis
 - `bishoujo-senshi-sailor-moon-supers` — 80 sheets, 404.7 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-supers
 - `bishoujo-senshi-sailor-moon-sailor-stars` — 310 sheets, 690.8 MB — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-sailor-stars
-- `bishoujo-senshi-sailor-moon-crystal-season-1` — 104 of 154 sheets staged (parts 1-1, 560.8 MB) — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-crystal-season-1
-- Sailor Moon Crystal S1 settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-crystal-season-1
+- `bishoujo-senshi-sailor-moon-crystal-season-1` — 136 of 154 sheets staged (parts 1-2, 1103.9 MB) — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-crystal-season-1
 - Sailor Moon R Movie settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-r-movie
 - Sailor Moon Eternal Pt 1 settei — https://setteidreams.net/settei/bishoujo-senshi-sailor-moon-eternal-part-1
 - Sailor Moon Eternal Pt 1 storyboard C — https://setteidreams.net/storyboards/bishoujo-senshi-sailor-moon-eternal-movie-part-1-part-c
