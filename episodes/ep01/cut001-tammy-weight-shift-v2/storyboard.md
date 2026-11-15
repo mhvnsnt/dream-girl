@@ -1,6 +1,6 @@
 # Cut 001 v2 — storyboard (e-konte)
 
-The boards for this cut are the v6 sheet panels — they are the
+The boards for this cut are the v4b sheet panels — they are the
 reference for how things look, not the poses in this cut. The
 poses in this cut are the keys in `TIMESHEET.md`; no pose
 drawing exists yet. Do not trace the sheet panels and call
@@ -8,7 +8,7 @@ them keys.
 
 ## Board 1 — who she is (0:00, held under the whole cut)
 
-- Reference: v6 sheet panel 1, MAIN FULL BODY (blue hair).
+- Reference: v4b sheet panel 1, MAIN FULL BODY (blue hair).
 - What to hold: royal blue hair, black cable-knit off-shoulder
   dress, spiked choker with bat-wing heart, cross tattoo on the
   cheek, face gems, tablet in her left hand with the chibi
@@ -19,7 +19,7 @@ them keys.
 
 ## Board 2 — where she is (0:00, held under the whole cut)
 
-- Reference: v6 sheet panel 2, RARE GLIMPSE (at her desk,
+- Reference: v4b sheet panel 2, RARE GLIMPSE (at her desk,
   from behind).
 - What to hold: her room at night — desk with the tablet and
   phone, plushies on the shelf, window with the night sky,
@@ -30,7 +30,7 @@ them keys.
 
 ## Board 3 — how she feels (0:00, held under the whole cut)
 
-- Reference: v6 sheet panel 3, HEAD STUDY (black hair,
+- Reference: v4b sheet panel 3, HEAD STUDY (black hair,
   focus mode).
 - What to hold: quiet, concentrated, blushes easily, "don't
   look." Her eyes stay on the tablet through the whole cut —

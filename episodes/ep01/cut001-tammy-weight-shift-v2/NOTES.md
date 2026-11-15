@@ -21,20 +21,25 @@ The first cut rebuilt the studio way. Draft v1 stays in
   shifting her weight from one foot to the other while she
   holds her tablet. Medium shot, head to mid-thigh, camera
   locked off at eye level. Her lower legs are not in the
-  settei figure (the v6 sheet ends at mid-thigh), so this cut
+  settei figure (the v4b sheet ends at mid-thigh), so this cut
   is a medium shot by design — a full-body shot needs the
   lower legs drawn as a separate settei job first.
-- Settei: `designs/cutout-tammy-v2.png` (rembg rebuild from
-  the v6 sheet). The figure is cut into separate pieces for
+- Settei: `designs/cutout-tammy-v4b.png` (rembg rebuild from
+  the v4b sheet — Jay's pick, 2026-11-15; tablet whole, cut
+  clean around the edges, no square crop). The figure is cut into separate pieces for
   the rig: head, torso, left arm + tablet, right arm, hair
   (front/back), thighs — see `LAYOUT.md`.
-- Storyboard reference: the v6 sheet, panel 1 (MAIN, her
+- Storyboard reference: the v4b sheet, panel 1 (MAIN, her
   look) and panel 2 (RARE GLIMPSE, her room: desk, plushies,
   window with night sky). The AI art is the board only.
   Consistency to hold: royal blue hair, black cable-knit
   dress, spiked choker with bat-wing heart, tablet with the
   chibi drawing on its screen. Anything off-model in the
   boards gets redrawn, not traced.
+- Tammy versions, saved so Jay can always choose: v4b is version 1 (this cut),
+  v1 (white filigree dress) is version 2, v6 is version 3 — see
+  `designs/TAMMY-VERSIONS.md`. The v6 cutout (`designs/cutout-tammy-v2.png`) stays
+  saved as a choice; its tablet top is clipped, so it is never the main.
 - Multiplane: BG (wall + window + night sky, shelf with
   plushies), MID (desk + chair), FG (Tammy). See
   `layout-16x9.png` — a layout board (staging + zones), NOT
