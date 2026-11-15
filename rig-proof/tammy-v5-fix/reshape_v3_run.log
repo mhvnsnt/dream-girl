@@ -1,0 +1,30 @@
+00:07.016  blend            | Read blend: "/home/hatch/workspace/_tammy-base-fix-v5-20261114/work/tammy_v5_fix.blend"
+[RESHAPE] TAMMY_body matrix_world translation=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0)
+[RESHAPE] TAMMY_body vertex groups: ['DG_normal_from_proxy', 'DG_outline_width', 'Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R']... total 118
+[RESHAPE] TAMMY_dress matrix_world translation=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0)
+[RESHAPE] TAMMY_dress vertex groups: ['Left', 'Mid', 'Right', 'body', 'breast.L', 'breast.R', 'clavicle.L', 'clavicle.R']... total 116
+[RESHAPE] arms/shoulders/neck: chain radial-scaled 1960 verts, skipped 3358 finger/palm verts on TAMMY_body
+[RESHAPE] trapezius narrowed 166 verts on TAMMY_body
+[RESHAPE] shoulder lift applied to 391 verts on TAMMY_body
+[RESHAPE] torso: z-band shaped 1818 verts, skipped 3192 hand verts on TAMMY_body
+[RESHAPE] nose widened/rounded 1167 verts on TAMMY_body
+[RESHAPE] jaw/chin softened 106 verts on TAMMY_body
+[RESHAPE] dress sleeves/shoulders/neck: chain radial-scaled 1180 verts, skipped 4 finger/palm verts on TAMMY_dress
+[RESHAPE] shoulder lift applied to 3 verts on TAMMY_dress
+[RESHAPE] dress torso: z-band shaped 4107 verts, skipped 33 hand verts on TAMMY_dress
+[RESHAPE] MEASURE BODY bust z1.02-1.12 (torso-only): x w=0.598 y d=0.414 n=265
+[RESHAPE] MEASURE BODY hip z0.70-0.82 (torso-only): x w=0.511 y d=0.325 n=44
+[RESHAPE] MEASURE BODY shoulder z1.26-1.32: x w=0.499 y d=0.313 n=175
+[RESHAPE] MEASURE BODY calf z0.05-0.15 (must be UNCHANGED): x w=0.326 y d=0.140 n=234
+[RESHAPE] MEASURE BODY face z1.45-1.55 (must be UNCHANGED): x w=0.246 y d=0.202 n=2127
+[RESHAPE] MEASURE DRESS bust z1.02-1.12 (torso-only): x w=0.595 y d=0.418 n=606
+[RESHAPE] MEASURE DRESS waist z0.88-0.98 (torso-only): x w=0.473 y d=0.313 n=512
+[RESHAPE] MEASURE DRESS hip z0.70-0.82 (torso-only): x w=0.598 y d=0.393 n=568
+[RESHAPE] MEASURE DRESS shoulder z1.26-1.32: x w=0.496 y d=0.167 n=53
+[RESHAPE] NOTE: BODY waist torso-only is EMPTY by design — the body mesh has NO mid-torso section (z ~0.85-1.02); it is two shells (hips below the waist ring, chest above the chest ring) with a gap hidden by the dress. The DRESS carries the waist. Pre-existing cage defect, not caused by this reshape.
+Info: Saved as "tammy_v5_fix_v3.blend"
+[RESHAPE] SAVED /tmp/tammy_v5_fix_v3.blend
+[RESHAPE] DONE
+Blender 5.2.4 LTS (hash cd5dc428cce1 built 2026-11-10 01:31:47)
+
+Blender quit
