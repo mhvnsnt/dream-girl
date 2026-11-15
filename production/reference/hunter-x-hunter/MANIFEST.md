@@ -48,7 +48,7 @@ The largest public archive of animation production materials (settei, color desi
 Site rule: intended as reference for animation practice / fan art / 3D models / cosplay — do not print and resell.
 Download status: round 3 pull in progress at lane time — galleries below are the verified retrievable sources; files land in `settei/` as they complete.
 
-- `hunter-x-hunter-2011` — 36 of 106 sheets staged (part 1, 5 files missing/truncated pending re-fetch: 069, 075, 079, 092, 108) — https://setteidreams.net/settei/hunter-x-hunter-2011
+- `hunter-x-hunter-2011` — 101 of 106 sheets staged (parts 1-2; 5 files missing/truncated pending re-fetch: 069, 075, 079, 092, 108) — https://setteidreams.net/settei/hunter-x-hunter-2011
 - HxH Greed Island settei + production sketches — https://setteidreams.net/settei/hunter-x-hunter-greed-island
 - HxH Phantom Rouge settei — https://setteidreams.net/settei/hunter-x-hunter-phantom-rouge
 - HxH The Last Mission settei — https://setteidreams.net/settei/hunter-x-hunter-the-last-mission
