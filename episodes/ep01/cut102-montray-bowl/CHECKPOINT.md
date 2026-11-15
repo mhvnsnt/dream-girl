@@ -126,8 +126,12 @@ route per CUT101 v4 assembly lesson; -vsync cfr -r 24; exactly 480f).
   h264, 27,772,358 bytes, sha256 8fa193082452977ba6f637ff086524e1cfd95ecf5cd0d3b153c782845047311a.
   264 drawings = 13.2 drawings/sec MEASURED. Safety check PASS.
   Two own-eyes defects caught + fixed (G-EF-r2 re-crop; G-B-r2b swap).
-- [ ] Step 6: Stage to cuts/panels-fill (episodes/ep01/cut102-montray-bowl/), commit + push, NO MERGE.
-- [ ] Step 7: Report to coordinator with drawing count + drawings/sec MEASURED.
+- [x] Step 6: Stage to cuts/panels-fill (episodes/ep01/cut102-montray-bowl/), commit + push, NO MERGE.
+  WIP 3 commit 2f30266 (111 files) + WIP 3b commit 147a8bb (CD + EF gate
+  reports missed by WIP 2 staging). Pushed; origin verified = 147a8bb.
+  assembly_frames/ intermediates NOT staged (regenerable via assemble.py).
+- [x] Step 7: Report to coordinator with drawing count + drawings/sec MEASURED.
+  DONE — see final report. Cut lane-gate PASS; coordinator/owner verdict open.
 
 ## LOG
 - 2026-11-14 ~16:30 CT: lane spawned. Checkpoint created. Docs read.
