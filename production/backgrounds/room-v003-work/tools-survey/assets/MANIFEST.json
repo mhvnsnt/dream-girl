@@ -1,0 +1,366 @@
+{
+ "Fabric080": {
+  "color_bytes": 843154,
+  "color_map": "assets/textures/Fabric080_1K-JPG_Color.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://ambientcg.com/license/",
+  "page": "https://ambientcg.com/a/Fabric080",
+  "source": "ambientcg",
+  "source_url": "https://ambientcg.com/get?file=Fabric080_1K-JPG.zip",
+  "use": "pink-mauve fabric: rug/curtains",
+  "zip_bytes": 4902996,
+  "zip_contents": [
+   "Fabric080_1K-JPG.usdc",
+   "Fabric080_1K-JPG_Color.jpg",
+   "Fabric080_1K-JPG_Displacement.jpg",
+   "Fabric080_1K-JPG_NormalDX.jpg",
+   "Fabric080_1K-JPG_NormalGL.jpg",
+   "Fabric080_1K-JPG_Roughness.jpg",
+   "Fabric080_1K-JPG.blend",
+   "Fabric080_1K-JPG.mtlx",
+   "Fabric080_1K-JPG.tres",
+   "Fabric080.png"
+  ],
+  "zip_file": "assets/textures/Fabric080_1K-JPG.zip",
+  "zip_sha256": "da9abb243db64d405f9e8044fe999bce77df421ee060d89006092ca1711cf3c8"
+ },
+ "Paper001": {
+  "color_bytes": 398173,
+  "color_map": "assets/textures/Paper001_1K-JPG_Color.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://ambientcg.com/license/",
+  "page": "https://ambientcg.com/a/Paper001",
+  "source": "ambientcg",
+  "source_url": "https://ambientcg.com/get?file=Paper001_1K-JPG.zip",
+  "use": "paper: diary pages / desk paper",
+  "zip_bytes": 5028873,
+  "zip_contents": [
+   "Paper001_1K-JPG.usdc",
+   "Paper001_1K-JPG_Color.jpg",
+   "Paper001_1K-JPG_Displacement.jpg",
+   "Paper001_1K-JPG_NormalDX.jpg",
+   "Paper001_1K-JPG_NormalGL.jpg",
+   "Paper001_1K-JPG_Roughness.jpg",
+   "Paper001_1K-JPG.blend",
+   "Paper001_1K-JPG.mtlx",
+   "Paper001_1K-JPG.tres",
+   "Paper001.png"
+  ],
+  "zip_file": "assets/textures/Paper001_1K-JPG.zip",
+  "zip_sha256": "5be094ffad8a6343ed96ec728e6eda3d84ae542cd2b16c32bc2ad67bb57a0013"
+ },
+ "Plaster001": {
+  "color_bytes": 828790,
+  "color_map": "assets/textures/Plaster001_1K-JPG_Color.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://ambientcg.com/license/",
+  "page": "https://ambientcg.com/a/Plaster001",
+  "source": "ambientcg",
+  "source_url": "https://ambientcg.com/get?file=Plaster001_1K-JPG.zip",
+  "use": "plain plaster: walls, tint pink via toon base",
+  "zip_bytes": 7414156,
+  "zip_contents": [
+   "Plaster001_1K-JPG.usdc",
+   "Plaster001_1K-JPG_Color.jpg",
+   "Plaster001_1K-JPG_Displacement.jpg",
+   "Plaster001_1K-JPG_NormalDX.jpg",
+   "Plaster001_1K-JPG_NormalGL.jpg",
+   "Plaster001_1K-JPG_Roughness.jpg",
+   "Plaster001_1K-JPG.blend",
+   "Plaster001_1K-JPG.mtlx",
+   "Plaster001_1K-JPG.tres",
+   "Plaster001.png"
+  ],
+  "zip_file": "assets/textures/Plaster001_1K-JPG.zip",
+  "zip_sha256": "944b4831016e42ace4a89422e4e7190912ca2f7fed6f561354c48ec7bb54d3a4"
+ },
+ "WoodFloor051": {
+  "color_bytes": 1047153,
+  "color_map": "assets/textures/WoodFloor051_1K-JPG_Color.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://ambientcg.com/license/",
+  "page": "https://ambientcg.com/a/WoodFloor051",
+  "source": "ambientcg",
+  "source_url": "https://ambientcg.com/get?file=WoodFloor051_1K-JPG.zip",
+  "use": "light wood floor, alt to Poly Haven wood_floor",
+  "zip_bytes": 5104319,
+  "zip_contents": [
+   "WoodFloor051_1K-JPG.usdc",
+   "WoodFloor051_1K-JPG_AmbientOcclusion.jpg",
+   "WoodFloor051_1K-JPG_Color.jpg",
+   "WoodFloor051_1K-JPG_Displacement.jpg",
+   "WoodFloor051_1K-JPG_NormalDX.jpg",
+   "WoodFloor051_1K-JPG_NormalGL.jpg",
+   "WoodFloor051_1K-JPG_Roughness.jpg",
+   "WoodFloor051_1K-JPG.blend",
+   "WoodFloor051_1K-JPG.mtlx",
+   "WoodFloor051_1K-JPG.tres",
+   "WoodFloor051.png"
+  ],
+  "zip_file": "assets/textures/WoodFloor051_1K-JPG.zip",
+  "zip_sha256": "3f493484eab1ec5e1c466b90e515003b286fc6d7f84ff8ff6485900bfc26cef5"
+ },
+ "alarm_clock_01": {
+  "authors": [
+   "Yann Kervran",
+   "James Ray Cock"
+  ],
+  "files": [
+   {
+    "bytes": 10056,
+    "file": "assets/models/alarm_clock_01/alarm_clock_01_1k.gltf",
+    "sha256": "ca16e83e334e28f8eaf2bf1fbf8ce043b7e4fe5d0e171d01a264b12f5f42a78c"
+   },
+   {
+    "bytes": 404998,
+    "file": "assets/models/alarm_clock_01/textures/alarm_clock_01_diff_1k.jpg",
+    "sha256": "deb82094c2c1aa8cda0a0ce7192b193a81c5376743344503764abbcd2db19ac1"
+   },
+   {
+    "bytes": 284408,
+    "file": "assets/models/alarm_clock_01/alarm_clock_01.bin",
+    "sha256": "74b589dc31596fe9350e8ef6d123571955d58cee9955060d831fa0f3055758c6"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/alarm_clock_01",
+  "polycount_api": 13006,
+  "polycount_checked": 13006,
+  "source": "polyhaven",
+  "source_md5": "8b21feb17dbc39d8dda7a9cf2b12deea",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/alarm_clock_01/alarm_clock_01_1k.gltf"
+ },
+ "binder_notebook": {
+  "authors": [
+   "DaDrood"
+  ],
+  "files": [
+   {
+    "bytes": 4309,
+    "file": "assets/models/binder_notebook/binder_notebook_1k.gltf",
+    "sha256": "714596552fad383ae3ca76d42038b03a20b6864d6ef5bc6d12620ac21fef1b1e"
+   },
+   {
+    "bytes": 533256,
+    "file": "assets/models/binder_notebook/textures/binder_notebook_diff_1k.jpg",
+    "sha256": "8591cce815138bd737c252dc12a4d9bf41bceb499ace7dbfef0725e64dadda2d"
+   },
+   {
+    "bytes": 525488,
+    "file": "assets/models/binder_notebook/binder_notebook.bin",
+    "sha256": "68e28e6fac708a6e172230c42debd990e48819566fa07f222415467b1034b9c0"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/binder_notebook",
+  "polycount_api": 18077,
+  "polycount_checked": 18077,
+  "source": "polyhaven",
+  "source_md5": "8d05e6a6436c12169debc073692b7f5e",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binder_notebook/binder_notebook_1k.gltf"
+ },
+ "ceramic_vase_01": {
+  "authors": [
+   "James Ray Cock"
+  ],
+  "files": [
+   {
+    "bytes": 2706,
+    "file": "assets/models/ceramic_vase_01/ceramic_vase_01_1k.gltf",
+    "sha256": "4e2c69eb5bbccf86e9fbf92af438464669d804c1f0eae041ee28651a5b57d91e"
+   },
+   {
+    "bytes": 32351,
+    "file": "assets/models/ceramic_vase_01/textures/ceramic_vase_01_diff_1k.jpg",
+    "sha256": "5f7d22178b74a59fe92aa0ccc958b897e2fb80df514eb28b97000097c0e71beb"
+   },
+   {
+    "bytes": 272656,
+    "file": "assets/models/ceramic_vase_01/ceramic_vase_01.bin",
+    "sha256": "56ffadcafff3f56538d04b0b43c06c9704baeec2ac3ec286ef01c313c82906f0"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/ceramic_vase_01",
+  "polycount_api": 2548,
+  "polycount_checked": 2548,
+  "source": "polyhaven",
+  "source_md5": "8f11b5472424578c2c505dee271a0868",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_vase_01/ceramic_vase_01_1k.gltf"
+ },
+ "kenney_furniture_kit": {
+  "error": "not a zip (first bytes b\"\\n<!DOCTYPE html>\\n<html lang='en'>\\n\\n\\t<hea\")",
+  "kind": "model-pack",
+  "source": "kenney"
+ },
+ "plank_flooring": {
+  "bytes": 740798,
+  "file": "assets/textures/plank_flooring_diff_1k.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/plank_flooring",
+  "sha256": "878c8c3f38ff06a34a59fb38141cedfe9e0b15541179fa1a8e86bec9bfd58209",
+  "source": "polyhaven",
+  "source_md5": "cf793f9667740c58d9b882305ea8a9f8",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plank_flooring/plank_flooring_diff_1k.jpg"
+ },
+ "planter_pot_clay": {
+  "authors": [
+   "Amal Kumar"
+  ],
+  "files": [
+   {
+    "bytes": 2813,
+    "file": "assets/models/planter_pot_clay/planter_pot_clay_1k.gltf",
+    "sha256": "f2989068dcff9737c9f3d49d435b70e36d553822ac87134daac055ae9706af1e"
+   },
+   {
+    "bytes": 596319,
+    "file": "assets/models/planter_pot_clay/textures/planter_pot_clay_diff_1k.jpg",
+    "sha256": "4f2962fd238401e49fd400596fdccd1ee9e2cca9ed21e44bb924dca3076f524c"
+   },
+   {
+    "bytes": 78096,
+    "file": "assets/models/planter_pot_clay/planter_pot_clay.bin",
+    "sha256": "effd0a038a75a054e55e2f5f71a84c57c1c6efc4e453ae3e62d4ce5167a2913c"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/planter_pot_clay",
+  "polycount_api": 3080,
+  "polycount_checked": 3080,
+  "source": "polyhaven",
+  "source_md5": "1c78fcfd6144747c97e2b822a6229c0d",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/planter_pot_clay/planter_pot_clay_1k.gltf"
+ },
+ "potted_plant_04": {
+  "authors": [
+   "James Ray Cock"
+  ],
+  "files": [
+   {
+    "bytes": 7081,
+    "file": "assets/models/potted_plant_04/potted_plant_04_1k.gltf",
+    "sha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339"
+   },
+   {
+    "bytes": 241800,
+    "file": "assets/models/potted_plant_04/potted_plant_04.bin",
+    "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f"
+   },
+   {
+    "bytes": 577545,
+    "file": "assets/models/potted_plant_04/textures/potted_plant_04_diff_1k.jpg",
+    "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/potted_plant_04",
+  "polycount_api": 6097,
+  "polycount_checked": 6097,
+  "source": "polyhaven",
+  "source_md5": "077d481764145f6e5e256593aab427bb",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf"
+ },
+ "rough_linen": {
+  "bytes": 835801,
+  "file": "assets/textures/rough_linen_diff_1k.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/rough_linen",
+  "sha256": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+  "source": "polyhaven",
+  "source_md5": "663db789fb075462b685c1f740e58930",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg"
+ },
+ "rubber_duck_toy": {
+  "authors": [
+   "Plat251"
+  ],
+  "files": [
+   {
+    "bytes": 3180,
+    "file": "assets/models/rubber_duck_toy/rubber_duck_toy_1k.gltf",
+    "sha256": "dcf036297843dad2775841fc41208fae8c776066848d3f6e26efa42eb98d5016"
+   },
+   {
+    "bytes": 231027,
+    "file": "assets/models/rubber_duck_toy/textures/rubber_duck_toy_diff_1k.jpg",
+    "sha256": "c968d6185c3ec57a430818e6af85c2ba2880c7ee19ccb1a0171730926175cfd6"
+   },
+   {
+    "bytes": 105376,
+    "file": "assets/models/rubber_duck_toy/rubber_duck_toy.bin",
+    "sha256": "381e1373b99a4ff23d5ee02cb66bfb5e7d897eaa280581f19b652c38ffd83314"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/rubber_duck_toy",
+  "polycount_api": 4288,
+  "polycount_checked": 4288,
+  "source": "polyhaven",
+  "source_md5": "da655b3c5bd4dcf29bc60a7b7bfe903c",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rubber_duck_toy/rubber_duck_toy_1k.gltf"
+ },
+ "white_plaster_rough_01": {
+  "bytes": 628421,
+  "file": "assets/textures/white_plaster_rough_01_diff_1k.jpg",
+  "kind": "texture",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/white_plaster_rough_01",
+  "sha256": "8d3b209ec5bbcee3db7a883c6c2eee982b7c18a268e6f43766ee540c7c28ebcb",
+  "source": "polyhaven",
+  "source_md5": "c0964b0628920619f0364f19f2d9973d",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_rough_01/white_plaster_rough_01_diff_1k.jpg"
+ },
+ "wooden_bookshelf_worn": {
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "files": [
+   {
+    "bytes": 2849,
+    "file": "assets/models/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+    "sha256": "a1c5b3f1e71ae0b5eb73047e8097bceaa5f17e5d2d0d7ae1b8053d5ec0878fc6"
+   },
+   {
+    "bytes": 267964,
+    "file": "assets/models/wooden_bookshelf_worn/wooden_bookshelf_worn.bin",
+    "sha256": "170758113b50132380ab46943f6eab18f2714460dead065aae37241a94abf0f9"
+   },
+   {
+    "bytes": 799126,
+    "file": "assets/models/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg",
+    "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56"
+   }
+  ],
+  "kind": "model",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "page": "https://polyhaven.com/a/wooden_bookshelf_worn",
+  "polycount_api": 10106,
+  "polycount_checked": 10106,
+  "source": "polyhaven",
+  "source_md5": "f8bb25dfb3c646e5c4f420d800276928",
+  "source_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf"
+ }
+}

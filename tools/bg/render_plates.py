@@ -146,8 +146,10 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("cuts", nargs="*"); ap.add_argument("--all", action="store_true")
     ap.add_argument("--list", action="store_true"); ap.add_argument("--samples", type=int, default=16)
     ap.add_argument("--index-only", action="store_true")
+    ap.add_argument("--ver", default=VER, help="plate version tag (default v002; room upgrade lane renders v003+)")
     ap.add_argument("--repost", action="store_true", help="re-run post (撮影) from cached raw renders in plates/_raw")
     a = ap.parse_args(); C = load()
+    globals()["VER"] = a.ver
     if a.list:
         for k, c in C.items(): print(k, c["location"], c["tod"], c["camera"], c["plate"], c["bg_method"])
         return

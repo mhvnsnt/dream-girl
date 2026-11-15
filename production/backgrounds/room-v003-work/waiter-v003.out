@@ -1,0 +1,26 @@
+[2026-11-14 18:55:25 UTC] waiter started for v003 (samples 16)
+[2026-11-14 14:35:25 CST] waiter started for v003 (samples 16)
+[2026-11-14 14:36:53 CST] waiter started for v003 (samples 16)
+[2026-11-14 14:52:55 CST] QUIET WINDOW — firing render v003
+[2026-11-14 14:53:01 CST] render_plates exit=1
+total 11900
+drwxrwx--- 1 root root     218 Nov 12 09:45 .
+drwxrwx--- 1 root root     196 Nov 12 09:45 ..
+-rw-rw---- 1 root root 4649459 Nov 12 09:45 EP01_001R_BG_v001.png
+-rw-rw---- 1 root root 4604803 Nov 12 09:45 EP01_001R_BG_v002.png
+-rw-rw---- 1 root root 1402048 Nov 12 09:45 EP01_001R_BOOK_v001.png
+-rw-rw---- 1 root root 1392727 Nov 12 09:45 EP01_001R_BOOK_v002.png
+-rw-rw---- 1 root root  120392 Nov 12 09:45 EP01_001R_preview.jpg
+[2026-11-14 21:34:54 UTC] waiter started for v003 (samples 16)
+gate: 52 poster_m files + MIX-MANIFEST-v003.md in /home/hatch/workspace/dream-girl/production/backgrounds/textures
+gate PASS: approved mix staged (52 poster_m + manifest)
+BLENDER=/home/hatch/workspace/_cut001r-v3-20261111/blender-5.2.4-linux-x64/blender
+[2026-11-14 21:43:20 UTC] render_plates exit=1
+total 11900
+drwxrwx--- 1 root root     218 Nov 12 15:45 .
+drwxrwx--- 1 root root     196 Nov 12 15:45 ..
+-rw-rw---- 1 root root 4649459 Nov 12 15:45 EP01_001R_BG_v001.png
+-rw-rw---- 1 root root 4604803 Nov 12 15:45 EP01_001R_BG_v002.png
+-rw-rw---- 1 root root 1402048 Nov 12 15:45 EP01_001R_BOOK_v001.png
+-rw-rw---- 1 root root 1392727 Nov 12 15:45 EP01_001R_BOOK_v002.png
+-rw-rw---- 1 root root  120392 Nov 12 15:45 EP01_001R_preview.jpg
