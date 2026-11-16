@@ -3,7 +3,7 @@
 Owner order 2026-11-14 ~20:13 CT: "Get all of that into the repo and wire it up 100%."
 Source study: `docs/study/shorts-study-20261114.md` (branch `study/shorts-20261114`, commit 414df3b2).
 
-This manifest is the map: every finding from the 8 videos + the related face-base video, where it plugs into the active work, and whether it is live now or held for the owner lifting the 3D pause (19:19 CT).
+This manifest is the map: every finding from the 8 videos + the related face-base video + the 9th video (short-hair topology, 2026-11-16), where it plugs into the active work, and whether it is live now or held for the owner lifting the 3D pause (19:19 CT).
 
 ## LIVE NOW — 2D / generative work (no Blender)
 
@@ -17,6 +17,7 @@ This manifest is the map: every finding from the 8 videos + the related face-bas
 | UQ Paint recipe as a 2D reference: creases go where fabric gathers, asymmetric on purpose | 2AM fabric §8 | Generated outfits, drawn clothing | Straight crease one side, curved the other; under the bust, midsection stretch, collar. The Blender execution is HELD. |
 | Flattice concept as a 2D lesson: the face must read at every angle | Professor Goo §5 | Drawn faces (001R douga, panel-fill) | A face that only works head-on is a defect, not a style. The Blender lattice build is HELD. |
 | Powercreep eye checklist as a drawing reference: layered eyes, lash structure, glitter speckles | 2AM powercreep §7 | Drawn eyes in douga / panel-fill | Eyes built as layered structure (front/middle/back, highlight), not flat paint. The 3D geometry build is HELD. |
+| Hair-as-locks drawing lesson: locks are overlapping leaf shapes with a center ridge, layered like shingles, tips at different lengths curling different ways — never one helmet shape with a straight bottom edge | Topology short hair §9 | Drawn hair in douga / panel-fill / character sheets | The ragged bottom edge + shingle layering is what makes drawn hair read as hair. Full note: `docs/study/shorts-study-topology-short-hair.md` |
 
 ## HELD — ready-to-execute plans (owner lifts the 3D pause first)
 
@@ -27,6 +28,7 @@ This manifest is the map: every finding from the 8 videos + the related face-bas
 | UQ Paint normal-map recipe on Tammy's dress + Quezada's tee | 2AM fabric §8 | Owner lifts the 3D pause | `docs/study/plans-3d-held.md` Plan C |
 | Powercreep checklist as 3D geometry (layered eyes, needle lashes, strand hair, flat face plane) | 2AM powercreep §7 | Owner lifts the 3D pause (Step 3 face work) | `docs/study/plans-3d-held.md` Plan D |
 | Face-base method from a plane (S3ZGQ) | Related video | ONLY if a NEW face is ever built from scratch, owner order only — Tammy's face already exists, NO-RESTART rule | `docs/study/plans-3d-held.md` Plan E |
+| Short-hair topology: cap from a plane + locks from boxes (Terico's fade first; afro refit + Quezada dreads follow the same lock construction) | Topology short hair §9 | Owner lifts the 3D pause | `docs/study/plans-3d-held.md` Plan F |
 
 ## Do NOT do
 
