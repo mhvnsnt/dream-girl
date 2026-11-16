@@ -28,7 +28,7 @@ This manifest is the map: every finding from the 8 videos + the related face-bas
 | UQ Paint normal-map recipe on Tammy's dress + Quezada's tee | 2AM fabric §8 | Owner lifts the 3D pause | `docs/study/plans-3d-held.md` Plan C |
 | Powercreep checklist as 3D geometry (layered eyes, needle lashes, strand hair, flat face plane) | 2AM powercreep §7 | Owner lifts the 3D pause (Step 3 face work) | `docs/study/plans-3d-held.md` Plan D |
 | Face-base method from a plane (S3ZGQ) | Related video | ONLY if a NEW face is ever built from scratch, owner order only — Tammy's face already exists, NO-RESTART rule | `docs/study/plans-3d-held.md` Plan E |
-| Short-hair topology: cap from a plane + locks from boxes (Terico's fade first; afro refit + Quezada dreads follow the same lock construction) | Topology short hair §9 | Owner lifts the 3D pause | `docs/study/plans-3d-held.md` Plan F |
+| Short-hair topology: cap from a plane + locks from boxes (Terico's fade first; nothing else applied without the owner's call — NOT the afro, NOT Tammy now, dreads unknown) | Topology short hair §9 | Owner lifts the 3D pause | `docs/study/plans-3d-held.md` Plan F |
 
 ## Do NOT do
 
