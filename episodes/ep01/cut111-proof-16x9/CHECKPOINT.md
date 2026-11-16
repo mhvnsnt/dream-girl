@@ -1,0 +1,35 @@
+# CHECKPOINT — CUT 111 Beat A Proof (full 16:9, new method)
+
+**Task:** Build the FIRST PROOF CUT for the anime-method study (owner tapped "Build the first proof" 2026-11-15 ~20:30 EST). CUT 111 Beat A — Ozzie walks past the poster, 4 seconds / 96 frames, FULL 16:9 (1920x1080), one layout, one locked BG plate, motion by path with holds. Study plan: `~/workspace/_anime-method-study-20261115/STUDY.md` §4.4. Canon: `skills/dream-girl-scene-builder/SKILL.md` + `docs/BIBLE.md` + `docs/CAST.md` + CUT 111 PREPRO.md.
+**Workdir (home):** `~/workspace/_cut111-proof-16x9-20261115/` — BLOCKED by quota wall (mkdir fails EDQUOT 2026-11-15 ~20:33 EST). Working copy in `/tmp/cut111-proof-16x9/` (TRANSIENT pipe only — never durable). Every finished piece is staged to the branch via `gh api` the moment it exists. A piece is not done until it is on the branch.
+**Branch:** `proof/cut111-beat-a-16x9` (created 2026-11-15 ~20:35 EST from main c7d4af7c). NO MERGE.
+**Repo paths:** `episodes/ep01/cut111-proof-16x9/` — CHECKPOINT.md, LAYOUT.md, TIMESHEET.csv, bg-plate.png, frames/d001.png … d048.png, cut111-proof-beat-a.mp4, REPORT.md.
+**Deliverable:** 4s mp4 + short report (unique/sec MEASURED from files, method notes, own-eyes gate on 3+ frames). Do NOT upload it or send links to the owner — report back to parent, parent handles delivery. Do NOT claim a tier. The owner's eyes decide.
+
+## Method (study §4.2, exact)
+- Change 1 — LAYOUT first: one 1920x1080 field, one camera (MS eye-level, STATIC), BG = ONE plate (see LAYOUT.md). No layout → no generation.
+- Change 2 — 16:9 native: BG plate 1920x1080; every frame a full-frame 1920x1080 image. NO fit-in-1080, NO blurred fill, NO black bars, NO square cells, NO grid method (retired). Assembly = ffmpeg concat of full-frame images (minimal full-frame compositor per study — station landing is a blocker for cut 2, not this proof).
+- Change 3 — Anatomy lock: each frame img2img/edit from the BG plate + Ozzie v1 sheet (identity ref) + previous frame (resume chain). Faces stay on the key/sheet — no fresh face re-roll. Anchors (black durag, brow x2 / nose bridge x2 / cheek x2 / hoop earring, silver Cuban chain, black tee, black cargo, combat boots, deep-brown skin LOCKED, 5'6", BASE form only) checked per frame. Poster is a LOCKED OBJECT (rainbow-wig face + black cowboy hat, printed, pinned — never changes person, never moves).
+- Change 4 — Motion by path: TIMESHEET.csv before generation. Walk = 12 drawings per 24f cycle on twos, 4 cycles = 48 unique drawings, each a step along the path (x 1520 → 453, feet contact y≈900 in order, stride constant). Holds labelled (none planned in Beat A — the walk is continuous; any shortfall covered only by a disclosed hold).
+- Change 5 — Sequence gate: frame-fill (100% of 1920x1080 every sampled frame) + sequence gate (watch in order, anchor break between adjacent drawings = FAIL) + motion gate (unique/sec measured from the file ≥ 12, spacing check) + framing gate (camera never moves — static). Owner gate unchanged.
+
+## Generation route (free, remote — no local GPU; song lanes are rendering concurrently)
+- Built-in media generation (`media.generate_image`), max 4 calls per turn. BG plate first, then frames in order, each resuming the previous frame's snapshot (key-conditioned chain). Ozzie v1 sheet (`designs/media-generation-dion-character-sheet-v1-0-17e65836-d4e4-4041-ba7e-057d708143c1.webp`, 1920x1280) = identity reference. BG plate reference: cut111 BG grid (`media-generation-bg-evening-wall-poster-0-538f8d24-ffd2-49f0-9d1d-970cdfbb3db7.webp`, 1920x1280, center-crop to 16:9) + CUT 105 K2 (same wall, daylight).
+- Fallback if built-in fails: AI Horde img2img (connector custom.legacy-ai-horde; only ai-horde-test.py in bin/ — a client would need writing; Horde last resort per the free-image skill).
+- DO NOT TOUCH: GECS pipeline pid 2845 / render pid 2893; dark-fem JP wrapper pid 3709 / render pid 42720; GECS watcher 9a704ce0; dark-fem finisher 45f5f06d; 6B waiter pid 21607. Do NOT kill anything. Do NOT start a local render while another lane renders — media generation is remote; ffmpeg assembly is light and spaced.
+
+## Steps
+- [x] Branch proof/cut111-beat-a-16x9 created (2026-11-15 ~20:35 EST, from main c7d4af7c).
+- [x] CHECKPOINT.md written (this file) — staged to branch (see below).
+- [ ] LAYOUT.md + TIMESHEET.csv — write + stage.
+- [ ] BG plate (1920x1080) — generate + stage.
+- [ ] Frames d001–d048 (48 unique drawings, twos) — generate in order, 4 calls/turn, stage each to the branch as it completes.
+- [ ] Assembly (ffmpeg, full-frame concat, 24fps, silent) — stage mp4 to branch.
+- [ ] Measure unique/sec from the files (perceptual hash) + own-eyes gate (3+ frames) + REPORT.md — stage + report back to parent.
+
+## Staging log (branch proof/cut111-beat-a-16x9)
+- 2026-11-15 ~20:36 EST: CHECKPOINT.md staged (gh api Contents PUT).
+- (append each piece: path + size + sha256 + commit sha)
+
+## Status
+- 2026-11-15 ~20:33 EST: Wall CLOSED (home mkdir + touch fail EDQUOT). /tmp works. MemAvailable 4,314 MB (above 3GB bar). Song lanes rendering (GECS render pid 2893 alive).
