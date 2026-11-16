@@ -9,10 +9,10 @@
 - **Sidewalk:** frame bottom (y≈900–1080), concrete, the horizon anchor.
 - **Street + darkening sky:** frame-left (x 0–400), blue-grey dusk, diary-pink wall-wash accents (small Sanrio-bright touches, diary language, never buckle faces).
 - **Lighting:** one direction — warm evening streetlight from frame-left/high, soft shadows; pink-diary ambient fill. Ozzie's durag, piercings, chain catch the streetlight.
-- **Horizon:** sidewalk/wall-base line y≈900, shared by BG + Ozzie (his feet contact y≈900 in every step).
+- **Horizon:** sidewalk/wall-base line y≈900, shared by BG + Ozzie (his feet contact y≈1020 in every step).
 
 ## Ozzie — staging + path (motion by path, study §4.2 Change 4)
-- **Form:** BASE only — black durag, facial piercings (brow x2, nose bridge x2, cheek x2, hoop earring), silver Cuban chain, plain black tee, black cargo pants, combat boots. NO wig, NO zombie, NO transformation. Deep-brown skin LOCKED (never lightened). Height 5'6" canon — shorter than the door frame; full figure head-to-toe in frame (head top y≈150, feet y≈900, figure height ≈750px).
+- **Form:** BASE only — black durag, facial piercings (brow x2, nose bridge x2, cheek x2, hoop earring), silver Cuban chain, plain black tee, black cargo pants, combat boots. NO wig, NO zombie, NO transformation. Deep-brown skin LOCKED (never lightened). Height 5'6" canon — shorter than the door frame; full figure head-to-toe in frame (head top y≈270, feet y≈1020, figure height ≈750px).
 - **Path:** walks frame-right → frame-left along the sidewalk. Start x≈1520 (f001, right third), end x≈455 (f095, left third). Constant speed ≈11.35 px/frame (≈22.7 px per 2-frame drawing). He passes the poster (center x≈960) at f047–f049 (~2.0 s) — the poster stays in frame behind him the whole walk so the audience registers it before he does.
 - **Walk:** relaxed stride, arms swinging opposite the legs, NOT looking at the poster yet (the notice is Beat B — not this proof). 12 drawings per 24f cycle on twos; 4 cycles in 96f; each drawing a step along the path (see TIMESHEET.csv). Feet contact the ground in order (contact → down → passing → up, alternating legs), stride length constant, wall/poster/shadows DO NOT MOVE.
 - **Gaze:** forward, easy — the walk is the line. No dialogue in Beat A (silent proof).
