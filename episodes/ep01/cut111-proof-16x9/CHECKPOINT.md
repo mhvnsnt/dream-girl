@@ -37,3 +37,14 @@
 ## Status
 - 2026-11-15 ~20:33 EST: Wall CLOSED (home mkdir + touch fail EDQUOT). /tmp works. MemAvailable 4,314 MB (above 3GB bar). Song lanes rendering (GECS render pid 2893 alive).
 - 2026-11-15 ~20:50 EST: 4 image calls used this turn (plate + D01 + D02 + D03 — the per-turn budget). 3/48 drawings generated. Resume chain snapshot for D04: 977e918d-7e46-4890-9f47-29210ede3122:wskdxn (D03). NEXT: D04–D07 next turn (4 calls), then continue 4/turn until d048. NOTE: bg-plate PUT via -f failed once (ARG_MAX — base64 on argv); all large PUTs now go via stdin-piped JSON (python builds it, gh api --input -).
+
+## Turn 2 — D04–D07 (2026-11-15 ~20:55–21:10 EST)
+- D02 own-eyes PASS (this turn): Inbetween C-R to P-R correct, left leg swinging through, right arm forward, x≈1475, feet y≈1020, BG/poster locked.
+- D03 own-eyes PASS (this turn): Passing R correct — right leg support, left leg mid-swing, left arm forward, x≈1452, feet y≈1020, BG/poster locked.
+- D04 staged (commit 90eeda3a, 3,484,813 B, sha256 6d0c44b3bb50) — then CORRECTED: first staging was 2096x1184 (gen size), NOT 1920x1080. Re-staged resized 1920x1080 (commit ed3298cf, 3,006,132 B, sha256 d01e3201bd7d). Own-eyes PASS: Passing R held, left leg further through, x≈1452→1429 track, feet y≈1020. LESSON: resize EVERY frame to 1920x1080 Lanczos BEFORE staging — gen returns 2096x1184.
+- /tmp WIPE (service restart ~21:00 EST): /tmp/cut111-proof-16x9/ destroyed — D05 local file + stage.py lost. Branch copies d001–d004 SAFE (checkpoint-and-save held). D05 was NOT yet staged — regenerated from D04 snapshot qfjplg with the identical prompt, re-gated own-eyes PASS, staged (commit 6795a771, 3,029,939 B, sha256 84a5500045ac). stage.py recreated.
+- D05 own-eyes PASS (regen): Inbetween P-R to U-R, right leg driving off, left leg coming forward, x≈1429, feet y≈1020.
+- D06 staged (commit 65882088, 3,100,199 B, sha256 3115528f6265). Own-eyes PASS: Up R — toe-only push-off, peak height, left knee up thigh horizontal, right arm forward, x≈1406, feet y≈1020.
+- D07 staged (commit 442e140f, 3,149,487 B, sha256 a580faa5f401). Own-eyes PASS: Down L — left foot flat taking weight, body lowest, knees bent, right leg trailing toe dragging, left arm forward, x≈1383, feet y≈1020.
+- 7/48 drawings done, all own-eyes PASS, all staged 1920x1080. Walk path holding: x 1475→1452→1429→1406→1383, feet y=1020 locked, BG/poster/camera locked.
+- Resume chain snapshot for D08: 977e918d-7e46-4890-9f47-29210ede3122:pl6b53 (D07). NEXT: D08–D11 next turn (4 calls), then continue 4/turn until d048.
