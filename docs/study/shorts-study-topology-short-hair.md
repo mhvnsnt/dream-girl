@@ -41,14 +41,14 @@ The video is a re-edit, so the beats jump between the cap build, the lock build,
 
 ## What it teaches / applies to Dream Girl
 
-**Hair is locks, not a helmet.** This is the direct answer to our own known defect: the afro was rejected as a helmet (2026-11-10) and its refit is still owed. A helmet is one solid mass with a smooth surface; this video's hair is a cap + separate locks layered over it, with a ragged edge and real gaps between strands. Any hair rebuild on our characters follows this method — cap first, then locks from boxes, layered like shingles — never a single helmet mass.
+**Hair is locks, not a helmet.** This video's hair is a cap + separate locks layered over it, with a ragged edge and real gaps between strands — never one solid mass with a smooth surface. SCOPE (owner correction 2026-11-16): this method does NOT blanket-apply to every hairstyle. Each hairstyle gets its own call. It does NOT touch the afro — the afro is a different character, a different art style, separate work entirely.
 
 **Who it applies to, in the cast:**
 - **Terico — the short-hair character.** Short fade (CUT 103 record: "short fade"). He is the first target for this method when the pause lifts: a fade is short hair, and the cap + cut-in strands construction is exactly how a short cut is built — the cap closes the head, the strands are cut into it, no long locks needed.
-- **Quezada's dreads.** Dreads are locks. Each dread is one box-built lock — longer, tapered, curled at the tip — the same construction as the video's magenta lock, just longer. The method gives the dreads real thickness instead of flat ribbons.
-- **Tammy — what NOT to do.** Tammy's hair is a long fall, not a bob (the puppet v2 defect was literally "short bob vs her long fall"). The bob shape in this video is wrong for her — but the LOCK construction is right for her: her long hair is the same boxes, longer, layered the same way.
-- **Valerie.** Long hair covering the eyes — the lock construction applies, long version.
-- **Megami's bun.** The bun-placement lane is fighting a bun that floats too high with scalp showing underneath. The cap-first rule is the fix direction: the cap closes the head so no scalp shows, and the bun sits ON the cap, not on bare scalp.
+- **Quezada's dreads — UNKNOWN.** The owner has not ruled whether this construction works for dreads. Do not apply it to dreads without his call.
+- **Tammy — NOT NOW.** Her hair is a long fall, not a bob, and the hair she has now is APPROVED as-is. This method does not apply to her now. It MAY apply later, only if a better version of her hair (a V2) is built with it — the owner's call, not a lane's.
+- **Valerie — NOT DECIDED.** No application claimed. Her hair gets its own call.
+- **Megami's bun — NOT DECIDED.** No application claimed. The bun-placement lane's work is separate; this study does not direct it.
 
 **Against our 3D topology bar** (density + pro edge flow, smooth surfaces, correct proportions, clean silhouette): the video's method scores on every point — even quad density, loops following the fall (pro edge flow), a smooth crown (smooth surface), hair volume bigger than the skull (correct proportion — hair sits OFF the head), and a ragged lock-tip bottom edge (clean silhouette, soft not straight-cut).
 
