@@ -43,6 +43,17 @@ Source: 2AM powercreep §7 (Leia / PGR breakdown). Runs inside Step 3 face work,
 - **First step:** layered eye structure on the Plan A face.
 - **Done-when:** the eyes read as Tammy's with the layered structure, and the face holds the flat front-view plane.
 
+## Plan F — Short-hair topology: cap from a plane + locks from boxes
+
+Source: Kensyouen_Y "3D Model Topology 1 | Short Hair" (QjwhdX6AHnU, 57s). Full note: `docs/study/shorts-study-topology-short-hair.md`.
+
+- **Trigger:** owner lifts the 3D pause.
+- **Inputs:** a test head (any character head copy — never the live base); the video's frames as the side-by-side reference (contact sheet in the lane workdir `~/workspace/_shorts-study-topology-20261116/work/frames/`).
+- **Method:** (1) Cap first: subdivided plane (4×7 quads) bent over the head into a dome — even square quads, rings around the head, loops from the crown down, following the fall. The cap closes the head so no scalp shows. (2) Bangs cut INTO the cap as vertical slits — strands stay connected at the top, taper to points. (3) Locks from boxes: each lock starts as a subdivided box (6 loops along the length), shaped into a leaf, folded down the middle (V cross-section, center ridge), tapered to a point with a flick at the tip. Side locks start as thin 1-column ribbons curving into J-hooks. (4) Layer the locks like shingles over the cap, tips at different lengths, curling different ways — the bottom edge stays ragged, never a straight cut.
+- **First step:** build the cap + ONE lock from a box on the test head, and gate it own-eyes against the video's frames (cap grid even, lock has a center ridge and real thickness, no flat card) — before touching any character.
+- **Then:** Terico's short fade first (the cast's short-hair character — cap + cut-in strands, no long locks). The same lock construction then feeds the afro refit (helmet → locks, the 2026-11-10 rejection) and Quezada's dreads (one box-built lock per dread, longer, tapered, curled tip). Tammy and Valerie keep their long hair — only the lock construction carries over, not the bob shape. Megami's bun sits ON the cap, not on bare scalp (cap-first closes the scalp gap).
+- **Done-when:** the hair reads as separate layered locks with clean loop flow following the fall, no helmet mass, silhouette bigger than the skull, ragged lock-tip bottom edge — gated own-eyes against the video's final frames (grey wireframe back + side).
+
 ## Plan E — Face-base method from a plane (S3ZGQ) — DO NOT USE FOR TAMMY
 
 Source: related video 2AM "How to Make 3D Anime Faces Like a Pro" (S3ZGQwTwn6Q). Plane → kite-shield → sculpt → crease → knife → eye holes → lashes/brow/iris/crease → mouth box → ear → back-of-head puzzle → polish. Triangles break the quads-only dogma.
