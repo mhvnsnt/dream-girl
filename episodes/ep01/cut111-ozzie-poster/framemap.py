@@ -1,18 +1,19 @@
-"""CUT 111 — frame map. Source of truth for assembly.
+"""CUT 111 — frame map. ROUND 1 (2026-11-15). SUPERSEDES v1 framemap
+(v1 kept as framemap_v1.py in this workdir; branch history keeps v1 too).
 
-252 drawings slotted over 480f (20s @24fps). 250 unique = 12.50/sec.
-2 holds (duration 4f, from the gap to the next start):
-  f217 — b1-r3c3 held (B1-c12 front-facing CU is a spare, not slotted)
-  f387 — d3-r4c3 held (D4-c1 door/street background is a spare, not slotted)
-Spares (generated, eye-gated, NOT slotted): B1-c12, D4-c1, D7-r2c3 (poster-only),
-C2-r3c4, A5-r1c4 + A5-r2c3 (durag-tail drift), A7-r1c2/r1c3/r1c4, A8-r1c1/r1c2,
-A7-r3c1..c4, A8-r1c3/r2c2/r2c3/r3c1..c3, B4-r4c3, K2/K3/K4 v1 (no-face poster).
-Keys: K2-r2 f193, K3-r2 f289, K4-r2 f313. A1-r1c1 = f001 (the K1 slot — the
-K1 key request was refused and is NOT re-issued; see CHECKPOINT.md).
-Beats: A walk f001-192 (twos), B notice f193-288 (twos), C double-take
-f289-312 (ONES), D grin f313-480 (twos).
-Eye shift: poster eyes forward through f214, locked on him from f217.
-VOX-OZZIE missing (line NOT in audio). Rustle SFX f193-216 (synth stand-in).
+250 unique drawings = 12.50/sec. 2 holds (4f): f215 (b1-r3c3), f385 (d3-r4c3).
+ROUND 1 CHANGES (Quality Loop Run 116 gaps; tier V2 -> V2-fixed):
+ - B2+B3+B4+C1+C2 cells (f219-f312, 58 drawings) + K3-r2 key (f289): poster
+   re-slotted via grid image edits to the A/B poster (hat ON, long straight
+   rainbow hair, Ghostface tee, front face, no text). Ozzie's poses/expressions
+   preserved (edit drift is re-render texture only, 2.4-18.8% Ozzie-region).
+ - D7 f469-f479 (6 drawings): v1 sliver cells replaced with lamp-free D7-r2
+   panels — half poster f469/f471/f473, FULL poster f475/f477/f479. End frame
+   f479 is the two-faces money shot. v1 D7 f459-f467 unchanged.
+ - All other drawings: v1 sources unchanged. Holds, beats, timing unchanged.
+ - Assembly trims 12px on all four sides of every PNG cell (white-strip fix,
+   CUT 110 R1 precedent) — see assemble_r1.py. Keys (webp) not trimmed.
+VOX-OZZIE still missing (line NOT in audio). Rustle SFX f193-216 (synth stand-in).
 """
 # (start_frame_1indexed, source_path_relative_to_workdir)
 DRAWINGS = [
@@ -127,66 +128,66 @@ DRAWINGS = [
     (213, "cells/b1-notice-early/b1-notice-early-r3c2.png"),
     (215, "cells/b1-notice-early/b1-notice-early-r3c3.png"),
     # f217 HOLD (b1-r3c3, 4f) — next start f219
-    (219, "cells/b2-notice-mid/b2-notice-mid-r1c1.png"),
-    (221, "cells/b2-notice-mid/b2-notice-mid-r1c2.png"),
-    (223, "cells/b2-notice-mid/b2-notice-mid-r1c3.png"),
-    (225, "cells/b2-notice-mid/b2-notice-mid-r1c4.png"),
-    (227, "cells/b2-notice-mid/b2-notice-mid-r2c1.png"),
-    (229, "cells/b2-notice-mid/b2-notice-mid-r2c2.png"),
-    (231, "cells/b2-notice-mid/b2-notice-mid-r2c3.png"),
-    (233, "cells/b2-notice-mid/b2-notice-mid-r2c4.png"),
-    (235, "cells/b2-notice-mid/b2-notice-mid-r3c1.png"),
-    (237, "cells/b2-notice-mid/b2-notice-mid-r3c2.png"),
-    (239, "cells/b2-notice-mid/b2-notice-mid-r3c3.png"),
-    (241, "cells/b2-notice-mid/b2-notice-mid-r3c4.png"),
-    (243, "cells/b3-notice-late/b3-notice-late-r1c1.png"),
-    (245, "cells/b3-notice-late/b3-notice-late-r1c2.png"),
-    (247, "cells/b3-notice-late/b3-notice-late-r1c3.png"),
-    (249, "cells/b3-notice-late/b3-notice-late-r1c4.png"),
-    (251, "cells/b3-notice-late/b3-notice-late-r2c1.png"),
-    (253, "cells/b3-notice-late/b3-notice-late-r2c2.png"),
-    (255, "cells/b3-notice-late/b3-notice-late-r2c3.png"),
-    (257, "cells/b3-notice-late/b3-notice-late-r2c4.png"),
-    (259, "cells/b3-notice-late/b3-notice-late-r3c1.png"),
-    (261, "cells/b3-notice-late/b3-notice-late-r3c2.png"),
-    (263, "cells/b3-notice-late/b3-notice-late-r3c3.png"),
-    (265, "cells/b3-notice-late/b3-notice-late-r3c4.png"),
-    (267, "cells/b4-notice-end/b4-notice-end-r1c1.png"),
-    (269, "cells/b4-notice-end/b4-notice-end-r1c2.png"),
-    (271, "cells/b4-notice-end/b4-notice-end-r1c3.png"),
-    (273, "cells/b4-notice-end/b4-notice-end-r2c1.png"),
-    (275, "cells/b4-notice-end/b4-notice-end-r2c2.png"),
-    (277, "cells/b4-notice-end/b4-notice-end-r2c3.png"),
-    (279, "cells/b4-notice-end/b4-notice-end-r3c1.png"),
-    (281, "cells/b4-notice-end/b4-notice-end-r3c2.png"),
-    (283, "cells/b4-notice-end/b4-notice-end-r3c3.png"),
-    (285, "cells/b4-notice-end/b4-notice-end-r4c1.png"),
-    (287, "cells/b4-notice-end/b4-notice-end-r4c2.png"),
+    (219, "cells-r1/b2-notice-mid/b2-notice-mid-r1c1.png"),
+    (221, "cells-r1/b2-notice-mid/b2-notice-mid-r1c2.png"),
+    (223, "cells-r1/b2-notice-mid/b2-notice-mid-r1c3.png"),
+    (225, "cells-r1/b2-notice-mid/b2-notice-mid-r1c4.png"),
+    (227, "cells-r1/b2-notice-mid/b2-notice-mid-r2c1.png"),
+    (229, "cells-r1/b2-notice-mid/b2-notice-mid-r2c2.png"),
+    (231, "cells-r1/b2-notice-mid/b2-notice-mid-r2c3.png"),
+    (233, "cells-r1/b2-notice-mid/b2-notice-mid-r2c4.png"),
+    (235, "cells-r1/b2-notice-mid/b2-notice-mid-r3c1.png"),
+    (237, "cells-r1/b2-notice-mid/b2-notice-mid-r3c2.png"),
+    (239, "cells-r1/b2-notice-mid/b2-notice-mid-r3c3.png"),
+    (241, "cells-r1/b2-notice-mid/b2-notice-mid-r3c4.png"),
+    (243, "cells-r1/b3-notice-late/b3-notice-late-r1c1.png"),
+    (245, "cells-r1/b3-notice-late/b3-notice-late-r1c2.png"),
+    (247, "cells-r1/b3-notice-late/b3-notice-late-r1c3.png"),
+    (249, "cells-r1/b3-notice-late/b3-notice-late-r1c4.png"),
+    (251, "cells-r1/b3-notice-late/b3-notice-late-r2c1.png"),
+    (253, "cells-r1/b3-notice-late/b3-notice-late-r2c2.png"),
+    (255, "cells-r1/b3-notice-late/b3-notice-late-r2c3.png"),
+    (257, "cells-r1/b3-notice-late/b3-notice-late-r2c4.png"),
+    (259, "cells-r1/b3-notice-late/b3-notice-late-r3c1.png"),
+    (261, "cells-r1/b3-notice-late/b3-notice-late-r3c2.png"),
+    (263, "cells-r1/b3-notice-late/b3-notice-late-r3c3.png"),
+    (265, "cells-r1/b3-notice-late/b3-notice-late-r3c4.png"),
+    (267, "cells-r1/b4-notice-end/b4-notice-end-r1c1.png"),
+    (269, "cells-r1/b4-notice-end/b4-notice-end-r1c2.png"),
+    (271, "cells-r1/b4-notice-end/b4-notice-end-r1c3.png"),
+    (273, "cells-r1/b4-notice-end/b4-notice-end-r2c1.png"),
+    (275, "cells-r1/b4-notice-end/b4-notice-end-r2c2.png"),
+    (277, "cells-r1/b4-notice-end/b4-notice-end-r2c3.png"),
+    (279, "cells-r1/b4-notice-end/b4-notice-end-r3c1.png"),
+    (281, "cells-r1/b4-notice-end/b4-notice-end-r3c2.png"),
+    (283, "cells-r1/b4-notice-end/b4-notice-end-r3c3.png"),
+    (285, "cells-r1/b4-notice-end/b4-notice-end-r4c1.png"),
+    (287, "cells-r1/b4-notice-end/b4-notice-end-r4c2.png"),
     # ---- Beat C: double-take, f289-312, ONES (24) ----
-    (289, "keys/media-generation-key-k3-r2-f289-snap-start-0-a9b793ea-8124-4dd5-b469-0da124dca3a2.webp"),
-    (290, "cells/c1-doubletake-first/c1-doubletake-first-r1c1.png"),
-    (291, "cells/c1-doubletake-first/c1-doubletake-first-r1c2.png"),
-    (292, "cells/c1-doubletake-first/c1-doubletake-first-r1c3.png"),
-    (293, "cells/c1-doubletake-first/c1-doubletake-first-r1c4.png"),
-    (294, "cells/c1-doubletake-first/c1-doubletake-first-r2c1.png"),
-    (295, "cells/c1-doubletake-first/c1-doubletake-first-r2c2.png"),
-    (296, "cells/c1-doubletake-first/c1-doubletake-first-r2c3.png"),
-    (297, "cells/c1-doubletake-first/c1-doubletake-first-r2c4.png"),
-    (298, "cells/c1-doubletake-first/c1-doubletake-first-r3c1.png"),
-    (299, "cells/c1-doubletake-first/c1-doubletake-first-r3c2.png"),
-    (300, "cells/c1-doubletake-first/c1-doubletake-first-r3c3.png"),
-    (301, "cells/c1-doubletake-first/c1-doubletake-first-r3c4.png"),
-    (302, "cells/c2-doubletake-second/c2-doubletake-second-r1c1.png"),
-    (303, "cells/c2-doubletake-second/c2-doubletake-second-r1c2.png"),
-    (304, "cells/c2-doubletake-second/c2-doubletake-second-r1c3.png"),
-    (305, "cells/c2-doubletake-second/c2-doubletake-second-r1c4.png"),
-    (306, "cells/c2-doubletake-second/c2-doubletake-second-r2c1.png"),
-    (307, "cells/c2-doubletake-second/c2-doubletake-second-r2c2.png"),
-    (308, "cells/c2-doubletake-second/c2-doubletake-second-r2c3.png"),
-    (309, "cells/c2-doubletake-second/c2-doubletake-second-r2c4.png"),
-    (310, "cells/c2-doubletake-second/c2-doubletake-second-r3c1.png"),
-    (311, "cells/c2-doubletake-second/c2-doubletake-second-r3c2.png"),
-    (312, "cells/c2-doubletake-second/c2-doubletake-second-r3c3.png"),
+    (289, "keys/media-generation-k3-r2-f289-snap-start-r1-0-e92a4784-8ae9-4d3f-ab28-16841d5981d7.webp"),
+    (290, "cells-r1/c1-doubletake-first/c1-doubletake-first-r1c1.png"),
+    (291, "cells-r1/c1-doubletake-first/c1-doubletake-first-r1c2.png"),
+    (292, "cells-r1/c1-doubletake-first/c1-doubletake-first-r1c3.png"),
+    (293, "cells-r1/c1-doubletake-first/c1-doubletake-first-r1c4.png"),
+    (294, "cells-r1/c1-doubletake-first/c1-doubletake-first-r2c1.png"),
+    (295, "cells-r1/c1-doubletake-first/c1-doubletake-first-r2c2.png"),
+    (296, "cells-r1/c1-doubletake-first/c1-doubletake-first-r2c3.png"),
+    (297, "cells-r1/c1-doubletake-first/c1-doubletake-first-r2c4.png"),
+    (298, "cells-r1/c1-doubletake-first/c1-doubletake-first-r3c1.png"),
+    (299, "cells-r1/c1-doubletake-first/c1-doubletake-first-r3c2.png"),
+    (300, "cells-r1/c1-doubletake-first/c1-doubletake-first-r3c3.png"),
+    (301, "cells-r1/c1-doubletake-first/c1-doubletake-first-r3c4.png"),
+    (302, "cells-r1/c2-doubletake-second/c2-doubletake-second-r1c1.png"),
+    (303, "cells-r1/c2-doubletake-second/c2-doubletake-second-r1c2.png"),
+    (304, "cells-r1/c2-doubletake-second/c2-doubletake-second-r1c3.png"),
+    (305, "cells-r1/c2-doubletake-second/c2-doubletake-second-r1c4.png"),
+    (306, "cells-r1/c2-doubletake-second/c2-doubletake-second-r2c1.png"),
+    (307, "cells-r1/c2-doubletake-second/c2-doubletake-second-r2c2.png"),
+    (308, "cells-r1/c2-doubletake-second/c2-doubletake-second-r2c3.png"),
+    (309, "cells-r1/c2-doubletake-second/c2-doubletake-second-r2c4.png"),
+    (310, "cells-r1/c2-doubletake-second/c2-doubletake-second-r3c1.png"),
+    (311, "cells-r1/c2-doubletake-second/c2-doubletake-second-r3c2.png"),
+    (312, "cells-r1/c2-doubletake-second/c2-doubletake-second-r3c3.png"),
     # ---- Beat D: grin, f313-480, twos (84) ----
     (313, "keys/media-generation-key-k4-r2-f313-grin-start-0-0a4fc296-0b2a-4a86-831e-dc3b2a31b470.webp"),
     (315, "cells/d1-grin-early/d1-grin-early-r1c1.png"),
@@ -266,12 +267,12 @@ DRAWINGS = [
     (463, "cells/d7-grin-end/d7-grin-end-r1c3.png"),
     (465, "cells/d7-grin-end/d7-grin-end-r1c4.png"),
     (467, "cells/d7-grin-end/d7-grin-end-r2c1.png"),
-    (469, "cells/d7-grin-end/d7-grin-end-r2c2.png"),
-    (471, "cells/d7-grin-end/d7-grin-end-r2c4.png"),
-    (473, "cells/d7-grin-end/d7-grin-end-r3c1.png"),
-    (475, "cells/d7-grin-end/d7-grin-end-r3c2.png"),
-    (477, "cells/d7-grin-end/d7-grin-end-r3c3.png"),
-    (479, "cells/d7-grin-end/d7-grin-end-r3c4.png"),
+    (469, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r1c3.png"),
+    (471, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r2c3.png"),
+    (473, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r3c3.png"),
+    (475, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r1c4.png"),
+    (477, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r2c4.png"),
+    (479, "cells-r1/d7-grin-end-nolamp/d7-grin-end-nolamp-r3c4.png"),
 ]
 
 TOTAL_FRAMES = 480
