@@ -1,0 +1,42 @@
+diff --git a/lilypond-music/scripts/sing.py b/lilypond-music/scripts/sing.py
+index 7ae5063..c4fe26b 100755
+--- a/lilypond-music/scripts/sing.py
++++ b/lilypond-music/scripts/sing.py
+@@ -399,13 +399,36 @@ def preview_phrase(voice, timeline, notes, clock):
+ 
+ 
+ def write_wav(path, samples, rate):
++    import io, time
+     clipped = np.clip(samples, -1.0, 1.0)
+     pcm = (clipped * 32767.0).astype("<i2")
+-    with wave.open(str(path), "wb") as w:
++    # Build the wav fully in memory (BytesIO) so the header-patch seek never
++    # touches disk — this VM's quota-wall flicker kills wave.close() seeks
++    # with PermissionError, losing the whole render. Then one plain disk
++    # write, retried on the same flicker.
++    buf = io.BytesIO()
++    with wave.open(buf, "wb") as w:
+         w.setnchannels(1)
+         w.setsampwidth(2)
+         w.setframerate(rate)
+         w.writeframes(pcm.tobytes())
++    data = buf.getvalue()
++    # The quota-wall flicker blocks Python file writes for minutes at a time
++    # (EPERM). The render took ~9 min of compute; never lose it to a write.
++    # Retry for up to ~20 min so the write lands once the episode passes.
++    last = None
++    for attempt in range(120):
++        try:
++            with open(str(path), "wb") as f:
++                f.write(data)
++            return
++        except PermissionError as e:
++            last = e
++            if attempt % 12 == 0:
++                print(f"write_wav: disk flicker, retry {attempt}/120 ...",
++                      file=sys.stderr, flush=True)
++            time.sleep(10)
++    raise last
+ 
+ 
+ # --------------------------------------------------------------------------
