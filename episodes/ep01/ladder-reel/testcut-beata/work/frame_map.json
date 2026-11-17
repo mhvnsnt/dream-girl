@@ -1,0 +1,466 @@
+{
+  "fps": 24,
+  "frames": 144,
+  "tod": "morning",
+  "cut": "CUT101 Beat A \u2014 point-extend (f001\u2013f144)",
+  "layers": {
+    "body": [
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K1-f001-wake.png",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c01.png",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c02.png",
+        "start": 5,
+        "end": 6
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c03.png",
+        "start": 7,
+        "end": 8
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c04.png",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c05.png",
+        "start": 11,
+        "end": 12
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c06.png",
+        "start": 13,
+        "end": 14
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c07.png",
+        "start": 15,
+        "end": 16
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c08.png",
+        "start": 17,
+        "end": 18
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c09.png",
+        "start": 19,
+        "end": 20
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c10.png",
+        "start": 21,
+        "end": 22
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c11.png",
+        "start": 23,
+        "end": 24
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a1r2/c12.png",
+        "start": 25,
+        "end": 26
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c01.png",
+        "start": 27,
+        "end": 28
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c02.png",
+        "start": 29,
+        "end": 30
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c03.png",
+        "start": 31,
+        "end": 32
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c04.png",
+        "start": 33,
+        "end": 34
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c05.png",
+        "start": 35,
+        "end": 36
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c06.png",
+        "start": 37,
+        "end": 38
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c07.png",
+        "start": 39,
+        "end": 40
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c08.png",
+        "start": 41,
+        "end": 42
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a2/c09.png",
+        "start": 43,
+        "end": 44
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3a/c01.png",
+        "start": 45,
+        "end": 46
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3a/c02.png",
+        "start": 47,
+        "end": 48
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K2-f048-arm-rising.png",
+        "start": 49,
+        "end": 50
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c04.png",
+        "start": 51,
+        "end": 52
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c05.png",
+        "start": 53,
+        "end": 54
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c06.png",
+        "start": 55,
+        "end": 56
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c07.png",
+        "start": 57,
+        "end": 58
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c08.png",
+        "start": 59,
+        "end": 60
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c09.png",
+        "start": 61,
+        "end": 62
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c10.png",
+        "start": 63,
+        "end": 64
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c11.png",
+        "start": 65,
+        "end": 66
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3b/c12.png",
+        "start": 67,
+        "end": 68
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c12.png",
+        "start": 69,
+        "end": 70
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c04.png",
+        "start": 71,
+        "end": 72
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c05.png",
+        "start": 73,
+        "end": 74
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c03.png",
+        "start": 75,
+        "end": 76
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c04.png",
+        "start": 77,
+        "end": 78
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c05.png",
+        "start": 79,
+        "end": 80
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c07.png",
+        "start": 81,
+        "end": 82
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c08.png",
+        "start": 83,
+        "end": 84
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c07.png",
+        "start": 85,
+        "end": 86
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c12.png",
+        "start": 87,
+        "end": 88
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c11.png",
+        "start": 89,
+        "end": 90
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3/c08.png",
+        "start": 91,
+        "end": 92
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a3r2/c11.png",
+        "start": 93,
+        "end": 94
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K3-f096-mid-arc.png",
+        "start": 95,
+        "end": 96
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c01.png",
+        "start": 97,
+        "end": 98
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c02.png",
+        "start": 99,
+        "end": 100
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c03.png",
+        "start": 101,
+        "end": 102
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c04.png",
+        "start": 103,
+        "end": 104
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c05.png",
+        "start": 105,
+        "end": 106
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c06.png",
+        "start": 107,
+        "end": 108
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c07.png",
+        "start": 109,
+        "end": 110
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c08.png",
+        "start": 111,
+        "end": 112
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c09.png",
+        "start": 113,
+        "end": 114
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c10.png",
+        "start": 115,
+        "end": 116
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c11.png",
+        "start": 117,
+        "end": 118
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a5/c12.png",
+        "start": 119,
+        "end": 120
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c01.png",
+        "start": 121,
+        "end": 122
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c02.png",
+        "start": 123,
+        "end": 124
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c03.png",
+        "start": 125,
+        "end": 126
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c04.png",
+        "start": 127,
+        "end": 128
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c05.png",
+        "start": 129,
+        "end": 130
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c06.png",
+        "start": 131,
+        "end": 132
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c07.png",
+        "start": 133,
+        "end": 134
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c08.png",
+        "start": 135,
+        "end": 136
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c09.png",
+        "start": 137,
+        "end": 138
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c10.png",
+        "start": 139,
+        "end": 140
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/douga/cells/a4/c11.png",
+        "start": 141,
+        "end": 142
+      },
+      {
+        "drawing": "/home/hatch/workspace/_cut101-v4-20261113/episodes/ep01/cut101-quezada-morning/cut101-v4/drawings/K4-f144-point-end.png",
+        "start": 143,
+        "end": 144
+      }
+    ],
+    "secondary": {
+      "kind": "transform-states",
+      "spans": [
+        {
+          "drawing": "sec-unity",
+          "start": 1,
+          "end": 120
+        },
+        {
+          "drawing": "sec-settle+6",
+          "start": 121,
+          "end": 124
+        },
+        {
+          "drawing": "sec-settle+4",
+          "start": 125,
+          "end": 128
+        },
+        {
+          "drawing": "sec-settle+3",
+          "start": 129,
+          "end": 132
+        },
+        {
+          "drawing": "sec-settle+2",
+          "start": 133,
+          "end": 134
+        },
+        {
+          "drawing": "sec-settle+1",
+          "start": 135,
+          "end": 136
+        },
+        {
+          "drawing": "sec-unity",
+          "start": 137,
+          "end": 144
+        }
+      ]
+    },
+    "fx": {
+      "kind": "composite-plate",
+      "spans": [
+        {
+          "drawing": "mid-shaft-v2 (alpha ramp f45-72 in, f120-144 out)",
+          "start": 1,
+          "end": 144
+        }
+      ]
+    }
+  },
+  "secondary_settle": {
+    "window": [
+      121,
+      136
+    ],
+    "offsets": {
+      "121": 6,
+      "123": 6,
+      "125": 4,
+      "127": 4,
+      "129": 3,
+      "131": 3,
+      "133": 2,
+      "135": 1
+    },
+    "method": "transform-driven: head/dread zone of the body card, soft ellipse mask, decaying Y settle after the arm goes vertical. NOT newly drawn secondary douga."
+  },
+  "fx_ramp": [
+    {
+      "frame": 1,
+      "alpha": 0.0
+    },
+    {
+      "frame": 45,
+      "alpha": 0.0
+    },
+    {
+      "frame": 72,
+      "alpha": 1.0
+    },
+    {
+      "frame": 120,
+      "alpha": 1.0
+    },
+    {
+      "frame": 144,
+      "alpha": 0.5
+    }
+  ],
+  "sources": {
+    "body_drawings": "CUT101 v4 douga (assemble.py MAP f001-144), ~/workspace/_cut101-v4-20261113/.../cut101-v4/",
+    "bg_plate": "/home/hatch/workspace/dream-girl/episodes/ep01/cut101-quezada-morning/cut101-v2/plates/bg-room-v2.png",
+    "fx_plate": "/home/hatch/workspace/dream-girl/episodes/ep01/cut101-quezada-morning/cut101-v2/plates/mid-shaft-v2.png",
+    "fg_plate": "/home/hatch/workspace/dream-girl/episodes/ep01/cut101-quezada-morning/cut101-v2/plates/fg-bed-v2.png",
+    "audio_bed": "/home/hatch/workspace/_dg-production-line-v4-20261114/testcut-beata/temp-bed-6s.wav"
+  }
+}
