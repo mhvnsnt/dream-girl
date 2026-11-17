@@ -1,0 +1,8 @@
+NATRON_VERSION 2.5
+READ_BG /home/hatch/workspace/dream-girl/episodes/ep01/cut101-quezada-morning/cut101-v2/plates/bg-room-v2.png
+READ_BODY /home/hatch/workspace/_dg-production-line-v4-20261114/natron-proof/body-card-k1.png
+GRADE_BG multiply 1.04/1.02/0.98
+MERGE over
+RENDER /home/hatch/workspace/_dg-production-line-v4-20261114/natron-proof/natron-proof-frame1.png
+OUTPUT_EXISTS True /home/hatch/workspace/_dg-production-line-v4-20261114/natron-proof/natron-proof-frame1.png 3185135
+RESULT PASS
