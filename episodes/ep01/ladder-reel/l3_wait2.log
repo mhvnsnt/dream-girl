@@ -1,0 +1,59 @@
+WAIT2 START 2026-11-14T22:14:48Z — gate: 10 quiet min (no blender -b at all) + MemAvailable>=3000000 kB
+22:14:48 blender RUNNING n=2 mem=1841684kB quiet=0/10
+22:15:49 blender RUNNING n=2 mem=1537360kB quiet=0/10
+22:16:49 blender RUNNING n=2 mem=1033000kB quiet=0/10
+22:17:50 blender RUNNING n=2 mem=1046652kB quiet=0/10
+22:18:50 blender RUNNING n=2 mem=1630644kB quiet=0/10
+22:19:50 blender RUNNING n=2 mem=984540kB quiet=0/10
+22:20:51 blender RUNNING n=2 mem=418584kB quiet=0/10
+22:21:51 blender ABSENT mem=3024640kB quiet=1/10
+22:22:51 blender ABSENT mem=2481292kB quiet=2/10
+22:23:51 blender ABSENT mem=2888020kB quiet=3/10
+22:24:52 blender ABSENT mem=3361728kB quiet=4/10
+22:25:52 blender ABSENT mem=3789668kB quiet=5/10
+22:26:52 blender ABSENT mem=3810412kB quiet=6/10
+22:27:52 blender ABSENT mem=3877844kB quiet=7/10
+22:28:53 blender ABSENT mem=3648580kB quiet=8/10
+22:29:53 blender ABSENT mem=3768808kB quiet=9/10
+22:30:53 blender ABSENT mem=3470004kB quiet=10/10
+READY 2026-11-14T22:30:53Z mem=3470004kB
+WAIT2 START 2026-11-14T23:06:26Z — gate: 10 quiet min (no blender -b at all) + MemAvailable>=3000000 kB
+23:06:26 blender RUNNING n=2 mem=2899764kB quiet=0/10
+23:07:26 blender RUNNING n=2 mem=1348000kB quiet=0/10
+23:08:27 blender ABSENT mem=4686648kB quiet=1/10
+23:09:27 blender RUNNING n=2 mem=3298288kB quiet=0/10
+23:10:28 blender RUNNING n=2 mem=3008836kB quiet=0/10
+23:12:29 blender ABSENT mem=4242224kB quiet=1/10
+23:13:29 blender RUNNING n=1 mem=4687800kB quiet=0/10
+23:14:30 blender RUNNING n=4 mem=3102012kB quiet=0/10
+23:16:31 blender ABSENT mem=3735128kB quiet=1/10
+23:17:31 blender ABSENT mem=3479132kB quiet=2/10
+23:18:31 blender ABSENT mem=4336752kB quiet=3/10
+23:19:32 blender RUNNING n=2 mem=3547264kB quiet=0/10
+23:20:32 blender RUNNING n=2 mem=1275468kB quiet=0/10
+23:21:32 blender RUNNING n=1 mem=2515464kB quiet=0/10
+23:24:34 blender RUNNING n=2 mem=1083884kB quiet=0/10
+23:25:35 blender RUNNING n=2 mem=1088360kB quiet=0/10
+23:26:36 blender ABSENT mem=3559552kB quiet=1/10
+23:27:36 blender ABSENT mem=3238032kB quiet=2/10
+23:30:37 blender ABSENT mem=3566392kB quiet=5/10
+23:31:38 blender ABSENT mem=3436480kB quiet=6/10
+23:32:38 blender ABSENT mem=2684280kB quiet=7/10
+23:33:38 blender ABSENT mem=2756852kB quiet=8/10
+23:34:39 blender ABSENT mem=2185168kB quiet=9/10
+23:35:40 blender ABSENT mem=1885876kB quiet=10/10
+23:36:41 blender ABSENT mem=2853724kB quiet=11/10
+23:37:41 blender ABSENT mem=2341888kB quiet=12/10
+23:38:42 blender ABSENT mem=2427584kB quiet=13/10
+23:39:42 blender ABSENT mem=2569608kB quiet=14/10
+23:40:43 blender RUNNING n=2 mem=2836032kB quiet=0/10
+23:41:43 blender RUNNING n=2 mem=1610480kB quiet=0/10
+23:42:48 blender RUNNING n=1 mem=1261980kB quiet=0/10
+23:43:49 blender ABSENT mem=2575012kB quiet=1/10
+23:44:50 blender ABSENT mem=1225512kB quiet=2/10
+23:45:57 blender ABSENT mem=1504456kB quiet=3/10
+23:46:57 blender ABSENT mem=2550648kB quiet=4/10
+23:47:58 blender ABSENT mem=2195080kB quiet=5/10
+23:48:59 blender ABSENT mem=2193096kB quiet=6/10
+23:50:00 blender ABSENT mem=1466884kB quiet=7/10
+23:51:01 blender ABSENT mem=3251076kB quiet=8/10
