@@ -1,0 +1,17 @@
+WAIT2 START 2026-11-15T09:17:40Z — gate: 10 quiet min (no blender -b at all) + MemAvailable>=3000000 kB
+09:17:40 blender ABSENT mem=2805600kB quiet=1/10
+09:18:40 blender ABSENT mem=2357788kB quiet=2/10
+09:19:40 blender ABSENT mem=2017436kB quiet=3/10
+10:09:06 blender RUNNING n=1 mem=3218376kB quiet=0/10
+10:10:06 blender RUNNING n=1 mem=4685940kB quiet=0/10
+10:11:06 blender RUNNING n=1 mem=3266144kB quiet=0/10
+10:12:06 blender RUNNING n=1 mem=3458560kB quiet=0/10
+10:13:06 blender RUNNING n=1 mem=2637468kB quiet=0/10
+10:14:06 blender RUNNING n=1 mem=1760164kB quiet=0/10
+10:15:07 blender RUNNING n=1 mem=1599752kB quiet=0/10
+10:16:07 blender RUNNING n=1 mem=2271604kB quiet=0/10
+10:17:07 blender RUNNING n=1 mem=1398700kB quiet=0/10
+10:18:07 blender RUNNING n=1 mem=1992064kB quiet=0/10
+10:19:07 blender RUNNING n=1 mem=2086952kB quiet=0/10
+10:20:07 blender RUNNING n=1 mem=2261372kB quiet=0/10
+10:21:07 blender RUNNING n=1 mem=2729736kB quiet=0/10
