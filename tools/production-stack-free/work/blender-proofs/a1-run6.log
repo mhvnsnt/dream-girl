@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+ModuleNotFoundError: Add-on not loaded: "retarget", cause: No module named 'retarget'
+Error: Add-on not loaded: "retarget", cause: No module named 'retarget'
+[install_helper] addon_enable retarget failed: Error: Add-on not loaded: "retarget", cause: No module named 'retarget'
+[A1] retarget enabled: True
+[A1] retarget ops present: constrain / bake / guess
+[A1] vrm modules found: ['bl_ext.user_default.vrm']
+[A1] VRM enabled: ['bl_ext.user_default.vrm']
+[A1] VRM import: 62 new objects, armatures=1, meshes=3
+[A1] bones: 119; meshes: ['Face', 'Body', 'Hair001']
+[A1] orphans purged after import
+[A1] VRM import: 62 new objects, armatures=1, meshes=3
+[A1] bones: 119; meshes: ['Face.001', 'Body.001', 'Hair001.001']
+[A1] orphans purged after import
+[A1] source=Armature target=Armature.001
+[A1] source procedural pose keyed (frames 1/12/24: upper-arm rotX 0/1.0/0, head rotZ 0/0.35/0)
+[A1] object.retarget_guess ran on target
+[A1] target mapping filled entries: 20 e.g. ['spine.head=J_Bip_C_Head', 'spine.hips=J_Bip_C_Hips', 'spine.neck=J_Bip_C_Neck', 'spine.spine=J_Bip_C_Spine', 'spine.spine1=J_Bip_C_Chest', 'spine.spine2=J_Bip_C_UpperChest']
+[A1] src_preset items: []; trg_preset items: []
+[A1] constrain_to_armature ran with {'bind_by_name': True, 'same_bone_names': True}
+[A1] target pose bones with COPY_ROTATION -> source: 119
+Traceback (most recent call last):
+AttributeError: 'ViewLayer' object has no attribute 'evaluated_depsgraph_get'
+[A1] PROOF A1 FAIL
