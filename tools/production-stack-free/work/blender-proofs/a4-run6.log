@@ -1,0 +1,19 @@
+[A4] startup GP material 'Dots Stroke' protected with fake user
+[A4] vrm modules found: ['bl_ext.user_default.vrm']
+[A4] VRM enabled: ['bl_ext.user_default.vrm']
+[A4] VRM import: 62 new objects, armatures=1, meshes=3
+[A4] bones: 119; meshes: ['Face', 'Body', 'Hair001']
+[A4] orphans purged after import
+[A4] GP layers: ['Lines']
+[A4] LineArt modifier props: ['rna_type', 'name', 'type', 'show_viewport', 'show_render', 'show_in_editmode', 'show_on_cage', 'show_expanded', 'is_active', 'use_pin_to_last', 'is_override_data', 'use_apply_on_spline', 'execution_time', 'persistent_uid', 'use_custom_camera', 'use_fuzzy_intersections', 'use_fuzzy_all', 'use_object_instances', 'use_edge_overlap', 'use_clip_plane_boundaries', 'crease_threshold', 'split_angle', 'smooth_tolerance', 'use_loose_as_contour', 'invert_source_vertex_group', 'use_output_vertex_group_match_by_name', 'use_face_mark', 'use_face_mark_invert', 'use_face_mark_boundaries', 'use_face_mark_keep_contour', 'chaining_image_threshold', 'use_loose_edge_chain', 'use_geometry_space_chain', 'use_detail_preserve', 'use_overlap_edge_type_support', 'stroke_depth_offset', 'use_offset_towards_custom_camera', 'source_camera', 'light_contour_object', 'source_type', 'source_object', 'source_collection', 'use_contour', 'use_loose', 'use_crease', 'use_material', 'use_edge_mark', 'use_intersection', 'use_light_contour', 'use_shadow', 'shadow_region_filtering', 'silhouette_filtering', 'fill_strokes', 'use_multiple_levels', 'level_start', 'level_end', 'target_layer', 'target_material', 'source_vertex_group', 'vertex_group', 'is_baked', 'use_cache', 'overscan', 'radius', 'opacity', 'use_material_mask', 'use_material_mask_match', 'use_material_mask_bits', 'use_intersection_match', 'use_intersection_mask', 'use_crease_on_smooth', 'use_crease_on_sharp', 'use_image_boundary_trimming', 'use_back_face_culling', 'shadow_camera_near', 'shadow_camera_far', 'shadow_camera_size', 'use_invert_collection', 'use_invert_silhouette']
+[A4]   use_contour = True
+[A4]   use_crease = True
+[A4]   use_material = False
+[A4]   use_loose = False
+[A4]   use_intersection = False
+[A4]   crease_threshold = 2.4
+[A4]   radius = 0.02
+[A4] GP stroke material: LineMat mode=LINE color=(0.0, 0.0, 0.0, 1.0)
+[A4] LineArt target_material: LineMat
+[A4] evaluated LineArt strokes: 235
+[A4] PROOF A4 RENDER DONE: a4-lineart-character.png — read own-eyes for clean contour lines on the character
