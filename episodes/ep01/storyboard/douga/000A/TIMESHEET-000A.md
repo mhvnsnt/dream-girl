@@ -459,6 +459,13 @@
   42f) — superseded by v2.
 - REJECTION-LIST verification (script-enforced): PASS — no old L-08, no
   L-08-v2-A, no R-04, no S-07–S-10, no -OLD-* records in the SEQ.
-- STAGED: (to be filled at staging) branch cuts/cut000a-douga.
+- STAGED 23:29 CT: branch cuts/cut000a-douga, commit 3906b98f (parent 116463a3,
+  tree c76ce057…, 4,392 entries — base 4,370 + 22 new files, no collapse).
+  25 files: 000A-assembly-v5.mp4 (14,968,008 B, blob 84b640a6…, read back
+  size+SHA match) + 20 new/changed cells (8 spine-fix + 5 continuity + 4
+  draw-on + 2 settle + new D-03 v3) + 2 v5 contact sheets + FRAME-MAP +
+  TIMESHEET. Verified by API read-back (branch HEAD, tree count, mp4/D-03/
+  R-02 size+SHA). CHECKPOINT.md + assemble-000a-v5.py stay local in the
+  workdir (branch never held them).
 - NEXT: parent gates v5 own-eyes; owner decides. Then CUT 000B (220 fresh),
   built to the dps standard from the start (12 dps minimum).
