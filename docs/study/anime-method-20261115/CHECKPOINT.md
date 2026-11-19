@@ -37,3 +37,11 @@ Deliverable: `STUDY-FULLFRAME-ANIMATION.md` + short report back to parent.
   git push -u origin study/episode-animation-20261115   # only if parent approves push
 - Contact sheets + full-res frames: /tmp/study-frames/ (ephemeral; re-extractable from delivered mp4s).
 - Note: another lane is re-rendering cut111-r1 right now (/var/tmp/cut111-r1/frames/) — seen in ps 15:14 EST. This study did not touch it.
+
+## cut104_07.jpg — DROPPED, CORRUPT, NEVER STAGED (recorded 2026-11-19, stage-everything DG lane)
+- Local source: ~/workspace/_anime-method-study-20261115/study-frames/cut104_07.jpg (8,192 B, 480x270).
+- Verified corrupt 2026-11-19: PIL open/load fails — "image file is truncated (89 bytes not processed)".
+- NOT on branch study/anime-method-20261115 (frames run cut102_01..cut104_06; cut104_07 absent by design after this record).
+- Referenced nowhere in STUDY.md or CHECKPOINT.md. Frames are re-extractable from the delivered CUT 104 mp4, so nothing is lost.
+- Intentional drop, not a staging gap. Do NOT re-stage the corrupt file; re-extract a clean frame only if a future lane needs cut104_07.
+- (Quality-loop run 134 / RUN-20261115-2052.md flagged this as owed; closed by this record.)
