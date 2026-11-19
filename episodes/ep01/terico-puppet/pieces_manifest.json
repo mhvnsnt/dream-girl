@@ -34,7 +34,10 @@
     274,
     0
    ],
-   "note": "head base, eyes+mouth painted out (skin/beard clone patches)"
+   "note": "head base, eyes+mouth painted out (skin/beard clone patches)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_HEADCOMP_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_BEARD": {
    "file": "DG_TERICO_FRONT_BEARD.png",
@@ -47,7 +50,10 @@
     274,
     156
    ],
-   "note": "full beard, mouth window punched"
+   "note": "full beard, mouth window punched",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_BEARD_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_FADE": {
    "file": "DG_TERICO_FRONT_FADE.png",
@@ -60,7 +66,10 @@
     279,
     0
    ],
-   "note": "short fade hair (crown + faded sides)"
+   "note": "short fade hair (crown + faded sides)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_FADE_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_BODYCOMP": {
    "file": "DG_TERICO_FRONT_BODYCOMP.png",
@@ -73,7 +82,10 @@
     247,
     204
    ],
-   "note": "torso: plaid flannel open over black tee"
+   "note": "torso: plaid flannel open over black tee",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_BODYCOMP_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_ARM_UPPER_L": {
    "file": "DG_TERICO_FRONT_ARM_UPPER_L.png",
@@ -86,7 +98,10 @@
     16,
     280
    ],
-   "note": "left upper arm"
+   "note": "left upper arm",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_ARM_UPPER_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_ARM_FORE_L": {
    "file": "DG_TERICO_FRONT_ARM_FORE_L.png",
@@ -99,7 +114,10 @@
     0,
     636
    ],
-   "note": "left forearm"
+   "note": "left forearm",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_ARM_FORE_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_HAND_L": {
    "file": "DG_TERICO_FRONT_HAND_L.png",
@@ -112,7 +130,10 @@
     17,
     958
    ],
-   "note": "left hand"
+   "note": "left hand",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_HAND_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_ARM_UPPER_R": {
    "file": "DG_TERICO_FRONT_ARM_UPPER_R.png",
@@ -125,7 +146,10 @@
     563,
     277
    ],
-   "note": "right upper arm"
+   "note": "right upper arm",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_ARM_UPPER_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_ARM_FORE_R": {
    "file": "DG_TERICO_FRONT_ARM_FORE_R.png",
@@ -138,7 +162,10 @@
     563,
     614
    ],
-   "note": "right forearm"
+   "note": "right forearm",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_ARM_FORE_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_HAND_R": {
    "file": "DG_TERICO_FRONT_HAND_R.png",
@@ -151,7 +178,10 @@
     570,
     912
    ],
-   "note": "right hand"
+   "note": "right hand",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_HAND_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_THIGH_L": {
    "file": "DG_TERICO_FRONT_THIGH_L.png",
@@ -164,7 +194,10 @@
     141,
     935
    ],
-   "note": "left thigh (jeans)"
+   "note": "left thigh (jeans)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_THIGH_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_SHIN_L": {
    "file": "DG_TERICO_FRONT_SHIN_L.png",
@@ -177,7 +210,10 @@
     194,
     1316
    ],
-   "note": "left shin (jeans)"
+   "note": "left shin (jeans)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_SHIN_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_FOOT_L": {
    "file": "DG_TERICO_FRONT_FOOT_L.png",
@@ -190,7 +226,10 @@
     159,
     1435
    ],
-   "note": "left foot/shoe (sneaker)"
+   "note": "left foot/shoe (sneaker)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_FOOT_L_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_THIGH_R": {
    "file": "DG_TERICO_FRONT_THIGH_R.png",
@@ -203,7 +242,10 @@
     421,
     935
    ],
-   "note": "right thigh (jeans)"
+   "note": "right thigh (jeans)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_THIGH_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_SHIN_R": {
    "file": "DG_TERICO_FRONT_SHIN_R.png",
@@ -216,7 +258,10 @@
     421,
     1297
    ],
-   "note": "right shin (jeans)"
+   "note": "right shin (jeans)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_SHIN_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_FOOT_R": {
    "file": "DG_TERICO_FRONT_FOOT_R.png",
@@ -229,7 +274,10 @@
     456,
     1420
    ],
-   "note": "right foot/shoe (sneaker)"
+   "note": "right foot/shoe (sneaker)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_FOOT_R_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_EYES_OPEN": {
    "file": "DG_TERICO_FRONT_EYES_OPEN.png",
@@ -294,7 +342,10 @@
     347,
     166
    ],
-   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (510,532) \u2014 mouth lands on v3 anchor"
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (510,532) \u2014 mouth lands on v3 anchor",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_MOUTH_REST_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_MOUTH_CLOSED": {
    "file": "DG_TERICO_FRONT_MOUTH_CLOSED.png",
@@ -307,7 +358,10 @@
     347,
     166
    ],
-   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1507,908) \u2014 mouth lands on v3 anchor"
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1507,908) \u2014 mouth lands on v3 anchor",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_MOUTH_CLOSED_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_MOUTH_SMILE": {
    "file": "DG_TERICO_FRONT_MOUTH_SMILE.png",
@@ -320,7 +374,10 @@
     347,
     165
    ],
-   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1280,900) \u2014 mouth lands on v3 anchor"
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1280,900) \u2014 mouth lands on v3 anchor",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_MOUTH_SMILE_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_MOUTH_GRIN": {
    "file": "DG_TERICO_FRONT_MOUTH_GRIN.png",
@@ -333,7 +390,10 @@
     347,
     163
    ],
-   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (700,900) \u2014 mouth lands on v3 anchor"
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (700,900) \u2014 mouth lands on v3 anchor",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_MOUTH_GRIN_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_MOUTH_LAUGH": {
    "file": "DG_TERICO_FRONT_MOUTH_LAUGH.png",
@@ -346,7 +406,10 @@
     347,
     163
    ],
-   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1007,898) \u2014 mouth lands on v3 anchor"
+   "note": "RECUT 2026-11-11: real crop from terico-face-ref.webp, corrected centre (1007,898) \u2014 mouth lands on v3 anchor",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_FRONT_MOUTH_LAUGH_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_BACK_HEADCOMP": {
    "file": "DG_TERICO_BACK_HEADCOMP.png",
@@ -359,7 +422,10 @@
     65,
     0
    ],
-   "note": "back of head: fade hair, no face (built, not flipped)"
+   "note": "back of head: fade hair, no face (built, not flipped)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_BACK_HEADCOMP_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_BACK_BODYCOMP": {
    "file": "DG_TERICO_BACK_BODYCOMP.png",
@@ -372,7 +438,10 @@
     0,
     43
    ],
-   "note": "back torso: plaid flannel back \u2014 CORRECTED 2026-11-11 (was (0,80), stale trim offset; true seam neck_y=43, verified by PIL composite: 0 empty rows)"
+   "note": "back torso: plaid flannel back \u2014 CORRECTED 2026-11-11 (was (0,80), stale trim offset; true seam neck_y=43, verified by PIL composite: 0 empty rows)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_BACK_BODYCOMP_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_BACK_LEGS": {
    "file": "DG_TERICO_BACK_LEGS.png",
@@ -385,7 +454,10 @@
     11,
     237
    ],
-   "note": "back legs (jeans) \u2014 CORRECTED 2026-11-11 (was (11,464), stale trim offset exceeding the 434-tall back frame; true seam waist_y=237, verified by PIL composite: 0 empty rows)"
+   "note": "back legs (jeans) \u2014 CORRECTED 2026-11-11 (was (11,464), stale trim offset exceeding the 434-tall back frame; true seam waist_y=237, verified by PIL composite: 0 empty rows)",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_BACK_LEGS_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_TQ_HEADCOMP": {
    "file": "DG_TERICO_TQ_HEADCOMP.png",
@@ -398,7 +470,10 @@
     162,
     0
    ],
-   "note": "3/4 head base, eyes+mouth painted out"
+   "note": "3/4 head base, eyes+mouth painted out",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_TQ_HEADCOMP_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_TQ_BEARD": {
    "file": "DG_TERICO_TQ_BEARD.png",
@@ -411,7 +486,10 @@
     167,
     201
    ],
-   "note": "3/4 beard, mouth window punched"
+   "note": "3/4 beard, mouth window punched",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_TQ_BEARD_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_TQ_FADE": {
    "file": "DG_TERICO_TQ_FADE.png",
@@ -424,7 +502,10 @@
     162,
     0
    ],
-   "note": "3/4 fade hair"
+   "note": "3/4 fade hair",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_TQ_FADE_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_TQ_EYES_OPEN": {
    "file": "DG_TERICO_TQ_EYES_OPEN.png",
@@ -450,7 +531,10 @@
     0,
     0
    ],
-   "note": "real crop from face-ref 3/4 cell"
+   "note": "real crop from face-ref 3/4 cell",
+   "status": "UNUSED",
+   "superseded_by": "DG_TERICO_TQ_MOUTH_NEUTRAL_cc.png",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_TERICO_FRONT_VINYL": {
    "file": "DG_TERICO_FRONT_VINYL.png",
@@ -708,5 +792,159 @@
   ],
   "v5_vs_v4_front_diffpx_400": 7817,
   "v5_vs_v4_note": "Small deltas (mean mag 66.2, only 127 px >150) spread across the figure = PIL-downscale vs native-400px resampling, not an art change; only 34 filepath strings changed in the file."
+ },
+ "recut": {
+  "date": "2026-11-14",
+  "lane": "clean-cut re-cut (successor #2)",
+  "workdir": "_pieces-recut-clean-20261114/terico/",
+  "gate": "28/28 PASS own-eyes on magenta (21 clean + 7 borderline-pass, notes per piece below)",
+  "gate_sheets": [
+   "_pieces-recut-clean-20261114/terico/cc_magenta_all_r3.png",
+   "_pieces-recut-clean-20261114/terico/cc_magenta_features_r3.png",
+   "_pieces-recut-clean-20261114/terico/cc_magenta_mouths_r4.png"
+  ],
+  "note": "Originals NOT deleted. _cc pieces staged beside originals, same canvas size + same manifest offset; NO .blend rebuild \u2014 the rebuild lane / owner gate swaps them in. Straight edges that remain are joint cuts (neck/elbow/knee/waist/wrist/ankle) or the disclosed arm/torso column partition.",
+  "unused": {
+   "DG_TERICO_FRONT_ARM_FORE_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_ARM_FORE_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_ARM_FORE_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_ARM_FORE_R_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_ARM_UPPER_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_ARM_UPPER_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_ARM_UPPER_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_ARM_UPPER_R_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_BEARD": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_BEARD_cc.png",
+    "gate": "pass (borderline: cheek hatch sparse; chin solid, mustache/sideburns present; gaps are skin-through hatching per source)"
+   },
+   "DG_TERICO_FRONT_BODYCOMP": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_BODYCOMP_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_FADE": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_FADE_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_FOOT_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_FOOT_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_FOOT_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_FOOT_R_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_HAND_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_HAND_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_HAND_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_HAND_R_cc.png",
+    "gate": "pass (borderline: thin 161x23 slice; straight long edges are the manifest slice boundaries; no fragmentation)"
+   },
+   "DG_TERICO_FRONT_HEADCOMP": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_HEADCOMP_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_MOUTH_CLOSED": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_MOUTH_CLOSED_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_MOUTH_GRIN": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_MOUTH_GRIN_cc.png",
+    "gate": "pass (borderline: beard strip at left edge from source cell)"
+   },
+   "DG_TERICO_FRONT_MOUTH_LAUGH": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_MOUTH_LAUGH_cc.png",
+    "gate": "pass (borderline: beard strip at right edge from source cell)"
+   },
+   "DG_TERICO_FRONT_MOUTH_REST": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_MOUTH_REST_cc.png",
+    "gate": "pass (borderline: tight-crop rectangle \u2014 lips fill the frame; no skin tile)"
+   },
+   "DG_TERICO_FRONT_MOUTH_SMILE": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_MOUTH_SMILE_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_SHIN_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_SHIN_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_SHIN_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_SHIN_R_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_THIGH_L": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_THIGH_L_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_FRONT_THIGH_R": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_FRONT_THIGH_R_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_BACK_BODYCOMP": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_BACK_BODYCOMP_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_BACK_HEADCOMP": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_BACK_HEADCOMP_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_BACK_LEGS": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_BACK_LEGS_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_TQ_BEARD": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_TQ_BEARD_cc.png",
+    "gate": "pass (borderline: 4 hatch fragments; gaps skin-through)"
+   },
+   "DG_TERICO_TQ_FADE": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_TQ_FADE_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_TQ_HEADCOMP": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_TQ_HEADCOMP_cc.png",
+    "gate": "pass"
+   },
+   "DG_TERICO_TQ_MOUTH_NEUTRAL": {
+    "reason": "square crop, superseded by clean cut",
+    "replacement": "DG_TERICO_TQ_MOUTH_NEUTRAL_cc.png",
+    "gate": "pass (borderline: v3, sparse; small top-left fragment)"
+   }
+  }
  }
 }

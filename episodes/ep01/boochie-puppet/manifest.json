@@ -67,7 +67,10 @@
     40
    ],
    "opaque_px": 4870,
-   "sha256": "3e17a79bf2b4c36d"
+   "sha256": "3e17a79bf2b4c36d",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOHAWK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_HEAD_BASE": {
    "view": "FRONT",
@@ -81,7 +84,10 @@
     108
    ],
    "opaque_px": 9800,
-   "sha256": "81509e190f438058"
+   "sha256": "81509e190f438058",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_HEAD_BASE_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EAR_L": {
    "view": "FRONT",
@@ -95,7 +101,10 @@
     148
    ],
    "opaque_px": 222,
-   "sha256": "0d2fc2dc9fa0efa9"
+   "sha256": "0d2fc2dc9fa0efa9",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EAR_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EAR_R": {
    "view": "FRONT",
@@ -109,7 +118,10 @@
     148
    ],
    "opaque_px": 266,
-   "sha256": "638ba0be230b3b84"
+   "sha256": "638ba0be230b3b84",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EAR_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_BODYCOMP": {
    "view": "FRONT",
@@ -123,7 +135,10 @@
     212
    ],
    "opaque_px": 76804,
-   "sha256": "79e51734ea0880a1"
+   "sha256": "79e51734ea0880a1",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_BODYCOMP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_NECK": {
    "view": "FRONT",
@@ -137,7 +152,10 @@
     205
    ],
    "opaque_px": 5038,
-   "sha256": "dc650dae139275c6"
+   "sha256": "dc650dae139275c6",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_NECK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_JACKET_L_FRONT": {
    "view": "FRONT",
@@ -151,7 +169,10 @@
     275
    ],
    "opaque_px": 11924,
-   "sha256": "abbcf52f11517215"
+   "sha256": "abbcf52f11517215",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_JACKET_L_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_JACKET_R_FRONT": {
    "view": "FRONT",
@@ -165,7 +186,10 @@
     275
    ],
    "opaque_px": 11653,
-   "sha256": "affb65e7530dc2fd"
+   "sha256": "affb65e7530dc2fd",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_JACKET_R_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_ARM_L_UP": {
    "view": "FRONT",
@@ -179,7 +203,10 @@
     270
    ],
    "opaque_px": 4568,
-   "sha256": "ef0f0ffce142fd36"
+   "sha256": "ef0f0ffce142fd36",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_ARM_L_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_ARM_L_FO": {
    "view": "FRONT",
@@ -193,7 +220,10 @@
     387
    ],
    "opaque_px": 5389,
-   "sha256": "ba2a5275e0e5e837"
+   "sha256": "ba2a5275e0e5e837",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_ARM_L_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_ARM_R_UP": {
    "view": "FRONT",
@@ -207,7 +237,10 @@
     270
    ],
    "opaque_px": 6571,
-   "sha256": "9453e85c1d6f2225"
+   "sha256": "9453e85c1d6f2225",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_ARM_R_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_ARM_R_FO": {
    "view": "FRONT",
@@ -221,7 +254,10 @@
     387
    ],
    "opaque_px": 4240,
-   "sha256": "b2cfa3eaf4a8fcb7"
+   "sha256": "b2cfa3eaf4a8fcb7",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_ARM_R_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_LEG_L_TH": {
    "view": "FRONT",
@@ -235,7 +271,10 @@
     540
    ],
    "opaque_px": 15046,
-   "sha256": "6dcac14df83c9a88"
+   "sha256": "6dcac14df83c9a88",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_LEG_L_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_LEG_L_SH": {
    "view": "FRONT",
@@ -249,7 +288,10 @@
     682
    ],
    "opaque_px": 9042,
-   "sha256": "2ecd2d90ee013f6b"
+   "sha256": "2ecd2d90ee013f6b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_LEG_L_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_LEG_R_TH": {
    "view": "FRONT",
@@ -263,7 +305,10 @@
     540
    ],
    "opaque_px": 15272,
-   "sha256": "4f445a42ee70bbde"
+   "sha256": "4f445a42ee70bbde",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_LEG_R_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_LEG_R_SH": {
    "view": "FRONT",
@@ -277,7 +322,10 @@
     682
    ],
    "opaque_px": 9138,
-   "sha256": "39f4e88fe4f1131f"
+   "sha256": "39f4e88fe4f1131f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_LEG_R_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_HAND_L": {
    "view": "FRONT",
@@ -291,7 +339,10 @@
     507
    ],
    "opaque_px": 1550,
-   "sha256": "f4ea4736589c43d7"
+   "sha256": "f4ea4736589c43d7",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_HAND_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_SHOE_L": {
    "view": "FRONT",
@@ -305,7 +356,10 @@
     792
    ],
    "opaque_px": 5036,
-   "sha256": "ea7ee8005b8790a3"
+   "sha256": "ea7ee8005b8790a3",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_SHOE_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_SHOE_R": {
    "view": "FRONT",
@@ -319,7 +373,10 @@
     792
    ],
    "opaque_px": 5074,
-   "sha256": "108253bf6b95e374"
+   "sha256": "108253bf6b95e374",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_SHOE_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_GLASSES": {
    "view": "FRONT",
@@ -333,7 +390,10 @@
     136
    ],
    "opaque_px": 1409,
-   "sha256": "2838dae1a8f2ee59"
+   "sha256": "2838dae1a8f2ee59",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_GLASSES_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_MOHAWK": {
    "view": "BACK",
@@ -347,7 +407,10 @@
     42
    ],
    "opaque_px": 3756,
-   "sha256": "4f0be943c35b0e86"
+   "sha256": "4f0be943c35b0e86",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_MOHAWK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_HEAD_BASE": {
    "view": "BACK",
@@ -361,7 +424,10 @@
     108
    ],
    "opaque_px": 8181,
-   "sha256": "17f67acaa4bb4f76"
+   "sha256": "17f67acaa4bb4f76",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_HEAD_BASE_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_EAR_L": {
    "view": "BACK",
@@ -375,7 +441,10 @@
     149
    ],
    "opaque_px": 41,
-   "sha256": "21f0b4037cdd645a"
+   "sha256": "21f0b4037cdd645a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_EAR_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_EAR_R": {
    "view": "BACK",
@@ -389,7 +458,10 @@
     146
    ],
    "opaque_px": 313,
-   "sha256": "c15d5f926aa5f4b6"
+   "sha256": "c15d5f926aa5f4b6",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_EAR_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_BODYCOMP": {
    "view": "BACK",
@@ -403,7 +475,10 @@
     200
    ],
    "opaque_px": 55254,
-   "sha256": "9961853995ff1c47"
+   "sha256": "9961853995ff1c47",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_BODYCOMP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_NECK": {
    "view": "BACK",
@@ -417,7 +492,10 @@
     190
    ],
    "opaque_px": 2196,
-   "sha256": "b6e953f9beaf7b18"
+   "sha256": "b6e953f9beaf7b18",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_NECK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_JACKET_L_FRONT": {
    "view": "BACK",
@@ -431,7 +509,10 @@
     225
    ],
    "opaque_px": 10062,
-   "sha256": "7861a7361dbb638c"
+   "sha256": "7861a7361dbb638c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_JACKET_L_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_JACKET_R_FRONT": {
    "view": "BACK",
@@ -445,7 +526,10 @@
     225
    ],
    "opaque_px": 10062,
-   "sha256": "e63851daf24cc97e"
+   "sha256": "e63851daf24cc97e",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_JACKET_R_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_ARM_L_UP": {
    "view": "BACK",
@@ -459,7 +543,10 @@
     247
    ],
    "opaque_px": 2059,
-   "sha256": "57f913396304038f"
+   "sha256": "57f913396304038f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_ARM_L_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_ARM_L_FO": {
    "view": "BACK",
@@ -473,7 +560,10 @@
     342
    ],
    "opaque_px": 1697,
-   "sha256": "00c28ecb8e0b3707"
+   "sha256": "00c28ecb8e0b3707",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_ARM_L_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_ARM_R_UP": {
    "view": "BACK",
@@ -487,7 +577,10 @@
     232
    ],
    "opaque_px": 2758,
-   "sha256": "43ab7efdd8dd192e"
+   "sha256": "43ab7efdd8dd192e",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_ARM_R_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_ARM_R_FO": {
    "view": "BACK",
@@ -501,7 +594,10 @@
     342
    ],
    "opaque_px": 2653,
-   "sha256": "f783c7a5f9e2c5fd"
+   "sha256": "f783c7a5f9e2c5fd",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_ARM_R_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_LEG_L_TH": {
    "view": "BACK",
@@ -515,7 +611,10 @@
     458
    ],
    "opaque_px": 11214,
-   "sha256": "3d761e21fec0083c"
+   "sha256": "3d761e21fec0083c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_LEG_L_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_LEG_L_SH": {
    "view": "BACK",
@@ -529,7 +628,10 @@
     592
    ],
    "opaque_px": 3790,
-   "sha256": "d2f616bf4ba0d0e8"
+   "sha256": "d2f616bf4ba0d0e8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_LEG_L_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_LEG_R_TH": {
    "view": "BACK",
@@ -543,7 +645,10 @@
     458
    ],
    "opaque_px": 11469,
-   "sha256": "f165d7588ac9b7b8"
+   "sha256": "f165d7588ac9b7b8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_LEG_R_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_LEG_R_SH": {
    "view": "BACK",
@@ -557,7 +662,10 @@
     592
    ],
    "opaque_px": 4020,
-   "sha256": "20b7e8bd2f99d739"
+   "sha256": "20b7e8bd2f99d739",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_LEG_R_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_HAND_L": {
    "view": "BACK",
@@ -571,7 +679,10 @@
     432
    ],
    "opaque_px": 166,
-   "sha256": "2a1b126b3f6fe3be"
+   "sha256": "2a1b126b3f6fe3be",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_HAND_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_HAND_R": {
    "view": "BACK",
@@ -585,7 +696,10 @@
     432
    ],
    "opaque_px": 396,
-   "sha256": "32b1d968b5267711"
+   "sha256": "32b1d968b5267711",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_HAND_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_SHOE_L": {
    "view": "BACK",
@@ -599,7 +713,10 @@
     646
    ],
    "opaque_px": 2674,
-   "sha256": "db51a19efc302b8c"
+   "sha256": "db51a19efc302b8c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_SHOE_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_BACK_SHOE_R": {
    "view": "BACK",
@@ -613,7 +730,10 @@
     646
    ],
    "opaque_px": 3094,
-   "sha256": "56a19096243ba7cf"
+   "sha256": "56a19096243ba7cf",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_BACK_SHOE_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOHAWK": {
    "view": "TQ",
@@ -627,7 +747,10 @@
     0
    ],
    "opaque_px": 22978,
-   "sha256": "c44fa72bbf97f6bd"
+   "sha256": "c44fa72bbf97f6bd",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOHAWK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_HEAD_BASE": {
    "view": "TQ",
@@ -641,7 +764,10 @@
     95
    ],
    "opaque_px": 81393,
-   "sha256": "764200949a4038fc"
+   "sha256": "764200949a4038fc",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_HEAD_BASE_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EAR_L": {
    "view": "TQ",
@@ -655,7 +781,10 @@
     240
    ],
    "opaque_px": 2448,
-   "sha256": "292308cd99ec6dfd"
+   "sha256": "292308cd99ec6dfd",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EAR_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EAR_R": {
    "view": "TQ",
@@ -669,7 +798,10 @@
     230
    ],
    "opaque_px": 2501,
-   "sha256": "da8d6c86dab8387a"
+   "sha256": "da8d6c86dab8387a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EAR_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_BODYCOMP": {
    "view": "TQ",
@@ -683,7 +815,10 @@
     380
    ],
    "opaque_px": 584020,
-   "sha256": "59509fc4df09f347"
+   "sha256": "59509fc4df09f347",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_BODYCOMP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_NECK": {
    "view": "TQ",
@@ -697,7 +832,10 @@
     330
    ],
    "opaque_px": 10721,
-   "sha256": "f17b69079206070b"
+   "sha256": "f17b69079206070b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_NECK_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_JACKET_L_FRONT": {
    "view": "TQ",
@@ -711,7 +849,10 @@
     461
    ],
    "opaque_px": 29263,
-   "sha256": "f718905e23c1b645"
+   "sha256": "f718905e23c1b645",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_JACKET_L_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_JACKET_R_FRONT": {
    "view": "TQ",
@@ -725,7 +866,10 @@
     420
    ],
    "opaque_px": 48941,
-   "sha256": "c4914ebfcbb16068"
+   "sha256": "c4914ebfcbb16068",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_JACKET_R_FRONT_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_ARM_L_UP": {
    "view": "TQ",
@@ -739,7 +883,10 @@
     434
    ],
    "opaque_px": 18620,
-   "sha256": "653210bd6fa68437"
+   "sha256": "653210bd6fa68437",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_ARM_L_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_ARM_L_FO": {
    "view": "TQ",
@@ -753,7 +900,10 @@
     563
    ],
    "opaque_px": 17428,
-   "sha256": "dd7548ded7b1a7d9"
+   "sha256": "dd7548ded7b1a7d9",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_ARM_L_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_ARM_R_UP": {
    "view": "TQ",
@@ -767,7 +917,10 @@
     423
    ],
    "opaque_px": 22154,
-   "sha256": "9590ca801fd84795"
+   "sha256": "9590ca801fd84795",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_ARM_R_UP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_ARM_R_FO": {
    "view": "TQ",
@@ -781,7 +934,10 @@
     583
    ],
    "opaque_px": 22698,
-   "sha256": "632ab0b92c8af977"
+   "sha256": "632ab0b92c8af977",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_ARM_R_FO_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_LEG_L_TH": {
    "view": "TQ",
@@ -795,7 +951,10 @@
     988
    ],
    "opaque_px": 82472,
-   "sha256": "dd527664ad92c1c8"
+   "sha256": "dd527664ad92c1c8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_LEG_L_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_LEG_L_SH": {
    "view": "TQ",
@@ -809,7 +968,10 @@
     1397
    ],
    "opaque_px": 50507,
-   "sha256": "02e025acf808aef8"
+   "sha256": "02e025acf808aef8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_LEG_L_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_LEG_R_TH": {
    "view": "TQ",
@@ -823,7 +985,10 @@
     1028
    ],
    "opaque_px": 80458,
-   "sha256": "b62f00cb8b89904b"
+   "sha256": "b62f00cb8b89904b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_LEG_R_TH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_LEG_R_SH": {
    "view": "TQ",
@@ -837,7 +1002,10 @@
     1432
    ],
    "opaque_px": 43826,
-   "sha256": "e6af19c360661690"
+   "sha256": "e6af19c360661690",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_LEG_R_SH_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_HAND_L": {
    "view": "TQ",
@@ -851,7 +1019,10 @@
     721
    ],
    "opaque_px": 4152,
-   "sha256": "1444a3f1cf8669e5"
+   "sha256": "1444a3f1cf8669e5",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_HAND_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_HAND_R": {
    "view": "TQ",
@@ -865,7 +1036,10 @@
     760
    ],
    "opaque_px": 6024,
-   "sha256": "42932d377a2364a0"
+   "sha256": "42932d377a2364a0",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_HAND_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_SHOE_L": {
    "view": "TQ",
@@ -879,7 +1053,10 @@
     1720
    ],
    "opaque_px": 6109,
-   "sha256": "2462f0467bfeba45"
+   "sha256": "2462f0467bfeba45",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_SHOE_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_SHOE_R": {
    "view": "TQ",
@@ -893,7 +1070,10 @@
     1740
    ],
    "opaque_px": 22434,
-   "sha256": "0c93c91a6dda3fc7"
+   "sha256": "0c93c91a6dda3fc7",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_SHOE_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_GLASSES": {
    "view": "TQ",
@@ -907,7 +1087,10 @@
     210
    ],
    "opaque_px": 7508,
-   "sha256": "0630fe82c201ba0d"
+   "sha256": "0630fe82c201ba0d",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_GLASSES_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_STD_L": {
    "view": "FRONT",
@@ -921,7 +1104,10 @@
     151
    ],
    "opaque_px": 430,
-   "sha256": "5a512cbde57bb8d1"
+   "sha256": "5a512cbde57bb8d1",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_STD_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_STD_L": {
    "view": "TQ",
@@ -935,7 +1121,10 @@
     230
    ],
    "opaque_px": 1649,
-   "sha256": "e41d9c2c8a3c211f"
+   "sha256": "e41d9c2c8a3c211f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_STD_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_STD_R": {
    "view": "FRONT",
@@ -949,7 +1138,10 @@
     151
    ],
    "opaque_px": 400,
-   "sha256": "64e79ea67b750108"
+   "sha256": "64e79ea67b750108",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_STD_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_STD_R": {
    "view": "TQ",
@@ -963,7 +1155,10 @@
     226
    ],
    "opaque_px": 1534,
-   "sha256": "695250c3ff2e8a45"
+   "sha256": "695250c3ff2e8a45",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_STD_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_HALF_L": {
    "view": "FRONT",
@@ -977,7 +1172,10 @@
     151
    ],
    "opaque_px": 446,
-   "sha256": "c1a0bc3424b43e0a"
+   "sha256": "c1a0bc3424b43e0a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_HALF_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_HALF_L": {
    "view": "TQ",
@@ -991,7 +1189,10 @@
     230
    ],
    "opaque_px": 1767,
-   "sha256": "851000b8ad8c4303"
+   "sha256": "851000b8ad8c4303",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_HALF_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_HALF_R": {
    "view": "FRONT",
@@ -1005,7 +1206,10 @@
     151
    ],
    "opaque_px": 437,
-   "sha256": "d943a2e6f73fe8d6"
+   "sha256": "d943a2e6f73fe8d6",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_HALF_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_HALF_R": {
    "view": "TQ",
@@ -1019,7 +1223,10 @@
     225
    ],
    "opaque_px": 1714,
-   "sha256": "b0ae8d7d553901c2"
+   "sha256": "b0ae8d7d553901c2",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_HALF_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_CLOSED_L": {
    "view": "FRONT",
@@ -1033,7 +1240,10 @@
     152
    ],
    "opaque_px": 415,
-   "sha256": "18c171e7e9245cba"
+   "sha256": "18c171e7e9245cba",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_CLOSED_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_CLOSED_L": {
    "view": "TQ",
@@ -1047,7 +1257,10 @@
     230
    ],
    "opaque_px": 1921,
-   "sha256": "78e0bf4946862c3c"
+   "sha256": "78e0bf4946862c3c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_CLOSED_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_CLOSED_R": {
    "view": "FRONT",
@@ -1061,7 +1274,10 @@
     152
    ],
    "opaque_px": 416,
-   "sha256": "956837a2dbcc5728"
+   "sha256": "956837a2dbcc5728",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_CLOSED_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_CLOSED_R": {
    "view": "TQ",
@@ -1075,7 +1291,10 @@
     225
    ],
    "opaque_px": 1948,
-   "sha256": "ee66e12182834b18"
+   "sha256": "ee66e12182834b18",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_CLOSED_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_HAPPY_L": {
    "view": "FRONT",
@@ -1089,7 +1308,10 @@
     152
    ],
    "opaque_px": 415,
-   "sha256": "18c171e7e9245cba"
+   "sha256": "18c171e7e9245cba",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_HAPPY_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_HAPPY_L": {
    "view": "TQ",
@@ -1103,7 +1325,10 @@
     230
    ],
    "opaque_px": 1921,
-   "sha256": "78e0bf4946862c3c"
+   "sha256": "78e0bf4946862c3c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_HAPPY_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_HAPPY_R": {
    "view": "FRONT",
@@ -1117,7 +1342,10 @@
     152
    ],
    "opaque_px": 416,
-   "sha256": "956837a2dbcc5728"
+   "sha256": "956837a2dbcc5728",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_HAPPY_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_HAPPY_R": {
    "view": "TQ",
@@ -1131,7 +1359,10 @@
     225
    ],
    "opaque_px": 1948,
-   "sha256": "ee66e12182834b18"
+   "sha256": "ee66e12182834b18",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_HAPPY_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_SURPRISE_L": {
    "view": "FRONT",
@@ -1145,7 +1376,10 @@
     148
    ],
    "opaque_px": 569,
-   "sha256": "30fa38be11acf042"
+   "sha256": "30fa38be11acf042",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_SURPRISE_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_SURPRISE_L": {
    "view": "TQ",
@@ -1159,7 +1393,10 @@
     230
    ],
    "opaque_px": 1274,
-   "sha256": "d49c59a76d7598e4"
+   "sha256": "d49c59a76d7598e4",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_SURPRISE_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_SURPRISE_R": {
    "view": "FRONT",
@@ -1173,7 +1410,10 @@
     148
    ],
    "opaque_px": 588,
-   "sha256": "8a71c7e9927ed74d"
+   "sha256": "8a71c7e9927ed74d",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_SURPRISE_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_SURPRISE_R": {
    "view": "TQ",
@@ -1187,7 +1427,10 @@
     225
    ],
    "opaque_px": 1272,
-   "sha256": "51bac25afa61c82e"
+   "sha256": "51bac25afa61c82e",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_SURPRISE_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_SNEAKY_L": {
    "view": "FRONT",
@@ -1201,7 +1444,10 @@
     152
    ],
    "opaque_px": 356,
-   "sha256": "97c8e2d6182a410f"
+   "sha256": "97c8e2d6182a410f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_SNEAKY_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_SNEAKY_L": {
    "view": "TQ",
@@ -1215,7 +1461,10 @@
     230
    ],
    "opaque_px": 1963,
-   "sha256": "fbdd927f9d344263"
+   "sha256": "fbdd927f9d344263",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_SNEAKY_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_EYES_SNEAKY_R": {
    "view": "FRONT",
@@ -1229,7 +1478,10 @@
     152
    ],
    "opaque_px": 356,
-   "sha256": "f53a89e9a66aa10f"
+   "sha256": "f53a89e9a66aa10f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_EYES_SNEAKY_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_EYES_SNEAKY_R": {
    "view": "TQ",
@@ -1243,7 +1495,10 @@
     225
    ],
    "opaque_px": 1963,
-   "sha256": "56153990b25b25bc"
+   "sha256": "56153990b25b25bc",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_EYES_SNEAKY_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_01_REST": {
    "view": "FRONT",
@@ -1257,7 +1512,10 @@
     188
    ],
    "opaque_px": 429,
-   "sha256": "66b564fa53df113a"
+   "sha256": "66b564fa53df113a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_01_REST_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_01_REST": {
    "view": "TQ",
@@ -1271,7 +1529,10 @@
     305
    ],
    "opaque_px": 1591,
-   "sha256": "a7e54e49132d0e90"
+   "sha256": "a7e54e49132d0e90",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_01_REST_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_02_BMP": {
    "view": "FRONT",
@@ -1285,7 +1546,10 @@
     188
    ],
    "opaque_px": 429,
-   "sha256": "66b564fa53df113a"
+   "sha256": "66b564fa53df113a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_02_BMP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_02_BMP": {
    "view": "TQ",
@@ -1299,7 +1563,10 @@
     305
    ],
    "opaque_px": 1591,
-   "sha256": "a7e54e49132d0e90"
+   "sha256": "a7e54e49132d0e90",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_02_BMP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_03_P_M": {
    "view": "FRONT",
@@ -1313,7 +1580,10 @@
     188
    ],
    "opaque_px": 429,
-   "sha256": "66b564fa53df113a"
+   "sha256": "66b564fa53df113a",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_03_P_M_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_03_P_M": {
    "view": "TQ",
@@ -1327,7 +1597,10 @@
     305
    ],
    "opaque_px": 1591,
-   "sha256": "a7e54e49132d0e90"
+   "sha256": "a7e54e49132d0e90",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_03_P_M_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_04_N_S_T_D": {
    "view": "FRONT",
@@ -1341,7 +1614,10 @@
     186
    ],
    "opaque_px": 522,
-   "sha256": "65c0ceb6f420254b"
+   "sha256": "65c0ceb6f420254b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_04_N_S_T_D_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_04_N_S_T_D": {
    "view": "TQ",
@@ -1355,7 +1631,10 @@
     301
    ],
    "opaque_px": 2093,
-   "sha256": "4dfa03e0a8aac617"
+   "sha256": "4dfa03e0a8aac617",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_04_N_S_T_D_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_05_F_V": {
    "view": "FRONT",
@@ -1369,7 +1648,10 @@
     186
    ],
    "opaque_px": 522,
-   "sha256": "65c0ceb6f420254b"
+   "sha256": "65c0ceb6f420254b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_05_F_V_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_05_F_V": {
    "view": "TQ",
@@ -1383,7 +1665,10 @@
     301
    ],
    "opaque_px": 2093,
-   "sha256": "4dfa03e0a8aac617"
+   "sha256": "4dfa03e0a8aac617",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_05_F_V_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_06_O1": {
    "view": "FRONT",
@@ -1397,7 +1682,10 @@
     184
    ],
    "opaque_px": 514,
-   "sha256": "31c3c634b4ccb50b"
+   "sha256": "31c3c634b4ccb50b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_06_O1_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_06_O1": {
    "view": "TQ",
@@ -1411,7 +1699,10 @@
     300
    ],
    "opaque_px": 1445,
-   "sha256": "4fcabd77770c2afd"
+   "sha256": "4fcabd77770c2afd",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_06_O1_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_07_O2": {
    "view": "FRONT",
@@ -1425,7 +1716,10 @@
     184
    ],
    "opaque_px": 650,
-   "sha256": "9def967b0e628e5f"
+   "sha256": "9def967b0e628e5f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_07_O2_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_07_O2": {
    "view": "TQ",
@@ -1439,7 +1733,10 @@
     300
    ],
    "opaque_px": 1745,
-   "sha256": "6a11f529482e05b8"
+   "sha256": "6a11f529482e05b8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_07_O2_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_08_U_W_Q": {
    "view": "FRONT",
@@ -1453,7 +1750,10 @@
     184
    ],
    "opaque_px": 650,
-   "sha256": "9def967b0e628e5f"
+   "sha256": "9def967b0e628e5f",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_08_U_W_Q_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_08_U_W_Q": {
    "view": "TQ",
@@ -1467,7 +1767,10 @@
     300
    ],
    "opaque_px": 1745,
-   "sha256": "6a11f529482e05b8"
+   "sha256": "6a11f529482e05b8",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_08_U_W_Q_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_09_L": {
    "view": "FRONT",
@@ -1481,7 +1784,10 @@
     186
    ],
    "opaque_px": 522,
-   "sha256": "65c0ceb6f420254b"
+   "sha256": "65c0ceb6f420254b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_09_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_09_L": {
    "view": "TQ",
@@ -1495,7 +1801,10 @@
     301
    ],
    "opaque_px": 2093,
-   "sha256": "4dfa03e0a8aac617"
+   "sha256": "4dfa03e0a8aac617",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_09_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_MOUTH_10_SMILE": {
    "view": "FRONT",
@@ -1509,7 +1818,10 @@
     186
    ],
    "opaque_px": 522,
-   "sha256": "65c0ceb6f420254b"
+   "sha256": "65c0ceb6f420254b",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_10_SMILE_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_MOUTH_10_SMILE": {
    "view": "TQ",
@@ -1523,7 +1835,10 @@
     301
    ],
    "opaque_px": 2093,
-   "sha256": "4dfa03e0a8aac617"
+   "sha256": "4dfa03e0a8aac617",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_MOUTH_10_SMILE_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_BROW_L": {
    "view": "FRONT",
@@ -1537,7 +1852,10 @@
     125
    ],
    "opaque_px": 490,
-   "sha256": "c9cfc82398f11f29"
+   "sha256": "c9cfc82398f11f29",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_BROW_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_BROW_L": {
    "view": "TQ",
@@ -1551,7 +1869,10 @@
     190
    ],
    "opaque_px": 2061,
-   "sha256": "b40524880c73a6d3"
+   "sha256": "b40524880c73a6d3",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_BROW_L_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_BROW_R": {
    "view": "FRONT",
@@ -1565,7 +1886,10 @@
     125
    ],
    "opaque_px": 487,
-   "sha256": "ff412b8bb5f3faf9"
+   "sha256": "ff412b8bb5f3faf9",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_BROW_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_BROW_R": {
    "view": "TQ",
@@ -1579,7 +1903,10 @@
     185
    ],
    "opaque_px": 2009,
-   "sha256": "a7ac0845fad3b01c"
+   "sha256": "a7ac0845fad3b01c",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_BROW_R_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_FRONT_CHAINS": {
    "view": "FRONT",
@@ -1593,7 +1920,10 @@
     209
    ],
    "opaque_px": 884,
-   "sha256": "446c7505946c76e7"
+   "sha256": "446c7505946c76e7",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_FRONT_CHAINS_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_TQ_CHAINS": {
    "view": "TQ",
@@ -1607,7 +1937,10 @@
     381
    ],
    "opaque_px": 884,
-   "sha256": "446c7505946c76e7"
+   "sha256": "446c7505946c76e7",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_TQ_CHAINS_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   },
   "DG_BOOCHIE_KATANA_PROP": {
    "view": "KATANA",
@@ -1621,7 +1954,10 @@
     39
    ],
    "opaque_px": 3530,
-   "sha256": "9b40caa1cf781066"
+   "sha256": "9b40caa1cf781066",
+   "status": "UNUSED",
+   "superseded_by": "DG_BOOCHIE_KATANA_PROP_cc",
+   "unused_reason": "square crop, superseded by clean cut"
   }
  },
  "reassembly": [
@@ -1640,5 +1976,687 @@
    290119,
    0.788
   ]
- ]
+ ],
+ "recut": {
+  "date": "2026-11-15",
+  "lane": "clean-cut re-cut (successor #3, agent 662f785f)",
+  "order": "Owner 2026-11-14 ~16:13 CT: all puppet pieces square-cropped, none cut cleanly. Mark square-cropped ones UNUSED, make clean-cut versions.",
+  "unused_count": 112,
+  "recut_count": 112,
+  "gate": "112/112 _cc PASS own-eyes (gate2 magenta sheets + gate3 HEAD_BASE composites); see workdir _pieces-recut-clean-20261114/boochie/CHECKPOINT.md",
+  "entries": [
+   {
+    "piece": "DG_BOOCHIE_BACK_ARM_L_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_ARM_L_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_ARM_L_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_ARM_L_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_ARM_R_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_ARM_R_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_ARM_R_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_ARM_R_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_BODYCOMP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_BODYCOMP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_EAR_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_EAR_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_EAR_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_EAR_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_HAND_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_HAND_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_HAND_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_HAND_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_HEAD_BASE",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_HEAD_BASE_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_JACKET_L_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_JACKET_L_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_JACKET_R_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_JACKET_R_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_LEG_L_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_LEG_L_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_LEG_L_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_LEG_L_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_LEG_R_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_LEG_R_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_LEG_R_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_LEG_R_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_MOHAWK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_MOHAWK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_NECK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_NECK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_SHOE_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_SHOE_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_BACK_SHOE_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_BACK_SHOE_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_ARM_L_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_ARM_L_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_ARM_L_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_ARM_L_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_ARM_R_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_ARM_R_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_ARM_R_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_ARM_R_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_BODYCOMP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_BODYCOMP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_BROW_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_BROW_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_BROW_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_BROW_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_CHAINS",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_CHAINS_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EAR_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EAR_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EAR_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EAR_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_CLOSED_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_CLOSED_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_CLOSED_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_CLOSED_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_HALF_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_HALF_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_HALF_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_HALF_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_HAPPY_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_HAPPY_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_HAPPY_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_HAPPY_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_SNEAKY_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_SNEAKY_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_SNEAKY_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_SNEAKY_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_STD_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_STD_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_STD_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_STD_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_SURPRISE_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_SURPRISE_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_EYES_SURPRISE_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_EYES_SURPRISE_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_GLASSES",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_GLASSES_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_HAND_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_HAND_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_HEAD_BASE",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_HEAD_BASE_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_JACKET_L_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_JACKET_L_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_JACKET_R_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_JACKET_R_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_LEG_L_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_LEG_L_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_LEG_L_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_LEG_L_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_LEG_R_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_LEG_R_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_LEG_R_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_LEG_R_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOHAWK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOHAWK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_01_REST",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_01_REST_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_02_BMP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_02_BMP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_03_P_M",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_03_P_M_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_04_N_S_T_D",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_04_N_S_T_D_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_05_F_V",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_05_F_V_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_06_O1",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_06_O1_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_07_O2",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_07_O2_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_08_U_W_Q",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_08_U_W_Q_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_09_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_09_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_MOUTH_10_SMILE",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_MOUTH_10_SMILE_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_NECK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_NECK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_SHOE_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_SHOE_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_FRONT_SHOE_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_FRONT_SHOE_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_KATANA_PROP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_KATANA_PROP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_ARM_L_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_ARM_L_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_ARM_L_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_ARM_L_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_ARM_R_FO",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_ARM_R_FO_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_ARM_R_UP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_ARM_R_UP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_BODYCOMP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_BODYCOMP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_BROW_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_BROW_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_BROW_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_BROW_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_CHAINS",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_CHAINS_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EAR_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EAR_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EAR_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EAR_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_CLOSED_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_CLOSED_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_CLOSED_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_CLOSED_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_HALF_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_HALF_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_HALF_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_HALF_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_HAPPY_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_HAPPY_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_HAPPY_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_HAPPY_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_SNEAKY_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_SNEAKY_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_SNEAKY_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_SNEAKY_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_STD_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_STD_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_STD_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_STD_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_SURPRISE_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_SURPRISE_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_EYES_SURPRISE_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_EYES_SURPRISE_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_GLASSES",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_GLASSES_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_HAND_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_HAND_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_HAND_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_HAND_R_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_HEAD_BASE",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_HEAD_BASE_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_JACKET_L_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_JACKET_L_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_JACKET_R_FRONT",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_JACKET_R_FRONT_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_LEG_L_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_LEG_L_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_LEG_L_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_LEG_L_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_LEG_R_SH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_LEG_R_SH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_LEG_R_TH",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_LEG_R_TH_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOHAWK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOHAWK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_01_REST",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_01_REST_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_02_BMP",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_02_BMP_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_03_P_M",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_03_P_M_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_04_N_S_T_D",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_04_N_S_T_D_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_05_F_V",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_05_F_V_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_06_O1",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_06_O1_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_07_O2",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_07_O2_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_08_U_W_Q",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_08_U_W_Q_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_09_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_09_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_MOUTH_10_SMILE",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_MOUTH_10_SMILE_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_NECK",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_NECK_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_SHOE_L",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_SHOE_L_cc"
+   },
+   {
+    "piece": "DG_BOOCHIE_TQ_SHOE_R",
+    "status": "UNUSED",
+    "reason": "square crop, superseded by clean cut",
+    "superseded_by": "DG_BOOCHIE_TQ_SHOE_R_cc"
+   }
+  ]
+ }
 }

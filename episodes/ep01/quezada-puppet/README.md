@@ -218,3 +218,76 @@ proven swaps. Follow-ons, not blockers: TQ-body generative completion was
 already done via the image-edit route (the accepted bodies ARE the TQ/BACK
 pieces); a hand-traced BACK torso seam fix (the hairline seams above);
 proper BACK hip overlap if the owner wants the gap closed.
+
+## Clean-cut re-cuts — square-crop originals marked UNUSED (2026-11-14, lane `_pieces-recut-clean-20261114/quezada/`)
+Owner order 2026-11-14 ~16:13 CT: NEVER square crops — every piece must be
+clean cut around the outlines. The 34 originals below are UNUSED (square
+crop, superseded by clean cut). NOT deleted. Each has a `_cc` clean-cut
+replacement beside it in the same view folder — EXCEPT FRONT_HAIR_SIDE_R
+(no hair in its box; see below). The `_cc` pieces are staged, NOT merged
+into the .blend (the rebuild lane 56c1ed77 owns the v10 rebuild; the .blend
+v9 still references the originals until the rebuild lands).
+Gate: every `_cc` composited over magenta and eye-checked — no square
+edges, outline follows the silhouette, correct part, no missing chunks,
+no halo. Full contact sheet: `~/workspace/_pieces-recut-clean-20261114/quezada/gate_all_cc.png`
+(per-view sheets: gate_front_cc_v2.png, gate_tq_cc_v1.png, gate_back_cc_v1.png).
+Inventory: 95 Quezada pieces; 34 addressed; 33 `_cc` staged; 34 UNUSED.
+
+### FRONT (15 `_cc`, all PASS)
+- `DG_QUEZADA_FRONT_BROW_L` / `BROW_R` — ink-only re-cut (thresh 120).
+  BROW_R note: right edge touches the box — the stroke may be truncated
+  by the 54px box; check against the head-study panel if it matters.
+- `DG_QUEZADA_FRONT_EAR_L` / `EAR_R` — seed-enclosed, dread strips dropped.
+- `DG_QUEZADA_FRONT_EYES_L_OPEN` / `EYES_L_HALF` / `EYES_R_OPEN` /
+  `EYES_R_HALF` — ink-only re-cut (thresh 120, grey wash dropped).
+- `DG_QUEZADA_FRONT_EYES_BLINK_CYCLE` — rebuilt from the re-cut L-eye inks.
+- `DG_QUEZADA_FRONT_HEAD_BASE` — face-skin comps union (forehead+cheeks+
+  chin+neck) + 3x3 closing + fill holes; dreads excluded (HAIR covers them).
+- `DG_QUEZADA_FRONT_MOUTH_REST` — ink-only re-cut (thin lip line).
+- `DG_QUEZADA_FRONT_NECK_TATTOO` — ink-only re-cut.
+- `DG_QUEZADA_FRONT_TORSO` — **NO ARMS (tee + pants only)**; FX-free
+  silhouette minus arm-skin. The baked-in left arm is REMOVED — arms are
+  separate pieces. Shared with rebuild lane 56c1ed77: use this clean torso
+  instead of making its own.
+- `DG_QUEZADA_FRONT_HAND_L` — **CORRECTED BOX (798,617,79,113)** (was
+  (776,711,79,113) — that box held only fingertips + pants). The real hand
+  is at y617-730. The rebuild lane must reposition the plane to the new
+  coords; the `_cc` keeps the same 79x113 size.
+- `DG_QUEZADA_FRONT_HAIR_SIDE_L` — dread strand tips only (2-3 tips;
+  hand outline + sleeve folds excluded). Small but real hair content.
+- `DG_QUEZADA_FRONT_HAIR_SIDE_R` — **UNUSED, NO `_cc` STAGED.** Its box
+  (781,248,63,256) holds the raised-arm sleeve + white cuff — NO dread
+  strands (the right side dreads are occluded by the sleeve; they live in
+  HAIR_FRONT). The rebuild lane decides whether a SIDE_R hair piece is
+  needed at all. The v1 `_cc` (sleeve-fold fragments) was removed.
+
+### TQ (12 `_cc`, all PASS)
+- `DG_QUEZADA_TQ_BROW` / `TQ_EAR` / `TQ_EYES_OPEN` / `TQ_EYES_HALF` /
+  `TQ_EYES_CLOSED` / `TQ_EYES_HAPPY` / `TQ_MOUTH_REST` /
+  `TQ_NECK_TATTOO` — ink-only re-cuts from the TQ body (thresh 140, tan
+  skin). CLOSED/HAPPY derived from the re-cut OPEN ink (bottom-lid line /
+  top-lid arc); HALF derived as the bottom 45% of the OPEN ink band.
+  EAR: dread bar on the right edge dropped. MOUTH_REST: dread bar on the
+  right dropped.
+- `DG_QUEZADA_TQ_EYES_BLINK_CYCLE` — rebuilt from the re-cut TQ eye inks.
+- `DG_QUEZADA_TQ_ARM_FORE_L` / `TQ_ARM_FORE_R` / `TQ_ARM_UPPER_R` —
+  silhouette∩box re-cuts (raised fist + hanging forearm).
+
+### BACK (6 `_cc`, all PASS)
+- `DG_QUEZADA_BACK_LEG_THIGH_L` / `LEG_THIGH_R` / `LEG_SHIN_L` /
+  `LEG_SHIN_R` — silhouette∩box + per-row L/R gap split (overlap x471-489,
+  split at the measured gap or gap_x=480). SHIN_R: the pale bg wedge
+  between the legs (an enclosed bg pocket the silhouette had filled as a
+  hole) is excluded by pink-bg colour mask.
+- `DG_QUEZADA_BACK_ARM_FORE_L` / `BACK_HAND_R` — silhouette∩box re-cuts
+  (hanging arm + hand with bracelets).
+
+### Sources (per piece, in `recut_log.json`)
+- FRONT body/torso/hand/hair: v1 webp sheet
+  (`designs/media-generation-quezada-character-sheet-v1-0-2cb9ada8-...webp`).
+- FRONT head features (eyes/brows/ears/mouth/neck/head-base RGB): current
+  v9 piece RGB (head-study panel renderings) — re-segmented, not trimmed.
+- TQ: `sources/tq_builtin_e1.webp` (1120x2016). BACK:
+  `sources/back_builtin_e2.webp` (1168x2112).
+- Silhouettes: `sil_front_fx.png` (FX-free), `sil_tq.png`, `sil_back.png`
+  (BACK ground-shadow wedge excluded — verified on the overlay).
