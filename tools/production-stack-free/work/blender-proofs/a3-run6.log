@@ -1,0 +1,10 @@
+[A3] base pick: Vitruvian licence=CC0 source=https://github.com/seenbuklee/CharMorph-Vitruvian/releases/download/v1.6.1/character.zip
+[A3] zip top folders: {'Vitruvian'}
+[A3] extract done: 0 new, 426 already present
+[A3] extracted Vitruvian into /home/hatch/workspace/_free-equivalents-20261114/work/blender-proofs/charmorph-data: ['Vitruvian']
+[A3] charmorph enabled: True
+[A3] CharMorph default data_path: /home/hatch/.config/blender/5.2/scripts/addons/CharMorph/data
+[A3] CharMorph data_path set to: /home/hatch/workspace/_free-equivalents-20261114/work/blender-proofs/charmorph-data
+Traceback (most recent call last):
+AttributeError: module 'CharMorph.library' has no attribute 'chars'
+[A3] PROOF A3 FAIL
