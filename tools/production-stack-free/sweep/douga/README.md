@@ -45,3 +45,9 @@ and Tahoma2D (in stack).
 ## Honest limits
 - Windows-only. Beta, single author. Watermark on free exports.
 - Grease Pencil stays the rig/animation core.
+
+## Browser-verified + landed — 2026-11-20
+- Version build 1116, updated 2026-11-17 13:18 UTC. Windows build zip.
+- LANDED on Release production-stack-free-20261120 (mhvnsnt/dream-girl): browser-download-20261120T160026.367892390Z-0-douga-windows.zip, 3,766,009 B, sha256 bf3bd41c5593736caf4b7d74ebcf4c00c52766691c3596f3d3c7b34a9ea0b774.
+- Contents verified: Douga/douga.exe 6,263,648 B, EULA.txt, lang/en.ini + ja.ini, plugins (effects blur/levels/mosaic/noise/sample_invert/smooth, ffmpeg exporter).
+- Related plugins NOT pulled: douga-rig-import.zip 190 kB, brush_convert 279 kB, video_import 83 kB, update_check 85 kB, poses 13 MB.
