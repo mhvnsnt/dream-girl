@@ -1,0 +1,285 @@
+# Lane B smoke tests — Synfig, Glaxnimate, Enve, Tahoma2D re-verify
+# Runs on GitHub Actions (ubuntu-latest) because the lane's VM session has a
+# flickering "disk-quota wall": exec child processes intermittently get EPERM
+# on file-content writes (observed on ~23:05-23:18 UTC, off briefly 23:18, on
+# again 23:20+; even the download retry loop got SIGTERM'd). The runner
+# downloads the real release binaries, extracts them, renders REAL products
+# from real Dream Girl material, verifies them, and uploads them straight to
+# Release smoke-tests-20261120. No local staging.
+# Owner order 2026-11-20 ~17:49 EST. Lane B workdir:
+# ~/workspace/_tool-smoke-tests-20261120/lane-b/
+name: lane-b-smoke-tests
+on:
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout lane branch (inputs + workflow)
+        uses: actions/checkout@v4
+        with:
+          ref: tools/smoke-tests-20261120
+
+      - name: Checkout reference frame (production-line-v4)
+        uses: actions/checkout@v4
+        with:
+          repository: mhvnsnt/dream-girl
+          ref: tools/production-line-v4
+          sparse-checkout: |
+            episodes/ep01/cut001r-proof/layers/character/char_character_0001.png
+          sparse-checkout-cone-mode: false
+          path: ref-frame
+
+      - name: Checkout Tahoma2D wire-in (main)
+        uses: actions/checkout@v4
+        with:
+          repository: mhvnsnt/dream-girl
+          ref: main
+          sparse-checkout: |
+            tools/tahoma2d
+          sparse-checkout-cone-mode: false
+          path: t2d-repo
+
+      - name: System deps
+        run: |
+          set -x
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb imagemagick ffmpeg file libgl1 libglvnd0 > /tmp/apt.log 2>&1 || tail -20 /tmp/apt.log
+          mkdir -p tools out products
+          python3 -c "import PIL; print('PIL ok')"
+
+      - name: Download tool binaries from releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -x
+          cd tools
+          gh release download harmony-equivalents-20261120 --repo mhvnsnt/dream-girl \
+            --pattern 'SynfigStudio-1.5.5-linux64.appimage' \
+            --pattern 'glaxnimate-x86_64.AppImage' \
+            --pattern 'enve.AppImage'
+          gh release download toolchain-dcc-v1 --repo mhvnsnt/dream-girl \
+            --pattern 'Tahoma2D-linux-clang.tar.gz'
+          ls -la
+          echo "--- sizes + sha256 ---"
+          sha256sum *
+          test "$(stat -c%s SynfigStudio-1.5.5-linux64.appimage)" = "115539968"
+          test "$(stat -c%s glaxnimate-x86_64.AppImage)" = "182682816"
+          test "$(stat -c%s enve.AppImage)" = "150658760"
+          test "$(stat -c%s Tahoma2D-linux-clang.tar.gz)" = "328382822"
+          echo "b85aabc26f690a0c150d2143c656c17f358b73abbedf8d01007f15a7a95740e9  SynfigStudio-1.5.5-linux64.appimage" | sha256sum -c -
+          echo "e0f39cf67b79e80cdbbe8b3d858cab8a7b142e1c17f5944eb09af55fbc4a6347  glaxnimate-x86_64.AppImage" | sha256sum -c -
+          echo "00b7081f0dfb8545c6eee31034407305cf63c630a002bd391fa1504eab01b1c0  enve.AppImage" | sha256sum -c -
+          echo "6ca474922bfb86cf601b5c0e484461a5b7122000ced96a107a413abbb9cf1561  Tahoma2D-linux-clang.tar.gz" | sha256sum -c -
+          echo "ALL FOUR BINARIES SIZE+SHA256 VERIFIED"
+
+      - name: Verify reference frame
+        run: |
+          ls -la ref-frame/episodes/ep01/cut001r-proof/layers/character/
+          test "$(stat -c%s ref-frame/episodes/ep01/cut001r-proof/layers/character/char_character_0001.png)" = "1752764"
+          file ref-frame/episodes/ep01/cut001r-proof/layers/character/char_character_0001.png
+          identify ref-frame/episodes/ep01/cut001r-proof/layers/character/char_character_0001.png
+          cp ref-frame/episodes/ep01/cut001r-proof/layers/character/char_character_0001.png products/char_character_0001.png
+
+      - name: Extract AppImages
+        run: |
+          set -x
+          cd tools
+          chmod +x *.AppImage
+          mkdir -p synfig glaxnimate enve
+          ./SynfigStudio-1.5.5-linux64.appimage --appimage-extract > /tmp/extract-synfig.log 2>&1; mv squashfs-root/* synfig/ 2>/dev/null || true; rm -rf squashfs-root
+          ./glaxnimate-x86_64.AppImage --appimage-extract > /tmp/extract-glax.log 2>&1; mv squashfs-root/* glaxnimate/ 2>/dev/null || true; rm -rf squashfs-root
+          ./enve.AppImage --appimage-extract > /tmp/extract-enve.log 2>&1; mv squashfs-root/* enve/ 2>/dev/null || true; rm -rf squashfs-root
+          echo "--- synfig tree ---"; ls synfig/usr/bin/ | head -20
+          echo "--- glaxnimate tree ---"; ls glaxnimate/usr/bin/ | head -20
+          echo "--- enve tree ---"; ls enve/usr/bin/ | head -20
+          du -sh synfig glaxnimate enve
+
+      - name: Extract Tahoma2D
+        run: |
+          set -x
+          cd tools
+          tar xzf Tahoma2D-linux-clang.tar.gz
+          ls -la
+          [ -f Tahoma2D.AppImage ] && chmod +x Tahoma2D.AppImage && ./Tahoma2D.AppImage --appimage-extract > /tmp/extract-t2d.log 2>&1 && mv squashfs-root tahoma2d-install && rm -rf squashfs-root || echo "no AppImage in tarball; listing:" && find . -maxdepth 3 -type d | head -20
+          ls tahoma2d-install/usr/bin/ | head -20
+          ls tahoma2d-install/ | head
+          du -sh tahoma2d-install
+
+      - name: Start persistent Xvfb for GUI screenshots
+        run: |
+          Xvfb :99 -screen 0 1280x800x24 > /tmp/xvfb.log 2>&1 &
+          echo $! > /tmp/xvfb.pid
+          sleep 3
+          DISPLAY=:99 xdpyinfo 2>/dev/null | head -3 || DISPLAY=:99 import -window root /tmp/x-test.png && echo "Xvfb :99 up"
+
+      # ================= SYNFIG =================
+      - name: Synfig — version + sample renders
+        run: |
+          set -x
+          : > out/synfig-status.txt
+          SYNFIG=tools/synfig/usr/bin/synfig
+          STUDIO=tools/synfig/usr/bin/synfigstudio
+          ls -la "$SYNFIG" "$STUDIO" || true
+          echo "=== synfig --version ===" | tee -a out/synfig-status.txt
+          "$SYNFIG" --version 2>&1 | tee -a out/synfig-status.txt || echo "synfig --version exit=$?" | tee -a out/synfig-status.txt
+          echo "=== synfigstudio --version ===" | tee -a out/synfig-status.txt
+          "$STUDIO" --version 2>&1 | tee -a out/synfig-status.txt || echo "synfigstudio --version exit=$?" | tee -a out/synfig-status.txt
+          echo "=== bundled example .sif files ===" | tee -a out/synfig-status.txt
+          find tools/synfig -name '*.sif' | head -20 | tee -a out/synfig-status.txt
+          echo "=== render 1: tweened shapes (lane input) ===" | tee -a out/synfig-status.txt
+          "$SYNFIG" -t png --time 24f lane-b-inputs/synfig-shapes.sif -o products/synfig-shapes-frame24.png 2>&1 | tee -a out/synfig-status.txt
+          echo "=== render 2: ref-frame slow push-in (real Dream Girl material) ===" | tee -a out/synfig-status.txt
+          cp products/char_character_0001.png lane-b-inputs/char_character_0001.png
+          "$SYNFIG" -t png --time 24f lane-b-inputs/synfig-refframe.sif -o products/synfig-refframe-frame24.png 2>&1 | tee -a out/synfig-status.txt
+          echo "=== render 3: shapes as mp4 ===" | tee -a out/synfig-status.txt
+          "$SYNFIG" -t ffmpeg --time 48f lane-b-inputs/synfig-shapes.sif -o products/synfig-shapes-2s.mp4 2>&1 | tee -a out/synfig-status.txt || \
+            ( "$SYNFIG" -t png --start-time 0f --end-time 48f lane-b-inputs/synfig-shapes.sif -o products/synfig-seq.png 2>&1 | tee -a out/synfig-status.txt && ffmpeg -y -framerate 24 -i products/synfig-seq.%04d.png -c:v libx264 -pix_fmt yuv420p products/synfig-shapes-2s.mp4 2>&1 | tee -a out/synfig-status.txt )
+          echo "=== GUI smoke under Xvfb + screenshot ===" | tee -a out/synfig-status.txt
+          (DISPLAY=:99 timeout 25 "$STUDIO" lane-b-inputs/synfig-shapes.sif > /tmp/synfig-gui.log 2>&1; echo "gui exit=$?" >> /tmp/synfig-gui.log) || true
+          sleep 3; DISPLAY=:99 import -window root products/synfig-gui-shot.png 2>/dev/null || echo "screenshot skipped" | tee -a out/synfig-status.txt
+          tail -5 /tmp/synfig-gui.log | tee -a out/synfig-status.txt
+          echo "=== verify synfig products ===" | tee -a out/synfig-status.txt
+          file products/synfig-* | tee -a out/synfig-status.txt
+          python3 -c "
+          from PIL import Image
+          for p in ['products/synfig-shapes-frame24.png','products/synfig-refframe-frame24.png']:
+              im = Image.open(p).convert('RGB')
+              px = list(im.getdata())
+              mean = tuple(sum(c[i] for c in px)//len(px) for i in range(3))
+              print(p, im.size, 'mean-rgb=', mean, 'distinct-colors=', len(set(px)))
+          " 2>&1 | tee -a out/synfig-status.txt
+          ls -la products/ | tee -a out/synfig-status.txt
+
+      # ================= GLAXNIMATE =================
+      - name: Glaxnimate — version + Lottie render
+        run: |
+          set -x
+          : > out/glaxnimate-status.txt
+          GLAX=tools/glaxnimate/usr/bin/glaxnimate
+          ls -la "$GLAX" || find tools/glaxnimate -name 'glaxnimate*' | head
+          echo "=== glaxnimate --help ===" | tee -a out/glaxnimate-status.txt
+          "$GLAX" --help 2>&1 | tee -a out/glaxnimate-status.txt || echo "help exit=$?" | tee -a out/glaxnimate-status.txt
+          echo "=== glaxnimate --version ===" | tee -a out/glaxnimate-status.txt
+          "$GLAX" --version 2>&1 | tee -a out/glaxnimate-status.txt || echo "version exit=$?" | tee -a out/glaxnimate-status.txt
+          echo "=== render Lottie sample: try binary CLI first ===" | tee -a out/glaxnimate-status.txt
+          (QT_QPA_PLATFORM=offscreen timeout 120 "$GLAX" --help 2>&1 | grep -i -E 'render|export|convert|headless' || echo "no render flags in --help") | tee -a out/glaxnimate-status.txt
+          echo "=== render via Python bindings (same engine as the app) ===" | tee -a out/glaxnimate-status.txt
+          pip install -q glaxnimate Pillow 2>&1 | tail -2 | tee -a out/glaxnimate-status.txt
+          python3 lane-b-inputs/glaxnimate-render.py 2>&1 | tee -a out/glaxnimate-status.txt
+          echo "=== verify glaxnimate products ===" | tee -a out/glaxnimate-status.txt
+          file products/glaxnimate-* | tee -a out/glaxnimate-status.txt
+          ls -la products/ | tee -a out/glaxnimate-status.txt
+
+      # ================= ENVE =================
+      - name: Enve — version + launch attempt (stale build, low priority)
+        run: |
+          set -x
+          : > out/enve-status.txt
+          ENVE=tools/enve/usr/bin/enve
+          ls -la "$ENVE" || find tools/enve -name 'enve*' | head
+          echo "NOTE: Enve continuous-linux d919d4d (2021-06-22), STALE — last upstream push 2022-09-25." | tee -a out/enve-status.txt
+          echo "=== enve --help ===" | tee -a out/enve-status.txt
+          timeout 60 "$ENVE" --help 2>&1 | tee -a out/enve-status.txt || echo "help exit=$? (timeout=124)" | tee -a out/enve-status.txt
+          echo "=== enve --version ===" | tee -a out/enve-status.txt
+          timeout 60 "$ENVE" --version 2>&1 | tee -a out/enve-status.txt || echo "version exit=$? (timeout=124)" | tee -a out/enve-status.txt
+          echo "=== GUI smoke under Xvfb + screenshot (60s cap) ===" | tee -a out/enve-status.txt
+          (DISPLAY=:99 timeout 60 "$ENVE" > /tmp/enve-gui.log 2>&1; echo "gui exit=$?" >> /tmp/enve-gui.log) || true
+          sleep 3; DISPLAY=:99 import -window root products/enve-gui-shot.png 2>/dev/null || echo "screenshot skipped" | tee -a out/enve-status.txt
+          tail -10 /tmp/enve-gui.log | tee -a out/enve-status.txt
+          ls -la products/ | tee -a out/enve-status.txt
+
+      # ================= TAHOMA2D =================
+      - name: Tahoma2D — re-verify version + tcomposer render of real repo scene
+        run: |
+          set -x
+          : > out/tahoma2d-status.txt
+          T2D=tools/tahoma2d-install/usr/bin/tahoma2d
+          TCOMP=tools/tahoma2d-install/usr/bin/tcomposer
+          echo "tahoma2d binary: $T2D" | tee -a out/tahoma2d-status.txt
+          echo "tcomposer binary: $TCOMP" | tee -a out/tahoma2d-status.txt
+          ls -la "$T2D" "$TCOMP" | tee -a out/tahoma2d-status.txt
+          echo "=== tahoma2d --version / --help ===" | tee -a out/tahoma2d-status.txt
+          timeout 60 "$T2D" --version 2>&1 | tee -a out/tahoma2d-status.txt || echo "tahoma2d --version exit=$?" | tee -a out/tahoma2d-status.txt
+          timeout 60 "$T2D" --help 2>&1 | head -40 | tee -a out/tahoma2d-status.txt || true
+          echo "=== tcomposer -version ===" | tee -a out/tahoma2d-status.txt
+          timeout 60 "$TCOMP" -version 2>&1 | tee -a out/tahoma2d-status.txt || timeout 60 "$TCOMP" --version 2>&1 | tee -a out/tahoma2d-status.txt || echo "tcomposer version exit=$?" | tee -a out/tahoma2d-status.txt
+          echo "=== repo scene: dreamgirl-project ozzie-test.tnz ===" | tee -a out/tahoma2d-status.txt
+          ls -la t2d-repo/tools/tahoma2d/dreamgirl-project/scenes/ t2d-repo/tools/tahoma2d/dreamgirl-project/drawings/ | tee -a out/tahoma2d-status.txt
+          echo "=== GUI smoke under Xvfb + screenshot ===" | tee -a out/tahoma2d-status.txt
+          (DISPLAY=:99 timeout 30 "$T2D" > /tmp/t2d-gui.log 2>&1; echo "gui exit=$?" >> /tmp/t2d-gui.log) || true
+          sleep 3; DISPLAY=:99 import -window root products/tahoma2d-gui-shot.png 2>/dev/null || echo "screenshot skipped" | tee -a out/tahoma2d-status.txt
+          tail -5 /tmp/t2d-gui.log | tee -a out/tahoma2d-status.txt
+          echo "=== render real repo scene via render-scene.sh (absolute-path rule) ===" | tee -a out/tahoma2d-status.txt
+          STUFF="$(pwd)/tools/tahoma2d-install/tahomastuff"
+          mkdir -p "$STUFF/projects/dreamgirl"
+          cp -a t2d-repo/tools/tahoma2d/dreamgirl-project/. "$STUFF/projects/dreamgirl/"
+          ls "$STUFF/projects/dreamgirl/scenes/" | tee -a out/tahoma2d-status.txt
+          TAHOMA2D_INSTALL="$(pwd)/tools/tahoma2d-install" bash t2d-repo/tools/tahoma2d/render-scene.sh \
+            "$STUFF/projects/dreamgirl/scenes/ozzie-test.tnz" \
+            "$(pwd)/products/tahoma2d-ozzie-frame.png" 1 24 1 2>&1 | tee -a out/tahoma2d-status.txt || echo "render-scene.sh exit=$?" | tee -a out/tahoma2d-status.txt
+          echo "=== stitch frames to mp4 + verify ===" | tee -a out/tahoma2d-status.txt
+          ls -la products/tahoma2d-* | tee -a out/tahoma2d-status.txt
+          ffmpeg -y -framerate 24 -i products/tahoma2d-ozzie-frame.%04d.png -c:v libx264 -pix_fmt yuv420p products/tahoma2d-ozzie-24f.mp4 2>&1 | tail -3 | tee -a out/tahoma2d-status.txt || echo "ffmpeg stitch skipped" | tee -a out/tahoma2d-status.txt
+          file products/tahoma2d-* 2>&1 | tee -a out/tahoma2d-status.txt
+          python3 -c "
+          from PIL import Image
+          import glob
+          for p in sorted(glob.glob('products/tahoma2d-ozzie-frame.*.png'))[:3]:
+              im = Image.open(p).convert('RGB')
+              px = list(im.getdata())
+              mean = tuple(sum(c[i] for c in px)//len(px) for i in range(3))
+              print(p, im.size, 'mean-rgb=', mean, 'distinct-colors=', len(set(px)))
+          " 2>&1 | tee -a out/tahoma2d-status.txt
+          ls -la products/ | tee -a out/tahoma2d-status.txt
+
+      - name: Assemble results + manifest
+        run: |
+          set -x
+          python3 - <<'EOF'
+          import os
+          from PIL import Image
+          lines = []
+          lines.append("# Lane B smoke-test results — 2026-11-20")
+          lines.append("")
+          lines.append("Runner: GitHub Actions ubuntu-latest (local VM exec children hit a flickering EPERM 'disk-quota wall' on file writes; see lane CHECKPOINT).")
+          lines.append("")
+          for f in sorted(os.listdir('products')):
+              p = os.path.join('products', f)
+              sz = os.path.getsize(p)
+              extra = ''
+              if f.lower().endswith(('.png', '.jpg', '.gif')):
+                  try:
+                      im = Image.open(p)
+                      extra = f' {im.size} {im.format}'
+                  except Exception as e:
+                      extra = f' (unreadable: {e})'
+              lines.append(f'- products/{f} — {sz} B{extra}')
+          open('out/RESULTS-lane-b.md', 'w').write('\n'.join(lines) + '\n')
+          print('\n'.join(lines))
+          EOF
+          (cd products && sha256sum * > ../out/MANIFEST-lane-b.txt; cat ../out/MANIFEST-lane-b.txt)
+          echo "--- status logs ---"
+          cat out/*-status.txt
+          cp out/*-status.txt products/ 2>/dev/null || true
+          cp out/RESULTS-lane-b.md out/MANIFEST-lane-b.txt products/
+          ls -la products/ out/
+
+      - name: Upload products to Release smoke-tests-20261120
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -x
+          gh release create smoke-tests-20261120 --repo mhvnsnt/dream-girl \
+            --title "Lane B smoke-test products 2026-11-20" \
+            --notes "Real render products from the 2026-11-20 tool smoke tests (Lane B: Synfig, Glaxnimate, Enve, Tahoma2D). See RESULTS-lane-b.md + MANIFEST-lane-b.txt in this release." 2>&1 || echo "release already exists (continuing)"
+          gh release upload smoke-tests-20261120 --repo mhvnsnt/dream-girl products/* --clobber
+          gh release view smoke-tests-20261120 --repo mhvnsnt/dream-girl --json assets --jq '.assets[] | .name + " " + (.size|tostring)'
+
+      - name: Stop Xvfb
+        if: always()
+        run: |
+          kill "$(cat /tmp/xvfb.pid)" 2>/dev/null || true
