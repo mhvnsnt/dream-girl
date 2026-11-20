@@ -1,0 +1,51 @@
+name: Lane D - Douga on Windows (smoke test)
+on:
+  workflow_dispatch:
+jobs:
+  douga-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Download Douga build 1116 from release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          gh release download production-stack-free-20261120 --repo mhvnsnt/dream-girl --pattern "*douga-windows.zip" --dir .
+          $f = Get-ChildItem -Filter "*douga-windows.zip" | Select-Object -First 1
+          Write-Output "SIZE_BYTES=$($f.Length)"
+          $h = (Get-FileHash $f.FullName -Algorithm SHA256).Hash.ToLower()
+          Write-Output "SHA256=$h"
+          if ($h -ne "bf3bd41c5593736caf4b7d74ebcf4c00c52766691c3596f3d3c7b34a9ea0b774") { throw "SHA256 MISMATCH" }
+          if ($f.Length -ne 3766009) { throw "SIZE MISMATCH" }
+      - name: Extract and list
+        shell: pwsh
+        run: |
+          Expand-Archive -Path (Get-ChildItem -Filter "*douga-windows.zip").FullName -DestinationPath douga -Force
+          Get-ChildItem -Recurse douga | Select-Object FullName, Length | Format-Table -AutoSize | Out-String -Width 200
+      - name: Launch douga.exe and screenshot
+        shell: pwsh
+        run: |
+          $exe = (Get-ChildItem -Recurse douga -Filter douga.exe).FullName
+          Write-Output "EXE=$exe"
+          $wd = Split-Path $exe
+          $p = Start-Process -FilePath $exe -WorkingDirectory $wd -PassThru
+          Write-Output "STARTED PID=$($p.Id)"
+          Start-Sleep -Seconds 25
+          $alive = Get-Process -Id $p.Id -ErrorAction SilentlyContinue
+          if ($alive) { Write-Output "ALIVE_AFTER_25S=YES" } else { Write-Output "ALIVE_AFTER_25S=NO" }
+          Add-Type -AssemblyName System.Windows.Forms
+          Add-Type -AssemblyName System.Drawing
+          $bounds = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $bmp = New-Object System.Drawing.Bitmap($bounds.Width, $bounds.Height)
+          $g = [System.Drawing.Graphics]::FromImage($bmp)
+          $g.CopyFromScreen($bounds.Location, [System.Drawing.Point]::Empty, $bounds.Size)
+          $bmp.Save("$PWD\douga-launch.png", [System.Drawing.Imaging.ImageFormat]::Png)
+          $g.Dispose(); $bmp.Dispose()
+          Get-ChildItem -Name "douga-launch.png" | Select-Object Name, Length
+          if ($alive) { Stop-Process -Id $p.Id -Force -ErrorAction SilentlyContinue }
+      - name: Upload launch proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: douga-windows-launch
+          path: douga-launch.png
+          if-no-files-found: warn
