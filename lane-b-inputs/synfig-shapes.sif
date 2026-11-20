@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lane B Synfig smoke test — minimal tweened-shape sample.
+     960x540, 24fps, 0f-48f (2s). A circle (Tammy-pink) tweens left->right
+     while scaling up; a second circle tweens in the opposite direction.
+     If synfig accepts this, render with: synfig -t png -o out.png test.sif
+     (or -t ffmpeg for video). -->
+<canvas version="1.5" width="960" height="540" xres="2834.645669" yres="2834.645669" view-box="-4.75 2.666667 4.75 -2.666667" antialias="1" fps="24" begin-time="0f" end-time="48f" bgcolor="0.100000 0.100000 0.100000 1.000000">
+  <name>lane-b-synfig-smoke</name>
+  <desc>Smoke test: two tweened circles, Dream Girl pink on dark</desc>
+  <defs>
+    <canvas type="group" name="PinkCircle" id="PinkCircle">
+      <layer type="circle" active="true" version="0.3" exclude-from-rendering="false">
+        <param name="z_depth"><real value="0.0000000000"/></param>
+        <param name="amount"><real value="1.0000000000"/></param>
+        <param name="blend_method"><integer value="0"/></param>
+        <param name="color">
+          <color>
+            <r>1.0000000000</r>
+            <g>0.4117647059</g>
+            <b>0.7058823529</b>
+            <a>1.0000000000</a>
+          </color>
+        </param>
+        <param name="radius">
+          <animated type="real">
+            <waypoint time="0f" before="clamped" after="clamped"><real value="0.6000000000"/></waypoint>
+            <waypoint time="48f" before="clamped" after="clamped"><real value="1.1000000000"/></waypoint>
+          </animated>
+        </param>
+        <param name="origin">
+          <animated type="vector">
+            <waypoint time="0f" before="clamped" after="clamped"><vector><x>-3.2000000000</x><y>0.0000000000</y></vector></waypoint>
+            <waypoint time="48f" before="clamped" after="clamped"><vector><x>3.2000000000</x><y>0.0000000000</y></vector></waypoint>
+          </animated>
+        </param>
+        <param name="invert"><bool value="false"/></param>
+        <param name="falloff"><real value="0.0000000000"/></param>
+      </layer>
+    </canvas>
+    <canvas type="group" name="WhiteCircle" id="WhiteCircle">
+      <layer type="circle" active="true" version="0.3" exclude-from-rendering="false">
+        <param name="z_depth"><real value="0.0000000000"/></param>
+        <param name="amount"><real value="1.0000000000"/></param>
+        <param name="blend_method"><integer value="0"/></param>
+        <param name="color">
+          <color>
+            <r>1.0000000000</r>
+            <g>1.0000000000</g>
+            <b>1.0000000000</b>
+            <a>1.0000000000</a>
+          </color>
+        </param>
+        <param name="radius">
+          <animated type="real">
+            <waypoint time="0f" before="clamped" after="clamped"><real value="0.4000000000"/></waypoint>
+            <waypoint time="48f" before="clamped" after="clamped"><real value="0.4000000000"/></waypoint>
+          </animated>
+        </param>
+        <param name="origin">
+          <animated type="vector">
+            <waypoint time="0f" before="clamped" after="clamped"><vector><x>3.0000000000</x><y>-1.5000000000</y></vector></waypoint>
+            <waypoint time="48f" before="clamped" after="clamped"><vector><x>-3.0000000000</x><y>1.5000000000</y></vector></waypoint>
+          </animated>
+        </param>
+        <param name="invert"><bool value="false"/></param>
+        <param name="falloff"><real value="0.0000000000"/></param>
+      </layer>
+    </canvas>
+  </defs>
+  <layer type="group" active="true" version="0.1" exclude-from-rendering="false">
+    <param name="z_depth"><real value="0.0000000000"/></param>
+    <param name="amount"><real value="1.0000000000"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="canvas"><canvas><use id="PinkCircle"/></canvas></param>
+    <param name="origin"><vector><x>0.0000000000</x><y>0.0000000000</y></vector></param>
+    <param name="transformation"><transformation><offset><x>0.0000000000</x><y>0.0000000000</y></offset><angle><angle value="0.0000000000"/></angle><skew_angle><angle value="0.0000000000"/></skew_angle><scale><x>1.0000000000</x><y>1.0000000000</y></scale></transformation></param>
+    <param name="canvas_interface"><bool value="false"/></param>
+    <param name="time_offset"><time value="0f"/></param>
+    <param name="children_lock"><bool value="false"/></param>
+    <param name="outline_grow"><real value="0.0000000000"/></param>
+  </layer>
+  <layer type="group" active="true" version="0.1" exclude-from-rendering="false">
+    <param name="z_depth"><real value="0.0000000000"/></param>
+    <param name="amount"><real value="1.0000000000"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="canvas"><canvas><use id="WhiteCircle"/></canvas></param>
+    <param name="origin"><vector><x>0.0000000000</x><y>0.0000000000</y></vector></param>
+    <param name="transformation"><transformation><offset><x>0.0000000000</x><y>0.0000000000</y></offset><angle><angle value="0.0000000000"/></angle><skew_angle><angle value="0.0000000000"/></skew_angle><scale><x>1.0000000000</x><y>1.0000000000</y></scale></transformation></param>
+    <param name="canvas_interface"><bool value="false"/></param>
+    <param name="time_offset"><time value="0f"/></param>
+    <param name="children_lock"><bool value="false"/></param>
+    <param name="outline_grow"><real value="0.0000000000"/></param>
+  </layer>
+</canvas>
