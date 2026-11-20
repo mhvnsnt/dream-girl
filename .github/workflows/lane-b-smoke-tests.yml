@@ -11,6 +11,11 @@
 name: lane-b-smoke-tests
 on:
   workflow_dispatch:
+  push:
+    branches: [tools/smoke-tests-20261120]
+    paths:
+      - .github/workflows/lane-b-smoke-tests.yml
+      - lane-b-inputs/**
 jobs:
   smoke:
     runs-on: ubuntu-latest
