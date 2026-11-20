@@ -113,5 +113,5 @@ Then: open the web demo or the app, draw a stroke, rig one test cutout, export M
 - Live version is now **v0.2.26** (page updated 2026-11-20 15:50 UTC) — supersedes v0.2.25.
 - v0.2.26 files: Windows Setup.exe 131 MB, Windows .msi 179 MB, macOS .dmg 89 MB, Linux AppImage 196 MB, Linux .deb 75 MB, Linux .rpm 75 MB, Linux arm64 .deb 71 MB, Android .apk 66 MB.
 - AnimLab-Web .zip is NO LONGER LISTED — web version is now the "Run animation studio" browser demo only.
-- Binaries NOT yet on the release: browser transfer tool cannot confirm large itch downloads (66/75/189 MB all "outcome unknown"; small Douga 3.6 MB worked); curl route 429-blocked by itch 2026-11-20. Tokenized download page minted 2026-11-20 ~16:15 UTC, expires ~16:50 UTC. Retry in flight.
+- Binaries NOT yet on the release as of 2026-11-20 11:52 EST: browser transfer cannot confirm large itch downloads (3 rounds, 66/75/189 MB all unconfirmed; small Douga 3.6 MB worked); curl route 429-blocked by itch on 5 attempts 11:18–11:51 EST; plain-URL navigation redirects to the project page. Fresh token minted 11:28 EST expired ~11:58 EST unused. Files confirmed to exist with verified names/sizes on the page — retry later with a fresh mint when the 429 clears (it opened once, 16:39 UTC).
 - Role: candidate for rigging/compositing experiments only — Grease Pencil stays the core.
