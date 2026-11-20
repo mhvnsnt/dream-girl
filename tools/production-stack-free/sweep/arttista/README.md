@@ -42,3 +42,9 @@ alongside Synfig (docs-only, in stack) and Rigby2D (pulled this sweep).
 - Proprietary; evaluation limits unverified. Not open-source.
 - Single author (C++, developed over many years).
 - Grease Pencil stays the rig/animation core.
+
+## Browser-verified — 2026-11-20
+- Evaluation Edition v2.7.2, updated 2026-10-26. Files: Windows "Arttista Offline Installer.exe" 275 MB, Linux arttista_2.7.2.deb 189 MB, macOS pkg 696 MB.
+- EVALUATION TERMS: no limits published anywhere checked — full itch description, latest devlog ("How Arttista Became My Creative Platform on Linux", 2026-09-10), Steam page ($34.99, app 1578190). No time limit, watermark, or feature restriction stated. Only wording: download-section heading "Arttista Evaluation Edition" + "Commercial licenses: Steam, Microsoft Store".
+- NOTE: arttista.com (linked from the itch page) is an unrelated model-train figurine shop in Newark, DE — not the software's site.
+- Linux .deb NOT yet on the release: browser transfer cannot confirm the 189 MB download; curl route 429-blocked 2026-11-20. Retry in flight.
