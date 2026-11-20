@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lane B Synfig smoke test 2 — real Dream Girl material.
+     Imports the cut001r character frame (char_character_0001.png, 1920x1080)
+     and does a slow push-in via an animated Zoom layer, 960x540, 24fps, 0f-48f.
+     Render: synfig -t png --time 24f synfig-refframe.sif -o out.png
+     (run with cwd = the directory holding this .sif + the png). -->
+<canvas version="1.5" width="960" height="540" xres="2834.645669" yres="2834.645669" view-box="-4.75 2.666667 4.75 -2.666667" antialias="1" fps="24" begin-time="0f" end-time="48f" bgcolor="0.100000 0.100000 0.100000 1.000000">
+  <name>lane-b-synfig-refframe</name>
+  <desc>Smoke test: cut001r character frame with slow push-in zoom</desc>
+  <layer type="import" active="true" version="0.3" exclude-from-rendering="false">
+    <param name="z_depth"><real value="0.0000000000"/></param>
+    <param name="amount"><real value="1.0000000000"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="filename"><string>char_character_0001.png</string></param>
+    <param name="tl"><vector><x>-4.7500000000</x><y>2.6666670000</y></vector></param>
+    <param name="br"><vector><x>4.7500000000</x><y>-2.6666670000</y></vector></param>
+    <param name="c"><vector><x>0.0000000000</x><y>0.0000000000</y></vector></param>
+    <param name="gamma_adjust"><real value="1.0000000000"/></param>
+  </layer>
+  <layer type="zoom" active="true" version="0.2" exclude-from-rendering="false">
+    <param name="z_depth"><real value="0.0000000000"/></param>
+    <param name="amount"><real value="1.0000000000"/></param>
+    <param name="blend_method"><integer value="0"/></param>
+    <param name="center"><vector><x>0.0000000000</x><y>0.0000000000</y></vector></param>
+    <param name="amount">
+      <animated type="real">
+        <waypoint time="0f" before="clamped" after="clamped"><real value="1.0000000000"/></waypoint>
+        <waypoint time="48f" before="clamped" after="clamped"><real value="1.1200000000"/></waypoint>
+      </animated>
+    </param>
+  </layer>
+</canvas>
