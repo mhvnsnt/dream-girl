@@ -107,3 +107,11 @@ timeout 20 xvfb-run -a animlab --help || timeout 20 xvfb-run -a animlab --versio
 ```
 
 Then: open the web demo or the app, draw a stroke, rig one test cutout, export MP4 + PNG sequence, and compare against the same shot in our Grease Pencil core before any pipeline claim.
+
+## Browser-verified update — 2026-11-20
+- $0 checkout COMPLETED in the live browser, no email, no account, no payment (signed out).
+- Live version is now **v0.2.26** (page updated 2026-11-20 15:50 UTC) — supersedes v0.2.25.
+- v0.2.26 files: Windows Setup.exe 131 MB, Windows .msi 179 MB, macOS .dmg 89 MB, Linux AppImage 196 MB, Linux .deb 75 MB, Linux .rpm 75 MB, Linux arm64 .deb 71 MB, Android .apk 66 MB.
+- AnimLab-Web .zip is NO LONGER LISTED — web version is now the "Run animation studio" browser demo only.
+- Binaries NOT yet on the release: browser transfer tool cannot confirm large itch downloads (66/75/189 MB all "outcome unknown"; small Douga 3.6 MB worked); curl route 429-blocked by itch 2026-11-20. Tokenized download page minted 2026-11-20 ~16:15 UTC, expires ~16:50 UTC. Retry in flight.
+- Role: candidate for rigging/compositing experiments only — Grease Pencil stays the core.
