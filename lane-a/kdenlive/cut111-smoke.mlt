@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!-- Lane A smoke test — minimal MLT project for Kdenlive's bundled melt/kdenlive_render.
+     Single real cut: cut111 SFX mp4 (1920x1080, 24fps, 20.0s), full length, no effects.
+     Render: melt cut111-smoke.mlt -consumer avformat:cut111-smoke-kdenlive.mp4 vcodec=libx264
+     (or kdenlive_render once the GUI has saved a native .kdenlive — see checkpoint). -->
+<mlt LC_NUMERIC="C" version="7.20.0" title="cut111-smoke" producer="main_bin">
+  <profile width="1920" height="1080" display_aspect_num="16" display_aspect_den="9" sample_aspect_num="1" sample_aspect_den="1" frame_rate_num="24" frame_rate_den="1" colorspace="709"/>
+  <playlist id="main_bin">
+    <property name="xml_retain">1</property>
+  </playlist>
+  <producer id="clip0" in="00:00:00.000" out="00:00:19.958">
+    <property name="resource">/home/hatch/workspace/_cut111-fill-20261115/assembly/cut111-ozzie-poster-sfx.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="mlt_image_format">yuv422</property>
+  </producer>
+  <playlist id="playlist0">
+    <entry producer="clip0" in="00:00:00.000" out="00:00:19.958"/>
+  </playlist>
+  <tractor id="timeline" title="Timeline" in="00:00:00.000" out="00:00:19.958">
+    <track producer="playlist0"/>
+  </tractor>
+</mlt>
