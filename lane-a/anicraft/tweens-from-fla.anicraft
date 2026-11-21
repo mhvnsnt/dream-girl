@@ -1,0 +1,805 @@
+{
+  "format": "anicraft",
+  "version": 3,
+  "generator": "AniCraft 0.2.1",
+  "paths": [
+    "M20 120L60 120L60 160L20 160L20 120Z",
+    "M270 115Q300 115 300 145Q300 175 270 175Q240 175 240 145Q240 115 270 115Z",
+    "M12 0C12 6.6274176 6.6274176 12 0 12C-6.6274176 12 -12 6.6274176 -12 0C-12 -6.6274176 -6.6274176 -12 0 -12C6.6274176 -12 12 -6.6274176 12 0Z",
+    "M-12 -12L12 -12L12 12L-12 12Z",
+    "M4 -12L12 -12L12 -4L4 -4Z"
+  ],
+  "document": {
+    "stage": {
+      "width": 320,
+      "height": 180,
+      "fps": 24.0,
+      "background": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    "scenes": [
+      {
+        "name": "Scene 1",
+        "timeline": {
+          "layers": [
+            {
+              "id": 9,
+              "name": "Ease in",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.5019608,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 12,
+                  "elements": [
+                    {
+                      "id": 10,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          20.0,
+                          25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": {
+                      "Classic": -100.0
+                    }
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 11,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          300.0,
+                          25.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "name": "Custom ease",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.30980393,
+                "b": 0.30980393,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 12,
+                  "elements": [
+                    {
+                      "id": 13,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          20.0,
+                          60.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": {
+                      "CubicBezier": [
+                        0.7,
+                        0.0,
+                        0.3,
+                        1.0
+                      ]
+                    }
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 14,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          300.0,
+                          60.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 0.90588236,
+                          "g": 0.43529412,
+                          "b": 0.31764707,
+                          "a": 1.0
+                        },
+                        "tint_amount": 1.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 15,
+              "name": "Turn",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 1.0,
+                "b": 0.30980393,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 12,
+                  "elements": [
+                    {
+                      "id": 16,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          40.0,
+                          95.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 17,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.0,
+                          1.5,
+                          -1.5,
+                          0.0,
+                          280.0,
+                          95.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 0.3,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 18,
+              "name": "Morph",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 1.0,
+                "g": 0.5019608,
+                "b": 0.039215688,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 12,
+                  "elements": [
+                    {
+                      "id": 19,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 0,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.5137255,
+                              "g": 0.21960784,
+                              "b": 0.9254902,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "EvenOdd",
+                          "merge": true
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": {
+                      "Classic": 50.0
+                    },
+                    "kind": "Shape"
+                  },
+                  "hints": [
+                    {
+                      "start": {
+                        "x": 20.0,
+                        "y": 120.0
+                      },
+                      "end": {
+                        "x": 270.0,
+                        "y": 115.0
+                      }
+                    }
+                  ],
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 20,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 1,
+                          "fill": {
+                            "Solid": {
+                              "r": 1.0,
+                              "g": 0.0,
+                              "b": 0.43137255,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "EvenOdd",
+                          "merge": true
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 21,
+              "name": "Motion tween",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.5019608,
+                "g": 0.5019608,
+                "b": 0.5019608,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 13,
+                  "elements": [
+                    {
+                      "id": 22,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          0.5,
+                          0.0,
+                          0.0,
+                          0.5,
+                          300.0,
+                          160.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 3,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            },
+            {
+              "id": 23,
+              "name": "Per-property eases",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.16470589,
+                "g": 0.6156863,
+                "b": 0.56078434,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 12,
+                  "elements": [
+                    {
+                      "id": 24,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          20.0,
+                          145.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": {
+                    "easing": "Linear"
+                  },
+                  "label": ""
+                },
+                {
+                  "start": 12,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 25,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.5,
+                          0.0,
+                          0.0,
+                          1.5,
+                          180.0,
+                          145.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Symbol": {
+                          "symbol": 2,
+                          "loop_mode": "Loop",
+                          "first_frame": 0
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "library": [
+      {
+        "id": 2,
+        "name": "Ball",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 4,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.5019608,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 5,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 2,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.95686275,
+                              "g": 0.63529414,
+                              "b": 0.38039216,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": {
+                            "color": {
+                              "r": 0.14901961,
+                              "g": 0.27450982,
+                              "b": 0.3254902,
+                              "a": 1.0
+                            },
+                            "width": 2.0
+                          },
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": 3,
+        "name": "Box",
+        "kind": "Graphic",
+        "timeline": {
+          "layers": [
+            {
+              "id": 6,
+              "name": "Layer 1",
+              "kind": "Normal",
+              "visible": true,
+              "locked": false,
+              "outline": false,
+              "color": {
+                "r": 0.30980393,
+                "g": 0.5019608,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "keyframes": [
+                {
+                  "start": 0,
+                  "duration": 1,
+                  "elements": [
+                    {
+                      "id": 7,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 3,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.16470589,
+                              "g": 0.6156863,
+                              "b": 0.56078434,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    },
+                    {
+                      "id": 8,
+                      "name": "",
+                      "transform": {
+                        "m": [
+                          1.0,
+                          0.0,
+                          0.0,
+                          1.0,
+                          0.0,
+                          0.0
+                        ]
+                      },
+                      "color": {
+                        "alpha": 1.0,
+                        "tint": {
+                          "r": 1.0,
+                          "g": 1.0,
+                          "b": 1.0,
+                          "a": 1.0
+                        },
+                        "tint_amount": 0.0
+                      },
+                      "kind": {
+                        "Shape": {
+                          "path": 4,
+                          "fill": {
+                            "Solid": {
+                              "r": 0.14901961,
+                              "g": 0.27450982,
+                              "b": 0.3254902,
+                              "a": 1.0
+                            }
+                          },
+                          "stroke": null,
+                          "fill_rule": "NonZero"
+                        }
+                      }
+                    }
+                  ],
+                  "tween": null,
+                  "label": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "next_id": 26
+  }
+}
