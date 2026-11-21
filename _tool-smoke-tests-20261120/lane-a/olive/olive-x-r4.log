@@ -1,0 +1,63 @@
+[WARNING] Trying to use locale "C" but couldn't find a translation for it
+[DEBUG] Extracting default OCIO config to "/home/hatch/.cache/olivevideoeditor.org/Olive/ocioconf"
+[WARNING] QObject::connect: Cannot connect (nullptr)::destroyed(QObject*) to QOffscreenSurface::screenDestroyed(QObject*)
+[114696:114696:20261121,071211.509428:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.509551:ERROR process_reader_linux.cc:521] no module mappings 0x76543fd53000
+[114696:114696:20261121,071211.511084:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511091:ERROR process_reader_linux.cc:521] no module mappings 0x76543fb94000
+[114696:114696:20261121,071211.511175:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511178:ERROR process_reader_linux.cc:521] no module mappings 0x76543e636000
+[114696:114696:20261121,071211.511195:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511198:ERROR process_reader_linux.cc:521] no module mappings 0x76543e22a000
+[114696:114696:20261121,071211.511214:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511217:ERROR process_reader_linux.cc:521] no module mappings 0x76543e190000
+[114696:114696:20261121,071211.511313:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511316:ERROR process_reader_linux.cc:521] no module mappings 0x76543e158000
+[114696:114696:20261121,071211.511332:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.511335:ERROR process_reader_linux.cc:521] no module mappings 0x76543e0c6000
+[114696:114696:20261121,071211.520247:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520289:ERROR process_reader_linux.cc:521] no module mappings 0x76543c1fd000
+[114696:114696:20261121,071211.520450:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520453:ERROR process_reader_linux.cc:521] no module mappings 0x76543c467000
+[114696:114696:20261121,071211.520650:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520654:ERROR process_reader_linux.cc:521] no module mappings 0x76543c0f2000
+[114696:114696:20261121,071211.520669:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520672:ERROR process_reader_linux.cc:521] no module mappings 0x76543e03f000
+[114696:114696:20261121,071211.520686:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520689:ERROR process_reader_linux.cc:521] no module mappings 0x76543c0ba000
+[114696:114696:20261121,071211.520703:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520706:ERROR process_reader_linux.cc:521] no module mappings 0x76543c085000
+[114696:114696:20261121,071211.520722:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520725:ERROR process_reader_linux.cc:521] no module mappings 0x76543e037000
+[114696:114696:20261121,071211.520738:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520741:ERROR process_reader_linux.cc:521] no module mappings 0x76543c069000
+[114696:114696:20261121,071211.520912:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520915:ERROR process_reader_linux.cc:521] no module mappings 0x765437bff000
+[114696:114696:20261121,071211.520980:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.520983:ERROR process_reader_linux.cc:521] no module mappings 0x76543bd33000
+[114696:114696:20261121,071211.521049:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.521052:ERROR process_reader_linux.cc:521] no module mappings 0x765438783000
+[114696:114696:20261121,071211.521065:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.521068:ERROR process_reader_linux.cc:521] no module mappings 0x76543bcc1000
+[114696:114696:20261121,071211.522292:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522298:ERROR process_reader_linux.cc:521] no module mappings 0x7654375fe000
+[114696:114696:20261121,071211.522365:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522368:ERROR process_reader_linux.cc:521] no module mappings 0x76543c04e000
+[114696:114696:20261121,071211.522633:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522637:ERROR process_reader_linux.cc:521] no module mappings 0x765436c92000
+[114696:114696:20261121,071211.522649:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522652:ERROR process_reader_linux.cc:521] no module mappings 0x76543695b000
+[114696:114696:20261121,071211.522665:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522668:ERROR process_reader_linux.cc:521] no module mappings 0x765437fff000
+[114696:114696:20261121,071211.522681:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.522684:ERROR process_reader_linux.cc:521] no module mappings 0x7654382d8000
+[114696:114696:20261121,071211.523281:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.523284:ERROR process_reader_linux.cc:521] no module mappings 0x76543829a000
+[114696:114696:20261121,071211.523297:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.523300:ERROR process_reader_linux.cc:521] no module mappings 0x765437e94000
+[114696:114696:20261121,071211.523668:ERROR elf_image_reader.cc:122] no preferred header address
+[114696:114696:20261121,071211.523671:ERROR process_reader_linux.cc:521] no module mappings 0x765437e22000
+[114696:114696:20261121,071211.536033:ERROR file_io_posix.cc:144] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)
+[114696:114696:20261121,071211.536064:ERROR file_io_posix.cc:144] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)
+/var/tmp/lane-a/squashfs-root/AppRun: line 8: 114680 Segmentation fault      "$APPDIR/usr/bin/olive-editor" "$@"
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
