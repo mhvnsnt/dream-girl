@@ -1,0 +1,13 @@
+# Probe: minimal workflow to isolate why lane-b-smoke-tests fails at startup
+# (job "smoke" failed in 3s with zero steps; PAT cannot read logs/annotations).
+name: lane-b-probe
+on:
+  push:
+    branches: [tools/smoke-tests-20261120]
+    paths:
+      - .github/workflows/lane-b-probe.yml
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "probe alive"; ls; pwd
