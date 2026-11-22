@@ -1,0 +1,84 @@
+# HANDOFF — Dream Girl
+
+**Last updated: 2026-11-22 (America/New_York).**
+**Repo:** `mhvnsnt/dream-girl` (PRIVATE), default branch `main`.
+**Purpose of this file:** any agent that picks up work here reads this FIRST, then the linked docs. It states what we've done, where we're at, and what we're working toward — so the owner can say "go to this repo, pick up the work" and you just know. Update this file in the same PR whenever the state changes (add, don't delete).
+
+## 1. What this repo is
+
+The Dream Girl show repo. Dream Girl is the owner's new anime show — diary/pink Sailor Moon × Hello Kitty, for a female audience, B&W manga intro over pink pulling into color. Art stack: Junji Ito + Sanrio + Sailor Moon + DBZ + Naruto + MHA + Yu Yu Hakusho; the dark pole is Tokyo Ghoul / Psycho-Pass-style 2D darkness and lighting against bright washed pastel Sanrio — style only, never cyberpunk, never future.
+
+Cast: Tammy Fudo aka Worm Ugly leads (31, Wesley Chapel FL, from Côte d'Ivoire; the story is INSPIRED BY her, agreed in his Mars DMs). Janae Vanenburg II is #2 (enters ~ep 5; her hand-sculpted glossy cartoon-face BELT BUCKLES are the secondary visual language). Quezada Christopher (Stand user), Dion Blackhart / Ozzie Blackheart, Montray Brooks, Boochie Boo, Terico Vega, Valerie (based on Zuri Hart — goth-catgirl rival/foil, EP2/EP3 entrant).
+
+**VISUAL EMBARGO (owner, 2026-11-11):** do not post any Dream Girl character sheets, promo art, portraits, or anything visual from Dream Girl until he says so. Text-only posts may be made.
+
+## 2. Where we're at
+
+### DONE
+- **Tammy sheet of record — V4 (owner, 2026-11-10).** Locked composition: v1 eyes, v2 nose and lips, v3 body (v3 body is her OFFICIAL body). All V1, V2, V3 outfits saved in her wardrobe file. The settei face is her anime likeness, perfect — a main likeness language for production.
+- **Janae likeness of record — profile d45 (owner, 2026-11-11).** Looks most like her of all her art and sheets; the forefront anchor. V6 face and other approved pieces stay as likeness languages under it.
+- **Valerie bare-body sheet — V4 done.** All three portraits approved (cat-paws, close-up, front). Fangs: yaeba canines showing even mouth closed. Nose broad, rounded tip, PROMINENT — never minimized. Teeth defined white + yaeba fangs; lips FULL/PLUMP, never thin; ass from back VERY LARGE/ROUND per her real back frame. Cat ears are NOT default — variant on one outfit only.
+- **AnimLab wire-up (2026-11-22, PR #92, merged, e287cc7).** `tools/animlab/` + pipeline docs. AnimLab v0.2.27 binary landed on Release `production-stack-free-20261120`. Smoke test is PARTIAL, not a pass (see Blocked).
+- **CUT 001R frames staged (2026-11-22).** All 96 character frames + 96 effects frames staged; first 24 frames on the branch (commit 0f6b3706), all 24 verified, the chest line still in there. Run 36 relaunched after the earlier frames were lost to a /tmp wipe (see Rules).
+- **Dion body + outfit sheet approved.** On-show name Ozzie Blackheart; his real height 5'6" by his own word — tall language about him is perception only.
+
+### IN PROGRESS
+- **CUT 001R — merge, composite, encode still pending** after the Run 36 relaunch. Next batch waits on memory clearing.
+- **AnimLab full smoke (follow-up owed).** See Blocked — same partial state as Cape Jones.
+- **Songs — redo owed.** Both new Dream Girl songs were REJECTED as bad: vocals an octave too high and chipmunk-like, beats weak, not studied deeply enough from his example songs. The redo starts from a full listen to those example songs.
+
+### BLOCKED
+- **AnimLab smoke PARTIAL.** Installs and launches, but the board was NEVER opened — stuck at the first-run workspace chooser (no window manager; Tauri localstorage). Vector drawing, rig/deformer, export all UNPROVEN. Grease Pencil stays the core until AnimLab proves on a real shot.
+- **Songs rejected (see above).** No new song work counts until it is studied from his example songs first.
+- **3D work PAUSED (owner, 2026-11-14 night).** No 3D Blender work, rigs, or puppet rigs right now, and no work on anything not yet approved — push it all to the repos, save it, get it off local disk. Focus is the 2D and generative work for the episode.
+
+## 3. What we're working toward
+
+**The bar:** real anime — actual drawings/sec and frames/sec matching the inspiration shows, researched before production. **Still-image panning/zooming on a single image is BANNED as episode content.** Motion work must be true motion, real animations and movements, never a still with a zoom or pan standing in for movement.
+
+**The method:** tweening, NOT interpolation — no ghostly AI frame interpolation, no warping, smearing, melting, or double images. TikTok tweening-trend style: clean, solid, snappy, bouncy drawings on a tween curve with squash/stretch and overshoot; each inbetween a clean solid drawing at a point on the curve, never a blend of two keys.
+
+**The goal in order:** (1) CUT 001R finished — merge, composite, encode; (2) episode production on the Cape Jones pipeline once Cape Jones proves it (Cape Jones is the test ground; Dream Girl inherits); (3) the two songs redone right, from his example songs.
+
+**Likeness locks:** never whitewash — skin tone held as in real photos. Draw Tammy and Janae as thick, curvaceous Black women, never slimmed (Janae's v1 sheet was rejected outright for not looking like her body). Body, faces, hairstyles LOCKED unless he changes the art style; clothes can change when he says so. Two likeness tiers: the starter/default likeness saved as the base, and an upgraded secondary likeness 10–20% more anime in eyes and detail at Junji Ito level without changing identity — the original always kept.
+
+## 4. Standing rules that apply here
+
+- **Branch → PR → merge, always.** Never push to main directly. Add-only, zero-conflict PRs, no force pushes.
+- **Checkpoint-and-save law:** CHECKPOINT.md first, update after every step; the repo is the save; resume, never restart.
+- **No-temp-storage law:** nothing in /tmp or any wipeable location, ever. The 001R frames were lost because they sat only in a temp folder when a VM restart wiped them — finished work belongs in the repo, never only in temp or only on local disk.
+- **No-gaps / solve-it law:** a gap or block is never the end of the work — route-switch until it's done or every reasonable route is exhausted with exact errors recorded.
+- **Real-source-only:** every part comes from the actual source code and files, wired up fully. No hand-tooled lookalikes.
+- **No stills with pans/zooms, ever, unless he explicitly asks for V1 or for it.** Tweening, not interpolation.
+- **Likeness + body lock:** never whitewash, never slim Tammy or Janae. Prompt-generation from a description is REJECTED for Tammy's face — her likeness is built the industry-standard way from her real photos (photo-reference drawing locked into a settei).
+- **Terico Vega — NO DRAG.** Drag is removed from his character. His real look: heavier build, full beard, short fade. The v1 sheet showing drag is superseded, kept on file only.
+- **Dream Girl visual embargo:** nothing visual posted until he says so (see §1).
+- **Show order:** Cape Jones #1, Dream Girl second. Cape Jones is the test ground; Dream Girl inherits its pipeline.
+- **Sign-in standing approval:** Google/Gmail (fmmg.mars@gmail.com) and GitHub (mhvnsnt) are blanket-approved forever. Never ask him to do sign-in steps himself.
+
+## 5. Key files and paths
+
+| What | Where |
+|---|---|
+| Tammy sheets + wardrobe (V4 = record) | Tammy character-sheet / wardrobe files in repo (see README) |
+| Janae sheets (d45 = likeness of record) | Janae character-sheet files in repo |
+| Valerie sheets (V4 bare-body = record) | Valerie character-sheet files in repo |
+| CUT 001R frames (96 + 96 staged) | CUT 001R branch / production files (commit 0f6b3706 = first 24 verified) |
+| AnimLab wire-up | `tools/animlab/` + pipeline docs (PR #92) |
+| Releases | `production-stack-free-20261120` (AnimLab binary), `panels-fill-20261121`, `smoke-tests-20261120` |
+| Open PRs (do NOT merge blind) | #9 Tammy 3D rig v1 (review, don't merge) · #89 show-production reference, 17 shows (DO NOT MERGE — reference/study) · #91 canon: owner orders 2026-11-16 (movement gate, 3D no-restart, intro language) |
+
+## 6. Open decisions needing the owner
+
+- **Song redo direction:** the two rejected songs get redone from a full listen to his example songs — which example songs anchor the redo, and does he want to hear the study before the new songs are built? His call.
+- **Upgraded secondary likeness (10–20% more anime):** built yet, or stay on the starter/default likeness for now? His call.
+- **PR #91 (canon: movement gate, 3D no-restart, intro language):** merge, or hold with the 3D pause? His call — lanes do not decide it.
+- **PR #9 (Tammy 3D rig v1):** review-only, don't merge — stays that way until he says otherwise, especially under the 3D pause.
+
+## 7. How to pick up
+
+1. Read this HANDOFF.md first, then the show docs / README in the repo.
+2. Check what other agents are already doing before starting anything (never start a duplicate session).
+3. Resume from the stated next step — never restart, never re-derive finished work. The 001R frames already staged stay staged; the next batch is the next work.
+4. Land work branch → PR → merge, add-only. Stage finished work to the repo as it lands.
+5. Update this HANDOFF.md in the same PR when the state changes. Verify with your own eyes before claiming anything done. Never post Dream Girl visuals anywhere until he says so.
