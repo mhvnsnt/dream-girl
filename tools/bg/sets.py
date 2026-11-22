@@ -145,6 +145,69 @@ def power_lines(x0, x1, y, h=8.5, n=3, collection="SET"):
         for k, off in enumerate((-0.8, 0.0, 0.8)):
             catenary(f"WIRE_{i}_{k}_{y}", (xs[i], y+off, h-0.6), (xs[i+1], y+off, h-0.6), 0.6, 16, wm, r=0.012, collection=collection)
 
+# ---------------------------------------------------------------- V2 plush variety (owner order 2026-11-14: no store-shelf repeats)
+# Each plush is a DISTINCT shape; same shelf footprint as v001 so the composition does not move.
+def plush_varied(prefix, kind, x, y, z, mat, accent, collection="SET"):
+    """One distinct plush at (x, y, z=base). Body centre ~z+0.0, head ~z+0.17. Returns nothing."""
+    hot = toon("hotpink", (1.0, 0.45, 0.66))
+    if kind == "bunny":  # long ears + bow
+        sphere(f"{prefix}_body", 0.12, (x, y, z), mat, scale=(1, 0.9, 1.05), collection=collection)
+        sphere(f"{prefix}_head", 0.10, (x, y - 0.02, z + 0.17), mat, collection=collection)
+        for e in (-1, 1):
+            sphere(f"{prefix}_ear{e}", 0.035, (x + e * 0.05, y - 0.02, z + 0.30), mat, scale=(1, 0.6, 1.8), collection=collection)
+        sphere(f"{prefix}_bow", 0.03, (x + 0.06, y - 0.08, z + 0.25), hot, collection=collection)
+    elif kind == "cat":  # cone ears + tail curl
+        sphere(f"{prefix}_body", 0.12, (x, y, z), mat, scale=(1, 0.9, 1.0), collection=collection)
+        sphere(f"{prefix}_head", 0.10, (x, y - 0.02, z + 0.16), mat, collection=collection)
+        for e in (-1, 1):
+            cyl(f"{prefix}_ear{e}", 0.035, 0.09, (x + e * 0.055, y - 0.02, z + 0.28), mat, r2=0.006, verts=8, collection=collection)
+        sphere(f"{prefix}_tail", 0.04, (x + 0.13, y + 0.02, z + 0.05), mat, collection=collection)
+    elif kind == "bear":  # round ears + snout
+        sphere(f"{prefix}_body", 0.12, (x, y, z), mat, scale=(1, 0.95, 1.0), collection=collection)
+        sphere(f"{prefix}_head", 0.10, (x, y - 0.02, z + 0.16), mat, collection=collection)
+        for e in (-1, 1):
+            sphere(f"{prefix}_ear{e}", 0.04, (x + e * 0.07, y - 0.02, z + 0.25), mat, collection=collection)
+        sphere(f"{prefix}_snout", 0.045, (x, y - 0.11, z + 0.14), accent, collection=collection)
+    elif kind == "star":  # 5-point flat star
+        cyl(f"{prefix}_star", 0.13, 0.05, (x, y, z + 0.12), mat, rot=(90, 0, 0), verts=5, collection=collection)
+        sphere(f"{prefix}_dot", 0.02, (x, y - 0.07, z + 0.12), accent, collection=collection)
+    elif kind == "heart":  # two lobes + cone point
+        for e in (-1, 1):
+            sphere(f"{prefix}_lobe{e}", 0.07, (x + e * 0.055, y, z + 0.16), mat, collection=collection)
+        cyl(f"{prefix}_point", 0.10, 0.14, (x, y, z + 0.06), mat, rot=(180, 0, 0), r2=0.01, verts=16, collection=collection)
+    elif kind == "chibi":  # big head, tiny arms
+        sphere(f"{prefix}_body", 0.09, (x, y, z), mat, scale=(1, 0.9, 1.0), collection=collection)
+        sphere(f"{prefix}_head", 0.115, (x, y - 0.02, z + 0.18), mat, collection=collection)
+        for e in (-1, 1):
+            sphere(f"{prefix}_arm{e}", 0.03, (x + e * 0.10, y, z + 0.05), mat, collection=collection)
+        sphere(f"{prefix}_hair", 0.12, (x, y - 0.01, z + 0.21), accent, scale=(1, 1, 0.55), collection=collection)
+    elif kind == "moon":  # round moon + tiny star
+        sphere(f"{prefix}_moon", 0.12, (x, y, z + 0.10), mat, scale=(1, 1, 1.05), collection=collection)
+        cyl(f"{prefix}_star", 0.045, 0.02, (x + 0.10, y - 0.05, z + 0.16), accent, rot=(90, 0, 0), verts=5, collection=collection)
+    elif kind == "mushroom":  # stem + cap + dots
+        cyl(f"{prefix}_stem", 0.06, 0.12, (x, y, z + 0.02), accent, verts=12, collection=collection)
+        sphere(f"{prefix}_cap", 0.12, (x, y, z + 0.13), mat, scale=(1, 1, 0.62), collection=collection)
+        for dx, dz in ((-0.05, 0.18), (0.05, 0.19), (0.0, 0.16)):
+            sphere(f"{prefix}_dot{int((dx+0.05)*100)}", 0.018, (x + dx, y - 0.09, z + dz), accent, collection=collection)
+    elif kind == "frog":  # wide head + eye bumps
+        sphere(f"{prefix}_body", 0.11, (x, y, z), mat, scale=(1.15, 0.9, 0.95), collection=collection)
+        for e in (-1, 1):
+            sphere(f"{prefix}_eye{e}", 0.045, (x + e * 0.06, y - 0.02, z + 0.20), mat, collection=collection)
+            sphere(f"{prefix}_pupil{e}", 0.02, (x + e * 0.06, y - 0.06, z + 0.22), accent, collection=collection)
+    elif kind == "chick":  # round body + beak + wings
+        sphere(f"{prefix}_body", 0.115, (x, y, z + 0.05), mat, scale=(1, 0.95, 1.05), collection=collection)
+        cyl(f"{prefix}_beak", 0.025, 0.05, (x, y - 0.12, z + 0.10), accent, rot=(90, 0, 0), r2=0.005, verts=8, collection=collection)
+        for e in (-1, 1):
+            sphere(f"{prefix}_wing{e}", 0.035, (x + e * 0.11, y, z + 0.05), mat, scale=(0.5, 1, 1.2), collection=collection)
+    elif kind == "octopus":  # round head + tentacles
+        sphere(f"{prefix}_head", 0.12, (x, y, z + 0.10), mat, scale=(1, 1, 0.95), collection=collection)
+        for i, dx in enumerate((-0.09, -0.03, 0.03, 0.09)):
+            sphere(f"{prefix}_tent{i}", 0.032, (x + dx, y, z - 0.02 - (0.015 if i % 2 else 0)), mat, scale=(0.8, 0.8, 1.6), collection=collection)
+    else:  # "strawberry": red body + leaf top
+        sphere(f"{prefix}_body", 0.11, (x, y, z + 0.05), mat, scale=(1, 1, 1.25), collection=collection)
+        for dx in (-0.04, 0.0, 0.04):
+            sphere(f"{prefix}_leaf{int((dx+0.04)*100)}", 0.03, (x + dx, y, z + 0.19), accent, scale=(1, 0.7, 0.4), collection=collection)
+
 # ======================================================================= TAMMY'S ROOM
 def tammy_room(tod):
     """INT. TAMMY'S ROOM (script Sc.1 / Sc.10; e-konte 000D, 000E, 001R, 212, 307).
@@ -176,15 +239,24 @@ def tammy_room(tod):
     # floor rug (round, lilac)
     cyl("RUG", 1.1, 0.02, (2.4, 2.0, 0.01), lilac, verts=40)
     cyl("RUG_IN", 0.8, 0.025, (2.4, 2.0, 0.012), toon("rug_in", (1.0,0.88,0.94)), verts=40)
-    # ---- poster wall, floor to ceiling (STAND-IN generic posters - no licensed art)
+    # ---- poster wall, floor to ceiling (V2, owner order 2026-11-14: ONE OF EACH, no duplicates)
+    # APPROVED MIX (v003, owner order 2026-11-14 ~15:22 CT): 52 files poster_m00..m51 —
+    # m00..m33 = ALL 34 AI posters (posters/ai-pack-v1, main) + m34..m51 = 18 APPROVED V4 motifs
+    # (tools/poster-figure-v4, poster_v4_12..29; the 12 denied character posters are EXCLUDED).
+    # 36 slots draw from the 52-file pool, fixed shuffle (own Random so the wall geometry does not move).
+    # Manifest: _room-poster-mix-20261114/work/MIX-MANIFEST.md (source + wall flag + slot per file).
     rnd = random.Random(7); k = 0
+    _pfiles = [f"poster_m{i:02d}.png" for i in range(52)]
+    random.Random(7).shuffle(_pfiles)
     for row, z in enumerate((0.5, 1.12, 1.7, 2.22)):
         x = 0.25
         while x < W - 0.5:
             w = rnd.uniform(0.32, 0.5); h = w*1.4
             if 3.2 < x < 4.9 and z < 1.0:  # desk zone stays clear below
                 x += w + 0.05; continue
-            lit_plane(f"POSTER_{k}", f"poster_{k%12}.png", (w, h), (x+w/2, D-0.005, z+rnd.uniform(-0.05,0.05)), (90, rnd.uniform(-3,3), 0))
+            if k >= len(_pfiles):
+                raise RuntimeError(f"poster wall overflow: slot {k} has no unique poster file (V2 rule: never repeat)")
+            lit_plane(f"POSTER_{k}", _pfiles[k], (w, h), (x+w/2, D-0.005, z+rnd.uniform(-0.05,0.05)), (90, rnd.uniform(-3,3), 0))
             x += w + rnd.uniform(0.02, 0.10); k += 1
     # ---- window on left wall with curtains
     sky = A.TOD[tod]["sky_hor"]
@@ -208,14 +280,16 @@ def tammy_room(tod):
     for i, z in enumerate((1.0, 1.45, 1.9)):
         box(f"PSHELF_{i}", (1.3, 0.28, 0.04), (0.8, D-0.16, z), shelf, bevel=0.01)
     pal = [(1.0,1.0,1.0),(1.0,0.75,0.85),(0.25,0.22,0.3),(0.85,0.75,1.0),(1.0,0.92,0.7)]
+    _kinds = ["bunny", "cat", "bear", "star", "heart", "chibi", "moon", "mushroom", "frog", "chick", "octopus", "strawberry"]
+    _accents = {"bunny": hot, "cat": hot, "bear": white, "star": hot, "heart": hot, "chibi": toon("wig_blue", (0.12,0.25,0.95)),
+                "moon": toon("star_y", (1.0,0.9,0.4)), "mushroom": white, "frog": toon("ink", (0.12,0.12,0.15)),
+                "chick": toon("beak", (1.0,0.6,0.2)), "octopus": hot, "strawberry": toon("leaf", (0.35,0.75,0.35))}
+    _cols = {"bunny": pal[1], "cat": pal[2], "bear": (0.75,0.55,0.4), "star": (1.0,0.9,0.4), "heart": (1.0,0.45,0.6),
+             "chibi": pal[0], "moon": (1.0,0.95,0.75), "mushroom": (0.95,0.25,0.3), "frog": (0.5,0.85,0.45),
+             "chick": (1.0,0.9,0.4), "octopus": pal[3], "strawberry": (0.9,0.2,0.3)}
     for i in range(12):
         z = (1.0, 1.45, 1.9)[i//4] + 0.15; x = 0.3 + (i%4)*0.32
-        c = pal[(i*3) % len(pal)]; m = toon(f"plush{i%5}", c)
-        sphere(f"PLUSH_{i}_body", 0.12, (x, D-0.18, z), m, scale=(1,0.9,1.05))
-        sphere(f"PLUSH_{i}_head", 0.10, (x, D-0.2, z+0.17), m)
-        for e in (-1, 1):  # bunny/cat ears
-            sphere(f"PLUSH_{i}_ear{e}", 0.035, (x+e*0.05, D-0.2, z+0.29 + (0.04 if i%2 else 0)), m, scale=(1,0.6,1.8 if i%2 else 1.0))
-        sphere(f"PLUSH_{i}_bow", 0.03, (x+0.06, D-0.26, z+0.25), hot)
+        plush_varied(f"PLUSH_{i}", _kinds[i], x, D-0.18, z, toon(f"plush_{_kinds[i]}", _cols[_kinds[i]]), _accents[_kinds[i]])
     # ---- desk + tablet + flip phone + pink diary + pens (back-right)
     desk = toon("desk", (1.0,0.95,0.97))
     box("DESK_TOP", (1.5, 0.65, 0.05), (4.15, D-0.38, 0.76), desk, bevel=0.01)
@@ -260,10 +334,24 @@ def tammy_room(tod):
     catenary("STRING_LIGHTS_B", (0.1, D-0.06, 2.45), (W-0.1, D-0.06, 2.45), 0.25, 40, toon("wire_w", (0.95,0.9,0.92)), bulbs=(bulb, 2, 0.022))
     catenary("STRING_LIGHTS_L", (0.06, 0.4, 2.5), (0.06, D-0.1, 2.5), 0.2, 30, toon("wire_w", (0.95,0.9,0.92)), bulbs=(bulb, 2, 0.022))
     fl = [toon("flower_w",(1,1,1)), toon("flower_p",(1,0.6,0.78)), toon("berry",(0.95,0.2,0.3)), toon("leafg",(0.5,0.8,0.5))]
+    _star_y = toon("gar_star", (1.0,0.9,0.4))
     for i in range(34):
         t = i/33; x = 0.2 + t*(W-0.4); z = 2.25 - 0.18*4*t*(1-t)
-        sphere(f"GARLAND_{i}", 0.04 if i%3 else 0.05, (x, D-0.1, z), fl[i%4], scale=(1,0.6,1))
-    # ---- plush mobiles hanging from ceiling (two)
+        _k = i % 6
+        if _k == 0:   # white flower, flattened
+            sphere(f"GARLAND_{i}", 0.05, (x, D-0.1, z), fl[0], scale=(1, 0.6, 0.7))
+        elif _k == 1:  # red berry
+            sphere(f"GARLAND_{i}", 0.035, (x, D-0.1, z), fl[2], scale=(1, 0.7, 1))
+        elif _k == 2:  # green leaf, flat
+            sphere(f"GARLAND_{i}", 0.045, (x, D-0.1, z), fl[3], scale=(1, 0.35, 1.5))
+        elif _k == 3:  # pink flower
+            sphere(f"GARLAND_{i}", 0.045, (x, D-0.1, z), fl[1], scale=(1, 0.6, 0.7))
+        elif _k == 4:  # strawberry: red body + green top
+            sphere(f"GARLAND_{i}", 0.04, (x, D-0.1, z), fl[2], scale=(1, 0.7, 1.2))
+            sphere(f"GARLAND_{i}_top", 0.018, (x, D-0.13, z + 0.045), fl[3])
+        else:  # tiny yellow star
+            cyl(f"GARLAND_{i}", 0.04, 0.02, (x, D-0.1, z), _star_y, rot=(90, 0, 0), verts=5)
+    # ---- plush mobiles hanging from ceiling (two) — V2: each hanger a different mini shape
     for j, (mx, my) in enumerate(((1.6, 1.4), (3.2, 2.6))):
         torus(f"MOBILE_RING_{j}", 0.25, 0.008, (mx, my, 2.2), white)
         cyl(f"MOBILE_STR_{j}", 0.004, 0.5, (mx, my, 2.45), white, verts=4)
@@ -271,23 +359,47 @@ def tammy_room(tod):
             a = q*math.pi/2 + j
             px, py = mx + math.cos(a)*0.25, my + math.sin(a)*0.25
             cyl(f"MOBILE_S{j}{q}", 0.003, 0.18, (px, py, 2.11), white, verts=4)
-            sphere(f"MOBILE_P{j}{q}", 0.05, (px, py, 1.98), toon(f"plush{q%5}", pal[q%5]))
-            sphere(f"MOBILE_E{j}{q}", 0.018, (px+0.03, py, 2.04), toon(f"plush{q%5}", pal[q%5]))
+            _mm = toon(f"plush{q%5}", pal[q%5])
+            if q == 0:   # mini star
+                cyl(f"MOBILE_P{j}{q}", 0.05, 0.02, (px, py, 1.98), toon("mob_star", (1.0,0.9,0.4)), rot=(90, 0, 0), verts=5)
+            elif q == 1:  # mini moon
+                sphere(f"MOBILE_P{j}{q}", 0.05, (px, py, 1.98), toon("mob_moon", (1.0,0.95,0.75)))
+            elif q == 2:  # mini heart: two lobes
+                sphere(f"MOBILE_P{j}{q}_a", 0.03, (px - 0.025, py, 2.0), _mm)
+                sphere(f"MOBILE_P{j}{q}_b", 0.03, (px + 0.025, py, 2.0), _mm)
+                sphere(f"MOBILE_P{j}{q}_c", 0.035, (px, py, 1.95), _mm)
+            else:  # mini bunny: body + long ears
+                sphere(f"MOBILE_P{j}{q}", 0.05, (px, py, 1.96), _mm)
+                for e in (-1, 1):
+                    sphere(f"MOBILE_E{j}{q}{e}", 0.016, (px + e*0.025, py, 2.05), _mm, scale=(1, 0.6, 1.8))
     # ---- BOOK (foreground overlay, multiplane near layer, sits between CAM_001R and Tammy's mark at y~2.4):
     #      hanging flower garland across the top of frame + ribbon + near plush shelf frame-left (e-konte 2.1 BG-2)
     for i in range(22):
         t = i/21; x = 1.45 + t*2.3; z = 1.68 - 0.16*4*t*(1-t)
-        sphere(f"BOOK_GARLAND_{i}", 0.035, (x, 1.45, z), fl[i%4], scale=(1,0.7,1), collection="BOOK")
+        _k = i % 6
+        if _k == 0:
+            sphere(f"BOOK_GARLAND_{i}", 0.04, (x, 1.45, z), fl[0], scale=(1, 0.7, 0.7), collection="BOOK")
+        elif _k == 1:
+            sphere(f"BOOK_GARLAND_{i}", 0.028, (x, 1.45, z), fl[2], scale=(1, 0.7, 1), collection="BOOK")
+        elif _k == 2:
+            sphere(f"BOOK_GARLAND_{i}", 0.035, (x, 1.45, z), fl[3], scale=(1, 0.35, 1.5), collection="BOOK")
+        elif _k == 3:
+            sphere(f"BOOK_GARLAND_{i}", 0.035, (x, 1.45, z), fl[1], scale=(1, 0.7, 0.7), collection="BOOK")
+        elif _k == 4:
+            sphere(f"BOOK_GARLAND_{i}", 0.032, (x, 1.45, z), fl[2], scale=(1, 0.7, 1.2), collection="BOOK")
+            sphere(f"BOOK_GARLAND_{i}_top", 0.014, (x, 1.43, z + 0.035), fl[3], collection="BOOK")
+        else:
+            cyl(f"BOOK_GARLAND_{i}", 0.032, 0.016, (x, 1.45, z), _star_y, rot=(90, 0, 0), verts=5, collection="BOOK")
     catenary("BOOK_GARLAND_STR", (1.45, 1.45, 1.70), (3.75, 1.45, 1.70), 0.16, 20, toon("leafg",(0.5,0.8,0.5)), r=0.006, collection="BOOK")
     catenary("BOOK_RIBBON", (1.7, 1.4, 1.75), (1.95, 1.4, 1.2), 0.04, 10, toon("ribbon", (1.0,0.5,0.72)), r=0.012, collection="BOOK")
     box("BOOK_NEAR_SHELF", (0.6, 0.25, 0.03), (1.75, 1.35, 0.86), shelf, collection="BOOK", bevel=0.005)
-    for i in range(2):
-        c = pal[i]; m = toon(f"plush{i}", c)
-        x = 1.6 + i*0.2
-        sphere(f"BOOK_PLUSH_{i}_b", 0.07, (x, 1.35, 0.95), m, collection="BOOK")
-        sphere(f"BOOK_PLUSH_{i}_h", 0.06, (x, 1.35, 1.06), m, collection="BOOK")
-        for e in (-1, 1):
-            sphere(f"BOOK_PLUSH_{i}_e{e}", 0.02, (x+e*0.03, 1.35, 1.13), m, scale=(1,0.6,1.7), collection="BOOK")
+    # BOOK plushies, V2: two DIFFERENT minis (cat + star), not the same toy twice
+    _bm = toon("plush0", pal[0]); _bm2 = toon("plush3", pal[3])
+    sphere("BOOK_PLUSH_0_b", 0.07, (1.6, 1.35, 0.95), _bm, collection="BOOK")
+    sphere("BOOK_PLUSH_0_h", 0.06, (1.6, 1.35, 1.06), _bm, collection="BOOK")
+    for e in (-1, 1):
+        cyl(f"BOOK_PLUSH_0_e{e}", 0.02, 0.05, (1.6 + e*0.035, 1.35, 1.13), _bm, r2=0.004, verts=8, collection="BOOK")
+    cyl("BOOK_PLUSH_1_star", 0.075, 0.025, (1.8, 1.35, 1.0), _bm2, rot=(90, 0, 0), verts=5, collection="BOOK")
     # ---- lighting
     if night:
         A.point("DESK_GLOW", (4.0, D-0.6, 1.1), 60, (0.75,0.8,1.0), 0.3)

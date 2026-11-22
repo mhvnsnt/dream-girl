@@ -30,6 +30,32 @@ duplicate image datablock `DG_TERICO_FRONT_VINYL.png.001` (same file).
 - `tq/` — 5: HEADCOMP, FADE, BEARD, EYES_OPEN, MOUTH_NEUTRAL (head only).
 - Reassembly: alpha overlap 0.9965, mean RGB diff 0.87.
 
+## Clean-cut re-cut — 28 originals UNUSED (2026-11-14)
+
+Owner order 2026-11-14: all puppet pieces were square-cropped; every piece must be
+clean cut around the outlines. 28 originals are UNUSED (reason: "square crop,
+superseded by clean cut") and replaced by new `_cc` pieces staged beside them in
+`pieces/` — same canvas size + same manifest offset, so placement is unchanged.
+Originals NOT deleted. NO `.blend` rebuild — the rebuild lane / owner gate swaps
+the `_cc` pieces in. Gate: **28/28 PASS own-eyes on magenta** (21 clean + 7
+borderline-pass, notes below); sheets in `_pieces-recut-clean-20261114/terico/`:
+`cc_magenta_all_r3.png`, `cc_magenta_features_r3.png`, `cc_magenta_mouths_r4.png`.
+Straight edges that remain are joint cuts (neck/elbow/knee/waist/wrist/ankle) or
+the disclosed arm/torso column partition — not square crops. The 12 pieces not
+listed here (EYES ×5, VINYL, FULLFIGURE, outfit cards ×5) stay in use unchanged.
+
+- `front/` (21): ARM_FORE_L/R, ARM_UPPER_L/R, BEARD, BODYCOMP, FADE, FOOT_L/R,
+  HAND_L/R, HEADCOMP, MOUTH_CLOSED/GRIN/LAUGH/REST/SMILE, SHIN_L/R, THIGH_L/R.
+- `back/` (3): BODYCOMP, HEADCOMP, LEGS.
+- `tq/` (4): BEARD, FADE, HEADCOMP, MOUTH_NEUTRAL.
+- Borderline-pass notes: FRONT_BEARD (cheek hatch sparse; chin solid; gaps are
+  skin-through hatching per source), TQ_BEARD (4 hatch fragments; gaps
+  skin-through), HAND_R (thin 161×23 slice; straight long edges are the manifest
+  slice boundaries), MOUTH_GRIN (beard strip at left edge from source cell),
+  MOUTH_LAUGH (beard strip at right edge), MOUTH_REST (tight-crop rectangle —
+  lips fill the frame; no skin tile), TQ_MOUTH_NEUTRAL (sparse; small top-left
+  fragment). See `pieces_manifest.json` → `recut` section for the per-piece list.
+
 ## Proof set — 18 frames, 800px (`proofs/renders/`)
 
 Turntable 0 (TQ head), 1 (front), 2 (40°), 3 (side — BLANK, see residuals), 4 (back);

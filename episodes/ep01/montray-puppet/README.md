@@ -43,3 +43,50 @@ verdict — used as-is. No owner approval claimed for anything here.
    resumed via SKIP each time; all 18 + joint test landed.
 
 ## No owner approval claimed. Owner verdicts the puppet himself.
+
+## Clean-cut re-cut — 2026-11-15 (owner order 2026-11-14 ~16:13 CT)
+All puppet pieces were square-cropped, none cut cleanly. Per the owner order,
+every piece is now clean cut around the outlines. **62 originals are UNUSED**
+(reason: "square crop, superseded by clean cut") and **62 `_cc` re-cuts are
+staged beside them in `pieces/`** (same name + `_cc`, same canvas size + pivot
+as the original, rig-compatible). No files deleted. The 62 are marked
+`status: "UNUSED"` in `manifest.json` (61 manifest pieces) + the top-level
+`clean_cut_recut` section (all 62, incl. the non-manifest `FRONT_BROW_L`
+placeholder). **22 pieces stay in use** (9 feature passes + 4 body passes +
+9 FIGURE/FACE/EXPR reference crops, not rig pieces, not re-cut).
+
+UNUSED (62) — FRONT body: BODYCOMP, ARM_F_L/R, ARM_U_L/R, LEG_SHIN_L/R,
+LEG_THIGH_L/R, CHAINS; FRONT head: HEADCOMP, HAIR_BACK, NECK_COVER;
+FRONT features: EYES_HAPPY_L/R, MOUTH_02_BMP, MOUTH_04_NSTD, MOUTH_06_O1,
+MOUTH_07_O2, MOUTH_08_UWQ, MOUTH_09_L, MOUTH_10_SMILE, MOUTH_11_BIGGRIN,
+MOUTH_12_LAUGHING, MOUTH_13_FOCUSED, BROW_L; BACK: BODYCOMP, ARM_F_L/R,
+ARM_U_L/R, LEG_SHIN_L/R, LEG_THIGH_L/R, HAIR_BACK, HEADCOMP; TQ body:
+BODYCOMP, ARM_F_L/R, ARM_U_L/R, LEG_SHIN_L/R, LEG_THIGH_L/R, HEADCOMP,
+HEAD_UNDER, PROP_BOARD_HAND, PROP_BOARD_FEET; gear: DETAIL_CAP, DETAIL_SHOE;
+TQ features: EYES_HAPPY_L/R, EYES_OPEN_L/R, MOUTH_01_REST, MOUTH_07_O2,
+MOUTH_09_L, MOUTH_10_SMILE, MOUTH_11_BIGGRIN, MOUTH_12_LAUGHING.
+
+Gate: all 62 `_cc` passed own-eyes on magenta (contact sheets + reassembly
+vs the figure + ARM_F_L 20-degree rotation test per view: no torso chunk
+moves with the arm). FRONT reassembly 0.8041, BACK 0.9791, TQ 0.7976
+(TQ missing is mostly foreign: the FRONT figure's legs/shoes at the top,
+the sketch paper, the ground shadow — correctly excluded — plus the known
+white vertical bar, a source-figure flaw). Full method, per-piece verdicts,
+and residuals: `~/workspace/_pieces-recut-clean-20261114/montray/CHECKPOINT.md`.
+
+**FRONT_HAIR_BACK corrected bbox/pivot:** the original bbox [112,131,176,162]
+points at the nose/mustache (mis-cut). The `_cc` uses corrected bbox
+[0,162,289,319], pivot (145,170) — dread masses flanking the neck below the
+jaw. Recorded in `manifest.json` (`clean_cut_bbox_px` / `clean_cut_pivot_px`
+on `DG_MONTRAY_FRONT_HAIR_BACK`) and in the lane checkpoint.
+
+**TQ_HEAD_UNDER:** the hole follows the head's outline (HEADCOMP_cc mask),
+not a rectangular punch-out — dread tips above/beside the head + the
+shoulders/torso below it.
+
+Pre-existing manifest gaps (not fixable under the same-bbox rule, flagged
+for the rebuild lane): shoe/leg outer edges outside the SHIN bboxes (FRONT
++ BACK); the TQ board's right end outside PROP_BOARD_HAND's bbox; a 13px
+strip (x255-268, y485-538) where the TQ lower board sits in no piece's bbox.
+No BROW_R piece exists (pre-existing gap); HEADCOMP retains its brows, so
+BROW_L_cc double-draws harmlessly.

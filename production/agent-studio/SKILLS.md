@@ -94,3 +94,7 @@ Each entry names the doc or code that IS the skill — read it before use.
   tiers / SageMaker — when one is down, the next starts in the same run
   (Bible: ROUTE-SWITCHING LAW). Kaggle auth = OAuth/access-token ONLY;
   never mint a legacy key (single-active — minting kills the live one).
+
+## dream-girl-scene-builder
+- The scene-building skill for this repo: `skills/dream-girl-scene-builder/SKILL.md` (+ filled world bible `skills/dream-girl-scene-builder/project-bible.md`, index `skills/README.md`, named in root `AGENTS.md`).
+- Use it whenever a scene, cut, or episode is being made — "make a scene where…", "next scene:", "build the prompt for this scene", "new episode", "new cut". One plain sentence in, one production-ready prompt out (shots, camera, actions, timestamps, dialogue, repo-path references). Likeness lock binding; law behind it in `docs/BIBLE.md` + `docs/CAST.md`.
