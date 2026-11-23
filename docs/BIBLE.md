@@ -684,3 +684,51 @@ tournament arcs). The world is a diary world — never cyberpunk, never future.
   intensities per key, set by owner-approved lighting tests.
 - **EP01 colour scripts + lighting plots** (per-part): episode work, written when the
   episodes are scripted — the formats live in `docs/bible/`.
+
+## Owner orders — 2026-11-16 (movement gate, 3D no-restart, intro language)
+
+Recorded from the owner's own words on 2026-11-16 (via MEMORY.md). These are
+standing orders for the Dream Girl show; lanes working CUT 000A / the Tammy
+rig / the intro build under them.
+
+### Movement gate + couple-at-a-time delivery (CUT 000A)
+
+- Show the inbetweens individually, A COUPLE AT A TIME (2–3 per delivery),
+  so the owner can confirm each one is ACTUAL MOVEMENT per drawing — real
+  frame-to-frame movement, a different pose/position each time.
+- NOT the same drawing held for 4–5 seconds, NOT a slideshow.
+- Konte timing is on twos (12 drawings/sec, a new drawing every 2 frames).
+- GATE: the lane generates the FIRST COUPLE for CUT 000A, reports them, and
+  STOPS for owner confirmation before proceeding; then continue in couples,
+  each reported as gated.
+- Accuracy + likeness gate still stands; the owner is the judge of movement.
+
+### 3D no-restart rule (Tammy rig)
+
+- Do NOT start the 3D work over from the start. Start from the CONFIRMED
+  Tammy rig v3 base — the confirmed hair, the confirmed model state, where
+  the lane had gotten to (K01–K16 steps applied and gated,
+  `tammy_rig_v3.blend`).
+- Layer the video details + other research ON TOP of what is already built
+  to make it better, while working. Improve the confirmed base; do not
+  replace it; do not rebuild from zero.
+- The tutorial method (render after every step, own-eyes gate,
+  `designs/tutorial-steps/`) still stands.
+
+### Intro likeness + visual language + anime-OP research
+
+- LIKENESS: every character likeness tied to APPROVED portraits + APPROVED
+  images + good clip art + good sheets — clean clips and new generated
+  images BASED FROM actual good clip art/sheets. Nothing off-model, nothing
+  from unapproved source.
+- INTRO LANGUAGE: B&W manga + pastel pink are anchors. There WILL be
+  non-canon color-changing scenes in the middle (flourish), but ALWAYS comes
+  back to pastel pink + B&W manga, ends with storyboard's intro end
+  (CUT 000F, P-012, DREAM GIRL title card).
+- RESEARCH: study how real anime do intros (OPs) to learn grammar.
+- SELECTIVE-COLOR SCENES: spot-color scenes throughout — all-pink or
+  all-B&W backgrounds with CHARACTER in full canon colorway, or CHARACTER
+  all B&W against full canon-color or pink backgrounds. Apply to cast
+  scenes (CUT 000B) and Tammy zoom-in (P-002) when built.
+- NO UNAPPROVED MATERIAL (2026-11-13): do not build with unapproved,
+  disapproved, or rejected material unless he explicitly says so.
