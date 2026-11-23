@@ -1,7 +1,7 @@
 # HANDOFF — Dream Girl
 
-**Last updated: 2026-11-22 (America/New_York).**
-**Repo:** `mhvnsnt/dream-girl` (PRIVATE), default branch `main`.
+**Last updated: 2026-11-23 (America/New_York).**
+**Repo:** `mhvnsnt/dream-girl` (PRIVATE), default branch `main`, main tip 369123b (#93, 2026-11-22).
 **Purpose of this file:** any agent that picks up work here reads this FIRST, then the linked docs. It states what we've done, where we're at, and what we're working toward — so the owner can say "go to this repo, pick up the work" and you just know. Update this file in the same PR whenever the state changes (add, don't delete).
 
 ## 1. What this repo is
@@ -15,11 +15,13 @@ Cast: Tammy Fudo aka Worm Ugly leads (31, Wesley Chapel FL, from Côte d'Ivoire;
 ## 2. Where we're at
 
 ### DONE
+- **This HANDOFF.md landed (2026-11-22, PR #93 merged, 369123b — main tip).** The repo pickup doc is on main.
 - **Tammy sheet of record — V4 (owner, 2026-11-10).** Locked composition: v1 eyes, v2 nose and lips, v3 body (v3 body is her OFFICIAL body). All V1, V2, V3 outfits saved in her wardrobe file. The settei face is her anime likeness, perfect — a main likeness language for production.
 - **Janae likeness of record — profile d45 (owner, 2026-11-11).** Looks most like her of all her art and sheets; the forefront anchor. V6 face and other approved pieces stay as likeness languages under it.
 - **Valerie bare-body sheet — V4 done.** All three portraits approved (cat-paws, close-up, front). Fangs: yaeba canines showing even mouth closed. Nose broad, rounded tip, PROMINENT — never minimized. Teeth defined white + yaeba fangs; lips FULL/PLUMP, never thin; ass from back VERY LARGE/ROUND per her real back frame. Cat ears are NOT default — variant on one outfit only.
 - **AnimLab wire-up (2026-11-22, PR #92, merged, e287cc7).** `tools/animlab/` + pipeline docs. AnimLab v0.2.27 binary landed on Release `production-stack-free-20261120`. Smoke test is PARTIAL, not a pass (see Blocked).
 - **CUT 001R frames staged (2026-11-22).** All 96 character frames + 96 effects frames staged; first 24 frames on the branch (commit 0f6b3706), all 24 verified, the chest line still in there. Run 36 relaunched after the earlier frames were lost to a /tmp wipe (see Rules).
+- **CUT 001R v3 staged on the branch (2026-11-23, branch-only — NOT merged).** Branch `tools/production-line-v4`, tip 7bd5ac7 (2026-11-23T11:37:39Z): "6B final gates v3: claims + manifest + timing + gate record + 4 gate frames + mp4". The v3 staging lives ONLY on that branch — nothing from it is on main. Do not present it as landed, and do not merge it on a lane's say-so.
 - **Dion body + outfit sheet approved.** On-show name Ozzie Blackheart; his real height 5'6" by his own word — tall language about him is perception only.
 
 ### IN PROGRESS
