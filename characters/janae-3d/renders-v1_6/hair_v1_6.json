@@ -1,0 +1,64 @@
+{
+ "src": "janae_v1_5.blend",
+ "steps": {
+  "cap": {
+   "faces": 6251,
+   "verts": 3258,
+   "offset_m": 0.005,
+   "solidify_m": 0.003
+  },
+  "strands": {
+   "count": 22,
+   "names": [
+    "JanaeHairBack0",
+    "JanaeHairBack1",
+    "JanaeHairBack2",
+    "JanaeHairBack3",
+    "JanaeHairBack4",
+    "JanaeHairBack5",
+    "JanaeHairBack6",
+    "JanaeHairBack7",
+    "JanaeHairFrontL0",
+    "JanaeHairFrontL1",
+    "JanaeHairFrontL2",
+    "JanaeHairFrontR0",
+    "JanaeHairFrontR1",
+    "JanaeHairFrontR2",
+    "JanaeHairWispL0",
+    "JanaeHairWispL1",
+    "JanaeHairWispR0",
+    "JanaeHairWispR1",
+    "JanaeHairSheen0",
+    "JanaeHairSheen1",
+    "JanaeHairSheen2",
+    "JanaeHairSheen3"
+   ]
+  }
+ },
+ "hair_objects": [
+  "JanaeHairBack0",
+  "JanaeHairBack1",
+  "JanaeHairBack2",
+  "JanaeHairBack3",
+  "JanaeHairBack4",
+  "JanaeHairBack5",
+  "JanaeHairBack6",
+  "JanaeHairBack7",
+  "JanaeHairCap",
+  "JanaeHairFrontL0",
+  "JanaeHairFrontL1",
+  "JanaeHairFrontL2",
+  "JanaeHairFrontR0",
+  "JanaeHairFrontR1",
+  "JanaeHairFrontR2",
+  "JanaeHairSheen0",
+  "JanaeHairSheen1",
+  "JanaeHairSheen2",
+  "JanaeHairSheen3",
+  "JanaeHairWispL0",
+  "JanaeHairWispL1",
+  "JanaeHairWispR0",
+  "JanaeHairWispR1"
+ ],
+ "blend_bytes": 2129718
+}
