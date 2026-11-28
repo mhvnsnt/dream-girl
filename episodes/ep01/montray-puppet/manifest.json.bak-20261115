@@ -1,0 +1,1912 @@
+{
+ "lane": "montray-puppet",
+ "character": "Montray Brooks (Dream Girl, ep01)",
+ "owner_order": "2026-11-11 13:50 CT",
+ "completed": "2026-11-11 ~23:20 UTC (continuation #2)",
+ "pieces": {
+  "DG_MONTRAY_BACK_ARM_F_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_ARM_F_L.png",
+   "bytes": 23225,
+   "sha256_16": "000802a333177836",
+   "view": "BK",
+   "bone": "arm_fore.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    31,
+    336,
+    100,
+    547
+   ],
+   "pivot_px": [
+    55,
+    350
+   ],
+   "source": "body sheet BACK figure",
+   "note": "forearm + hand (FRONT part)"
+  },
+  "DG_MONTRAY_BACK_ARM_F_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_ARM_F_R.png",
+   "bytes": 20791,
+   "sha256_16": "d046a126598cd072",
+   "view": "BK",
+   "bone": "arm_fore.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    260,
+    337,
+    326,
+    547
+   ],
+   "pivot_px": [
+    310,
+    350
+   ],
+   "source": "body sheet BACK figure",
+   "note": "forearm + hand (FRONT part)"
+  },
+  "DG_MONTRAY_BACK_ARM_U_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_ARM_U_L.png",
+   "bytes": 35103,
+   "sha256_16": "8777d2484e952c71",
+   "view": "BK",
+   "bone": "arm_upper.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    27,
+    181,
+    114,
+    374
+   ],
+   "pivot_px": [
+    80,
+    195
+   ],
+   "source": "body sheet BACK figure",
+   "note": "upper arm (behind torso)"
+  },
+  "DG_MONTRAY_BACK_ARM_U_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_ARM_U_R.png",
+   "bytes": 32270,
+   "sha256_16": "594df7b8862cf261",
+   "view": "BK",
+   "bone": "arm_upper.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    246,
+    182,
+    329,
+    374
+   ],
+   "pivot_px": [
+    285,
+    195
+   ],
+   "source": "body sheet BACK figure",
+   "note": "upper arm (behind torso)"
+  },
+  "DG_MONTRAY_BACK_BODYCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_BODYCOMP.png",
+   "bytes": 150015,
+   "sha256_16": "d7c797cd37013ada",
+   "view": "BK",
+   "bone": "chest",
+   "kind": "body",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    43,
+    173,
+    326,
+    481
+   ],
+   "pivot_px": [
+    170,
+    300
+   ],
+   "source": "body sheet BACK figure",
+   "note": "white patched jumpsuit back + back pockets/patches"
+  },
+  "DG_MONTRAY_BACK_HAIR_BACK": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_HAIR_BACK.png",
+   "bytes": 70873,
+   "sha256_16": "a21aadad00ac7050",
+   "view": "BK",
+   "bone": "hair_back",
+   "kind": "hair",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    85,
+    45,
+    259,
+    274
+   ],
+   "pivot_px": [
+    170,
+    150
+   ],
+   "source": "body sheet BACK figure",
+   "note": "dread mass down the back"
+  },
+  "DG_MONTRAY_BACK_HEADCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_HEADCOMP.png",
+   "bytes": 82196,
+   "sha256_16": "fc0958e98a8232ca",
+   "view": "BK",
+   "bone": "head",
+   "kind": "head",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    41,
+    5,
+    313,
+    218
+   ],
+   "pivot_px": [
+    170,
+    188
+   ],
+   "source": "body sheet BACK figure",
+   "note": "cap back + dread mass + head back; no face features (built back)"
+  },
+  "DG_MONTRAY_BACK_LEG_SHIN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_LEG_SHIN_L.png",
+   "bytes": 26852,
+   "sha256_16": "e603c3a65ebf5cc8",
+   "view": "BK",
+   "bone": "leg_shin.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    49,
+    553,
+    178,
+    680
+   ],
+   "pivot_px": [
+    120,
+    575
+   ],
+   "source": "body sheet BACK figure",
+   "note": "shin + black skate shoe"
+  },
+  "DG_MONTRAY_BACK_LEG_SHIN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_LEG_SHIN_R.png",
+   "bytes": 26618,
+   "sha256_16": "2c8e2deaa505c324",
+   "view": "BK",
+   "bone": "leg_shin.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    182,
+    554,
+    322,
+    680
+   ],
+   "pivot_px": [
+    245,
+    575
+   ],
+   "source": "body sheet BACK figure",
+   "note": "shin + black skate shoe"
+  },
+  "DG_MONTRAY_BACK_LEG_THIGH_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_LEG_THIGH_L.png",
+   "bytes": 29648,
+   "sha256_16": "2cf191016e23a918",
+   "view": "BK",
+   "bone": "leg_thigh.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    56,
+    428,
+    175,
+    599
+   ],
+   "pivot_px": [
+    120,
+    445
+   ],
+   "source": "body sheet BACK figure",
+   "note": "thigh (jumpsuit leg)"
+  },
+  "DG_MONTRAY_BACK_LEG_THIGH_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_BACK_LEG_THIGH_R.png",
+   "bytes": 26931,
+   "sha256_16": "acbffdcac6bd12cb",
+   "view": "BK",
+   "bone": "leg_thigh.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    180,
+    428,
+    297,
+    599
+   ],
+   "pivot_px": [
+    245,
+    445
+   ],
+   "source": "body sheet BACK figure",
+   "note": "thigh (jumpsuit leg)"
+  },
+  "DG_MONTRAY_DETAIL_CAP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_DETAIL_CAP.png",
+   "bytes": 19959,
+   "sha256_16": "97e3a8e468b498e2",
+   "view": "FR",
+   "bone": "head",
+   "kind": "detail",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    0,
+    132,
+    83
+   ],
+   "pivot_px": [
+    66,
+    41
+   ],
+   "source": "body/face sheet gear row (UNVERDICTED body sheet for gear row)",
+   "note": "Champions cap detail (gear row) \u2014 swap option; puppet head wears the Quickie Mart cap"
+  },
+  "DG_MONTRAY_DETAIL_SHOE": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_DETAIL_SHOE.png",
+   "bytes": 27308,
+   "sha256_16": "272b4c23deaab0df",
+   "view": "FR",
+   "bone": "foot.R",
+   "kind": "detail",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    0,
+    158,
+    91
+   ],
+   "pivot_px": [
+    79,
+    45
+   ],
+   "source": "body/face sheet gear row (UNVERDICTED body sheet for gear row)",
+   "note": "black canvas skate shoe detail (gear row)"
+  },
+  "DG_MONTRAY_FRONT_ARM_F_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_ARM_F_L.png",
+   "bytes": 30769,
+   "sha256_16": "938ece5e7f90324a",
+   "view": "FR",
+   "bone": "arm_fore.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    216,
+    341,
+    289,
+    547
+   ],
+   "pivot_px": [
+    262,
+    350
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "forearm + hand (FRONT part, in front of torso)"
+  },
+  "DG_MONTRAY_FRONT_ARM_F_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_ARM_F_R.png",
+   "bytes": 30115,
+   "sha256_16": "057efc0ae4542633",
+   "view": "FR",
+   "bone": "arm_fore.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    337,
+    74,
+    547
+   ],
+   "pivot_px": [
+    28,
+    350
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "forearm + hand (FRONT part, in front of torso)"
+  },
+  "DG_MONTRAY_FRONT_ARM_U_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_ARM_U_L.png",
+   "bytes": 40406,
+   "sha256_16": "5d5c2a32d9764b11",
+   "view": "FR",
+   "bone": "arm_upper.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    200,
+    177,
+    289,
+    374
+   ],
+   "pivot_px": [
+    235,
+    195
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "upper arm (behind torso)"
+  },
+  "DG_MONTRAY_FRONT_ARM_U_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_ARM_U_R.png",
+   "bytes": 40190,
+   "sha256_16": "b127c2686a28c77d",
+   "view": "FR",
+   "bone": "arm_upper.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    176,
+    90,
+    374
+   ],
+   "pivot_px": [
+    55,
+    195
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "upper arm (behind torso)"
+  },
+  "DG_MONTRAY_FRONT_BODYCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_BODYCOMP.png",
+   "bytes": 148890,
+   "sha256_16": "c0476a59de41e980",
+   "view": "FR",
+   "bone": "chest",
+   "kind": "body",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    28,
+    170,
+    261,
+    481
+   ],
+   "pivot_px": [
+    145,
+    300
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "white patched jumpsuit torso + hips + star/skull patches"
+  },
+  "DG_MONTRAY_FRONT_CHAINS": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_CHAINS.png",
+   "bytes": 18267,
+   "sha256_16": "406dfc3caaeb9ced",
+   "view": "FR",
+   "bone": "chest",
+   "kind": "outfit",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    98,
+    193,
+    191,
+    291
+   ],
+   "pivot_px": [
+    145,
+    210
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "two layered gold chains; alpha = gold + dark outline only"
+  },
+  "DG_MONTRAY_FRONT_EYES_CLOSED_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_CLOSED_L.png",
+   "bytes": 1514,
+   "sha256_16": "9555b963f6fb3d3a",
+   "view": "FR",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 2,
+   "bbox_px": [
+    151,
+    98,
+    185,
+    119
+   ],
+   "pivot_px": [
+    168,
+    108
+   ],
+   "source": "DERIVED from FRONT NEUTRAL open eye (same drawing)",
+   "note": "blink/closed: lower lash arc only"
+  },
+  "DG_MONTRAY_FRONT_EYES_CLOSED_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_CLOSED_R.png",
+   "bytes": 1610,
+   "sha256_16": "cc8ce9479e843976",
+   "view": "FR",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 2,
+   "bbox_px": [
+    95,
+    98,
+    132,
+    120
+   ],
+   "pivot_px": [
+    113,
+    109
+   ],
+   "source": "DERIVED from FRONT NEUTRAL open eye (same drawing)",
+   "note": "blink/closed: lower lash arc only"
+  },
+  "DG_MONTRAY_FRONT_EYES_HALF_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HALF_L.png",
+   "bytes": 1484,
+   "sha256_16": "78701afd1a07ba7f",
+   "view": "FR",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 1,
+   "bbox_px": [
+    151,
+    98,
+    185,
+    119
+   ],
+   "pivot_px": [
+    168,
+    108
+   ],
+   "source": "DERIVED from FRONT NEUTRAL open eye (same drawing)",
+   "note": "half-lidded: lid lowered over top 45% of the eye's dark mass"
+  },
+  "DG_MONTRAY_FRONT_EYES_HALF_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HALF_R.png",
+   "bytes": 1616,
+   "sha256_16": "038b086a5d24c0d7",
+   "view": "FR",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 1,
+   "bbox_px": [
+    95,
+    98,
+    132,
+    120
+   ],
+   "pivot_px": [
+    113,
+    109
+   ],
+   "source": "DERIVED from FRONT NEUTRAL open eye (same drawing)",
+   "note": "half-lidded: lid lowered over top 45% of the eye's dark mass"
+  },
+  "DG_MONTRAY_FRONT_EYES_HAPPY_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HAPPY_L.png",
+   "bytes": 2588,
+   "sha256_16": "93b1e42ade2fb9a2",
+   "view": "FR",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 3,
+   "bbox_px": [
+    151,
+    98,
+    185,
+    119
+   ],
+   "pivot_px": [
+    168,
+    108
+   ],
+   "source": "face close-up BIG GRIN cell (ACCEPTED)",
+   "note": "happy closed-arc eyes ^^"
+  },
+  "DG_MONTRAY_FRONT_EYES_HAPPY_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_HAPPY_R.png",
+   "bytes": 2489,
+   "sha256_16": "1cae6cae49f9189c",
+   "view": "FR",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 3,
+   "bbox_px": [
+    95,
+    98,
+    132,
+    120
+   ],
+   "pivot_px": [
+    113,
+    109
+   ],
+   "source": "face close-up BIG GRIN cell (ACCEPTED)",
+   "note": "happy closed-arc eyes ^^"
+  },
+  "DG_MONTRAY_FRONT_EYES_OPEN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_OPEN_L.png",
+   "bytes": 2356,
+   "sha256_16": "2b2eb014c378a204",
+   "view": "FR",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 0,
+   "bbox_px": [
+    151,
+    98,
+    185,
+    119
+   ],
+   "pivot_px": [
+    168,
+    108
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "open eye"
+  },
+  "DG_MONTRAY_FRONT_EYES_OPEN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_EYES_OPEN_R.png",
+   "bytes": 2591,
+   "sha256_16": "00ebcdecc9966fc4",
+   "view": "FR",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 0,
+   "bbox_px": [
+    95,
+    98,
+    132,
+    120
+   ],
+   "pivot_px": [
+    113,
+    109
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "open eye"
+  },
+  "DG_MONTRAY_FRONT_HAIR_BACK": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_BACK.png",
+   "bytes": 5031,
+   "sha256_16": "e16b4e7746e15f50",
+   "view": "FR",
+   "bone": "hair_back",
+   "kind": "hair",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    112,
+    131,
+    176,
+    162
+   ],
+   "pivot_px": [
+    144,
+    150
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "dread mass behind the neck/jaw"
+  },
+  "DG_MONTRAY_FRONT_HAIR_SIDE_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_SIDE_L.png",
+   "bytes": 6965,
+   "sha256_16": "a1bc5e7a80b2ffa6",
+   "view": "FR",
+   "bone": "hair_side.L",
+   "kind": "hair",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    209,
+    33,
+    269,
+    162
+   ],
+   "pivot_px": [
+    144,
+    150
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "dread curtain beside the face"
+  },
+  "DG_MONTRAY_FRONT_HAIR_SIDE_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HAIR_SIDE_R.png",
+   "bytes": 9685,
+   "sha256_16": "d4006a988fa25bd8",
+   "view": "FR",
+   "bone": "hair_side.R",
+   "kind": "hair",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    20,
+    33,
+    80,
+    162
+   ],
+   "pivot_px": [
+    144,
+    150
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "dread curtain beside the face"
+  },
+  "DG_MONTRAY_FRONT_HEADCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_HEADCOMP.png",
+   "bytes": 67313,
+   "sha256_16": "8cb7c599de0afee7",
+   "view": "FR",
+   "bone": "head",
+   "kind": "head",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    20,
+    0,
+    269,
+    162
+   ],
+   "pivot_px": [
+    144,
+    168
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "Quickie Mart cap + dreads + beard; eyes/brows/mouth erased + inpainted with same-drawing skin/beard; cut below beard; neck seam hidden by NECK_COVER"
+  },
+  "DG_MONTRAY_FRONT_LEG_SHIN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_LEG_SHIN_L.png",
+   "bytes": 43281,
+   "sha256_16": "92218310b1c6dadb",
+   "view": "FR",
+   "bone": "leg_shin.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    148,
+    552,
+    260,
+    749
+   ],
+   "pivot_px": [
+    198,
+    575
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "shin + black skate shoe"
+  },
+  "DG_MONTRAY_FRONT_LEG_SHIN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_LEG_SHIN_R.png",
+   "bytes": 39131,
+   "sha256_16": "54b4dcbe559d89ce",
+   "view": "FR",
+   "bone": "leg_shin.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    36,
+    551,
+    152,
+    749
+   ],
+   "pivot_px": [
+    92,
+    575
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "shin + black skate shoe"
+  },
+  "DG_MONTRAY_FRONT_LEG_THIGH_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_LEG_THIGH_L.png",
+   "bytes": 40128,
+   "sha256_16": "3c66673c3c5c8792",
+   "view": "FR",
+   "bone": "leg_thigh.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    140,
+    428,
+    262,
+    599
+   ],
+   "pivot_px": [
+    198,
+    445
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "thigh (jumpsuit leg)"
+  },
+  "DG_MONTRAY_FRONT_LEG_THIGH_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_LEG_THIGH_R.png",
+   "bytes": 41302,
+   "sha256_16": "a914b8645c264d95",
+   "view": "FR",
+   "bone": "leg_thigh.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    28,
+    428,
+    160,
+    599
+   ],
+   "pivot_px": [
+    92,
+    445
+   ],
+   "source": "body sheet FRONT figure",
+   "note": "thigh (jumpsuit leg)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_01_REST": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_01_REST.png",
+   "bytes": 1237,
+   "sha256_16": "02d0592d52af21d2",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 1,
+   "bbox_px": [
+    122,
+    161,
+    160,
+    177
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "Blair frame 1 (REST)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_02_BMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_02_BMP.png",
+   "bytes": 357,
+   "sha256_16": "da61d8de9cf6e9d2",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 2,
+   "bbox_px": [
+    122,
+    161,
+    160,
+    177
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up FOCUSED cell (ACCEPTED)",
+   "note": "Blair frame 2 (BMP)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_03_PM": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_03_PM.png",
+   "bytes": 787,
+   "sha256_16": "16bff8e0073f779e",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 3,
+   "bbox_px": [
+    122,
+    161,
+    160,
+    177
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "DERIVED from REST (same drawing, flattened 0.55x)",
+   "note": "Blair frame 3 (PM)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_04_NSTD": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_04_NSTD.png",
+   "bytes": 182,
+   "sha256_16": "5b4d3400ab5a2af7",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 4,
+   "bbox_px": [
+    122,
+    159,
+    160,
+    179
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up TEACHER cell (ACCEPTED)",
+   "note": "Blair frame 4 (NSTD)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_05_FV": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_05_FV.png",
+   "bytes": 644,
+   "sha256_16": "904b004807facc8b",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 5,
+   "bbox_px": [
+    122,
+    165,
+    160,
+    173
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "ADAPTED from BIG GRIN upper-teeth band (same drawing)",
+   "note": "Blair frame 5 (FV)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_06_O1": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_06_O1.png",
+   "bytes": 2133,
+   "sha256_16": "ac138b81b6d50acb",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 6,
+   "bbox_px": [
+    122,
+    157,
+    160,
+    182
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "DERIVED from O2 (same drawing, 0.55x)",
+   "note": "Blair frame 6 (O1)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_07_O2": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_07_O2.png",
+   "bytes": 2209,
+   "sha256_16": "e947c9608fc15176",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 7,
+   "bbox_px": [
+    122,
+    156,
+    160,
+    182
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up LAUGHING cell (ACCEPTED)",
+   "note": "Blair frame 7 (O2)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_08_UWQ": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_08_UWQ.png",
+   "bytes": 2902,
+   "sha256_16": "4263ac8c882c4435",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 8,
+   "bbox_px": [
+    122,
+    152,
+    160,
+    187
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "DERIVED from O1 (same drawing, puckered)",
+   "note": "Blair frame 8 (UWQ)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_09_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_09_L.png",
+   "bytes": 1631,
+   "sha256_16": "cc8eca9d0155c4fa",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 9,
+   "bbox_px": [
+    122,
+    160,
+    160,
+    179
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up BIG GRIN cell (ACCEPTED)",
+   "note": "Blair frame 9 (L)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_10_SMILE": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_10_SMILE.png",
+   "bytes": 194,
+   "sha256_16": "c5a56042669ba21a",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 10,
+   "bbox_px": [
+    122,
+    159,
+    160,
+    179
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up 3/4 'just landed' cell (ACCEPTED)",
+   "note": "Blair frame 10 (SMILE)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_11_BIGGRIN": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_11_BIGGRIN.png",
+   "bytes": 1631,
+   "sha256_16": "cc8eca9d0155c4fa",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 11,
+   "bbox_px": [
+    122,
+    160,
+    160,
+    179
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up BIG GRIN cell (ACCEPTED) \u2014 same source as L",
+   "note": "Blair frame 11 (BIGGRIN)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_12_LAUGHING": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_12_LAUGHING.png",
+   "bytes": 2209,
+   "sha256_16": "e947c9608fc15176",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 12,
+   "bbox_px": [
+    122,
+    156,
+    160,
+    182
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up LAUGHING cell (ACCEPTED) \u2014 same source as O2",
+   "note": "Blair frame 12 (LAUGHING)"
+  },
+  "DG_MONTRAY_FRONT_MOUTH_13_FOCUSED": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_MOUTH_13_FOCUSED.png",
+   "bytes": 357,
+   "sha256_16": "da61d8de9cf6e9d2",
+   "view": "FR",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 13,
+   "bbox_px": [
+    122,
+    161,
+    160,
+    177
+   ],
+   "pivot_px": [
+    141,
+    169
+   ],
+   "source": "face close-up FOCUSED cell (ACCEPTED) \u2014 same source as BMP",
+   "note": "Blair frame 13 (FOCUSED)"
+  },
+  "DG_MONTRAY_FRONT_NECK_COVER": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_FRONT_NECK_COVER.png",
+   "bytes": 5076,
+   "sha256_16": "62618dc5f28d5bfd",
+   "view": "FR",
+   "bone": "neck",
+   "kind": "head",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    117,
+    156,
+    173,
+    200
+   ],
+   "pivot_px": [
+    145,
+    170
+   ],
+   "source": "face close-up FRONT NEUTRAL (ACCEPTED)",
+   "note": "HIDE_NECK utility piece: skin patch over the head/torso seam"
+  },
+  "DG_MONTRAY_PROP_SKATEBOARD": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_PROP_SKATEBOARD.png",
+   "bytes": 54437,
+   "sha256_16": "4ed4c31126bd7793",
+   "view": "FR",
+   "bone": "ROOT",
+   "kind": "prop",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    0,
+    254,
+    110
+   ],
+   "pivot_px": [
+    127,
+    55
+   ],
+   "source": "body/face sheet gear row (UNVERDICTED body sheet for gear row)",
+   "note": "custom board, wave/star + skull graphic, 8.5in"
+  },
+  "DG_MONTRAY_PROP_SKATEBOARD_PINK": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_PROP_SKATEBOARD_PINK.png",
+   "bytes": 72838,
+   "sha256_16": "73d91d154abd2b41",
+   "view": "FR",
+   "bone": "ROOT",
+   "kind": "prop",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    0,
+    0,
+    208,
+    152
+   ],
+   "pivot_px": [
+    104,
+    76
+   ],
+   "source": "face close-up gear detail (ACCEPTED)",
+   "note": "pink board variant (face-sheet gear detail)"
+  },
+  "DG_MONTRAY_TQ_ARM_F_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_ARM_F_L.png",
+   "bytes": 20259,
+   "sha256_16": "4c55a99c94d4fd5f",
+   "view": "TQ",
+   "bone": "arm_fore.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    452,
+    168,
+    577,
+    256
+   ],
+   "pivot_px": [
+    470,
+    200
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "forearm + open hand (FRONT part)"
+  },
+  "DG_MONTRAY_TQ_ARM_F_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_ARM_F_R.png",
+   "bytes": 36434,
+   "sha256_16": "77bc2b251675a0e4",
+   "view": "TQ",
+   "bone": "arm_fore.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    94,
+    199,
+    210,
+    311
+   ],
+   "pivot_px": [
+    170,
+    230
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "forearm + hand holding board (FRONT part)"
+  },
+  "DG_MONTRAY_TQ_ARM_U_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_ARM_U_L.png",
+   "bytes": 29555,
+   "sha256_16": "d0ddc70b32821f52",
+   "view": "TQ",
+   "bone": "arm_upper.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    357,
+    139,
+    484,
+    245
+   ],
+   "pivot_px": [
+    375,
+    185
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "upper arm, extended (behind torso)"
+  },
+  "DG_MONTRAY_TQ_ARM_U_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_ARM_U_R.png",
+   "bytes": 41027,
+   "sha256_16": "a194523a6aad17c9",
+   "view": "TQ",
+   "bone": "arm_upper.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    133,
+    138,
+    261,
+    266
+   ],
+   "pivot_px": [
+    225,
+    175
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "upper arm, board hand (behind torso)"
+  },
+  "DG_MONTRAY_TQ_BODYCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_BODYCOMP.png",
+   "bytes": 120584,
+   "sha256_16": "bdda81714b41dffc",
+   "view": "TQ",
+   "bone": "chest",
+   "kind": "body",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    188,
+    193,
+    420,
+    432
+   ],
+   "pivot_px": [
+    330,
+    240
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "jumpsuit torso, crouched trick pose"
+  },
+  "DG_MONTRAY_TQ_EYES_HAPPY_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_HAPPY_L.png",
+   "bytes": 1761,
+   "sha256_16": "383da93146172f13",
+   "view": "TQ",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 3,
+   "bbox_px": [
+    265,
+    113,
+    293,
+    133
+   ],
+   "pivot_px": [
+    279,
+    123
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "happy eye = same laughing eye (it IS the happy state)"
+  },
+  "DG_MONTRAY_TQ_EYES_HAPPY_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_HAPPY_R.png",
+   "bytes": 821,
+   "sha256_16": "8d9e4e734e0a65c7",
+   "view": "TQ",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 3,
+   "bbox_px": [
+    242,
+    118,
+    262,
+    131
+   ],
+   "pivot_px": [
+    252,
+    124
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "happy eye = same laughing eye (it IS the happy state)"
+  },
+  "DG_MONTRAY_TQ_EYES_OPEN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_OPEN_L.png",
+   "bytes": 1761,
+   "sha256_16": "383da93146172f13",
+   "view": "TQ",
+   "bone": "eye.L",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 0,
+   "bbox_px": [
+    265,
+    113,
+    293,
+    133
+   ],
+   "pivot_px": [
+    279,
+    123
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "open laughing eye"
+  },
+  "DG_MONTRAY_TQ_EYES_OPEN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_EYES_OPEN_R.png",
+   "bytes": 821,
+   "sha256_16": "8d9e4e734e0a65c7",
+   "view": "TQ",
+   "bone": "eye.R",
+   "kind": "eye",
+   "swap": "EYES",
+   "state": 0,
+   "bbox_px": [
+    242,
+    118,
+    262,
+    131
+   ],
+   "pivot_px": [
+    252,
+    124
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "open laughing eye"
+  },
+  "DG_MONTRAY_TQ_HEADCOMP": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_HEADCOMP.png",
+   "bytes": 42906,
+   "sha256_16": "154c6de522026135",
+   "view": "TQ",
+   "bone": "head",
+   "kind": "head",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    124,
+    79,
+    343,
+    188
+   ],
+   "pivot_px": [
+    280,
+    90
+   ],
+   "source": "face close-up 3/4 'just landed' cell (ACCEPTED)",
+   "note": "cap + flying dreads + laughing 3/4 face; eyes/mouth erased + inpainted; cut at neck; HEAD_UNDER supplies the cap top/dread tips/chin it does not cover"
+  },
+  "DG_MONTRAY_TQ_HEAD_UNDER": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_HEAD_UNDER.png",
+   "bytes": 125722,
+   "sha256_16": "2aba12aae8ceae16",
+   "view": "TQ",
+   "bone": "head",
+   "kind": "head",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    87,
+    51,
+    411,
+    226
+   ],
+   "pivot_px": [
+    280,
+    200
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "figure's own cap top + dread tips + chin/beard/neck (cell-head box punched out); sits behind the cell HEADCOMP"
+  },
+  "DG_MONTRAY_TQ_LEG_SHIN_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_LEG_SHIN_L.png",
+   "bytes": 31972,
+   "sha256_16": "56df0dd3c560563f",
+   "view": "TQ",
+   "bone": "leg_shin.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    323,
+    346,
+    426,
+    476
+   ],
+   "pivot_px": [
+    380,
+    360
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "shin + shoe on board"
+  },
+  "DG_MONTRAY_TQ_LEG_SHIN_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_LEG_SHIN_R.png",
+   "bytes": 45602,
+   "sha256_16": "dc1ef9382f39cc77",
+   "view": "TQ",
+   "bone": "leg_shin.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    135,
+    388,
+    255,
+    557
+   ],
+   "pivot_px": [
+    195,
+    400
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "shin + shoe on board"
+  },
+  "DG_MONTRAY_TQ_LEG_THIGH_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_LEG_THIGH_L.png",
+   "bytes": 25142,
+   "sha256_16": "176b19756e86640f",
+   "view": "TQ",
+   "bone": "leg_thigh.L",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    305,
+    274,
+    414,
+    386
+   ],
+   "pivot_px": [
+    360,
+    300
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "thigh, extended"
+  },
+  "DG_MONTRAY_TQ_LEG_THIGH_R": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_LEG_THIGH_R.png",
+   "bytes": 76854,
+   "sha256_16": "1638fb0640f2cb57",
+   "view": "TQ",
+   "bone": "leg_thigh.R",
+   "kind": "limb",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    166,
+    253,
+    345,
+    446
+   ],
+   "pivot_px": [
+    300,
+    300
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "thigh, tucked under"
+  },
+  "DG_MONTRAY_TQ_MOUTH_01_REST": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_01_REST.png",
+   "bytes": 143,
+   "sha256_16": "0d0ab8b07108ba62",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 1,
+   "bbox_px": [
+    253,
+    153,
+    293,
+    163
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "DERIVED from TQ laughing mouth (closed 0.45x)",
+   "note": "TQ Blair frame 1 (REST)"
+  },
+  "DG_MONTRAY_TQ_MOUTH_07_O2": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_07_O2.png",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 7,
+   "bbox_px": [
+    253,
+    146,
+    293,
+    170
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "TQ Blair frame 7 (O2)"
+  },
+  "DG_MONTRAY_TQ_MOUTH_09_L": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_09_L.png",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 9,
+   "bbox_px": [
+    253,
+    146,
+    293,
+    170
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "TQ Blair frame 9 (L)"
+  },
+  "DG_MONTRAY_TQ_MOUTH_10_SMILE": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_10_SMILE.png",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 10,
+   "bbox_px": [
+    253,
+    146,
+    293,
+    170
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "TQ Blair frame 10 (SMILE)"
+  },
+  "DG_MONTRAY_TQ_MOUTH_11_BIGGRIN": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_11_BIGGRIN.png",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 11,
+   "bbox_px": [
+    253,
+    146,
+    293,
+    170
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "TQ Blair frame 11 (BIGGRIN)"
+  },
+  "DG_MONTRAY_TQ_MOUTH_12_LAUGHING": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_MOUTH_12_LAUGHING.png",
+   "bytes": 187,
+   "sha256_16": "1d74d5971686bd3a",
+   "view": "TQ",
+   "bone": "mouth",
+   "kind": "mouth",
+   "swap": "MOUTH",
+   "state": 12,
+   "bbox_px": [
+    253,
+    146,
+    293,
+    170
+   ],
+   "pivot_px": [
+    273,
+    158
+   ],
+   "source": "face close-up 3/4 cell (ACCEPTED)",
+   "note": "TQ Blair frame 12 (LAUGHING)"
+  },
+  "DG_MONTRAY_TQ_PROP_BOARD_FEET": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_PROP_BOARD_FEET.png",
+   "bytes": 43921,
+   "sha256_16": "446d8a989ac31ca3",
+   "view": "TQ",
+   "bone": "ROOT",
+   "kind": "prop",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    268,
+    423,
+    426,
+    538
+   ],
+   "pivot_px": [
+    375,
+    485
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "skateboard as drawn in the trick pose"
+  },
+  "DG_MONTRAY_TQ_PROP_BOARD_HAND": {
+   "file": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/pieces/DG_MONTRAY_TQ_PROP_BOARD_HAND.png",
+   "bytes": 59491,
+   "sha256_16": "d3aaa281e8bc5959",
+   "view": "TQ",
+   "bone": "hand.R",
+   "kind": "prop",
+   "swap": null,
+   "state": null,
+   "bbox_px": [
+    3,
+    223,
+    211,
+    336
+   ],
+   "pivot_px": [
+    107,
+    280
+   ],
+   "source": "body sheet trick pose (3/4 action)",
+   "note": "skateboard as drawn in the trick pose"
+  }
+ },
+ "sets": {
+  "FR": {
+   "count": 40,
+   "bytes": 773812,
+   "pieces": [
+    "DG_MONTRAY_DETAIL_CAP",
+    "DG_MONTRAY_DETAIL_SHOE",
+    "DG_MONTRAY_FRONT_ARM_F_L",
+    "DG_MONTRAY_FRONT_ARM_F_R",
+    "DG_MONTRAY_FRONT_ARM_U_L",
+    "DG_MONTRAY_FRONT_ARM_U_R",
+    "DG_MONTRAY_FRONT_BODYCOMP",
+    "DG_MONTRAY_FRONT_CHAINS",
+    "DG_MONTRAY_FRONT_EYES_CLOSED_L",
+    "DG_MONTRAY_FRONT_EYES_CLOSED_R",
+    "DG_MONTRAY_FRONT_EYES_HALF_L",
+    "DG_MONTRAY_FRONT_EYES_HALF_R",
+    "DG_MONTRAY_FRONT_EYES_HAPPY_L",
+    "DG_MONTRAY_FRONT_EYES_HAPPY_R",
+    "DG_MONTRAY_FRONT_EYES_OPEN_L",
+    "DG_MONTRAY_FRONT_EYES_OPEN_R",
+    "DG_MONTRAY_FRONT_HAIR_BACK",
+    "DG_MONTRAY_FRONT_HAIR_SIDE_L",
+    "DG_MONTRAY_FRONT_HAIR_SIDE_R",
+    "DG_MONTRAY_FRONT_HEADCOMP",
+    "DG_MONTRAY_FRONT_LEG_SHIN_L",
+    "DG_MONTRAY_FRONT_LEG_SHIN_R",
+    "DG_MONTRAY_FRONT_LEG_THIGH_L",
+    "DG_MONTRAY_FRONT_LEG_THIGH_R",
+    "DG_MONTRAY_FRONT_MOUTH_01_REST",
+    "DG_MONTRAY_FRONT_MOUTH_02_BMP",
+    "DG_MONTRAY_FRONT_MOUTH_03_PM",
+    "DG_MONTRAY_FRONT_MOUTH_04_NSTD",
+    "DG_MONTRAY_FRONT_MOUTH_05_FV",
+    "DG_MONTRAY_FRONT_MOUTH_06_O1",
+    "DG_MONTRAY_FRONT_MOUTH_07_O2",
+    "DG_MONTRAY_FRONT_MOUTH_08_UWQ",
+    "DG_MONTRAY_FRONT_MOUTH_09_L",
+    "DG_MONTRAY_FRONT_MOUTH_10_SMILE",
+    "DG_MONTRAY_FRONT_MOUTH_11_BIGGRIN",
+    "DG_MONTRAY_FRONT_MOUTH_12_LAUGHING",
+    "DG_MONTRAY_FRONT_MOUTH_13_FOCUSED",
+    "DG_MONTRAY_FRONT_NECK_COVER",
+    "DG_MONTRAY_PROP_SKATEBOARD",
+    "DG_MONTRAY_PROP_SKATEBOARD_PINK"
+   ]
+  },
+  "TQ": {
+   "count": 23,
+   "bytes": 705711,
+   "pieces": [
+    "DG_MONTRAY_TQ_ARM_F_L",
+    "DG_MONTRAY_TQ_ARM_F_R",
+    "DG_MONTRAY_TQ_ARM_U_L",
+    "DG_MONTRAY_TQ_ARM_U_R",
+    "DG_MONTRAY_TQ_BODYCOMP",
+    "DG_MONTRAY_TQ_EYES_HAPPY_L",
+    "DG_MONTRAY_TQ_EYES_HAPPY_R",
+    "DG_MONTRAY_TQ_EYES_OPEN_L",
+    "DG_MONTRAY_TQ_EYES_OPEN_R",
+    "DG_MONTRAY_TQ_HEADCOMP",
+    "DG_MONTRAY_TQ_HEAD_UNDER",
+    "DG_MONTRAY_TQ_LEG_SHIN_L",
+    "DG_MONTRAY_TQ_LEG_SHIN_R",
+    "DG_MONTRAY_TQ_LEG_THIGH_L",
+    "DG_MONTRAY_TQ_LEG_THIGH_R",
+    "DG_MONTRAY_TQ_MOUTH_01_REST",
+    "DG_MONTRAY_TQ_MOUTH_07_O2",
+    "DG_MONTRAY_TQ_MOUTH_09_L",
+    "DG_MONTRAY_TQ_MOUTH_10_SMILE",
+    "DG_MONTRAY_TQ_MOUTH_11_BIGGRIN",
+    "DG_MONTRAY_TQ_MOUTH_12_LAUGHING",
+    "DG_MONTRAY_TQ_PROP_BOARD_FEET",
+    "DG_MONTRAY_TQ_PROP_BOARD_HAND"
+   ]
+  },
+  "BK": {
+   "count": 11,
+   "bytes": 524522,
+   "pieces": [
+    "DG_MONTRAY_BACK_ARM_F_L",
+    "DG_MONTRAY_BACK_ARM_F_R",
+    "DG_MONTRAY_BACK_ARM_U_L",
+    "DG_MONTRAY_BACK_ARM_U_R",
+    "DG_MONTRAY_BACK_BODYCOMP",
+    "DG_MONTRAY_BACK_HAIR_BACK",
+    "DG_MONTRAY_BACK_HEADCOMP",
+    "DG_MONTRAY_BACK_LEG_SHIN_L",
+    "DG_MONTRAY_BACK_LEG_SHIN_R",
+    "DG_MONTRAY_BACK_LEG_THIGH_L",
+    "DG_MONTRAY_BACK_LEG_THIGH_R"
+   ]
+  }
+ },
+ "total_pieces": 74,
+ "total_piece_bytes": 2004045,
+ "reassembly": {
+  "FR": {
+   "coverage": 0.9481,
+   "excess": 0.0
+  },
+  "BK": {
+   "coverage": 0.9949,
+   "excess": 0.0
+  },
+  "TQ": {
+   "coverage": 0.8894,
+   "excess": 0.0182
+  }
+ },
+ "reassembly_note": "FR 0.9481 (head from face sheet, body region only); BK 0.9949; TQ 0.8894 reads low because the metric counts the figure's own black Champions cap as missing \u2014 it is correctly replaced by the cell head's brown Quickie Mart cap; plus a vertical white bar / pink streak in the TQ figure also present in the 2D reassembly (see residuals). Numbers re-verified independently this lane, exact match.",
+ "blend": {
+  "path": "/home/hatch/workspace/_dreamgirl-guys-rigs-20261111/montray/episodes/ep01/montray-puppet/blend/DG_MONTRAY_PUPPET_v01.blend",
+  "bytes": 236028,
+  "sha256_16": "2ba87e1e03af23bd",
+  "bones": 37,
+  "piece_planes": 70,
+  "engine": "BLENDER_EEVEE",
+  "fps": 24,
+  "placement": "70/70 planes within 0.01 m of figure coords (worst err 0.0000 m), verified numerically this lane (verify_blend.py); template widget meshes WGT_BOX/CIRCLE/CONE present as expected; 4 gear-row library pieces (PROP_SKATEBOARD x2, DETAIL_CAP, DETAIL_SHOE) not built as planes, per stage-2 decision."
+ },
+ "proofs": {
+  "turntable_0_front.png": {
+   "bytes": 185738,
+   "sha256_16": "cc1d18ffa56d2666"
+  },
+  "turntable_1_TQ.png": {
+   "bytes": 202206,
+   "sha256_16": "489192e04b2646c1"
+  },
+  "turntable_2_spin40.png": {
+   "bytes": 179515,
+   "sha256_16": "15154fa8f9683660"
+  },
+  "turntable_3_spin90.png": {
+   "bytes": 143639,
+   "sha256_16": "8a59da3904d76f54"
+  },
+  "turntable_4_back.png": {
+   "bytes": 184898,
+   "sha256_16": "189b3fb979ef5eea"
+  },
+  "mouth_01_REST.png": {
+   "bytes": 185738,
+   "sha256_16": "5697e25608490390"
+  },
+  "mouth_02_BMP.png": {
+   "bytes": 185763,
+   "sha256_16": "f56d47d7a9583a1b"
+  },
+  "mouth_04_NSTD.png": {
+   "bytes": 185754,
+   "sha256_16": "201528a9911eaa76"
+  },
+  "mouth_06_O1.png": {
+   "bytes": 185817,
+   "sha256_16": "534f4a8d6ae572b1"
+  },
+  "mouth_07_O2.png": {
+   "bytes": 185780,
+   "sha256_16": "8ee898e614467f3a"
+  },
+  "mouth_10_SMILE.png": {
+   "bytes": 185666,
+   "sha256_16": "3034bc9ef07ce2df"
+  },
+  "eyes_0_OPEN.png": {
+   "bytes": 185738,
+   "sha256_16": "b8a0d327aa46f5b2"
+  },
+  "eyes_1_HALF.png": {
+   "bytes": 185777,
+   "sha256_16": "1a71033091319be6"
+  },
+  "eyes_2_BLINK.png": {
+   "bytes": 185816,
+   "sha256_16": "118c7861f66907fb"
+  },
+  "eyes_3_HAPPY.png": {
+   "bytes": 185782,
+   "sha256_16": "30327f20f3460fce"
+  },
+  "eyes_gaze_right.png": {
+   "bytes": 185738,
+   "sha256_16": "52102f53e14f9e7c"
+  },
+  "pose_wave_f10.png": {
+   "bytes": 188057,
+   "sha256_16": "737f5e9c49765123"
+  },
+  "pose_akimbo_f20.png": {
+   "bytes": 183718,
+   "sha256_16": "c8b3b2e7dbe95bad"
+  },
+  "joint_test.png": {
+   "bytes": 186137,
+   "sha256_16": "f36cda5123696ebc"
+  },
+  "reassembly_FR.png": {
+   "bytes": 342947,
+   "sha256_16": "0c08979767de5d57"
+  },
+  "reassembly_BK.png": {
+   "bytes": 267998,
+   "sha256_16": "459abd975b3ba79f"
+  },
+  "reassembly_TQ.png": {
+   "bytes": 334850,
+   "sha256_16": "7011dd02406c4aa7"
+  },
+  "pieces_contact.png": {
+   "bytes": 1227740,
+   "sha256_16": "8ef0ae9d2e7daa56"
+  },
+  "diag_stage1_figures.png": {
+   "bytes": 1572631,
+   "sha256_16": "a1fefbbc5a258dba"
+  }
+ },
+ "proof_renders_18": "all 18 present (5 turntable + 6 mouth + 4 eyes + 1 gaze + 2 poses), 400x400 EEVEE 50%/16 samples; eye-checked this lane",
+ "joint_test": {
+  "render": "proofs/joint_test.png",
+  "bones_set": {
+   "arm_upper.R": "-35 deg",
+   "leg_thigh.L": "+20 deg",
+   "head": "+10 deg"
+  },
+  "bones_held": {
+   "arm_upper.R": -35.0,
+   "leg_thigh.L": 20.0,
+   "head": 10.0
+  },
+  "worst_gap": "No open gap at any rotated joint. Worst: a thin background sliver (~2-3 px at 400px render, ~9-14 mm figure scale) between the rotated R arm and the torso at the armpit \u2014 the same slight arm-off-torso stance present at rest (see residuals), not a new detachment. Head/neck and thigh/hip junctions stay overlapped."
+ },
+ "swap_proofs_pixel_diff": {
+  "mouth_01_REST_vs_mouth_10_SMILE": "25 px differ, mouth box x[194,203] y[128,131]",
+  "mouth_01_vs_mouth_02_BMP": "28 px differ",
+  "mouth_01_vs_mouth_06_O1": "83 px differ",
+  "eyes_0_OPEN_vs_eyes_1_HALF": "79 px differ, eye line y[99,104]",
+  "eyes_0_vs_eyes_2_BLINK": "85 px differ",
+  "eyes_0_vs_eyes_3_HAPPY": "178 px differ",
+  "eyes_0_OPEN_vs_eyes_gaze_right": "NO DIFF \u2014 CTRL_GAZE is unwired (see residuals)"
+ },
+ "residuals": [
+  "UNVERDICTED: body + outfit sheet v1 (2026-11-10 ~13:29 CT) has NO owner verdict \u2014 used as-is.",
+  "TQ vertical white bar + pink streak through the figure centre (also in the 2D reassembly; 14,998 px / 11% of TQ figure uncovered, worst columns x200-280, rows y84-88) \u2014 stage-2 piece gap, inherited, not a rig defect.",
+  "Faint mid-thigh horizontal seam (bodycomp bottom edge) on FRONT.",
+  "Small black dashes at mid-shin on BACK legs.",
+  "Arms sit slightly off the torso at the shoulders (visible as a thin sliver at rest and in the joint test).",
+  "CTRL_GAZE is a DEAD CONTROL: the bone exists but has no children, no constraints, and no driver in the file references it (140 drivers total, all hide_render/hide_viewport on VIEW/EYES/MOUTH) \u2014 eyes_gaze_right.png is pixel-identical to eyes_0_OPEN.png. Template-level gap, not a Montray build error; NOT rewired this lane (would change shared template behaviour \u2014 needs a template-level order).",
+  "POSES_LIBRARY akimbo (frame 20) does NOT read as hands-on-hips: authored keys (arm_upper \u00b148.7 deg, arm_fore \u2213108.9 deg) bend both forearms UP-INWARD so they cross over the face in an X (fore tails meet at (\u00b10.01, 1.341), chest height). The rig executes the keys exactly (verified numerically) \u2014 the pose itself is badly authored in the template library. Wave (frame 10) reads as a wave with the R arm flung up-across the body (arm_upper.R -134.6 deg) \u2014 messy but recognisable.",
+  "Neutral TQ stand OWED \u2014 no neutral 3/4 body is drawn on any sheet (TQ body is the trick/action pose only).",
+  "Skin-tone step: face-sheet head is warm brown; body-sheet hands/limbs are grey-washed. Both sheets as drawn; no recolouring applied.",
+  "Ears stay on the HEADCOMP (probed: no cuttable outline); brows stay on the HEADCOMP (windows are 100% dark dread/cap-shadow).",
+  "Proof renders were OOM-killed twice mid-run by sibling Blender lanes (proof4 during eyes_1, proof5 during eyes_gaze_right) \u2014 resumed via SKIP each time; all 18 + joint test eventually landed. Run one Blender at a time; RAM was the constraint, not the blend."
+ ],
+ "flags": [
+  "UNVERDICTED: body+outfit sheet v1 (2026-11-10 ~13:29 CT) has NO owner verdict \u2014 used as-is per brief.",
+  "FRONT head wears the Quickie Mart cap from the ACCEPTED face sheet; the body sheet's black Champions cap ships as DETAIL_CAP (swap option). Real Montray's cap IS the Quickie Mart cap.",
+  "TQ body is the trick/action pose as drawn (crouched, boards in hand/under feet). A neutral TQ stand is OWED \u2014 no neutral 3/4 body is drawn on any sheet.",
+  "Skin-tone step: face-sheet head is warm brown; body-sheet hands/limbs are grey-washed. Both sheets as approved/drawn; no recolouring applied.",
+  "DERIVED states (HALF/CLOSED/P/M/O1/UWQ + TQ REST) are built from the same drawing's own line art and labelled in each piece's source field.",
+  "Ears: small, partly under dreads; shipped as separate pieces from the face sheet.",
+  "Brows + ears are NOT separate pieces (probed 2026-11-11): brow windows are 100% dark dread/cap-shadow with no separable stroke, ear zones are fragmentary skin under dread locks with no cuttable outline \u2014 both stay drawn on the HEADCOMP.",
+  "Mouth pieces are the mouth's own dark slit/open interior (+ teeth when open) cut from the beard by central-band component selection \u2014 the beard around them is inpainted on the head base, so the slit reads as the mouth.",
+  "SIDE profile (body sheet) is reference only \u2014 no pure-side puppet set per brief."
+ ],
+ "staging": {
+  "batch_1_pieces_74": "REPORTED to parent 2026-11-11 ~23:12 UTC (FR 40 / 773812 B, TQ 23 / 705711 B, BK 11 / 524522 B, total 2004045 B). NOT cleared \u2014 awaiting parent confirmation of repo-verified + pull-back proven.",
+  "batch_2_blend_proofs_manifest": "reported with this manifest; NOT cleared \u2014 same bar."
+ },
+ "owed": [
+  "Owner verdict on body + outfit sheet v1 (UNVERDICTED)",
+  "Neutral TQ stand (no source drawing exists)",
+  "Template-level: CTRL_GAZE wiring + POSES_LIBRARY akimbo re-author (not Montray-lane work)"
+ ]
+}
