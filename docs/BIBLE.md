@@ -732,3 +732,9 @@ rig / the intro build under them.
   scenes (CUT 000B) and Tammy zoom-in (P-002) when built.
 - NO UNAPPROVED MATERIAL (2026-11-13): do not build with unapproved,
   disapproved, or rejected material unless he explicitly says so.
+
+## MEGAMI — NOT IN DREAM GIRL (owner correction, 2026-11-26)
+
+- Megami is NOT in the Dream Girl show.
+- She may be in it at some point, maybe the 3D or Blender version — that is a future call, not a current one.
+- Source: owner correction recorded 2026-11-26 — "Megami is NOT in the Dream Girl show — she may be in it at some point, maybe the 3D or Blender version."
