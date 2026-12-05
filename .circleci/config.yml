@@ -1,0 +1,34 @@
+# CircleCI backup config for dream-girl.
+# Mirrors the GitHub Actions workflow .github/workflows/ci.yml (job: validate).
+#
+# CircleCI is a PARALLEL BACKUP, not automatic failover: if GitHub Actions
+# dies, nothing automatically switches over to CircleCI. It runs the same
+# checks as a second system so the checks still get run somewhere.
+# CircleCI org + GitHub connection is not set up yet (needs Mars's OAuth tap);
+# until then this config is staged, not live.
+version: 2.1
+
+jobs:
+  validate:
+    docker:
+      - image: cimg/python:3.12
+    steps:
+      - checkout
+      - run:
+          name: Install repo Python deps
+          command: pip install -r requirements.txt
+      - run:
+          name: Validate character specs
+          command: python3 production/agent-studio/validate_characters.py
+      - run:
+          name: Validate voice profiles
+          command: python3 production/agent-studio/voices/validate_profiles.py
+      - run:
+          name: Pipeline smoke test
+          command: python3 production/agent-studio/pipeline/smoke_test.py
+
+workflows:
+  version: 2
+  validate:
+    jobs:
+      - validate
