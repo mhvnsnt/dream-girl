@@ -1299,3 +1299,35 @@ file — the parent assembles from r13.) The 3-view sheet the parent is
 assembling can now become the 4-view sheet. Nothing landed, nothing
 deleted, no queue registration (no finished sheet exists — the parent
 owns the assembly).
+
+## DISK CLEANUP — LOCAL COPIES DELETED, REPO IS THE DURABLE STORE (2026-12-08)
+
+Jay's every-turn order (2026-12-08): land finished work, then get it OFF local
+disk so storage never fills up. The land-everything finished 2026-12-07
+(247 files, remote main a6cfd1b2, verified by read-back). On 2026-12-08 the
+local copies were deleted: 417 files under designs/ + tools/ that were
+byte-identical to repo blobs (each verified by git blob SHA + size before
+deletion), 129,790,334 B logical (~124 MB). designs/ went 136M -> 11M;
+dream-girl-fresh went 338M -> 202M. Real home headroom after the deletes:
+>=200 MB (100 MB + 200 MB urandom probes both landed on /home/hatch).
+KEPT local: all .py + .md (the living pipeline), the Gorillaz posters +
+receipts (never in the repo by Jay's explicit order), the 2
+*-ORIG-WRONGLABEL.jpg backups (only copies on disk), the DIFFERS files
+(old cutouts etc. that would regress the repo), the pieces/
+media-generation-last-upload-handles.json (live media-tool state, 47 B).
+Nothing deleted is lost — the repo holds every deleted file byte-identical.
+
+### RE-FETCH PROCEDURE (before the next run)
+
+The assemble scripts reference round PNGs by local path (e.g.
+barebody-teal/front-r10.png). If a round PNG is missing locally, re-fetch
+it from the repo BEFORE running the assembly — do not re-run Horde for a
+file the repo already holds. Re-fetch one file:
+
+  gh api repos/mhvnsnt/dream-girl/contents/designs/work/akafuyu-refs/barebody-teal/front-r10.png --jq '.content' | tr -d '\n' | base64 -d > designs/work/akafuyu-refs/barebody-teal/front-r10.png
+
+Replace the repo path with the file you need (the path is the repo path,
+e.g. designs/work/akafuyu-refs/barebody-teal/side-r10.png). After re-fetch,
+verify it matches the repo blob: `git hash-object <file>` must equal the
+blob SHA in the repo tree (or compare against ~/workspace/land_compare.json,
+the SAME list). Then run the assembly as normal.
