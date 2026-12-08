@@ -1,0 +1,78 @@
+{
+  "front": {
+    "box": [
+      85,
+      208,
+      500,
+      1174
+    ],
+    "skin": [
+      252,
+      223,
+      220
+    ],
+    "prepaint": {
+      "white": 23285,
+      "black": 43241,
+      "grey": 3599
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/front-prep.png"
+  },
+  "3-4": {
+    "box": [
+      577,
+      213,
+      917,
+      730
+    ],
+    "skin": [
+      252,
+      223,
+      220
+    ],
+    "prepaint": {
+      "white": 16451,
+      "black": 26580,
+      "grey": 1995
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/3-4-prep.png"
+  },
+  "side": {
+    "box": [
+      960,
+      214,
+      1344,
+      730
+    ],
+    "skin": [
+      252,
+      223,
+      220
+    ],
+    "prepaint": {
+      "white": 11818,
+      "black": 22104,
+      "grey": 1566
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/side-prep.png"
+  },
+  "back": {
+    "box": [
+      1420,
+      209,
+      1841,
+      1160
+    ],
+    "skin": [
+      252,
+      223,
+      220
+    ],
+    "prepaint": {
+      "white": 7510,
+      "black": 36904,
+      "grey": 3130
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/back-prep.png"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "front": {
+    "box": [
+      46,
+      270,
+      377,
+      1102
+    ],
+    "size": [
+      331,
+      832
+    ],
+    "prepaint": {
+      "black": 69737,
+      "grey": 12587,
+      "red": 425,
+      "hair_protected": 10656
+    },
+    "delined": 1625,
+    "torso_cleaned": 6711
+  },
+  "3-4": {
+    "box": [
+      400,
+      290,
+      639,
+      1103
+    ],
+    "size": [
+      239,
+      813
+    ],
+    "prepaint": {
+      "black": 45637,
+      "grey": 8596,
+      "red": 24,
+      "hair_protected": 9900
+    },
+    "delined": 1723,
+    "torso_cleaned": 3735
+  },
+  "side": {
+    "box": [
+      676,
+      290,
+      925,
+      1102
+    ],
+    "size": [
+      249,
+      812
+    ],
+    "prepaint": {
+      "black": 46038,
+      "grey": 7944,
+      "red": 0,
+      "hair_protected": 8960
+    },
+    "delined": 1657,
+    "torso_cleaned": 3909
+  },
+  "back": {
+    "box": [
+      969,
+      290,
+      1279,
+      1101
+    ],
+    "size": [
+      310,
+      811
+    ],
+    "prepaint": {
+      "black": 42548,
+      "grey": 11253,
+      "red": 0,
+      "hair_protected": 44258
+    },
+    "delined": 845,
+    "torso_cleaned": 1419
+  }
+}
