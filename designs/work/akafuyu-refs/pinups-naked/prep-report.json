@@ -1,0 +1,43 @@
+{
+  "v2": {
+    "box": [
+      80,
+      20,
+      1040,
+      2195
+    ],
+    "black_band": [
+      520,
+      1240
+    ],
+    "grey_band": [
+      900,
+      1060
+    ],
+    "prepaint": {
+      "black": 259527,
+      "grey": 11269,
+      "red": 33678
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/pinups-naked/v2-prep.png"
+  },
+  "v3": {
+    "box": [
+      0,
+      0,
+      1120,
+      2240
+    ],
+    "black_band": [
+      330,
+      1350
+    ],
+    "grey_band": null,
+    "prepaint": {
+      "black": 276489,
+      "grey": 0,
+      "red": 11262
+    },
+    "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/pinups-naked/v3-prep.png"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "box": [
+    0,
+    0,
+    1120,
+    2240
+  ],
+  "band": [
+    350,
+    1140
+  ],
+  "butterfly_box": [
+    590,
+    590,
+    750,
+    760
+  ],
+  "face_box": [
+    520,
+    140,
+    820,
+    490
+  ],
+  "skin": [
+    245,
+    205,
+    180
+  ],
+  "prepaint": {
+    "butterfly": 6652,
+    "aggressive": 371004
+  },
+  "path": "/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/pinups-naked/leaning-prep.png"
+}
