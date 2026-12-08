@@ -1,0 +1,11 @@
+--- front round 11 denoise 0.30 seed 861013 size (320, 768) src s2-front-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areolas and nipples, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT front 0.3 6b85a971-8783-47a6-bd32-4885bb8fd70a kudos cost: 6.0 None
+--- 3-4 round 11 denoise 0.30 seed 861026 size (256, 768) src s2-3-4-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT 3-4 0.3 cf67674a-d79c-4f59-9232-de40dbe75ff6 kudos cost: 6.0 None
+wait front pos 0 eta 1
+wait 3-4 pos 214 eta 427
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r11.png 45902 94e34187 worker: t7910-dreamer
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r11.png 59942 9de3c2da worker: t7910-dreamer
+ROUND 11 END saved: ['/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r11.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r11.png']

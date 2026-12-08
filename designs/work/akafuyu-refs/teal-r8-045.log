@@ -1,0 +1,24 @@
+--- front round 8 denoise 0.45 seed 818013 size (320, 384) src front-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areolas and nipples, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT front 0.45 ea7ad7f9-490d-4557-a998-69a94cffd2ed kudos cost: 6.0 None
+--- 3-4 round 8 denoise 0.45 seed 818026 size (320, 640) src 3-4-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT 3-4 0.45 7916e1e6-c0f4-46c0-91aa-c30f79f42d35 kudos cost: 6.0 None
+--- side round 8 denoise 0.45 seed 818039 size (256, 640) src side-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare hip and pelvis, fine detailed linework, clean cel shading
+SUBMIT side 0.45 ccfbc9c6-ea6d-40cd-87c3-d4e26b2b5d1b kudos cost: 6.0 None
+wait front pos 0 eta 0
+wait 3-4 pos 0 eta 11
+wait side pos 358 eta 605
+wait front pos 0 eta 0
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r8.png 44024 25a1f9e9 worker: t7910-dreamer
+wait side pos 0 eta 0
+wait front pos 0 eta 0
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/side-r8.png 46650 3df56006 worker: t7910-dreamer
+wait front pos 0 eta 0
+wait front pos 0 eta 0
+wait front pos 0 eta 0
+wait front pos 327 eta 774
+wait front pos 299 eta 739
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r8.png 33838 73b32316 worker: KimCuongMinhTu
+ROUND 8 END saved: ['/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r8.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/side-r8.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r8.png']

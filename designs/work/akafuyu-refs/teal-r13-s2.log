@@ -1,0 +1,9 @@
+--- 3-4 round 13 denoise 0.30 seed 865013 size (256, 768) src s2-3-4-teal-src-pelvis.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT 3-4 0.3 80b280cf-d8fa-4341-9104-d7f0a1fea3ad kudos cost: 6.0 None
+wait 3-4 pos 232 eta 231
+wait 3-4 pos 197 eta 200
+wait 3-4 pos 167 eta 178
+wait 3-4 pos 0 eta 7
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r13.png 60320 415d00b9 worker: KimCuongMinhTu
+ROUND 13 END saved: ['/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r13.png']

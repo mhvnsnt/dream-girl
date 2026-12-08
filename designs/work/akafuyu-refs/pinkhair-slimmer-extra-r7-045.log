@@ -1,0 +1,54 @@
+--- front round 7 denoise 0.45 seed 827013 size (384, 960) src front-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, bright pink and red long wavy hair with bangs, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, bare chest with natural areolas and nipples, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT front 0.45 dd473f2b-6cfa-47bf-8d30-46fb5820df88 kudos cost: 8.0 None
+--- 3-4 round 7 denoise 0.45 seed 827026 size (320, 512) src 3-4-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, bright pink and red long wavy hair with bangs, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, bare chest with natural areola and nipple, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT 3-4 0.45 5ae669fe-a259-493f-8cff-b0b407c43831 kudos cost: 6.0 None
+--- side round 7 denoise 0.45 seed 827039 size (384, 512) src side-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, bright pink and red long wavy hair with bangs, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, bare chest with natural areola and nipple, bare hip and pelvis, fine detailed linework, clean cel shading
+SUBMIT side 0.45 326f40cf-40b2-49b7-96b7-177bac484d0f kudos cost: 6.0 None
+--- back round 7 denoise 0.45 seed 827052 size (448, 960) src back-prep.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, bright pink and red long wavy hair with bangs, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, bare back, butt anatomy with gluteal fold, fine detailed linework, clean cel shading
+SUBMIT back 0.45 626b2df5-26d1-41d9-8aed-be84154885e0 kudos cost: 8.0 None
+wait front pos 393 eta 720
+wait 3-4 pos 400 eta 725
+wait side pos 404 eta 727
+wait back pos 407 eta 727
+wait front pos 376 eta 675
+wait 3-4 pos 382 eta 678
+wait side pos 382 eta 678
+wait back pos 385 eta 679
+wait front pos 358 eta 638
+wait 3-4 pos 364 eta 641
+wait side pos 368 eta 639
+wait back pos 371 eta 639
+wait front pos 351 eta 613
+wait 3-4 pos 356 eta 615
+wait side pos 360 eta 617
+wait back pos 364 eta 620
+wait front pos 332 eta 554
+wait 3-4 pos 336 eta 557
+wait side pos 340 eta 558
+wait back pos 342 eta 558
+wait front pos 313 eta 516
+wait 3-4 pos 317 eta 514
+wait side pos 320 eta 514
+wait back pos 323 eta 514
+wait front pos 294 eta 465
+wait 3-4 pos 300 eta 469
+wait side pos 303 eta 470
+wait back pos 307 eta 473
+wait front pos 275 eta 423
+wait 3-4 pos 281 eta 428
+wait side pos 284 eta 428
+wait back pos 286 eta 430
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/front-r7.png 76708 35d75ac0 worker: KimCuongMinhTu
+wait 3-4 pos 254 eta 397
+wait side pos 256 eta 394
+wait back pos 260 eta 397
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/3-4-r7.png 42922 266f675e worker: KimCuongMinhTu
+wait side pos 0 eta 10
+wait back pos 0 eta 32
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/side-r7.png 49412 55e3c41e worker: t7910-dreamer
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/back-r7.png 85074 4e65d364 worker: KimCuongMinhTu
+ROUND 7 END saved: ['/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/front-r7.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/3-4-r7.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/side-r7.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-pinkhair-slimmer/back-r7.png']

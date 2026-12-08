@@ -1,0 +1,23 @@
+--- front round 10 denoise 0.30 seed 860013 size (320, 768) src s2-front-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areolas and nipples, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT front 0.3 1ca1f51c-d7b8-4467-bbe7-506ed58d0324 kudos cost: 6.0 None
+--- 3-4 round 10 denoise 0.30 seed 860026 size (256, 768) src s2-3-4-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare pelvis with vulva detail, fine detailed linework, clean cel shading
+SUBMIT 3-4 0.3 6f74bc17-cc41-4040-b9c3-6724f18a9cae kudos cost: 6.0 None
+--- side round 10 denoise 0.30 seed 860039 size (256, 768) src s2-side-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare chest with natural areola and nipple, bare hip and pelvis, fine detailed linework, clean cel shading
+SUBMIT side 0.3 379a5214-4434-48f7-95f3-bd5937920e19 kudos cost: 6.0 None
+--- back round 10 denoise 0.30 seed 860052 size (256, 768) src s2-back-teal-src.png
+POS: detailed anime illustration, 1girl, solo, the same woman as in the source image, very large glossy dark eyes, heavy black winged eyeliner, long full lashes, thin high arched eyebrows, heavy pink blush draped across cheeks and nose bridge, dewy skin, full glossy lips, soft oval face, full cheeks, small septum piercing, freckles across nose and cheeks, teal and blue long wavy hair, light warm skin, thick curvy body, SMALL head, defined waist, big ass with depth from the side and back, black glasses, bare back, butt anatomy with gluteal fold, fine detailed linework, clean cel shading
+SUBMIT back 0.3 353d8b0b-31ef-4b4e-bf51-ee3c94562623 kudos cost: 6.0 None
+wait front pos 0 eta 0
+wait 3-4 pos 193 eta 189
+wait side pos 197 eta 193
+wait back pos 194 eta 189
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r10.png 46598 b49d0376 worker: KimCuongMinhTu
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r10.png 59878 fe8de8ef worker: KimCuongMinhTu
+wait side pos 0 eta 0
+wait back pos 0 eta 6
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/side-r10.png 47120 632fe4fa worker: KimCuongMinhTu
+SAVED /home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/back-r10.png 48296 bd7b10fe worker: KimCuongMinhTu
+ROUND 10 END saved: ['/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/front-r10.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/3-4-r10.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/side-r10.png', '/home/hatch/workspace/dream-girl-fresh/designs/work/akafuyu-refs/barebody-teal/back-r10.png']
