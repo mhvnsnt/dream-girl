@@ -3,3 +3,6 @@
 # and is not required to run CI.
 langgraph>=0.2.0
 jsonschema>=4.0.0
+# Blink tool (tools/blink)
+numpy
+opencv-python-headless

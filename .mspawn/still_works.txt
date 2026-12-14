@@ -1,2 +1,4 @@
 # One command per line. Each must pass before a change lands.
 test -f .mspawn/MSPAWN.md
+# Blink gate (Dec 14 2026): every cut with a blink.json must pass; known-bad blinks must still fail
+python3 tools/blink/gate.py
