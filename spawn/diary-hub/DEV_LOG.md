@@ -11,3 +11,15 @@ Everything Marq and Claude say about this build, verbatim, with sign-ins, emails
 **Work started (18:54Z):** read HANDOFF.md, AGENTS.md, LAWS.md, .mspawn/, and how Top Rope was built on Spawn (Bannon-game top-rope/docs: DEV_LOG.md, OWNER_DIRECTION.md, EXPORT_TO_REPOS.md, m-spawn/SPAWN_METHOD.md). Spawn is driven through its web builder (Savi) in a browser signed in to Marq's account; its source comes out by git with a token only Marq can make.
 
 **Art bundle (19:06Z):** packed the approved, clothed cast cutouts and the logo into one zip for one upload. Details and exclusions in ART_MANIFEST.md.
+
+**Marq (dream-girl channel, 19:09:28Z, verbatim):** "Just use the browser that's already signed in to Swan. Don't make me have to keep giving you the password, bro. It's a Google sign-in. It's a Google sign-in click."
+
+**Marq (this thread, 19:11:38Z, verbatim):** "Can you just use the signed in browser that's already signed in, and the Google sign in click? And I can give you the password and everything, but I still need you to do the Google sign in a way where you can stop asking me for the password every time."
+
+**Marq (dream-girl channel, 19:12:31Z, verbatim):** "You can handle the spawn steps here because I don't want it to get confused in the main chat. It's already working on a spawn game. It's already working on the top rope game of spawn. You can work on the spawn game of this here. I'm not trying to get things confused when I'm saying spawn to one chat and have it working on 10 spawn games in one chat. That's why I have these separate chats for."
+
+**Claude (this thread, 19:35Z):** "The Google password card closed before anyone filled it in. I can't sign in to Spawn until it's filled, so the Dream Girl game on Spawn is on hold. Should I bring back the Google password card for Spawn?"
+
+**Marq (dream-girl channel, 19:52:26Z, verbatim):** "Alright, bring the card back, connect the Chrome, do the Google sign in, stop making me fill out cards that I've already filled out in other side conversations, just use their sign in cards or their browsers. Also, that cut was better, that was better blink. It looks really good quality. Put the fixed weight and the way you did that, the way you actually found the correct place to place that without me having to tell you all specifically and do all the measurement myself. Get all that into the repo and into the shit, so all the things that we're doing and into the spawn build and into the GitHub repo, so all the things we're doing still have all of that and can do that again instead of me having to repeat, oh, that's broken, fix that, don't make me have to measure it, blah blah. Pretty much actually keep things smooth oiled and autonomous and optimized and most efficient as possible, so I don't have to keep repeating myself and doing small hand tool tweaks and fucking homework."
+
+**Sign-in note (19:53Z):** Chrome on Marq's computer showed no connected browser, so the Google password card was raised again in this project's browser. Each chat's cloud browser keeps its own sign-ins, so the Spawn sign-in made here stays in this channel's browser for later Dream Girl rounds.
