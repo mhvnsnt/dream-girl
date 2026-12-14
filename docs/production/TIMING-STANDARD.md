@@ -472,3 +472,13 @@ Named plainly:
 5. The flags and pacing numbers are **diagnostics**. Nothing in this
    standard promotes a clip; the grading law stands — the owner
    decides.
+
+## DRAWING-RATE LAW (owner, Dec 14 2026, 2:02 PM CT) — supersedes every "12 dps floor/bar"
+
+Owner's words (verbatim): "Aren't we supposed to be reaching 24 to 48 drawings per second, not just 12 on most scenes? Some scenes are okay at 12 FPS based on study, but for what we're aiming towards animation wise, Metalocalypse, anime, stuff like Uzumaki and other animes, Yu Yu Hakusho and stuff like that, JoJo's Bizarre Adventure, like they're way more than 12 drawings per second, and only a certain percentage or certain scenes of the show would be hitting 12 drawings per second. Most of them would be hitting higher than that. And document that in a repo in the making of the show, the agents, MD, and everything, because you keep getting lazy."
+
+- **Target: on ones.** Most scenes get a new real drawing on every frame: 24 unique drawings a second at 24 fps playback, 48 at 48 fps playback (the Nov 10 standard in `docs/ANIME-PRODUCTION-STANDARDS.md`).
+- **12 a second only where the study supports it** (a hold, a quiet beat, a slow drift) and only for a minority of scenes. Each such cut writes its reason in its `drawings.json` (`target_reason`). 12 is never a default, a bar to aim at, or a reason to call a cut finished.
+- **Real drawings only** (REAL DRAWINGS + LIKENESS LAW): crops, slides, zooms, rigid pieces moving alone and interpolation never count.
+- **Measured, not claimed.** Every cut gets a `drawings.json`; `tools/drawings/gate.py` counts real drawing changes per second (camera moves and rigid slides removed) and writes `evidence/drawing-rate.txt`. A cut below its target stays "in production" and is never reported as finished or delivered; a cut marked "deliverable" below target fails the gate. Reports give the real count and how many drawings are missing.
+- Older text in this repo that names 12 dps as the scene floor or bar (TIMING-STANDARD, timing_rules.json, timing_check.py, PRODUCTION-LINE-V4, QC docs) is superseded by this law; those files keep their history and point here.

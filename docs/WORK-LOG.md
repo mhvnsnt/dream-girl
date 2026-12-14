@@ -70,3 +70,50 @@
   was not overwritten or reused.
 - CUT 002 was not boarded as a production cut in this pass.
 
+
+## 2026-12-14 — CUT 001R v3 landed on main (Claude, Dream Girl channel)
+Marq's words (2026-12-14 12:53 PM CT, verbatim, replying to the suggestion to build the diary hub in M Spawn and finish the first cut):
+
+> "You can do both, build the hub and do the first cut, and then see, can you make more than one game on spawn? You can make more than one game on spawn, right? So we need to make a game for this on spawn, and then bring whatever spawn makes and all its code over into this as the spawn created like part of this, like and just add it into this repo, because that might help us with the 2D and the 3D parts. It'll definitely help with the 3D parts, but pretty much spawn becomes part of our show production for the 2D and 3D stuff in this and in Cape Jones and in my other shows like God Molecule and stuff like that."
+
+What was done for "do the first cut":
+- The newest CUT 001R was the v3 build on branch `tools/production-line-v4` (7bd5ac7, 2026-11-23): all 96 frames already composited and encoded there, gates passed except the drawings-per-second floor. HANDOFF's "composite/encode pending" was out of date.
+- Brought `episodes/ep01/cut001r-proof/` (frames, layers, evidence, TEMP proof mp4) plus `tools/comp/v4_comp_template.py`, `tools/comp/comp_cut.py`, `docs/production/tooling/timing_check.py` and `delivery_gate.py` onto main.
+- Encoded a no-audio picture master `dreamgirl_ep01_cut001r_v3_picture.mp4` from the comp frames; re-checked frames (f49/f61/f80/f96), ffprobe and a luma flash check. Details and open gaps in the folder's README.md.
+- The diary hub and the Spawn game are separate work and are not in this entry.
+
+## 2026-12-14 — CUT 001R v4: blink redrawn (Claude, Dream Girl channel)
+Marq's words (2026-12-14, verbatim):
+
+> "Okay, I'm about to go look at it. I'm about to go watch it. It looks like when she blinks, the eyes are a little bit off-center, like they don't come down from the top, from above the eyelashes. They're a little bit off. What can get you to measure that more accurately so you're not doing that so bad? It's really close though. It's really close, but what can get you more accurate? Because you're like 80%. What can get you more accurate without me having to police you on being wrong?" (1:10 PM CT)
+
+> "Yeah, that was actually really good. It was just, it didn't fully cover the eyes when she blinked. It didn't come from above her eyelashes where the eyelashes are at the top. So you could still see her eyes open from the top of where the eyelids are supposed to be closing. And I don't want to have to give you the exact measurement. I want you to just do it better." (1:11 PM CT)
+
+What was done:
+- Root cause: v3's closed and half-closed heads only drew a new lid line at the bottom of the eye; the top lash line never moved, so about a quarter of the left eye still showed while "closed", and the half frames had a broken dashed line through the eye. My first check only asked "are the eyes closed at f80", not "did the lid come down from the top lashes and cover the eye".
+- Fix: redrew f73–f88 (`episodes/ep01/cut001r-proof/blink_v4/`) with Tammy's own pixels: the top lash band travels down onto the closed-lid line and the space above becomes her own lid skin. On twos: 0.35 / 0.70 / closed (8f) / 0.70 / 0.35.
+- Permanent fix: `tools/cuts/cut001r_blink/check_blink.py` measures, per frame and per eye, how much of the open eye still shows and how far the top lash line has come down, and fails a blink that doesn't come down from above or leaves eye showing. v3 FAIL, v4 PASS (records in `evidence/`). It runs before any blink is shown.
+- New cut: `dreamgirl_ep01_cut001r_v4_picture.mp4`.
+
+## 2026-12-14 — Blink tool for every cut: find the eyes, redraw, check, standing gate
+
+Owner (Marq, 1:52 PM CT, verbatim):
+> Alright, bring the card back, connect the Chrome, do the Google sign in, stop making me fill out cards that I've already filled out in other side conversations, just use their sign in cards or their browsers. Also, that cut was better, that was better blink. It looks really good quality. Put the fixed weight and the way you did that, the way you actually found the correct place to place that without me having to tell you all specifically and do all the measurement myself. Get all that into the repo and into the shit, so all the things that we're doing and into the spawn build and into the GitHub repo, so all the things we're doing still have all of that and can do that again instead of me having to repeat, oh, that's broken, fix that, don't make me have to measure it, blah blah. Pretty much actually keep things smooth oiled and autonomous and optimized and most efficient as possible, so I don't have to keep repeating myself and doing small hand tool tweaks and fucking homework.
+
+(The Chrome / Google sign-in part is the diary-hub Spawn work, handled in that thread.)
+
+Done:
+- `tools/blink/` — the CUT 001R v4 method for any character and cut: `measure.py` (finds both eyes by itself and the top-lash, eye-top and lower-lash lines, plate method and marks to keep; draws a zoomed sheet for the agent's own eyes), `render.py` (redraws the blink from the cut's own pixels), `check.py` (visible-eye % and lid-drop % per frame; fails the v3 mistake), `gate.py` (every `episodes/**/blink.json`: current must PASS, known-bad `must_fail` versions must still FAIL).
+- `episodes/ep01/cut001r-proof/blink.json` — CUT 001R spec with the approved v4 lines. Gate: current PASS, v3 FAIL, both as they should. `render.py` reproduces the v4 frames.
+- `measure.py` alone finds Tammy's left eye within about 2–6 px of the approved lines; her right eye (hair on top, turned) gets flagged LOOK AT THE SHEET for the agent to check.
+- Wired in: `.mspawn/still_works.txt`, `.mspawn/mspawn.json` gates, `.mspawn/MSPAWN.md` rule 11, CI step, `AGENTS.md` BLINK LAW, `requirements.txt`.
+
+## 2026-12-14 — Drawing-rate law: scenes on ones, measured per cut
+
+Owner (Marq, 2:02 PM CT, verbatim):
+> Aren't we supposed to be reaching 24 to 48 drawings per second, not just 12 on most scenes? Some scenes are okay at 12 FPS based on study, but for what we're aiming towards animation wise, Metalocalypse, anime, stuff like Uzumaki and other animes, Yu Yu Hakusho and stuff like that, JoJo's Bizarre Adventure, like they're way more than 12 drawings per second, and only a certain percentage or certain scenes of the show would be hitting 12 drawings per second. Most of them would be hitting higher than that. And document that in a repo in the making of the show, the agents, MD, and everything, because you keep getting lazy.
+
+Done:
+- DRAWING-RATE LAW written into AGENTS.md, docs/ANIME-PRODUCTION-STANDARDS.md, docs/production/TIMING-STANDARD.md, docs/production/README.md, PRODUCTION-LINE-V4.md, HANDOFF.md, .mspawn/MSPAWN.md rule 12. timing_rules.json scene register 24; timing_check.py scene floor 24 (hold register 12).
+- `tools/drawings/` — counts real drawing changes per second per cut (camera moves and rigid slides lined up and removed). `gate.py` in the M Spawn still-works list and CI.
+- CUT 001R measured: 43 real drawings in 96 frames = 10.75 a second (on twos; the old 4.75 figure came from a whole-frame threshold that missed the eye changes). 53 drawings missing to reach on ones; listed frame by frame in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`. Status: in production.

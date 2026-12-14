@@ -14,3 +14,6 @@ This folder is the complete operating system for turning the show into real anim
 
 ## Status
 Core system is complete. Muse can now operate as a production studio instead of inventing process. Switch to build mode to execute on actual episodes and rigs.
+
+## Drawing rate (owner, Dec 14 2026)
+Scenes animate on ones: 24 real drawings a second at 24 fps (48 at 48 fps). 12 only where the study supports a hold, and only for a minority of scenes. Measured per cut by `tools/drawings/gate.py`; full rule in AGENTS.md DRAWING-RATE LAW.
