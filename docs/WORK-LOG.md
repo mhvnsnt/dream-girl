@@ -130,3 +130,11 @@ Open:
 - Valerie's locked page has a lavender block poking past the circle.
 - Page art and the bedroom picture live on Spawn's servers (listed in handoff1.md); a token-based git pull would bring them byte for byte.
 - No live play video yet: this cloud browser has no graphics chip, so pictures are Savi's in-engine captures.
+## 2026-12-14 — Correction: CUT 001R's real drawing count, and the voice-later order
+
+Owner (Marq, 2:10 PM CT, verbatim):
+> Alright, get it all done, get everything done, all of it, and the voice stuff will come up with that after we do AI voice acting, and pick the voices for the characters and the voice weights and stuff. But right now we're gonna worry about getting the actual animation made and the voices and stuff done after, and then the matching the mouths and stuff movement to the voices after.
+
+Order recorded: animation first; then AI voice acting, voice casting and voice weights; then lip sync (mouths to the voices).
+
+Correction: opening `cut001r_v2_blinkfix.blend` (Blender 5.2.4 via the bpy package) shows the puppet is six fixed drawings (BODY, HAIR_BACK, HAIR_FRONT, HEAD_OPEN/HALF/CLOSED) keyed only by location/rotation on twos, with no mesh deform and no shape keys. So the only drawing changes in the cut are the blink: 7 changes in 96 frames = 1.75 real drawings a second, not the 10.75 the pixel counter gave (it counted the head piece turning on the body piece). Root cause + fix: the pixel counter can't tell a piece turning from a new drawing, so `tools/drawings/` now counts from the cut's frame map ("exposures" in drawings.json) and shows the pixel number only as an upper bound. A Blender puppet pass on ones would only move the same six drawings, which the REAL DRAWINGS law says don't count, so it was not run. 89 new drawings are needed for on ones, listed in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`.
