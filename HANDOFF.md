@@ -24,6 +24,7 @@ Cast: Tammy Fudo aka Worm Ugly leads (31, Wesley Chapel FL, from Côte d'Ivoire;
 - **CUT 001R v3 staged on the branch (2026-11-23, branch-only — NOT merged).** Branch `tools/production-line-v4`, tip 7bd5ac7 (2026-11-23T11:37:39Z): "6B final gates v3: claims + manifest + timing + gate record + 4 gate frames + mp4". The v3 staging lives ONLY on that branch — nothing from it is on main. Do not present it as landed, and do not merge it on a lane's say-so.
 - **Dion body + outfit sheet approved.** On-show name Ozzie Blackheart; his real height 5'6" by his own word — tall language about him is perception only.
 
+- **CUT 001R v4 — BLINK REDRAWN (2026-12-14).** Owner: v3's blink didn't come down from above the lashes and left the top of the eye showing. v4 redraws f73–f88 so the lid and top lash line travel down and cover the whole eye; `dreamgirl_ep01_cut001r_v4_picture.mp4` is the current cut. New gate: `tools/cuts/cut001r_blink/check_blink.py` measures eye showing + lash-line travel per frame (v3 FAIL, v4 PASS) — run it before showing any blink.
 - **CUT 001R v3 LANDED ON MAIN (2026-12-14).** `episodes/ep01/cut001r-proof/` — 96 composited frames, layers, gate evidence, the TEMP-bed proof mp4, and a new no-audio picture master `dreamgirl_ep01_cut001r_v3_picture.mp4` (4.000 s, 96f, 24fps, 1920x1080). Brought over from `tools/production-line-v4` (7bd5ac7) on the owner's order to finish and merge. Composite + encode are DONE. Still open: 4.75 dps vs the 12 floor (needs a douga lane), no voice. See the folder's README.md.
 
 ### IN PROGRESS
