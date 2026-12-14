@@ -117,3 +117,12 @@ Done:
 - DRAWING-RATE LAW written into AGENTS.md, docs/ANIME-PRODUCTION-STANDARDS.md, docs/production/TIMING-STANDARD.md, docs/production/README.md, PRODUCTION-LINE-V4.md, HANDOFF.md, .mspawn/MSPAWN.md rule 12. timing_rules.json scene register 24; timing_check.py scene floor 24 (hold register 12).
 - `tools/drawings/` — counts real drawing changes per second per cut (camera moves and rigid slides lined up and removed). `gate.py` in the M Spawn still-works list and CI.
 - CUT 001R measured: 43 real drawings in 96 frames = 10.75 a second (on twos; the old 4.75 figure came from a whole-frame threshold that missed the eye changes). 53 drawings missing to reach on ones; listed frame by frame in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`. Status: in production.
+
+## 2026-12-14 — Correction: CUT 001R's real drawing count, and the voice-later order
+
+Owner (Marq, 2:10 PM CT, verbatim):
+> Alright, get it all done, get everything done, all of it, and the voice stuff will come up with that after we do AI voice acting, and pick the voices for the characters and the voice weights and stuff. But right now we're gonna worry about getting the actual animation made and the voices and stuff done after, and then the matching the mouths and stuff movement to the voices after.
+
+Order recorded: animation first; then AI voice acting, voice casting and voice weights; then lip sync (mouths to the voices).
+
+Correction: opening `cut001r_v2_blinkfix.blend` (Blender 5.2.4 via the bpy package) shows the puppet is six fixed drawings (BODY, HAIR_BACK, HAIR_FRONT, HEAD_OPEN/HALF/CLOSED) keyed only by location/rotation on twos, with no mesh deform and no shape keys. So the only drawing changes in the cut are the blink: 7 changes in 96 frames = 1.75 real drawings a second, not the 10.75 the pixel counter gave (it counted the head piece turning on the body piece). Root cause + fix: the pixel counter can't tell a piece turning from a new drawing, so `tools/drawings/` now counts from the cut's frame map ("exposures" in drawings.json) and shows the pixel number only as an upper bound. A Blender puppet pass on ones would only move the same six drawings, which the REAL DRAWINGS law says don't count, so it was not run. 89 new drawings are needed for on ones, listed in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`.

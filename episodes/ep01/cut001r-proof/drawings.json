@@ -1,12 +1,79 @@
 {
  "cut": "EP01 CUT 001R",
  "frame_pattern": "comp_%04d.png",
- "frame_dirs": ["blink_v4", "comp_frames"],
+ "frame_dirs": [
+  "blink_v4",
+  "comp_frames"
+ ],
  "first": 1,
  "last": 96,
  "fps": 24,
- "regions": {"face": [740, 20, 1100, 330], "body": [500, 300, 1400, 1080]},
+ "regions": {
+  "face": [
+   740,
+   20,
+   1100,
+   330
+  ],
+  "body": [
+   500,
+   300,
+   1400,
+   1080
+  ]
+ },
  "target_dps": 24,
  "target_reason": "Owner Dec 14 2026: most scenes on ones (24 unique drawings a second at 24 fps); 12 only where the study supports it",
- "status": "in production"
+ "status": "in production",
+ "exposures": {
+  "head": [
+   {
+    "frame": 1,
+    "drawing": "HEAD_OPEN"
+   },
+   {
+    "frame": 73,
+    "drawing": "HEAD_LID_035 (v4 redraw)"
+   },
+   {
+    "frame": 75,
+    "drawing": "HEAD_LID_070 (v4 redraw)"
+   },
+   {
+    "frame": 77,
+    "drawing": "HEAD_CLOSED (v4 redraw)"
+   },
+   {
+    "frame": 85,
+    "drawing": "HEAD_LID_070 (v4 redraw)"
+   },
+   {
+    "frame": 87,
+    "drawing": "HEAD_LID_035 (v4 redraw)"
+   },
+   {
+    "frame": 89,
+    "drawing": "HEAD_OPEN"
+   }
+  ],
+  "body": [
+   {
+    "frame": 1,
+    "drawing": "BODY"
+   }
+  ],
+  "hair_back": [
+   {
+    "frame": 1,
+    "drawing": "HAIR_BACK"
+   }
+  ],
+  "hair_front": [
+   {
+    "frame": 1,
+    "drawing": "HAIR_FRONT"
+   }
+  ]
+ },
+ "frame_map_source": "cut001r_v2_blinkfix.blend: six fixed image planes (BODY, HAIR_BACK, HAIR_FRONT, HEAD_OPEN/HALF/CLOSED) keyed only by location/rotation on twos (no mesh deform, no shape keys); head art swaps only for the blink; v4 replaced the blink art with redrawn lid positions (blink_v4/)."
 }
