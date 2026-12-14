@@ -17,3 +17,6 @@ her eyelashes", so the top of the open eye still showed while she was "closed".
 - `grid.py` — pixel-grid zoom crops used to place the lid curves.
 
 Needs: python3, numpy, opencv-python-headless, Pillow.
+
+Dec 14 2026: this one-cut version is kept as the original. The same method now works for any
+character and cut in `tools/blink/` (auto eye finder, redraw, check, repo-wide gate).

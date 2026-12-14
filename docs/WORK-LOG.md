@@ -94,3 +94,16 @@ What was done:
 - Fix: redrew f73–f88 (`episodes/ep01/cut001r-proof/blink_v4/`) with Tammy's own pixels: the top lash band travels down onto the closed-lid line and the space above becomes her own lid skin. On twos: 0.35 / 0.70 / closed (8f) / 0.70 / 0.35.
 - Permanent fix: `tools/cuts/cut001r_blink/check_blink.py` measures, per frame and per eye, how much of the open eye still shows and how far the top lash line has come down, and fails a blink that doesn't come down from above or leaves eye showing. v3 FAIL, v4 PASS (records in `evidence/`). It runs before any blink is shown.
 - New cut: `dreamgirl_ep01_cut001r_v4_picture.mp4`.
+
+## 2026-12-14 — Blink tool for every cut: find the eyes, redraw, check, standing gate
+
+Owner (Marq, 1:52 PM CT, verbatim):
+> Alright, bring the card back, connect the Chrome, do the Google sign in, stop making me fill out cards that I've already filled out in other side conversations, just use their sign in cards or their browsers. Also, that cut was better, that was better blink. It looks really good quality. Put the fixed weight and the way you did that, the way you actually found the correct place to place that without me having to tell you all specifically and do all the measurement myself. Get all that into the repo and into the shit, so all the things that we're doing and into the spawn build and into the GitHub repo, so all the things we're doing still have all of that and can do that again instead of me having to repeat, oh, that's broken, fix that, don't make me have to measure it, blah blah. Pretty much actually keep things smooth oiled and autonomous and optimized and most efficient as possible, so I don't have to keep repeating myself and doing small hand tool tweaks and fucking homework.
+
+(The Chrome / Google sign-in part is the diary-hub Spawn work, handled in that thread.)
+
+Done:
+- `tools/blink/` — the CUT 001R v4 method for any character and cut: `measure.py` (finds both eyes by itself and the top-lash, eye-top and lower-lash lines, plate method and marks to keep; draws a zoomed sheet for the agent's own eyes), `render.py` (redraws the blink from the cut's own pixels), `check.py` (visible-eye % and lid-drop % per frame; fails the v3 mistake), `gate.py` (every `episodes/**/blink.json`: current must PASS, known-bad `must_fail` versions must still FAIL).
+- `episodes/ep01/cut001r-proof/blink.json` — CUT 001R spec with the approved v4 lines. Gate: current PASS, v3 FAIL, both as they should. `render.py` reproduces the v4 frames.
+- `measure.py` alone finds Tammy's left eye within about 2–6 px of the approved lines; her right eye (hair on top, turned) gets flagged LOOK AT THE SHEET for the agent to check.
+- Wired in: `.mspawn/still_works.txt`, `.mspawn/mspawn.json` gates, `.mspawn/MSPAWN.md` rule 11, CI step, `AGENTS.md` BLINK LAW, `requirements.txt`.

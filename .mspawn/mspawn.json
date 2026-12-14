@@ -5,5 +5,13 @@
   "builders": "https://github.com/mhvnsnt/Bannon-game/tree/main/m-spawn/vendor",
   "live_branch": "main",
   "character_folders": [],
-  "asset_folders": []
+  "asset_folders": [],
+  "gates": [
+    {
+      "name": "blink",
+      "run": "python3 tools/blink/gate.py",
+      "tool": "tools/blink/README.md",
+      "applies_to": "every cut with a blink: put a blink.json next to its frames"
+    }
+  ]
 }

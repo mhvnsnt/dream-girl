@@ -12,5 +12,6 @@ This repo builds itself the M Spawn way. Every agent working here follows these 
 8. **Say the plan in one line, do it, say what's next.**
 9. **Log the owner's words verbatim** in the repo's dev log or handoff, with secrets, emails and sign-in details left out.
 10. **Add, don't replace.** Originals stay; new work goes beside them.
+11. **Blinks are measured, not eyeballed.** Any cut with a blink gets a `blink.json` and goes through `tools/blink/` (find the eyes, redraw from her own pixels, check). `python3 tools/blink/gate.py` runs in the still-works list and must pass before anything is shown to the owner. The lid comes down from above the top lashes and covers the whole eye; the owner never has to measure it.
 
 Settings for this repo are in `.mspawn/mspawn.json`.
