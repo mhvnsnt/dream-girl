@@ -117,3 +117,16 @@ Done:
 - DRAWING-RATE LAW written into AGENTS.md, docs/ANIME-PRODUCTION-STANDARDS.md, docs/production/TIMING-STANDARD.md, docs/production/README.md, PRODUCTION-LINE-V4.md, HANDOFF.md, .mspawn/MSPAWN.md rule 12. timing_rules.json scene register 24; timing_check.py scene floor 24 (hold register 12).
 - `tools/drawings/` — counts real drawing changes per second per cut (camera moves and rigid slides lined up and removed). `gate.py` in the M Spawn still-works list and CI.
 - CUT 001R measured: 43 real drawings in 96 frames = 10.75 a second (on twos; the old 4.75 figure came from a whole-frame threshold that missed the eye changes). 53 drawings missing to reach on ones; listed frame by frame in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`. Status: in production.
+
+## 2026-12-14 — Diary hub on Spawn, round 1
+Done:
+- Signed in to Spawn as @mhvnsnt in the dream-girl channel's browser; made game `@mhvnsnt/game-4` (dev build, unpublished).
+- Uploaded one zip of approved clothed cutouts (7 cast + 2 logos); nothing from `cast-refs/`, no bare-body sheets. See `spawn/diary-hub/ART_MANIFEST.md`.
+- Savi built the hub: pink diary on a bedroom desk, page-curl flips (arrows, swipe, tabs), ink-to-color bloom, idle sway, hand-lettered names, one diary line each, Valerie locked.
+- Pictures of all 10 pages in `spawn/diary-hub/proof/round1/`. All figures match their sources (not slimmed, skin not lightened, Terico no drag).
+- Spawn's world files (world.yml, you.yml, keys.js, view.js, diary.js, book.js, design.md, handoff1.md) copied into `spawn/diary-hub/spawn-world/` from Savi's paste.
+Open:
+- Diary lines are Savi's draft copy, not canon.
+- Valerie's locked page has a lavender block poking past the circle.
+- Page art and the bedroom picture live on Spawn's servers (listed in handoff1.md); a token-based git pull would bring them byte for byte.
+- No live play video yet: this cloud browser has no graphics chip, so pictures are Savi's in-engine captures.
