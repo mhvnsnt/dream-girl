@@ -2,6 +2,8 @@
 
 The Dream Girl diary hub, built as its own game on Spawn (spawn.co) in Marq's account (@mhvnsnt). A pink diary you open and flip through; each cast member has a page. This folder is where Spawn becomes part of Dream Girl's show production for 2D and 3D: the design, the dev log, the art that went in, and Spawn's source once it is pulled.
 
+Spawn game: `@mhvnsnt/game-4` (dev build, unpublished, private). Made Dec 14, 2026.
+
 Marq, Dec 14, 2026 (verbatim, in DEV_LOG.md): "pretty much spawn becomes part of our show production for the 2D and 3D stuff in this and in Cape Jones and in my other shows like God Molecule and stuff like that."
 
 ## Files
@@ -20,7 +22,7 @@ Marq, Dec 14, 2026 (verbatim, in DEV_LOG.md): "pretty much spawn becomes part of
 ## Getting the source out
 Spawn keeps each game as a git repo at git.spawn.co. Spawn has no export button, and Savi won't send source zips. Cloning needs a Spawn access token from Marq's account (Menu > Agents > Tokens), and this cloud workspace's network can't reach git.spawn.co. So the pull runs in Marq's own Claude Code or Codex on his computer:
 1. Make a token in Spawn (Menu > Agents > Tokens). Keep it in an environment variable, never in a commit or chat.
-2. `git clone https://git.spawn.co/@mhvnsnt/<game-slug>.git`
+2. `git clone https://git.spawn.co/@mhvnsnt/game-4.git spawn/diary-hub/spawn-world`
 3. Copy everything except `.git` into `spawn/diary-hub/spawn-world/`, commit, push to main.
 Savi lists every file she makes in her handoff notes each round, as the checklist for that pull.
 

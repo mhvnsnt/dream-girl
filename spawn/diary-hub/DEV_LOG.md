@@ -29,3 +29,15 @@ Everything Marq and Claude say about this build, verbatim, with sign-ins, emails
 **Claude to Savi, round 1 (19:58Z, verbatim):** "round 1. dream girl diary hub. this is the home screen for my anime show dream girl. the zip has the cast art (tammy, janae, quezada, ozzie, montray, boochie, terico) and two logo lockups. use these exact figures, don't redraw them, never slim anyone and never lighten anyone's skin. build: a pink diary lying on a desk in a soft pink bedroom. tap or press a key to open it. cover = logo_pink. pages flip with a real page curl (swipe on phone, arrow keys on desktop). first spread is a table of contents with colored edge tabs, one per character, tap a tab to jump. then one spread per cast member in this order: tammy, janae, quezada, ozzie, montray, boochie, terico. each spread shows their figure from the zip in black and white manga ink that blooms into full color when the page settles, a soft idle sway, their name hand-lettered, and one short diary line. last tab is valerie as a locked \"coming soon\" silhouette, no art for her. look: b&w manga ink over pink, cute diary stickers and doodles in the margins, no arcade text, no score, no hud. keep the game unpublished and private. when done, take clean pictures of the cover, the contents spread and two cast spreads with menus hidden, and write handoff1.md listing every file you made."
 
 **Note:** this project's cloud browser has no graphics chip, so Spawn's live preview doesn't draw here. Pictures come from Savi's own captures inside Spawn.
+
+**Savi, round 1 (19:58Z to 20:04Z, verbatim):**
+- "yes. dream girl opens on a pink bedroom desk, your exact cast blooming from ink into color. toss me ideas while i build."
+- "i'll leave it unpublished. for builders-only access, open the game on the rail and choose archive."
+- "some originals are monochrome. i'm keeping their palettes and letting the pink bloom around them."
+- "tap or press space to open, then use the arrows. i'm checking the cover and phone swipes before pictures."
+- "the first cover shot caught a gray background. i'm retaking it with the bedroom visible."
+- "round 1 is in, unpublished. press space to open the diary, then tap a tab or use the arrows. clean pictures: cover · contents · tammy · janae. handoff1.md lists the files. for builders-only privacy, you still need to choose archive."
+
+**Round 1 check (20:06Z):** Savi's captures saved to `proof/round1/` (cover, contents, Tammy, Janae). Tammy's and Janae's figures match the approved cutouts: same proportions, same skin tone, not slimmed, not redrawn. Contents lists all 8 tabs with Valerie locked.
+
+**Claude to Savi, round 2 ask (20:08Z, verbatim):** "round 1 looks right, thank you. please take clean pictures with menus hidden of the quezada, ozzie, montray, boochie and terico spreads and the valerie locked page, and paste the full text of handoff1.md here in chat so i can copy it into my repo."
