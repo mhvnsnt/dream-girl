@@ -70,3 +70,14 @@
   was not overwritten or reused.
 - CUT 002 was not boarded as a production cut in this pass.
 
+
+## 2026-12-14 — CUT 001R v3 landed on main (Claude, Dream Girl channel)
+Marq's words (2026-12-14 12:53 PM CT, verbatim, replying to the suggestion to build the diary hub in M Spawn and finish the first cut):
+
+> "You can do both, build the hub and do the first cut, and then see, can you make more than one game on spawn? You can make more than one game on spawn, right? So we need to make a game for this on spawn, and then bring whatever spawn makes and all its code over into this as the spawn created like part of this, like and just add it into this repo, because that might help us with the 2D and the 3D parts. It'll definitely help with the 3D parts, but pretty much spawn becomes part of our show production for the 2D and 3D stuff in this and in Cape Jones and in my other shows like God Molecule and stuff like that."
+
+What was done for "do the first cut":
+- The newest CUT 001R was the v3 build on branch `tools/production-line-v4` (7bd5ac7, 2026-11-23): all 96 frames already composited and encoded there, gates passed except the drawings-per-second floor. HANDOFF's "composite/encode pending" was out of date.
+- Brought `episodes/ep01/cut001r-proof/` (frames, layers, evidence, TEMP proof mp4) plus `tools/comp/v4_comp_template.py`, `tools/comp/comp_cut.py`, `docs/production/tooling/timing_check.py` and `delivery_gate.py` onto main.
+- Encoded a no-audio picture master `dreamgirl_ep01_cut001r_v3_picture.mp4` from the comp frames; re-checked frames (f49/f61/f80/f96), ffprobe and a luma flash check. Details and open gaps in the folder's README.md.
+- The diary hub and the Spawn game are separate work and are not in this entry.
