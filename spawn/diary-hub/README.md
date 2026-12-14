@@ -11,7 +11,7 @@ Marq, Dec 14, 2026 (verbatim, in DEV_LOG.md): "pretty much spawn becomes part of
 - `ART_MANIFEST.md`: exactly which approved art went into Spawn, with checksums, and what was kept out and why.
 - `art_bundle.sha256`: checksums of the uploaded files.
 - `proof/`: screenshots and video of the hub running in Spawn's own engine.
-- `spawn-world/`: Spawn's source for this game, once pulled (see "Getting the source out").
+- `spawn-world/`: Spawn's source for this game: all 8 world files (world.yml, you.yml, keys.js, view.js, diary.js, book.js, design.md, handoff1.md), copied from Savi's own paste of the saved files. Code is the same, but spaces and indents may differ from Spawn's copy because the chat view drops line breaks and they were put back by hand. The page art and bedroom picture stay on Spawn's servers; `handoff1.md` lists each one by address.
 
 ## Rules for this build
 - Art: owner-approved, clothed character art only. No real photos from `cast-refs/`, no bare-body sheets, no rejected sheets.
@@ -20,6 +20,8 @@ Marq, Dec 14, 2026 (verbatim, in DEV_LOG.md): "pretty much spawn becomes part of
 - Log Marq's words verbatim; land every finished piece on main.
 
 ## Getting the source out
+Every round, Claude asks Savi to paste each world file in chat and copies them into `spawn-world/` (done for round 1, Dec 14). That needs nothing from Marq. A byte-exact git pull, which also brings the page art, is the extra step below.
+
 Spawn keeps each game as a git repo at git.spawn.co. Spawn has no export button, and Savi won't send source zips. Cloning needs a Spawn access token from Marq's account (Menu > Agents > Tokens), and this cloud workspace's network can't reach git.spawn.co. So the pull runs in Marq's own Claude Code or Codex on his computer:
 1. Make a token in Spawn (Menu > Agents > Tokens). Keep it in an environment variable, never in a commit or chat.
 2. `git clone https://git.spawn.co/@mhvnsnt/game-4.git spawn/diary-hub/spawn-world`

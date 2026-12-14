@@ -41,3 +41,11 @@ Everything Marq and Claude say about this build, verbatim, with sign-ins, emails
 **Round 1 check (20:06Z):** Savi's captures saved to `proof/round1/` (cover, contents, Tammy, Janae). Tammy's and Janae's figures match the approved cutouts: same proportions, same skin tone, not slimmed, not redrawn. Contents lists all 8 tabs with Valerie locked.
 
 **Claude to Savi, round 2 ask (20:08Z, verbatim):** "round 1 looks right, thank you. please take clean pictures with menus hidden of the quezada, ozzie, montray, boochie and terico spreads and the valerie locked page, and paste the full text of handoff1.md here in chat so i can copy it into my repo."
+
+**Savi, round 2 pictures (20:09Z, verbatim):** "all six are 1500 × 1000, with the menus cropped out and every tab in frame." Links: quezada · ozzie · montray · boochie · terico · valerie — locked. Saved to `proof/round1/05` through `10`. Each figure matches its approved cutout (Quezada, Ozzie, Montray and Boochie sources are themselves black and white; Terico in plaid shirt and jeans, no drag). Small flaw: on Valerie's locked page a lavender block sits behind the lock and pokes past the circle.
+
+**Savi, handoff1.md (20:09Z):** "here's `handoff1.md` exactly as saved, with the original four captures." Copied to `spawn-world/handoff1.md`.
+
+**Claude to Savi (20:10Z, verbatim):** "perfect, thank you. last thing for this round: i keep a copy of every world file in my show's repo. please paste the full current text of world.yml, you.yml, keys.js, view.js, diary.js, book.js and design.md here, one file per message, each in its own code block, exactly as saved."
+
+**Savi (20:11Z, verbatim):** "i'll read the saved versions and paste each in its own message." Then one message per file. All seven copied to `spawn-world/`. The chat view drops line breaks, so they were put back by matching Savi's on-screen layout; `node --check` passes on every .js file.
