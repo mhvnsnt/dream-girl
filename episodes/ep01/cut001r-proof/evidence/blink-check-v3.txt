@@ -1,0 +1,36 @@
+frame  L_visible%  L_lid_drop%   R_visible%  R_lid_drop%
+f70        98.5         2.1         95.8        -3.4
+f71        99.6         2.1         97.2         0.0
+f72       100.0         0.0        100.0         0.0
+f73        24.1         0.0         45.1         0.0
+f74        23.1         2.1         46.5        -3.4
+f75        23.1         2.1         45.1        -3.4
+f76        23.3         2.1         44.4        -3.4
+f77        24.9         0.0          7.6         0.0
+f78        26.0         0.0          9.0         0.0
+f79        24.7         2.1          8.3         0.0
+f80        23.9         2.1          8.3        -3.4
+f81        24.3         2.1          7.6        -3.4
+f82        23.9         2.1          7.6         0.0
+f83        25.0         0.0          7.6        -3.4
+f84        24.9         0.0          8.3        -3.4
+f85        23.1         2.1         47.9        -3.4
+f86        23.5         2.1         47.9        -3.4
+f87        23.1         2.1         45.8        -3.4
+f88        23.5         0.0         47.2        -3.4
+f89        97.7         0.0         95.8        -3.4
+f90        98.3         0.0         96.5        -3.4
+
+BLINK CHECK: FAIL
+ - f73 left eye: 24% of the open eye still shows, but the top lash line has not come down (0%)
+ - f74 left eye: 23% of the open eye still shows, but the top lash line has not come down (2%)
+ - f75 left eye: 23% of the open eye still shows, but the top lash line has not come down (2%)
+ - f76 left eye: 23% of the open eye still shows, but the top lash line has not come down (2%)
+ - f77 left eye: 25% of the open eye still shows, but the top lash line has not come down (0%)
+ - f78 left eye: 26% of the open eye still shows, but the top lash line has not come down (0%)
+ - f79 left eye: 25% of the open eye still shows, but the top lash line has not come down (2%)
+ - f80 left eye: 24% of the open eye still shows, but the top lash line has not come down (2%)
+ - f81 left eye: 24% of the open eye still shows, but the top lash line has not come down (2%)
+ - f82 left eye: 24% of the open eye still shows, but the top lash line has not come down (2%)
+ - f83 left eye: 25% of the open eye still shows, but the top lash line has not come down (0%)
+ - f84 left eye: 25% of the open eye still shows, but the top lash line has not come down (0%)

@@ -1,4 +1,19 @@
-# CUT 001R v3 — Tammy in her room (EP01), landed on main 2026-12-14
+# CUT 001R — Tammy in her room (EP01)
+
+**Current version: v4 (2026-12-14) — blink redrawn.** `dreamgirl_ep01_cut001r_v4_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 6,036,147 B, sha256 `5df05aec65d0b31a165bbd553c9a314ba083a55adc397a23397bda6d835ecfff`)
+= `comp_frames/` f1–f72 and f89–f96 + `blink_v4/` f73–f88.
+
+Why v4: the owner saw that in v3 the blink "didn't fully cover the eyes ... It didn't come from above her
+eyelashes". Measured: in every v3 blink frame the top lash line never moved (0–2% of the way down) and
+about 24% of the left eye still showed while "closed". In v4 the top lash line comes down from above
+(28% → 55% → closed → 55% → 28%, on twos) and the closed frames show 0% of the left eye and 1–2% of the
+right. Records: `evidence/blink-check-v3.txt` (FAIL) and `evidence/blink-check-v4.txt` (PASS). Tools and
+method: `tools/cuts/cut001r_blink/` (run `check_blink.py` before showing any blink).
+
+---
+
+## v3 (landed on main 2026-12-14, superseded by v4 for the blink)
 
 **What this is:** Episode 1, CUT 001R. Tammy holds the tablet in the pink diary room,
 her eyes travel to camera (arrives f61), she blinks (closed f77–84, f80 fully closed),

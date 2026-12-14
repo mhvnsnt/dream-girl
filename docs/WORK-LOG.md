@@ -81,3 +81,16 @@ What was done for "do the first cut":
 - Brought `episodes/ep01/cut001r-proof/` (frames, layers, evidence, TEMP proof mp4) plus `tools/comp/v4_comp_template.py`, `tools/comp/comp_cut.py`, `docs/production/tooling/timing_check.py` and `delivery_gate.py` onto main.
 - Encoded a no-audio picture master `dreamgirl_ep01_cut001r_v3_picture.mp4` from the comp frames; re-checked frames (f49/f61/f80/f96), ffprobe and a luma flash check. Details and open gaps in the folder's README.md.
 - The diary hub and the Spawn game are separate work and are not in this entry.
+
+## 2026-12-14 — CUT 001R v4: blink redrawn (Claude, Dream Girl channel)
+Marq's words (2026-12-14, verbatim):
+
+> "Okay, I'm about to go look at it. I'm about to go watch it. It looks like when she blinks, the eyes are a little bit off-center, like they don't come down from the top, from above the eyelashes. They're a little bit off. What can get you to measure that more accurately so you're not doing that so bad? It's really close though. It's really close, but what can get you more accurate? Because you're like 80%. What can get you more accurate without me having to police you on being wrong?" (1:10 PM CT)
+
+> "Yeah, that was actually really good. It was just, it didn't fully cover the eyes when she blinked. It didn't come from above her eyelashes where the eyelashes are at the top. So you could still see her eyes open from the top of where the eyelids are supposed to be closing. And I don't want to have to give you the exact measurement. I want you to just do it better." (1:11 PM CT)
+
+What was done:
+- Root cause: v3's closed and half-closed heads only drew a new lid line at the bottom of the eye; the top lash line never moved, so about a quarter of the left eye still showed while "closed", and the half frames had a broken dashed line through the eye. My first check only asked "are the eyes closed at f80", not "did the lid come down from the top lashes and cover the eye".
+- Fix: redrew f73–f88 (`episodes/ep01/cut001r-proof/blink_v4/`) with Tammy's own pixels: the top lash band travels down onto the closed-lid line and the space above becomes her own lid skin. On twos: 0.35 / 0.70 / closed (8f) / 0.70 / 0.35.
+- Permanent fix: `tools/cuts/cut001r_blink/check_blink.py` measures, per frame and per eye, how much of the open eye still shows and how far the top lash line has come down, and fails a blink that doesn't come down from above or leaves eye showing. v3 FAIL, v4 PASS (records in `evidence/`). It runs before any blink is shown.
+- New cut: `dreamgirl_ep01_cut001r_v4_picture.mp4`.
