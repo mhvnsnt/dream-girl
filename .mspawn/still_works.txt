@@ -2,3 +2,5 @@
 test -f .mspawn/MSPAWN.md
 # Blink gate (Dec 14 2026): every cut with a blink.json must pass; known-bad blinks must still fail
 python3 tools/blink/gate.py
+# Drawing-rate gate (Dec 14 2026): deliverable cuts must meet their drawings-per-second target
+python3 tools/drawings/gate.py

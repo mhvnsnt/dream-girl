@@ -26,7 +26,7 @@ only — it never passes or fails a clip; reviewers and the owner grade.
 
 Usage:
   timing_check.py <clip.mp4> [--frame-map map.json]
-                  [--register scene|credits] [--fps 24]
+                  [--register scene|hold|credits] [--fps 24]
                   [--threshold 1.5] [--json-out result.json]
                   [--frames-dir DIR]   # scratch for decoded frames
 """
@@ -35,7 +35,7 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
-REGISTER_FLOORS = {"scene": 12.0, "credits": 8.0}
+REGISTER_FLOORS = {"scene": 24.0, "hold": 12.0, "credits": 8.0}  # owner Dec 14 2026: scenes on ones; 12 only for study-backed holds
 FAILED_CLASS_RATE = 3.0
 VERSION = "timing_check.py v1-v4 (2026-11-14, TIMING-STANDARD §11)"
 
