@@ -130,6 +130,7 @@ Open:
 - Valerie's locked page has a lavender block poking past the circle.
 - Page art and the bedroom picture live on Spawn's servers (listed in handoff1.md); a token-based git pull would bring them byte for byte.
 - No live play video yet: this cloud browser has no graphics chip, so pictures are Savi's in-engine captures.
+
 ## 2026-12-14 — Correction: CUT 001R's real drawing count, and the voice-later order
 
 Owner (Marq, 2:10 PM CT, verbatim):
