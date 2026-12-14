@@ -285,3 +285,5 @@ Real TV buys density with holds, bank material, and modulation — not by drawin
 - Checkpoint-and-save law. No merge without owner say. Never use rejected/unapproved material. Skin-tone and likeness locks.
 - Quezada dread tips are BLEACHED (white/blonde/pink/blue/multicolored ends) — fully dark dreads are drift.
 - Never guess a number he could check — measure from files or cite sources.
+
+> **Dec 14 2026:** the 12-dps floor above is superseded by the DRAWING-RATE LAW in AGENTS.md: scenes on ones (24 real drawings a second at 24 fps), 12 only where the study supports a hold. Measured by `tools/drawings/gate.py`.

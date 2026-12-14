@@ -23,3 +23,5 @@ jobs:
         run: |
           pip install numpy opencv-python-headless
           python3 tools/blink/gate.py
+      - name: Drawing-rate gate (real drawings per second per cut)
+        run: python3 tools/drawings/gate.py

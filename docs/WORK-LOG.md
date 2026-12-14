@@ -107,3 +107,13 @@ Done:
 - `episodes/ep01/cut001r-proof/blink.json` — CUT 001R spec with the approved v4 lines. Gate: current PASS, v3 FAIL, both as they should. `render.py` reproduces the v4 frames.
 - `measure.py` alone finds Tammy's left eye within about 2–6 px of the approved lines; her right eye (hair on top, turned) gets flagged LOOK AT THE SHEET for the agent to check.
 - Wired in: `.mspawn/still_works.txt`, `.mspawn/mspawn.json` gates, `.mspawn/MSPAWN.md` rule 11, CI step, `AGENTS.md` BLINK LAW, `requirements.txt`.
+
+## 2026-12-14 — Drawing-rate law: scenes on ones, measured per cut
+
+Owner (Marq, 2:02 PM CT, verbatim):
+> Aren't we supposed to be reaching 24 to 48 drawings per second, not just 12 on most scenes? Some scenes are okay at 12 FPS based on study, but for what we're aiming towards animation wise, Metalocalypse, anime, stuff like Uzumaki and other animes, Yu Yu Hakusho and stuff like that, JoJo's Bizarre Adventure, like they're way more than 12 drawings per second, and only a certain percentage or certain scenes of the show would be hitting 12 drawings per second. Most of them would be hitting higher than that. And document that in a repo in the making of the show, the agents, MD, and everything, because you keep getting lazy.
+
+Done:
+- DRAWING-RATE LAW written into AGENTS.md, docs/ANIME-PRODUCTION-STANDARDS.md, docs/production/TIMING-STANDARD.md, docs/production/README.md, PRODUCTION-LINE-V4.md, HANDOFF.md, .mspawn/MSPAWN.md rule 12. timing_rules.json scene register 24; timing_check.py scene floor 24 (hold register 12).
+- `tools/drawings/` — counts real drawing changes per second per cut (camera moves and rigid slides lined up and removed). `gate.py` in the M Spawn still-works list and CI.
+- CUT 001R measured: 43 real drawings in 96 frames = 10.75 a second (on twos; the old 4.75 figure came from a whole-frame threshold that missed the eye changes). 53 drawings missing to reach on ones; listed frame by frame in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`. Status: in production.

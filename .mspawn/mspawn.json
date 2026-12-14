@@ -12,6 +12,12 @@
       "run": "python3 tools/blink/gate.py",
       "tool": "tools/blink/README.md",
       "applies_to": "every cut with a blink: put a blink.json next to its frames"
+    },
+    {
+      "name": "drawing-rate",
+      "run": "python3 tools/drawings/gate.py",
+      "target": "on ones: 24 real drawings/sec at 24 fps; 12 only where study supports it",
+      "applies_to": "every cut: put a drawings.json next to its frames"
     }
   ]
 }
