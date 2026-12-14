@@ -1,0 +1,9 @@
+{
+  "deliverable": "dreamgirl_ep01_cut001r_proof_TEMP.mp4",
+  "sha256": "ed1fd0bc594f2ca928e66123df11a7d865aafc05b4aaf3d7e292c8ab160c1557",
+  "kind": "video",
+  "register": "scene",
+  "character_work": true,
+  "claims_file": "GATE-CLAIMS-v3.md",
+  "timing_record": "timing-001r-v3.json"
+}

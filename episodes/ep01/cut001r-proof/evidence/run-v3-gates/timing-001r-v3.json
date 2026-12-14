@@ -1,0 +1,145 @@
+{
+  "checker": "timing_check.py v1-v4 (2026-11-14, TIMING-STANDARD \u00a711)",
+  "checked_at": "2026-11-23T11:32:52+00:00",
+  "clip": "/var/tmp/cut001r/dreamgirl_ep01_cut001r_proof_TEMP.mp4",
+  "sha256": "ed1fd0bc594f2ca928e66123df11a7d865aafc05b4aaf3d7e292c8ab160c1557",
+  "register": "scene",
+  "register_floor_dps": 12.0,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24.0,
+  "duration_seconds": 4.0,
+  "frames_measured": 96,
+  "change_threshold_mean_abs_diff": 1.5,
+  "timing_profile": {
+    "headline": {
+      "effective_new_drawings_per_second": 4.75,
+      "class": "BELOW BAR",
+      "note": "Pixel-span count (spans/duration). Frame-map counts, where supplied, are the authoritative per-layer counts (dual-count \u00a70)."
+    },
+    "spans": {
+      "n_spans": 19,
+      "hold_length_distribution_frames": {
+        "2": 17,
+        "14": 1,
+        "48": 1
+      },
+      "span_list": [
+        [
+          1,
+          14
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          25,
+          2
+        ],
+        [
+          27,
+          2
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          31,
+          2
+        ],
+        [
+          33,
+          2
+        ],
+        [
+          35,
+          2
+        ],
+        [
+          37,
+          2
+        ],
+        [
+          39,
+          2
+        ],
+        [
+          41,
+          2
+        ],
+        [
+          43,
+          2
+        ],
+        [
+          45,
+          2
+        ],
+        [
+          47,
+          2
+        ],
+        [
+          49,
+          48
+        ]
+      ],
+      "longest_hold_frames": 48,
+      "longest_hold_seconds": 2.0,
+      "longest_hold_start_frame": 49,
+      "longest_internal_hold_frames": 2,
+      "longest_internal_hold_start_frame": 15,
+      "accent_candidates_1f_spans": 0,
+      "modal_hold_length_frames": 2,
+      "modal_hold_share_of_spans": 0.8947
+    },
+    "sub_threshold_drift_pairs": 77,
+    "below_bar_signatures": {
+      "interpolation_profile": false,
+      "interpolation_detail": {
+        "changed_pairs": 18,
+        "total_pairs": 95,
+        "near_identical_pairs": 77,
+        "one_frame_spans": 0,
+        "total_spans": 19
+      },
+      "uniform_unmodulated_rate": false,
+      "uniform_detail": {
+        "modal_hold_length_frames": 2,
+        "modal_share_of_spans": 0.8947,
+        "one_frame_spans": 0,
+        "exempt_short_clip_under_4s": false
+      }
+    },
+    "pacing": {
+      "change_events_per_10s": 45.0,
+      "min_change_events_in_any_rolling_10s": 18,
+      "rolling_window_seconds": 10
+    },
+    "longest_near_static_run": {
+      "frames": 48,
+      "seconds": 2.0,
+      "start_frame": 49
+    }
+  },
+  "frame_map": null,
+  "limits": "Whole-clip pixel measurement, not per-character or per-layer; does not detect smear/tween devices or verify the chart tween-bracket gate; accent candidates saturate in unheld footage; reports only, never grades."
+}

@@ -1,0 +1,40 @@
+# CUT 001R v3 — Tammy in her room (EP01), landed on main 2026-12-14
+
+**What this is:** Episode 1, CUT 001R. Tammy holds the tablet in the pink diary room,
+her eyes travel to camera (arrives f61), she blinks (closed f77–84, f80 fully closed),
+and holds the end pose (f96). 4.000 s, 96 frames, 24 fps, 1920x1080.
+
+## Files
+| File | What |
+|---|---|
+| `dreamgirl_ep01_cut001r_v3_picture.mp4` | Picture master, no audio. Encoded 2026-12-14 from `comp_frames/` (libx264 crf 14, yuv420p). 96 frames, 4.000 s, 6,037,216 B, sha256 `80452e77bc86066bbeb77e87961fc322f70844ca0e387abd8b1b94e255f895bd`. |
+| `dreamgirl_ep01_cut001r_proof_TEMP.mp4` | The 2026-11-23 v3 proof encode with the TEMP audio bed (labelled TEMP; no voice exists). sha256 `ed1fd0bc…c1557`. |
+| `comp_frames/comp_0001-0096.png` | Final composited frames (v3, chestline fix + blink fix). |
+| `layers/` | Character, FX, FX-merged and book layer sequences + BG and stars plates. |
+| `evidence/run-v3-gates/` | v3 gate claims, gate record, timing record, manifest. |
+| `GATE-REPORT.md` | Run 69 report (superseded by v3; kept as the record of the composite bug and its fix). |
+| `COMPOSITE-DRIVER.sh` | How the passes + composite + encode were run. |
+
+Composite template: `tools/comp/v4_comp_template.py`. Timing checker: `docs/production/tooling/timing_check.py`.
+
+## Where it came from
+Built on branch `tools/production-line-v4` (tip 7bd5ac7, 2026-11-23). Landed onto main
+2026-12-14 on the owner's order to finish the cut and merge every finished piece into main.
+Only this cut (and the tools it names) was brought over; the rest of that branch was not merged here.
+
+## Checks re-run 2026-12-14 on main's copy
+- ffprobe: 1920x1080, 24/1, 96 frames read, 4.000 s (both mp4s).
+- Own eyes: f49 eyes to the side, f61 eyes on camera, f80 eyes closed (no iris), f96 end pose;
+  skin tone held, necklace / choker / crosses / tablet present in every frame checked.
+- Flash check (luma, 96 frames): largest frame-to-frame mean-luma change 0.02%, no frame over 10%.
+  (`check_flash.py` is not in this repo; the 2026-11-23 run of it on the TEMP encode passed WCAG 2.3.1 + Japan broadcast.)
+
+## Honest gaps (unchanged from the v3 gate claims)
+- **Drawings per second:** 4.75 effective dps against the 12 dps scene floor. It is a held
+  acting beat (look + blink); the character is a 2D puppet on twos. Reaching the floor needs
+  new hand-made in-betweens (a douga lane), not interpolation.
+- **Audio:** no voice (VOX-TAMMY missing). The only audio is the TEMP bed.
+- **Hair edge:** a pale cut-out edge shows around the hair against the background.
+- **Tooling gaps:** `QC-AUDIT-CHECKLIST.json` and a likeness-run script do not exist in this repo.
+
+Visual embargo still applies: do not post any of these frames or videos publicly.
