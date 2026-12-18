@@ -205,3 +205,14 @@ Done:
 Open:
 - The mouth.
 - Honest label: the breath is her contour re-placed a couple of pixels per frame, not a fully redrawn body.
+
+## 2026-12-18 — CUT 001R v9: her soft smile; every douga beat drawn
+
+Same relayed order (17:46 UTC): "mouth" last. Script of record: CUT 001R silent, "the mouth stays in the neutral -> soft-smile set" (script-part1-v1.md D-03); Scene 1: "A tiny smile."
+
+Done:
+- `tools/douga/mouth_redraw.py`: her mouth found per frame by the gaze tracker; her own lips re-placed column by column so the corners turn up 3 px into a soft smile, easing in f61 to f72 and held; her approved mouth exactly before f61. An early try pulled her jaw line in at the right corner; fixed by never sampling past the bottom of the mouth box, and checked at 4x.
+- Douga gate MOUTH check: approved mouth through f61, smile drawn from f72, nothing outside her face. PASS.
+- Composite on `layers/character_mouth`, blink redrawn, every gate passes: `dreamgirl_ep01_cut001r_v9_picture.mp4`.
+Open:
+- The owner's eye on the whole cut. Honest labels: the gaze shift is small (5 px), the breath is her contour re-placed a couple of pixels, the smile is her own lips turned up a few pixels, and the hair below her shoulders is flatter cel colour than her painted head.

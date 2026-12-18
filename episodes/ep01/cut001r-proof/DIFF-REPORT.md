@@ -105,3 +105,5 @@ Result: PASS — 95/95 claimed drawings proven.
 Gaze: 60 frames have her eyes drawn at a gaze position (toward the tablet until f48, travelling to camera until f61); from f61 her approved drawing exactly; no pixel changed outside her eyes.
 
 Breath: 90 frames have her shoulder line and sweater fold redrawn at the breath height (up to 2.5 px, 48-frame curve shared with the hair); nothing changed above y=330 or outside her body box.
+
+Mouth: her approved mouth through f61; a soft smile drawn on 35 frames, corners up to 3.0 px by f72 and held; nothing changed outside her face.

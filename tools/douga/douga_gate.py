@@ -104,6 +104,23 @@ def main():
                        f"(up to {Bc['shoulder_amp']} px, 48-frame curve shared with the hair); nothing changed above y={y0} "
                        f"or outside her body box.")
         ddir = bout   # the layer the composite uses
+    mouth_line = None
+    if 'mouth' in D and '--against' not in sys.argv:   # MOUTH: neutral until the smile starts, a drawn smile after
+        cfg = json.load(open(os.path.join(here, D['config']))); Mc = cfg['mouth']
+        msrc = os.path.join(here, Mc['source_dir']); mout = os.path.join(here, Mc['out_dir'])
+        x0, y0, x1, y1 = D['gaze']['face_box'] if 'gaze' in D else D['mouth']['face_box']; drawn = 0
+        for f in range(cfg['first'], cfg['last'] + 1):
+            a = cv2.imread(os.path.join(msrc, pat % f), cv2.IMREAD_UNCHANGED); b = cv2.imread(os.path.join(mout, pat % f), cv2.IMREAD_UNCHANGED)
+            diff = np.abs(a.astype(int) - b.astype(int)).max(-1) > 2; ys, xs = np.nonzero(diff)
+            if f <= Mc['smile_start'] and diff.any(): errs.append(f'mouth f{f}: should be her approved mouth exactly, but {diff.sum()} px differ')
+            if f >= Mc['smile_end'] and diff.sum() < 50: errs.append(f'mouth f{f}: the smile was not drawn')
+            if diff.any():
+                drawn += 1
+                if xs.min() < x0 or xs.max() >= x1 or ys.min() < y0 or ys.max() >= y1:
+                    errs.append(f'mouth f{f}: pixels changed outside her face ({xs.min()},{ys.min()})-({xs.max()},{ys.max()})')
+        mouth_line = (f"Mouth: her approved mouth through f{Mc['smile_start']}; a soft smile drawn on {drawn} frames, corners up to "
+                      f"{Mc['corner_lift']} px by f{Mc['smile_end']} and held; nothing changed outside her face.")
+        ddir = mout   # the layer the composite uses
     sys.path.insert(0, os.path.join(ROOT, 'tools/standards')); import law_scan   # one banned list, kept in law_scan
     if law_scan.scan([tool]):
         errs.append('the douga tool mentions a banned interpolator')
@@ -116,6 +133,7 @@ def main():
     rep += ['', f"Result: {'PASS' if not errs else 'FAIL'} — {sum(r[5] for r in rows)}/{len(rows)} claimed drawings proven."]
     if gaze_line: rep += ['', gaze_line]
     if breath_line: rep += ['', breath_line]
+    if mouth_line: rep += ['', mouth_line]
     rep += [f'- {e}' for e in errs]
     if '--against' not in sys.argv:
         open(os.path.join(here, 'DIFF-REPORT.md'), 'w').write('\n'.join(rep) + '\n')

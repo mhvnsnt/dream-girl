@@ -82,6 +82,22 @@ hair redraw (t = frame - 1), up to 2.5 px at the shoulders and 2.2 px at the fol
 Honest label: this is her contour re-placed by a couple of pixels per frame, not a fully redrawn body. It is
 there so she breathes; the hair redraw carries the drawing count.
 
+## The mouth redraw (`tools/douga/mouth_redraw.py`)
+
+CUT 001R is silent (script D-03: "the mouth stays in the neutral -> soft-smile set"; Scene 1: "A tiny
+smile."). Her approved mouth holds until f61, when her eyes land on camera; then a soft smile eases in by f72
+and holds to the end. Her mouth box and her two lip-line corners are read off f1 (`mouth` block of
+`douga.json`). Per frame:
+
+1. Her mouth is found by the same multi-scale match of her own f1 patch as the gaze (under 0.6 stops the run).
+2. Column by column across her mouth, her own column (lips, lip line, the skin just above and below) is
+   re-placed u(x) px higher: 0 at the middle of her mouth, rising as the square of the distance to the full
+   lift (3 px) at each corner, falling back to 0 half a mouth-width past the corner. Sampling never reads past
+   the bottom of the box, so her jaw line is never pulled in (an early try notched it; fixed and checked).
+
+Honest label: it is her own lips with the corners turned up a few pixels, not a newly drawn mouth shape. It
+reads as the tiny smile the script asks for; a bigger expression would need a real new mouth drawing.
+
 ## The gate (`tools/douga/douga_gate.py`)
 
 For every frame a cut claims as a new drawing, the drawn layer is lined up to the frame before with an affine
@@ -90,6 +106,8 @@ fit (which takes out any slide, turn or zoom of the whole piece). The share stil
 "exposures" frame map that the drawing-rate count reads. The tool file is scanned for banned interpolators.
 HEAD GUARD: above the seam her head must equal the locked art in every frame. GAZE: see above. BREATH: every
 frame with breath over 0.3 px must have her contour redrawn, and nothing may change outside her body box.
+MOUTH: her approved mouth exactly through the smile start, the smile drawn on every frame from its end, and
+nothing changed outside her face box.
 Self-test: pointed at the old puppet layers (`--against layers/character`) it must FAIL. It writes
 `DIFF-REPORT.md` and `contact-sheet-douga.jpg` beside the cut.
 
@@ -100,7 +118,7 @@ Self-test: pointed at the old puppet layers (`--against layers/character`) it mu
 - Testable, needs the owner's eye: whether this hair redraw reads as drawn animation at full speed. It is a
   re-inked re-pose of her traced hair, not a strand-by-strand hand pose. If it reads as a bend, it goes back.
 - Testable, needs the owner's eye: whether the gaze travel reads as her looking up from the tablet.
-- Still owed in 001R: the mouth.
+- Still owed in 001R: nothing on the douga order; the owner's eye on the whole cut.
 
 ## To use it on another cut
 

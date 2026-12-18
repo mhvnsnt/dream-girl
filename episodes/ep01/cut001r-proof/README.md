@@ -1,6 +1,13 @@
 # CUT 001R — Tammy in her room (EP01)
 
-**Current version: v8 (2026-12-18) — she breathes: her shoulders and sweater fold rise and fall.** `dreamgirl_ep01_cut001r_v8_picture.mp4`
+**Current version: v9 (2026-12-18) — her soft smile as her eyes land on camera; every beat on the douga order drawn.** `dreamgirl_ep01_cut001r_v9_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,316,348 B, sha256 `7977d76db74e08c1aa7e5b18c381c5c35e0c42a326c4c39827d1a3db7bc9a4a8`)
+
+Why v9: the script keeps CUT 001R silent with "the mouth in the neutral -> soft-smile set". Her approved mouth
+holds to f61; then her own lips turn up at the corners by 3 px by f72 and hold (`tools/douga/mouth_redraw.py`,
+`layers/character_mouth/`). The composite uses `--body-seq layers/character_mouth`. Everything else is v8.
+
+v8 (2026-12-18): she breathes: `dreamgirl_ep01_cut001r_v8_picture.mp4`
 (no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,315,091 B, sha256 `b63388dfef48479566d1b484c86e752456bd6978597b4158987499d47095d62e`)
 
 Why v8: her shoulder line and the top fold of her sweater are redrawn on every frame at the breath height

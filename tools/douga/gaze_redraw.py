@@ -1,14 +1,14 @@
-"""GAZE REDRAW: draws her eyes at each gaze position, on ones, without touching anything outside the eye opening.
+"""GAZE REDRAW: draws her eyes at each gaze position, on ones, without touching anything outside her eyes.
 
-Per eye, measured once on the palette frame (f1): the eye box, the iris circle (centre, radius) and the eye
-opening (the sclera she shows, bounded by her own lids). Per frame:
-  1. the head is tracked from f1 to this frame (ECC, Euclidean: the puppet head moves and turns as one piece);
-  2. inside the opening, the iris is taken out and the white of the eye is filled back from her own sclera
-     (inpainted from the white around it), so nothing of the old iris position is left;
-  3. her own iris from this frame is drawn back at the gaze position for this frame, clipped by her lids;
-  4. pixels outside the opening (lashes, lids, liner, skin) are never changed. No AI touches her face.
-The gaze curve (douga.json "gaze"): from_offset px until travel_start, eased travel to zero by travel_end,
-then her locked art exactly (offset 0 = the approved drawing).
+Per eye, measured once on f1 (douga.json "gaze"): the eye box and the iris circle (centre, radius). Per frame:
+  1. the eye is found by matching her own f1 eye patch at scales 0.85-1.30 near where it was (the puppet head
+     moves, turns a little and scales); a match under 0.6 stops the run;
+  2. row by row through the iris circle, the iris run is bounded by her own whites (bright, colourless, outside
+     the catchlight); the gap it leaves gets that row's white, and her iris row is drawn again the gaze distance
+     along with a 1 px soft edge; nothing is written past the old iris or over her lids and lashes;
+  3. a 0.6 px soften on the changed pixels only. No AI touches her face.
+The gaze curve: from_offset px until travel_start, eased travel to zero by travel_end, then her locked art
+exactly (offset 0 = the approved drawing).
 Usage: gaze_redraw.py DOUGA_JSON   (reads gaze.source_dir, writes gaze.out_dir)"""
 import json, os, sys
 import cv2, numpy as np

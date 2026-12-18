@@ -489,6 +489,11 @@
    "tool": "tools/douga/breath_redraw.py",
    "layer_dir": "layers/character_breath",
    "change": "shoulders and the top fold of her sweater rise and fall with her breath on the hair's 48-frame curve"
+  },
+  "mouth": {
+   "tool": "tools/douga/mouth_redraw.py",
+   "layer_dir": "layers/character_mouth",
+   "change": "neutral to a soft smile as her eyes land on camera (script D-03), corners turned up column by column from her own lips"
   }
  }
 }

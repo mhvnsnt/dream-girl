@@ -82,5 +82,31 @@
   "taper": 12,
   "min_run": 12,
   "measured_by": "edges found on each frame's pixels (body meets hair or room; dark sweater meets skin); no hand measurement"
+ },
+ "mouth": {
+  "what": "neutral to a soft smile as her eyes land on camera (script D-03: silent, neutral -> soft-smile set; 'A tiny smile.')",
+  "source_dir": "layers/character_breath",
+  "out_dir": "layers/character_mouth",
+  "reference_frame": 1,
+  "box": [
+   880,
+   193,
+   942,
+   236
+  ],
+  "corners": [
+   [
+    887,
+    209
+   ],
+   [
+    932,
+    216
+   ]
+  ],
+  "smile_start": 61,
+  "smile_end": 72,
+  "corner_lift": 3.0,
+  "measured_by": "mouth box and corners read off f1's pixels (her lip line's two ends, Dec 18 2026); no hand measurement"
  }
 }
