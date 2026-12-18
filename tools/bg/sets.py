@@ -10,6 +10,8 @@ import bpy, math, os, random, bmesh
 from mathutils import Vector
 import anime_lib as A
 import poster_walls
+import room_items
+import tammy_items as TI
 from anime_lib import box, cyl, sphere, plane, torus, text, donor, toon, glow, image_mat, camera, TEX
 
 def T(name):  # texture path
@@ -209,15 +211,13 @@ def tammy_room(tod):
     shelf = toon("shelf", (1.0,0.93,0.95))
     for i, z in enumerate((1.0, 1.45, 1.9)):
         box(f"PSHELF_{i}", (1.3, 0.28, 0.04), (0.8, D-0.16, z), shelf, bevel=0.01)
-    pal = [(1.0,1.0,1.0),(1.0,0.75,0.85),(0.25,0.22,0.3),(0.85,0.75,1.0),(1.0,0.92,0.7)]
+    # her real items (ROOM ITEMS LAW): every slot takes one item from ROOM-ITEMS.json, each built once
+    RI = room_items.Room("tammy_room")
     for i in range(12):
-        z = (1.0, 1.45, 1.9)[i//4] + 0.15; x = 0.3 + (i%4)*0.32
-        c = pal[(i*3) % len(pal)]; m = toon(f"plush{i%5}", c)
-        sphere(f"PLUSH_{i}_body", 0.12, (x, D-0.18, z), m, scale=(1,0.9,1.05))
-        sphere(f"PLUSH_{i}_head", 0.10, (x, D-0.2, z+0.17), m)
-        for e in (-1, 1):  # bunny/cat ears
-            sphere(f"PLUSH_{i}_ear{e}", 0.035, (x+e*0.05, D-0.2, z+0.29 + (0.04 if i%2 else 0)), m, scale=(1,0.6,1.8 if i%2 else 1.0))
-        sphere(f"PLUSH_{i}_bow", 0.03, (x+0.06, D-0.26, z+0.25), hot)
+        z = (1.0, 1.45, 1.9)[i//4] + 0.02; x = 0.3 + (i%4)*0.32
+        it = RI.take("shelf"); TI.BUILD[it](f"ITEM_{it.upper()}", x, D-0.18, z, 1.0)
+    for (bx, by, bs) in ((0.62, 1.3, 0.9), (0.98, 0.55, 1.0)):
+        it = RI.take("bed"); TI.BUILD[it](f"ITEM_{it.upper()}", bx, by, 0.58, bs)
     # ---- desk + tablet + flip phone + pink diary + pens (back-right)
     desk = toon("desk", (1.0,0.95,0.97))
     box("DESK_TOP", (1.5, 0.65, 0.05), (4.15, D-0.38, 0.76), desk, bevel=0.01)
@@ -273,8 +273,16 @@ def tammy_room(tod):
             a = q*math.pi/2 + j
             px, py = mx + math.cos(a)*0.25, my + math.sin(a)*0.25
             cyl(f"MOBILE_S{j}{q}", 0.003, 0.18, (px, py, 2.11), white, verts=4)
-            sphere(f"MOBILE_P{j}{q}", 0.05, (px, py, 1.98), toon(f"plush{q%5}", pal[q%5]))
-            sphere(f"MOBILE_E{j}{q}", 0.018, (px+0.03, py, 2.04), toon(f"plush{q%5}", pal[q%5]))
+            if (q + j) % 2 == 0:   # white kitty head (her ceiling mobile), plain: no bow, no logo face
+                kw = toon("kitty_white", (0.99,0.98,0.98))
+                sphere(f"MOBILE_P{j}{q}", 0.05, (px, py, 1.98), kw, scale=(1.3,1,0.95))
+                for e in (-1, 1):
+                    cyl(f"MOBILE_E{j}{q}{e}", 0.018, 0.03, (px+e*0.04, py, 2.03), kw, verts=3, r2=0.001)
+            else:                  # pink heart (her ceiling mobile)
+                hp = toon("mobile_heart", (1.0,0.62,0.78))
+                for e in (-1, 1):
+                    sphere(f"MOBILE_P{j}{q}{e}", 0.028, (px+e*0.022, py, 2.0), hp)
+                cyl(f"MOBILE_H{j}{q}", 0.04, 0.05, (px, py, 1.965), hp, rot=(180,0,0), verts=4, r2=0.001)
     # ---- BOOK (foreground overlay, multiplane near layer, sits between CAM_001R and Tammy's mark at y~2.4):
     #      hanging flower garland across the top of frame + ribbon + near plush shelf frame-left (e-konte 2.1 BG-2)
     for i in range(22):
@@ -284,12 +292,8 @@ def tammy_room(tod):
     catenary("BOOK_RIBBON", (1.7, 1.4, 1.75), (1.95, 1.4, 1.2), 0.04, 10, toon("ribbon", (1.0,0.5,0.72)), r=0.012, collection="BOOK")
     box("BOOK_NEAR_SHELF", (0.6, 0.25, 0.03), (1.75, 1.35, 0.86), shelf, collection="BOOK", bevel=0.005)
     for i in range(2):
-        c = pal[i]; m = toon(f"plush{i}", c)
-        x = 1.6 + i*0.2
-        sphere(f"BOOK_PLUSH_{i}_b", 0.07, (x, 1.35, 0.95), m, collection="BOOK")
-        sphere(f"BOOK_PLUSH_{i}_h", 0.06, (x, 1.35, 1.06), m, collection="BOOK")
-        for e in (-1, 1):
-            sphere(f"BOOK_PLUSH_{i}_e{e}", 0.02, (x+e*0.03, 1.35, 1.13), m, scale=(1,0.6,1.7), collection="BOOK")
+        it = RI.take("book"); TI.BUILD[it](f"BOOK_ITEM_{it.upper()}", 1.62 + i*0.24, 1.35, 0.875, 0.7, coll="BOOK")
+    RI.done()
     # ---- lighting
     if night:
         A.point("DESK_GLOW", (4.0, D-0.6, 1.1), 60, (0.75,0.8,1.0), 0.3)

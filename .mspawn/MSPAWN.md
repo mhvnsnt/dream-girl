@@ -17,4 +17,6 @@ This repo builds itself the M Spawn way. Every agent working here follows these 
 
 Settings for this repo are in `.mspawn/mspawn.json`.
 13. **No poster twice on a wall.** Posters go up only through `tools/bg/poster_walls.py` from `production/backgrounds/textures/POSTER-WALLS.json`. `python3 tools/posters/wall_gate.py` fails any wall with a repeated poster, subject or look-alike.
+15. **Missing drawings are drawn by the repo, not by the owner or a hire.** `tools/douga/douga_redraw.py` traces the locked art into shapes and draws each frame fresh on a tween curve (`docs/production/DOUGA-METHOD.md`); `python3 tools/douga/douga_gate.py <cut>/drawings.json` proves every claimed drawing really changed.
+16. **Real items, never repeated.** Room props come from the character's own photos through `production/backgrounds/textures/ROOM-ITEMS.json` and `tools/bg/tammy_items.py`; `python3 tools/bg/room_items_gate.py` fails a repeat.
 14. **Standards only go up.** Every standard lives in `docs/production/STANDARDS-LEDGER.json` with the owner's words and its gate; `python3 tools/standards/ratchet.py` fails if a gate is missing from this list or CI, a locked standard disappears, or a number drops below its floor. After raising a standard, run it with `--lock`. How each piece is made: `docs/production/HOW-WE-MADE-IT.md`.

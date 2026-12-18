@@ -8,8 +8,11 @@ standard ratchet                      gate: python3 tools/standards/ratchet.py
 standard likeness                     gate: review: Owner-eyes review against the canon sheets before anything i
 standard 2d-is-2d                     gate: review: Each cut's README names its route (2D rig / drawings); revie
 standard finish-first                 gate: review: Report format; not machine-checkable.
-floor cut001r-drawings     now 7 / floor 7 OK  (real drawings in EP01 CUT 001R (frame map count))
+standard douga-redraw                 gate: python3 tools/douga/douga_gate.py episodes/ep01/cut001r-proof/drawings.json
+standard room-items                   gate: python3 tools/bg/room_items_gate.py
+floor cut001r-drawings     now 96 / floor 96 OK  (real drawings in EP01 CUT 001R (frame map count))
 floor tammy-wall-unique    now 37 / floor 37 OK  (different posters on Tammy's bedroom wall)
+floor tammy-room-items     now 16 / floor 16 OK  (different real items placed in Tammy's room (no repeats))
 floor poster-pool          now 65 / floor 65 OK  (posters in the wall pool (more variety only goes up))
-floor standards            now 10 / floor 10 OK  (standards in this ledger)
+floor standards            now 12 / floor 12 OK  (standards in this ledger)
 STANDARDS RATCHET DONE problems=0

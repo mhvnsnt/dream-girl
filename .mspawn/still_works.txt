@@ -6,6 +6,10 @@ python3 tools/blink/gate.py
 python3 tools/drawings/gate.py
 # Poster wall gate (Dec 18 2026): no repeated poster, subject or look-alike on any wall
 python3 tools/posters/wall_gate.py
+# Douga gate (Dec 18 2026): every claimed new drawing must really change; the old puppet frames must fail
+python3 tools/douga/douga_gate.py episodes/ep01/cut001r-proof/drawings.json
+# Room items gate (Dec 18 2026): Tammy's real items, built once each, no repeats
+python3 tools/bg/room_items_gate.py
 # Law scan (Dec 18 2026): tweening, never AI frame interpolation
 python3 tools/standards/law_scan.py
 # Standards ratchet (Dec 18 2026): every standard keeps its gate; floors only go up

@@ -1,0 +1,15 @@
+{
+ "cut": "EP01 CUT 001R",
+ "character": "Tammy",
+ "what": "hair redrawn on every frame (follow-through sway + breath), face and body untouched",
+ "source_dir": "layers/character",
+ "out_dir": "layers/character_douga",
+ "pattern": "char_character_%04d.png",
+ "first": 1,
+ "last": 96,
+ "palette_frame": 1,
+ "shoulder_y": 330,
+ "face_center_x": 905,
+ "amp": [10.0, 8.0],
+ "period": 38.0
+}

@@ -1,39 +1,39 @@
 EP01 CUT 001R Tammy — frames: comp_frames
 frame   L_visible%  L_lid_drop%  R_visible%  R_lid_drop%
-f70           98.5          2.1        93.8         -3.4
-f71           99.4          2.1        96.5          0.0
+f70           98.5          2.1        94.4          0.0
+f71          100.0          2.1        96.5          0.0
 f72          100.0          0.0       100.0          0.0
-f73           23.9          0.0        43.8          0.0
-f74           23.1          2.1        44.4         -3.4
-f75           23.3          2.1        42.4         -3.4
-f76           23.5          2.1        42.4          0.0
-f77           24.7          0.0         7.6          0.0
-f78           25.4          0.0         9.0          0.0
-f79           24.9          2.1         7.6          0.0
-f80           24.1          2.1         6.2         -3.4
-f81           24.3          2.1         5.6         -3.4
-f82           23.9          2.1         6.9          0.0
-f83           25.0          0.0         8.3         -3.4
-f84           24.3          0.0         8.3         -3.4
-f85           23.1          2.1        47.2         -3.4
-f86           23.1          2.1        47.2         -3.4
-f87           23.3          2.1        43.8         -3.4
-f88           23.5          0.0        47.9         -3.4
-f89           98.7          0.0        95.1         -3.4
-f90           98.1          0.0        96.5         -3.4
-f91           97.5          4.3        95.8         -3.4
-f92           97.3          4.3        92.4         -3.4
+f73           24.1          2.1        44.4          0.0
+f74           23.1          2.1        45.1         -3.4
+f75           23.1          2.1        43.7         -3.4
+f76           23.3          2.1        43.0          0.0
+f77           24.5          0.0         7.0          0.0
+f78           25.2          0.0         7.7          0.0
+f79           24.9          2.1         6.3          0.0
+f80           23.9          2.1         5.6         -3.4
+f81           24.5          2.1         5.6         -3.4
+f82           23.7          2.1         5.6          0.0
+f83           25.0          0.0         7.7         -3.4
+f84           24.9          0.0         8.5         -3.4
+f85           22.9          2.1        47.2         -3.4
+f86           23.3          2.1        46.5         -3.4
+f87           23.1          2.1        46.5         -3.4
+f88           23.3          0.0        46.5         -3.4
+f89           98.3          0.0        97.9         -3.4
+f90           98.3          0.0        96.5         -3.4
+f91           97.5          2.1        97.2         -3.4
+f92           97.7          2.1        91.5         -3.4
 
 BLINK CHECK: FAIL
- - f73 eye L: 24% of the open eye still shows, but the top lash line has not come down (0%)
+ - f73 eye L: 24% of the open eye still shows, but the top lash line has not come down (2%)
  - f74 eye L: 23% of the open eye still shows, but the top lash line has not come down (2%)
  - f75 eye L: 23% of the open eye still shows, but the top lash line has not come down (2%)
- - f76 eye L: 24% of the open eye still shows, but the top lash line has not come down (2%)
- - f77 eye L: 25% of the open eye still shows, but the top lash line has not come down (0%)
+ - f76 eye L: 23% of the open eye still shows, but the top lash line has not come down (2%)
+ - f77 eye L: 24% of the open eye still shows, but the top lash line has not come down (0%)
  - f78 eye L: 25% of the open eye still shows, but the top lash line has not come down (0%)
  - f79 eye L: 25% of the open eye still shows, but the top lash line has not come down (2%)
  - f80 eye L: 24% of the open eye still shows, but the top lash line has not come down (2%)
  - f81 eye L: 24% of the open eye still shows, but the top lash line has not come down (2%)
  - f82 eye L: 24% of the open eye still shows, but the top lash line has not come down (2%)
  - f83 eye L: 25% of the open eye still shows, but the top lash line has not come down (0%)
- - f84 eye L: 24% of the open eye still shows, but the top lash line has not come down (0%)
+ - f84 eye L: 25% of the open eye still shows, but the top lash line has not come down (0%)

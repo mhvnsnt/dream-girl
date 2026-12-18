@@ -1,0 +1,132 @@
+{
+ "rule": "ROOM ITEMS LAW (owner 2026-12-18): Tammy's shelf, bed and near shelf carry the plushies and objects that actually appear in the pictures of her and her room, each built once. No item is placed twice in one room, every item names the picture it comes from, and no shelf is filled by a loop of one procedural shape. Branded characters seen in the photos are built as plain look-alike-free versions (no logo, no trademark face), same as the repo's 'generic white cat plush (not Hello Kitty)' rule.",
+ "owner_words": "And then there's like those little snowman shaped plushies on the desk up there. Look through the little images, all the images, anything that shows Tammy or Tammy's room, and all the little plushies that might be around in the images that are not this 3D room here, so we can start making little 3D versions or little Blender versions of the things that appear in the room, in the images and stuff, the little plushies and things that would be on the shelf up there, so it's not so procedural. So, you know, it has some continuity and some identity to being her room, and not just having random stuff in it that you never see in none of the other images. You see what I mean? Like those little snowman plushies. There's too many of them. It's repetitive. It's just like how the posters used to be repetitive. It takes away from the identity.",
+ "items": {
+  "whale_plush": {
+   "what": "big blue whale plush, pink belly, big black eyes, lying on the bed",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "white_bunny_plush": {
+   "what": "white long-eared bunny plush lying down",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "strawberry_plush": {
+   "what": "round pink plush with red strawberry spots",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "pink_bunny_plush": {
+   "what": "pink bunny plush sitting up",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "pink_cat_plush": {
+   "what": "small pink cat plush",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "bear_hood_plush": {
+   "what": "tan fluffy bear-suit plush bag with a pale face in the hood and a strap (plain face here, not the anime character)",
+   "seen_in": [
+    "cast-refs/tammy-fudo-blue-1.png",
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg",
+    "cast-refs/tammy-fudo-blue-2.png"
+   ]
+  },
+  "chibi_doll_plush": {
+   "what": "small chibi plush doll with black hair and black outfit",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg"
+   ]
+  },
+  "white_kitty_plush": {
+   "what": "white cat plush with a pink heart (the kitty-head motif of her ceiling mobile and wall art, no bow, no logo face)",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-black.jpg",
+    "cast-refs/tammy-fudo-black-closeup-2024.png"
+   ]
+  },
+  "figure_standing": {
+   "what": "anime figure in a black outfit on a round base",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg",
+    "cast-refs/tammy-fudo-blue-2.png"
+   ]
+  },
+  "figure_sitting": {
+   "what": "anime figure sitting on the shelf edge, black clothes",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg"
+   ]
+  },
+  "figure_white_hair": {
+   "what": "small figure with white hair and a red back piece",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg"
+   ]
+  },
+  "tan_bear_figure": {
+   "what": "small tan bear figure on a little stand",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg"
+   ]
+  },
+  "heart_box": {
+   "what": "pink heart-shaped box",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg"
+   ]
+  },
+  "tin_lunchbox": {
+   "what": "printed tin lunchbox with a handle (plain print here)",
+   "seen_in": [
+    "cast-refs/tammy-fudo-ref-blue-birthday.jpg"
+   ]
+  },
+  "crochet_flowers": {
+   "what": "chunky crochet yarn flowers in pastel pink, blue, yellow and lilac",
+   "seen_in": [
+    "cast-refs/tammy-fudo-blue-2.png"
+   ]
+  },
+  "crochet_butterfly": {
+   "what": "pink crochet butterfly",
+   "seen_in": [
+    "cast-refs/tammy-fudo-blue-2.png"
+   ]
+  }
+ },
+ "rooms": {
+  "tammy_room": {
+   "bed": [
+    "whale_plush",
+    "white_bunny_plush"
+   ],
+   "shelf": [
+    "bear_hood_plush",
+    "pink_bunny_plush",
+    "strawberry_plush",
+    "chibi_doll_plush",
+    "figure_standing",
+    "figure_sitting",
+    "figure_white_hair",
+    "tan_bear_figure",
+    "heart_box",
+    "tin_lunchbox",
+    "crochet_flowers",
+    "pink_cat_plush"
+   ],
+   "book": [
+    "white_kitty_plush",
+    "crochet_butterfly"
+   ]
+  }
+ }
+}

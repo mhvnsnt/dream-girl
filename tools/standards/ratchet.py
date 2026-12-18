@@ -30,6 +30,10 @@ def measure(m, ledger):
         spec = drawing_rate.load_spec(os.path.join(ROOT, m.split(":", 1)[1]))
         _, _, changes = drawing_rate.count(spec, out=lambda *a: None)
         return changes if isinstance(changes, (int, float)) else len(changes)
+    if m.startswith("room_unique:"):
+        ri = json.load(open(os.path.join(ROOT, "production/backgrounds/textures/ROOM-ITEMS.json")))
+        allit = [i for lst in ri["rooms"][m.split(":", 1)[1]].values() for i in lst]
+        return len(set(allit)) if len(set(allit)) == len(allit) else 0
     reg = json.load(open(os.path.join(ROOT, "production/backgrounds/textures/POSTER-WALLS.json")))
     if m.startswith("wall_unique:"):
         return len(set(reg["walls"][m.split(":", 1)[1]]["posters"]))

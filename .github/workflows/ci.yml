@@ -29,6 +29,12 @@ jobs:
         run: |
           pip install pillow
           python3 tools/posters/wall_gate.py
+      - name: Douga gate (every claimed new drawing must really change; old puppet frames must fail)
+        run: |
+          pip install numpy opencv-python-headless
+          python3 tools/douga/douga_gate.py episodes/ep01/cut001r-proof/drawings.json
+      - name: Room items gate (Tammy's real items, built once each, no repeats)
+        run: python3 tools/bg/room_items_gate.py
       - name: Law scan (tweening, never AI frame interpolation)
         run: python3 tools/standards/law_scan.py
       - name: Standards ratchet (every standard keeps its gate; floors only go up)

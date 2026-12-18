@@ -1,6 +1,19 @@
 # CUT 001R — Tammy in her room (EP01)
 
-**Current version: v5 (2026-12-18) — every poster on the wall is different.** `dreamgirl_ep01_cut001r_v5_picture.mp4`
+**Current version: v6 (2026-12-18) — her hair is drawn fresh on every frame, and her shelf carries her real items.** `dreamgirl_ep01_cut001r_v6_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,548,788 B, sha256 `3a75ac22d1cfd741f1ee181893e62f3326acef87d01bf40df769060689f0fdd6`)
+
+Why v6: the owner ordered the 89 missing drawings made with the repo's own tools (no animator, no hand
+drawing) and the repeated snowman plushies replaced with the real items from her photos. Her hair is traced
+on every puppet frame and drawn fresh on a follow-through and breath curve (`tools/douga/douga_redraw.py`,
+`douga.json`, `layers/character_douga/`; method in `docs/production/DOUGA-METHOD.md`); the face and body are
+untouched. The frame map now reads 96 drawing changes in 96 frames (24/s); `tools/douga/douga_gate.py` proves
+each one (`DIFF-REPORT.md`, `contact-sheet-douga.jpg`). The plate was re-rendered with her 16 real items
+(`production/backgrounds/textures/ROOM-ITEMS.json`), `layers/book/` rebuilt from the new BOOK plate, the cut
+re-composited, and the blink redrawn into `blink_v5/` (gate PASS). Still owed: gaze travel f49–f61, body and
+shoulder breath redraw, mouth.
+
+v5 (2026-12-18) — every poster on the wall is different. `dreamgirl_ep01_cut001r_v5_picture.mp4`
 (no audio, 96f, 4.000 s, 24 fps, 1920x1080, 6,289,070 B, sha256 `5eead3efe4227ef028c08bb343b6a031d9ba208ff6a7561c1bc2419140939e3f`)
 = `comp_frames/` f1–f72 and f89–f96 + `blink_v4/` f73–f88.
 

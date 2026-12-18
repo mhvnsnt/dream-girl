@@ -35,6 +35,18 @@
       "run": "python3 tools/standards/ratchet.py",
       "ledger": "docs/production/STANDARDS-LEDGER.json",
       "applies_to": "every standard: keeps its gate in still-works and CI; floors only go up"
+    },
+    {
+      "name": "douga",
+      "run": "python3 tools/douga/douga_gate.py episodes/ep01/cut001r-proof/drawings.json",
+      "tool": "docs/production/DOUGA-METHOD.md",
+      "applies_to": "every cut whose drawings.json has a douga block"
+    },
+    {
+      "name": "room-items",
+      "run": "python3 tools/bg/room_items_gate.py",
+      "tool": "production/backgrounds/textures/ROOM-ITEMS.json",
+      "applies_to": "every room with real items (Tammy's room first)"
     }
   ],
   "process": "docs/production/HOW-WE-MADE-IT.md"

@@ -1,0 +1,2 @@
+ROOM ITEMS GATE: PASS
+items in the list: 16; placed: 16; self-test caught 2 planted problems

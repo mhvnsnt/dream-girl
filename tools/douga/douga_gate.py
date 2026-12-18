@@ -1,0 +1,94 @@
+"""DOUGA GATE: proves every claimed new drawing with pixels, then writes DIFF-REPORT.md and the contact sheet.
+
+A cut's drawings.json lists, under "douga", the drawn layer folder and, per drawn layer, the region it
+lives in and the frames where it claims a new drawing. For every claimed frame the drawn layer is lined
+up to the frame before inside that region (OpenCV ECC affine, which takes out any slide, turn or zoom
+of the whole piece) and what is still different is measured. A claimed drawing whose leftover change is
+below the floor FAILS: it is a moved or held picture, not a new drawing (REAL DRAWINGS law).
+It also FAILS if the douga tool calls anything on the law_scan list, or if the claimed frames do not
+match the "exposures" frame map the drawing-rate count uses.
+
+Usage: douga_gate.py DRAWINGS_JSON [--sheet]    exit 1 on any failure
+       douga_gate.py DRAWINGS_JSON --against layers/character   self-test: the old puppet frames must FAIL"""
+import json, os, sys, re
+import cv2, numpy as np
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+FLOOR = 0.004     # 0.4% of the region still different after lining up, at >30/255
+PIX = 30
+
+def frames_of(spec):
+    out = []
+    for part in str(spec).split(','):
+        a, _, b = part.partition('-'); out += list(range(int(a), int(b or a) + 1))
+    return out
+
+def residual(A, B):
+    W = np.eye(2, 3, dtype=np.float32)
+    try:
+        _, W = cv2.findTransformECC(A, B, W, cv2.MOTION_AFFINE, (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 100, 1e-5), None, 5)
+    except cv2.error:
+        pass
+    al = cv2.warpAffine(B, W, (A.shape[1], A.shape[0]), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP)
+    d = np.abs(al - A)[6:-6, 6:-6] * 255
+    return float((d > PIX).mean())
+
+def main():
+    p = sys.argv[1]; s = json.load(open(p)); here = os.path.dirname(os.path.abspath(p)); D = s['douga']
+    pat = D.get('pattern', 'char_character_%04d.png'); ddir = os.path.join(here, D['layer_dir'])
+    if '--against' in sys.argv:   # self-test: point the gate at the old puppet frames; it must FAIL
+        ddir = os.path.join(here, sys.argv[sys.argv.index('--against') + 1])
+    def ld(f):
+        im = cv2.imread(os.path.join(ddir, pat % f), cv2.IMREAD_UNCHANGED)
+        a = im[..., 3:4] / 255.; g = cv2.cvtColor(im[..., :3], cv2.COLOR_BGR2GRAY)[..., None] / 255.
+        return (g * a + 0.5 * (1 - a))[..., 0].astype(np.float32)   # flat grey behind, so the silhouette counts
+    errs = []; rows = []; claimed = set()
+    for layer, L in D['layers'].items():
+        x0, y0, x1, y1 = L['region']; fr = frames_of(L['frames']); claimed |= set(fr)
+        for f in fr:
+            r = residual(ld(f - 1)[y0:y1, x0:x1], ld(f)[y0:y1, x0:x1])
+            ok = r >= FLOOR; rows.append((f - 1, f, layer, r, L['change'], ok))
+            if not ok: errs.append(f'{layer} f{f}: only {100*r:.2f}% changed after lining up (floor {100*FLOOR:.1f}%)')
+    exp = set()
+    for layer in D['layers']:
+        for e in s['exposures'].get(layer, []): exp.add(e['frame'])
+    missing = sorted(claimed - exp)
+    if missing: errs.append(f'frames claimed by the douga but absent from the exposures frame map: {missing[:10]}')
+    tool = os.path.join(ROOT, D.get('tool', 'tools/douga/douga_redraw.py'))
+    sys.path.insert(0, os.path.join(ROOT, 'tools/standards')); import law_scan   # one banned list, kept in law_scan
+    if law_scan.scan([tool]):
+        errs.append('the douga tool mentions a banned interpolator')
+    rep = [f"# DIFF-REPORT — {s['cut']} (douga)", '',
+           f"Written by `tools/douga/douga_gate.py`. Each row is a pair of consecutive drawings: the share of the "
+           f"drawn region still different after lining the later drawing up to the earlier one (affine: slides, turns and "
+           f"zooms of the whole piece are taken out first). Floor for a real new drawing: {100*FLOOR:.1f}%.", '',
+           '| pair | layer | still different after lining up | named change | verdict |', '|---|---|---|---|---|']
+    rep += [f'| f{a}→f{b} | {l} | {100*r:.2f}% | {c} | {"PASS" if ok else "FAIL"} |' for a, b, l, r, c, ok in rows]
+    rep += ['', f"Result: {'PASS' if not errs else 'FAIL'} — {sum(r[5] for r in rows)}/{len(rows)} claimed drawings proven."]
+    rep += [f'- {e}' for e in errs]
+    if '--against' not in sys.argv:
+        open(os.path.join(here, 'DIFF-REPORT.md'), 'w').write('\n'.join(rep) + '\n')
+    if '--sheet' in sys.argv:
+        tiles = []
+        for layer, L in D['layers'].items():
+            x0, y0, x1, y1 = L.get('sheet_crop', L['region'])
+            for f in [frames_of(L['frames'])[0] - 1] + frames_of(L['frames']):
+                im = cv2.imread(os.path.join(ddir, pat % f), cv2.IMREAD_UNCHANGED)[y0:y1, x0:x1].astype(float)
+                a = im[..., 3:4] / 255.; t = (im[..., :3] * a + np.array([205, 190, 235]) * (1 - a)).astype(np.uint8)
+                t = cv2.resize(t, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA)
+                cv2.putText(t, f'f{f}', (4, 16), 0, 0.5, (0, 0, 0), 1, cv2.LINE_AA); tiles.append(t)
+        cols = 12; h, w = tiles[0].shape[:2]
+        while len(tiles) % cols: tiles.append(np.full_like(tiles[0], 255))
+        sheet = np.vstack([np.hstack(tiles[i:i + cols]) for i in range(0, len(tiles), cols)])
+        cv2.imwrite(os.path.join(here, 'contact-sheet-douga.jpg'), sheet, [cv2.IMWRITE_JPEG_QUALITY, 85])
+    if '--against' not in sys.argv and D.get('self_test_against'):   # the old puppet frames must still FAIL
+        import subprocess
+        st = subprocess.run([sys.executable, os.path.abspath(__file__), p, '--against', D['self_test_against']],
+                            capture_output=True, text=True)
+        if st.returncode == 0: errs.append(f"self-test: the gate passed the old frames in {D['self_test_against']} (it must fail them)")
+        else: print(f"self-test: old frames in {D['self_test_against']} fail as they should")
+    print(f"DOUGA GATE: {'PASS' if not errs else 'FAIL'} ({len(rows)} claimed drawings, {len(errs)} problems)")
+    for e in errs: print('  ' + e)
+    sys.exit(1 if errs else 0)
+
+if __name__ == '__main__':
+    main()

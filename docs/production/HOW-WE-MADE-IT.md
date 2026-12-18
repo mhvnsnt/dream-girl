@@ -33,6 +33,10 @@ Runs every gate below. CI (`.github/workflows/ci.yml`) runs the same gates on ev
   `production/backgrounds/textures/POSTER-WALLS.json` one at a time and stops the build if a wall runs out
   or the slot count changes. Never place a poster by formula (the old `poster_{k%12}` put 6 designs on
   37 slots; that's the repeat the owner saw). See §2.
+- **Room items** (plushies, figures, boxes) come only from `tools/bg/room_items.py`, which hands out a room's
+  list in `production/backgrounds/textures/ROOM-ITEMS.json` (each item names the photo of hers it was seen in)
+  and stops on a repeat. Each item has its own Blender builder in `tools/bg/tammy_items.py`. The old shelf was
+  12 copies of one procedural plush. Gate: `python3 tools/bg/room_items_gate.py`.
 - **Render**: `tools/bg/render_plates.py <cut>` builds the set in Blender, renders BG and BOOK (foreground)
   passes from the cut's camera in `production/backgrounds/cuts.json`, paints them (`tools/bg/post.py`,
   Kuwahara brushwork, v002 look) and writes `production/backgrounds/plates/ep01/<cut>/EP01_<cut>_BG_v002.png`,
@@ -62,8 +66,13 @@ Runs every gate below. CI (`.github/workflows/ci.yml`) runs the same gates on ev
   2D puppet into `layers/character/`. The puppet's drawings are her locked V4 sheet; her face is never
   AI-generated. FX and stars: `layers/fx/` merged by `merge_fx_stars.py` into `layers/fx_merged/`.
 - Honest count: the puppet is six fixed drawings moved on twos; only the blink changes art. The frame map
-  in `drawings.json` ("exposures") is the authoritative count (7 drawings in 96 frames = 1.75/s). The 89
-  drawings it needs to reach 24/s are listed in `DOUGA-ORDER.md`.
+  in `drawings.json` ("exposures") is the authoritative count. The puppet alone was 7 drawings in 96 frames.
+- **Douga (Dec 18 2026)**: `python3 tools/douga/douga_redraw.py episodes/ep01/cut001r-proof/douga.json` traces
+  her hair on every puppet frame and draws it fresh on the follow-through and breath curve into
+  `layers/character_douga/` (face and body untouched). The composite uses `--body-seq layers/character_douga`.
+  Count now 96 drawings in 96 frames (24/s). Gate: `python3 tools/douga/douga_gate.py
+  episodes/ep01/cut001r-proof/drawings.json --sheet` (writes `DIFF-REPORT.md` and `contact-sheet-douga.jpg`).
+  Method and what is still owed (gaze f49–61, body breath, mouth): `docs/production/DOUGA-METHOD.md`.
 
 ## 4. Composite
 

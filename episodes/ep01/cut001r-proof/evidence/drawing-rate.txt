@@ -1,8 +1,8 @@
 EP01 CUT 001R — target 24 (Owner Dec 14 2026: most scenes on ones (24 unique drawings a second at 24 fps); 12 only where the study supports it)
 frames 1-96 at 24 fps (4.00 s), counted from the frame map (authoritative)
-frames where a drawing changes: 7  ->  1.75 real drawings per second (target 24)
-distinct drawings in the cut: 7: BODY, HAIR_BACK, HAIR_FRONT, HEAD_CLOSED (v4 redraw), HEAD_LID_035 (v4 redraw), HEAD_LID_070 (v4 redraw), HEAD_OPEN
-longest hold: 72 frames
-frames with a new drawing: 1 73 75 77 85 87 89
-drawings missing to reach the target: 89
-(pixel counter, upper bound only: 10.75/s. It also counts pieces that move or turn on their own, so it is never reported as the drawing count for a puppet cut.)
+frames where a drawing changes: 96  ->  24.00 real drawings per second (target 24)
+distinct drawings in the cut: 101: BODY, HAIR_D001, HAIR_D002, HAIR_D003, HAIR_D004, HAIR_D005, HAIR_D006, HAIR_D007, HAIR_D008, HAIR_D009, HAIR_D010, HAIR_D011, HAIR_D012, HAIR_D013, HAIR_D014, HAIR_D015, HAIR_D016, HAIR_D017, HAIR_D018, HAIR_D019, HAIR_D020, HAIR_D021, HAIR_D022, HAIR_D023, HAIR_D024, HAIR_D025, HAIR_D026, HAIR_D027, HAIR_D028, HAIR_D029, HAIR_D030, HAIR_D031, HAIR_D032, HAIR_D033, HAIR_D034, HAIR_D035, HAIR_D036, HAIR_D037, HAIR_D038, HAIR_D039, HAIR_D040, HAIR_D041, HAIR_D042, HAIR_D043, HAIR_D044, HAIR_D045, HAIR_D046, HAIR_D047, HAIR_D048, HAIR_D049, HAIR_D050, HAIR_D051, HAIR_D052, HAIR_D053, HAIR_D054, HAIR_D055, HAIR_D056, HAIR_D057, HAIR_D058, HAIR_D059, HAIR_D060, HAIR_D061, HAIR_D062, HAIR_D063, HAIR_D064, HAIR_D065, HAIR_D066, HAIR_D067, HAIR_D068, HAIR_D069, HAIR_D070, HAIR_D071, HAIR_D072, HAIR_D073, HAIR_D074, HAIR_D075, HAIR_D076, HAIR_D077, HAIR_D078, HAIR_D079, HAIR_D080, HAIR_D081, HAIR_D082, HAIR_D083, HAIR_D084, HAIR_D085, HAIR_D086, HAIR_D087, HAIR_D088, HAIR_D089, HAIR_D090, HAIR_D091, HAIR_D092, HAIR_D093, HAIR_D094, HAIR_D095, HAIR_D096, HEAD_CLOSED (v4 redraw), HEAD_LID_035 (v4 redraw), HEAD_LID_070 (v4 redraw), HEAD_OPEN
+longest hold: 1 frames
+frames with a new drawing: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96
+drawings missing to reach the target: 0
+(pixel counter, upper bound only: 24.00/s. It also counts pieces that move or turn on their own, so it is never reported as the drawing count for a puppet cut.)

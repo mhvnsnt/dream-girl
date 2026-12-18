@@ -2,6 +2,7 @@
  "locked": [
   "2d-is-2d",
   "blink",
+  "douga-redraw",
   "drawing-rate",
   "finish-first",
   "likeness",
@@ -9,12 +10,14 @@
   "poster-wall",
   "ratchet",
   "real-drawings",
+  "room-items",
   "tweening-not-interpolation"
  ],
  "floors": {
-  "cut001r-drawings": 7,
+  "cut001r-drawings": 96,
   "tammy-wall-unique": 37,
   "poster-pool": 65,
-  "standards": 10
+  "standards": 12,
+  "tammy-room-items": 16
  }
 }

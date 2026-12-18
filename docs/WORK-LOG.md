@@ -156,3 +156,25 @@ Done:
 Open:
 - CUT 001R is still 1.75 real drawings a second; the 89 drawings need someone to draw them (question on the task).
 - Likeness, 2D-is-2D and finish-first are review gates, not machine checks.
+
+## 2026-12-18 — CUT 001R drawings by the repo's own tools, and her real room items
+
+Owner (Marq, Dec 18 17:13 UTC, verbatim):
+> Okay, that's perfect. And the thing, you said Tammy's 89 missing drawings. We have stuff in the repo how we're doing the drawings and how we're generating the drawings and how we're creating them. We have everything in the repo how the stuff is being made, so we're not gonna hire an animator. We're not gonna hire an animator, and I'm not gonna hand draw them. We're gonna do it in the repo how, like, study the Git history in the repo and all the work and how we've been doing everything, and you'll see all the tools and stuff that we're using to draw this stuff and to make it and to generate it. And you actually can use Blender, you can use Grease Pencil, you can use AI generation, you can use a mix and match of all the industry standard stuff and experimental stuff and AI stuff and everything there is out there agentic wise and all that, and log all this in the repo and document it as the standard in the gate, all of this stuff, and then actually audit and look through the repo to see what I'm talking about, so you don't guess and shoot in the dark, and get it all wired up, push in the main. And then there's like those little snowman shaped plushies on the desk up there. Look through the little images, all the images, anything that shows Tammy or Tammy's room, and all the little plushies that might be around in the images that are not this 3D room here, so we can start making little 3D versions or little Blender versions of the things that appear in the room, in the images and stuff, the little plushies and things that would be on the shelf up there, so it's not so procedural. So, you know, it has some continuity and some identity to being her room, and not just having random stuff in it that you never see in none of the other images. You see what I mean? Like those little snowman plushies. There's too many of them. It's repetitive. It's just like how the posters used to be repetitive. It takes away from the identity.
+
+Audit (what the repo and its history already use to make drawings), full table in `docs/production/DOUGA-METHOD.md`:
+- CUT 101 v4 keys and in-betweens came from a built-in image-generation tool in an earlier environment; not available here.
+- `tools/free-image-gen` is CPU SD1.5, 40–60+ min an image; and AI on Tammy's face is banned (LIKENESS LAW).
+- `cut001-tammy-weight-shift` was the rejected warp; the pieces-v2 kit is another art style.
+- The blink v4 redraw (code-drawn lids on the locked art) is the route the owner approved, so the method follows it.
+- One-line conflict, flagged: he allows AI generation, but the likeness law bans AI on her face and the tweening law bans AI inbetweeners.
+
+Done:
+- `tools/douga/douga_redraw.py`: her hair traced on every puppet frame (silhouette, 8 fixed colours, line art) and drawn fresh on a follow-through and breath curve; face and body untouched. All 96 frames in `layers/character_douga/`.
+- `tools/douga/douga_gate.py`: every claimed drawing must still differ after an affine line-up (0.4% floor); the old puppet frames must fail its built-in self-test. PASS, 95 claimed, smallest change about 0.5%. Count: 96 drawings in 96 frames = 24/s.
+- `production/backgrounds/textures/ROOM-ITEMS.json`: 16 items found in her photos, each naming the photo; built one by one in `tools/bg/tammy_items.py`, placed through `tools/bg/room_items.py`; the 12 copies of one procedural plush are gone. Gate `tools/bg/room_items_gate.py`. Branded characters built plain.
+- Plates 000D, 000E, 001R re-rendered; book layer rebuilt; CUT 001R re-composited with the drawn hair, blink redrawn into `blink_v5/` (gate PASS): `dreamgirl_ep01_cut001r_v6_picture.mp4`.
+- Ledger: standards `douga-redraw` and `room-items`; floors cut001r-drawings 7 → 96, tammy-room-items 16; both gates in still-works and CI; AGENTS.md DOUGA REDRAW LAW and ROOM ITEMS LAW.
+Open:
+- Gaze travel f49–61 (iris about 30 px; a redraw risks likeness), body and shoulder breath redraw, mouth.
+- Whether the hair redraw reads as drawn animation at full speed is the owner's eye; if it reads as a bend, it comes back.

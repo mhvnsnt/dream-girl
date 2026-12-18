@@ -2,7 +2,7 @@
  "cut": "EP01 CUT 001R",
  "frame_pattern": "comp_%04d.png",
  "frame_dirs": [
-  "blink_v4",
+  "blink_v5",
   "comp_frames"
  ],
  "first": 1,
@@ -62,18 +62,417 @@
     "drawing": "BODY"
    }
   ],
-  "hair_back": [
+  "hair": [
    {
     "frame": 1,
-    "drawing": "HAIR_BACK"
-   }
-  ],
-  "hair_front": [
+    "drawing": "HAIR_D001"
+   },
    {
-    "frame": 1,
-    "drawing": "HAIR_FRONT"
+    "frame": 2,
+    "drawing": "HAIR_D002"
+   },
+   {
+    "frame": 3,
+    "drawing": "HAIR_D003"
+   },
+   {
+    "frame": 4,
+    "drawing": "HAIR_D004"
+   },
+   {
+    "frame": 5,
+    "drawing": "HAIR_D005"
+   },
+   {
+    "frame": 6,
+    "drawing": "HAIR_D006"
+   },
+   {
+    "frame": 7,
+    "drawing": "HAIR_D007"
+   },
+   {
+    "frame": 8,
+    "drawing": "HAIR_D008"
+   },
+   {
+    "frame": 9,
+    "drawing": "HAIR_D009"
+   },
+   {
+    "frame": 10,
+    "drawing": "HAIR_D010"
+   },
+   {
+    "frame": 11,
+    "drawing": "HAIR_D011"
+   },
+   {
+    "frame": 12,
+    "drawing": "HAIR_D012"
+   },
+   {
+    "frame": 13,
+    "drawing": "HAIR_D013"
+   },
+   {
+    "frame": 14,
+    "drawing": "HAIR_D014"
+   },
+   {
+    "frame": 15,
+    "drawing": "HAIR_D015"
+   },
+   {
+    "frame": 16,
+    "drawing": "HAIR_D016"
+   },
+   {
+    "frame": 17,
+    "drawing": "HAIR_D017"
+   },
+   {
+    "frame": 18,
+    "drawing": "HAIR_D018"
+   },
+   {
+    "frame": 19,
+    "drawing": "HAIR_D019"
+   },
+   {
+    "frame": 20,
+    "drawing": "HAIR_D020"
+   },
+   {
+    "frame": 21,
+    "drawing": "HAIR_D021"
+   },
+   {
+    "frame": 22,
+    "drawing": "HAIR_D022"
+   },
+   {
+    "frame": 23,
+    "drawing": "HAIR_D023"
+   },
+   {
+    "frame": 24,
+    "drawing": "HAIR_D024"
+   },
+   {
+    "frame": 25,
+    "drawing": "HAIR_D025"
+   },
+   {
+    "frame": 26,
+    "drawing": "HAIR_D026"
+   },
+   {
+    "frame": 27,
+    "drawing": "HAIR_D027"
+   },
+   {
+    "frame": 28,
+    "drawing": "HAIR_D028"
+   },
+   {
+    "frame": 29,
+    "drawing": "HAIR_D029"
+   },
+   {
+    "frame": 30,
+    "drawing": "HAIR_D030"
+   },
+   {
+    "frame": 31,
+    "drawing": "HAIR_D031"
+   },
+   {
+    "frame": 32,
+    "drawing": "HAIR_D032"
+   },
+   {
+    "frame": 33,
+    "drawing": "HAIR_D033"
+   },
+   {
+    "frame": 34,
+    "drawing": "HAIR_D034"
+   },
+   {
+    "frame": 35,
+    "drawing": "HAIR_D035"
+   },
+   {
+    "frame": 36,
+    "drawing": "HAIR_D036"
+   },
+   {
+    "frame": 37,
+    "drawing": "HAIR_D037"
+   },
+   {
+    "frame": 38,
+    "drawing": "HAIR_D038"
+   },
+   {
+    "frame": 39,
+    "drawing": "HAIR_D039"
+   },
+   {
+    "frame": 40,
+    "drawing": "HAIR_D040"
+   },
+   {
+    "frame": 41,
+    "drawing": "HAIR_D041"
+   },
+   {
+    "frame": 42,
+    "drawing": "HAIR_D042"
+   },
+   {
+    "frame": 43,
+    "drawing": "HAIR_D043"
+   },
+   {
+    "frame": 44,
+    "drawing": "HAIR_D044"
+   },
+   {
+    "frame": 45,
+    "drawing": "HAIR_D045"
+   },
+   {
+    "frame": 46,
+    "drawing": "HAIR_D046"
+   },
+   {
+    "frame": 47,
+    "drawing": "HAIR_D047"
+   },
+   {
+    "frame": 48,
+    "drawing": "HAIR_D048"
+   },
+   {
+    "frame": 49,
+    "drawing": "HAIR_D049"
+   },
+   {
+    "frame": 50,
+    "drawing": "HAIR_D050"
+   },
+   {
+    "frame": 51,
+    "drawing": "HAIR_D051"
+   },
+   {
+    "frame": 52,
+    "drawing": "HAIR_D052"
+   },
+   {
+    "frame": 53,
+    "drawing": "HAIR_D053"
+   },
+   {
+    "frame": 54,
+    "drawing": "HAIR_D054"
+   },
+   {
+    "frame": 55,
+    "drawing": "HAIR_D055"
+   },
+   {
+    "frame": 56,
+    "drawing": "HAIR_D056"
+   },
+   {
+    "frame": 57,
+    "drawing": "HAIR_D057"
+   },
+   {
+    "frame": 58,
+    "drawing": "HAIR_D058"
+   },
+   {
+    "frame": 59,
+    "drawing": "HAIR_D059"
+   },
+   {
+    "frame": 60,
+    "drawing": "HAIR_D060"
+   },
+   {
+    "frame": 61,
+    "drawing": "HAIR_D061"
+   },
+   {
+    "frame": 62,
+    "drawing": "HAIR_D062"
+   },
+   {
+    "frame": 63,
+    "drawing": "HAIR_D063"
+   },
+   {
+    "frame": 64,
+    "drawing": "HAIR_D064"
+   },
+   {
+    "frame": 65,
+    "drawing": "HAIR_D065"
+   },
+   {
+    "frame": 66,
+    "drawing": "HAIR_D066"
+   },
+   {
+    "frame": 67,
+    "drawing": "HAIR_D067"
+   },
+   {
+    "frame": 68,
+    "drawing": "HAIR_D068"
+   },
+   {
+    "frame": 69,
+    "drawing": "HAIR_D069"
+   },
+   {
+    "frame": 70,
+    "drawing": "HAIR_D070"
+   },
+   {
+    "frame": 71,
+    "drawing": "HAIR_D071"
+   },
+   {
+    "frame": 72,
+    "drawing": "HAIR_D072"
+   },
+   {
+    "frame": 73,
+    "drawing": "HAIR_D073"
+   },
+   {
+    "frame": 74,
+    "drawing": "HAIR_D074"
+   },
+   {
+    "frame": 75,
+    "drawing": "HAIR_D075"
+   },
+   {
+    "frame": 76,
+    "drawing": "HAIR_D076"
+   },
+   {
+    "frame": 77,
+    "drawing": "HAIR_D077"
+   },
+   {
+    "frame": 78,
+    "drawing": "HAIR_D078"
+   },
+   {
+    "frame": 79,
+    "drawing": "HAIR_D079"
+   },
+   {
+    "frame": 80,
+    "drawing": "HAIR_D080"
+   },
+   {
+    "frame": 81,
+    "drawing": "HAIR_D081"
+   },
+   {
+    "frame": 82,
+    "drawing": "HAIR_D082"
+   },
+   {
+    "frame": 83,
+    "drawing": "HAIR_D083"
+   },
+   {
+    "frame": 84,
+    "drawing": "HAIR_D084"
+   },
+   {
+    "frame": 85,
+    "drawing": "HAIR_D085"
+   },
+   {
+    "frame": 86,
+    "drawing": "HAIR_D086"
+   },
+   {
+    "frame": 87,
+    "drawing": "HAIR_D087"
+   },
+   {
+    "frame": 88,
+    "drawing": "HAIR_D088"
+   },
+   {
+    "frame": 89,
+    "drawing": "HAIR_D089"
+   },
+   {
+    "frame": 90,
+    "drawing": "HAIR_D090"
+   },
+   {
+    "frame": 91,
+    "drawing": "HAIR_D091"
+   },
+   {
+    "frame": 92,
+    "drawing": "HAIR_D092"
+   },
+   {
+    "frame": 93,
+    "drawing": "HAIR_D093"
+   },
+   {
+    "frame": 94,
+    "drawing": "HAIR_D094"
+   },
+   {
+    "frame": 95,
+    "drawing": "HAIR_D095"
+   },
+   {
+    "frame": 96,
+    "drawing": "HAIR_D096"
    }
   ]
  },
- "frame_map_source": "cut001r_v2_blinkfix.blend: six fixed image planes (BODY, HAIR_BACK, HAIR_FRONT, HEAD_OPEN/HALF/CLOSED) keyed only by location/rotation on twos (no mesh deform, no shape keys); head art swaps only for the blink; v4 replaced the blink art with redrawn lid positions (blink_v4/)."
+ "frame_map_source": "cut001r_v2_blinkfix.blend puppet (body and head pieces moved on twos) + tools/douga/douga_redraw.py: the hair is traced to vector shapes and redrawn on every frame (douga.json); the blink lids are redrawn by tools/blink (blink_v5/).",
+ "douga": {
+  "tool": "tools/douga/douga_redraw.py",
+  "config": "douga.json",
+  "layer_dir": "layers/character_douga",
+  "pattern": "char_character_%04d.png",
+  "layers": {
+   "hair": {
+    "region": [
+     540,
+     330,
+     1180,
+     780
+    ],
+    "sheet_crop": [
+     540,
+     300,
+     1180,
+     780
+    ],
+    "frames": "2-96",
+    "change": "hair redrawn: strands re-posed on the follow-through and breath curve"
+   }
+  },
+  "self_test_against": "layers/character"
+ }
 }
