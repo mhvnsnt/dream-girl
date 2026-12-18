@@ -1,6 +1,13 @@
 # CUT 001R — Tammy in her room (EP01)
 
-**Current version: v7 (2026-12-18) — her painted head kept, her eyes travel from the tablet to camera, bigger shelf figures.** `dreamgirl_ep01_cut001r_v7_picture.mp4`
+**Current version: v8 (2026-12-18) — she breathes: her shoulders and sweater fold rise and fall.** `dreamgirl_ep01_cut001r_v8_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,315,091 B, sha256 `b63388dfef48479566d1b484c86e752456bd6978597b4158987499d47095d62e`)
+
+Why v8: her shoulder line and the top fold of her sweater are redrawn on every frame at the breath height
+(`tools/douga/breath_redraw.py`, `layers/character_breath/`), on the same 48-frame curve as her hair. The
+composite uses `--body-seq layers/character_breath`. Everything else is v7.
+
+v7 (2026-12-18): her painted head kept, eyes travel, bigger shelf figures: `dreamgirl_ep01_cut001r_v7_picture.mp4`
 (no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,311,859 B, sha256 `f758c37b8358a53917dea3b337033ea3932356c04b0ecb2f78d3a2876220ae13`)
 
 Why v7: v6 re-filled all of her hair, crown and bangs included, with flat colours (my mistake: I checked only

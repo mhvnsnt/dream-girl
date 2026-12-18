@@ -103,3 +103,5 @@ Written by `tools/douga/douga_gate.py`. Each row is a pair of consecutive drawin
 Result: PASS — 95/95 claimed drawings proven.
 
 Gaze: 60 frames have her eyes drawn at a gaze position (toward the tablet until f48, travelling to camera until f61); from f61 her approved drawing exactly; no pixel changed outside her eyes.
+
+Breath: 90 frames have her shoulder line and sweater fold redrawn at the breath height (up to 2.5 px, 48-frame curve shared with the hair); nothing changed above y=330 or outside her body box.

@@ -484,6 +484,11 @@
     260
    ],
    "change": "eyes look toward the tablet f1-48, travel to camera f49-61, land on her approved drawing"
+  },
+  "breath": {
+   "tool": "tools/douga/breath_redraw.py",
+   "layer_dir": "layers/character_breath",
+   "change": "shoulders and the top fold of her sweater rise and fall with her breath on the hair's 48-frame curve"
   }
  }
 }

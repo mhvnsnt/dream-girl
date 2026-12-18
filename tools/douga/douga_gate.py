@@ -85,6 +85,25 @@ def main():
                      f"travelling to camera until f{G['travel_end']}); from f{G['travel_end']} her approved drawing exactly; "
                      f"no pixel changed outside her eyes.")
         ddir = gout   # the layer the composite uses
+    breath_line = None
+    if 'breath' in D and '--against' not in sys.argv:   # BREATH: shoulders and sweater fold redrawn, nothing else
+        cfg = json.load(open(os.path.join(here, D['config']))); Bc = cfg['breath']
+        bsrc = os.path.join(here, Bc['source_dir']); bout = os.path.join(here, Bc['out_dir'])
+        sys.path.insert(0, os.path.dirname(tool)); from breath_redraw import breath_d
+        x0, y0, x1, y1 = Bc['body_box']; drawn = 0
+        for f in range(cfg['first'], cfg['last'] + 1):
+            a = cv2.imread(os.path.join(bsrc, pat % f), cv2.IMREAD_UNCHANGED); b = cv2.imread(os.path.join(bout, pat % f), cv2.IMREAD_UNCHANGED)
+            diff = np.abs(a.astype(int) - b.astype(int)).max(-1) > 2; ys, xs = np.nonzero(diff)
+            if breath_d(f, Bc['fold_amp']) > 0.3 and diff.sum() < 200:
+                errs.append(f'breath f{f}: shoulders and sweater fold were not redrawn ({diff.sum()} px changed)')
+            if diff.any():
+                drawn += 1
+                if xs.min() < x0 or xs.max() >= x1 or ys.min() < y0 or ys.max() >= y1:
+                    errs.append(f'breath f{f}: pixels changed outside her shoulders and sweater fold ({xs.min()},{ys.min()})-({xs.max()},{ys.max()})')
+        breath_line = (f"Breath: {drawn} frames have her shoulder line and sweater fold redrawn at the breath height "
+                       f"(up to {Bc['shoulder_amp']} px, 48-frame curve shared with the hair); nothing changed above y={y0} "
+                       f"or outside her body box.")
+        ddir = bout   # the layer the composite uses
     sys.path.insert(0, os.path.join(ROOT, 'tools/standards')); import law_scan   # one banned list, kept in law_scan
     if law_scan.scan([tool]):
         errs.append('the douga tool mentions a banned interpolator')
@@ -96,6 +115,7 @@ def main():
     rep += [f'| f{a}→f{b} | {l} | {100*r:.2f}% | {c} | {"PASS" if ok else "FAIL"} |' for a, b, l, r, c, ok in rows]
     rep += ['', f"Result: {'PASS' if not errs else 'FAIL'} — {sum(r[5] for r in rows)}/{len(rows)} claimed drawings proven."]
     if gaze_line: rep += ['', gaze_line]
+    if breath_line: rep += ['', breath_line]
     rep += [f'- {e}' for e in errs]
     if '--against' not in sys.argv:
         open(os.path.join(here, 'DIFF-REPORT.md'), 'w').write('\n'.join(rep) + '\n')

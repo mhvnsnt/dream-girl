@@ -64,5 +64,23 @@
    }
   },
   "measured_by": "iris circles and eye boxes read off f1's pixels (sclera/iris/lash trace, Dec 18 2026); no hand measurement"
+ },
+ "breath": {
+  "what": "her shoulders and the top fold of her sweater rise and fall with her breath, same 48-frame curve as the hair",
+  "source_dir": "layers/character_gaze",
+  "out_dir": "layers/character_breath",
+  "body_box": [
+   540,
+   330,
+   1080,
+   560
+  ],
+  "shoulder_amp": 2.5,
+  "fold_amp": 2.2,
+  "shoulder_depth": 7,
+  "fold_depth": 8,
+  "taper": 12,
+  "min_run": 12,
+  "measured_by": "edges found on each frame's pixels (body meets hair or room; dark sweater meets skin); no hand measurement"
  }
 }

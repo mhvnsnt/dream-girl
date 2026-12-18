@@ -63,13 +63,33 @@ exactly, and no pixel changed outside her face box.
 
 Every frame is a different drawing of the hair, drawn on ones: 96 drawings, 95 new beyond frame 1.
 
+## The breath redraw (`tools/douga/breath_redraw.py`)
+
+Her shoulders and the top fold of her sweater rise and fall with her breath, on the same 48-frame curve as the
+hair redraw (t = frame - 1), up to 2.5 px at the shoulders and 2.2 px at the fold (`breath` block of
+`douga.json`). Per frame, on that frame's own pixels:
+
+1. The edges are found, not measured by hand: the shoulder line is where her body (not hair) meets hair or the
+   room with her skin just inside; the fold is where the dark sweater (at least 12 of 14 px dark) meets her
+   skin. Columns whose edge jumps away from their neighbours' median (a tattoo, the bat pendant, the
+   cleavage line) are dropped, twice, so only the true contour is drawn.
+2. Column by column, the contour band (her own ink line and the few painted pixels inside it, 7 px at the
+   shoulders, 8 px at the fold) is re-placed d px higher with sub-pixel sampling. The painting inside her body
+   is held, as a held cel with a redrawn line would be.
+3. Each run of columns tapers to zero over 12 px at its ends, so no step shows where a contour meets her hair
+   or arm. Nothing above y=330 is touched, so her face and head never change.
+
+Honest label: this is her contour re-placed by a couple of pixels per frame, not a fully redrawn body. It is
+there so she breathes; the hair redraw carries the drawing count.
+
 ## The gate (`tools/douga/douga_gate.py`)
 
 For every frame a cut claims as a new drawing, the drawn layer is lined up to the frame before with an affine
 fit (which takes out any slide, turn or zoom of the whole piece). The share still different must be at least
 0.4% of the region at >30/255, or the frame FAILS as a moved or held picture. Claimed frames must match the
 "exposures" frame map that the drawing-rate count reads. The tool file is scanned for banned interpolators.
-HEAD GUARD: above the seam her head must equal the locked art in every frame. GAZE: see above.
+HEAD GUARD: above the seam her head must equal the locked art in every frame. GAZE: see above. BREATH: every
+frame with breath over 0.3 px must have her contour redrawn, and nothing may change outside her body box.
 Self-test: pointed at the old puppet layers (`--against layers/character`) it must FAIL. It writes
 `DIFF-REPORT.md` and `contact-sheet-douga.jpg` beside the cut.
 
@@ -80,7 +100,7 @@ Self-test: pointed at the old puppet layers (`--against layers/character`) it mu
 - Testable, needs the owner's eye: whether this hair redraw reads as drawn animation at full speed. It is a
   re-inked re-pose of her traced hair, not a strand-by-strand hand pose. If it reads as a bend, it goes back.
 - Testable, needs the owner's eye: whether the gaze travel reads as her looking up from the tablet.
-- Still owed in 001R: the body and shoulder breath redraw, and the mouth.
+- Still owed in 001R: the mouth.
 
 ## To use it on another cut
 

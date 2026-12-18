@@ -193,3 +193,15 @@ Open:
 - Body and shoulder breath redraw; mouth.
 - The gaze shift is small (5 px of a 30 px iris) so her likeness holds; whether it reads at full speed is the owner's eye.
 - The redrawn hair below her shoulders is flatter (cel colours) than her painted head.
+
+## 2026-12-18 — CUT 001R v8: she breathes
+
+Same relayed order (17:46 UTC): "body and shoulder breathing" next.
+
+Done:
+- `tools/douga/breath_redraw.py`: per frame, her shoulder line and the top fold of her sweater are found on that frame's pixels and re-placed column by column up to 2.5 px (shoulders) and 2.2 px (fold) higher on the hair's 48-frame breath curve; the painting inside her body is held; nothing above her shoulders is touched. Strays (tattoo, pendant, cleavage line) are dropped by a neighbour-median check.
+- Douga gate BREATH check: every frame with breath over 0.3 px must be redrawn, and nothing may change outside her body box. PASS, 90 frames drawn.
+- Composite on `layers/character_breath`, blink redrawn, every gate passes: `dreamgirl_ep01_cut001r_v8_picture.mp4`.
+Open:
+- The mouth.
+- Honest label: the breath is her contour re-placed a couple of pixels per frame, not a fully redrawn body.

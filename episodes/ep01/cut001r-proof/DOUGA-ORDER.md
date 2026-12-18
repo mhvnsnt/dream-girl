@@ -3,7 +3,7 @@
 **Status Dec 18 2026: drawn by the repo's own tools.** Every frame 2–96 now carries a new drawing of her hair
 (`tools/douga/douga_redraw.py`, proven by `tools/douga/douga_gate.py`, method `docs/production/DOUGA-METHOD.md`):
 96 drawing changes in 96 frames = 24/s by the frame-map count. Eyes drawn at each gaze position f1–f61
-(`tools/douga/gaze_redraw.py`, v7). Still owed from the beats below: body and shoulder breath redrawn, and the mouth. The list below is the
+(`tools/douga/gaze_redraw.py`, v7). Body and shoulder breath drawn (`tools/douga/breath_redraw.py`, v8). Still owed: the mouth. The list below is the
 original order, kept as the record.
 
 
