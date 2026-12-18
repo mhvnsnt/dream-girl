@@ -1,8 +1,18 @@
 # CUT 001R — Tammy in her room (EP01)
 
-**Current version: v4 (2026-12-14) — blink redrawn.** `dreamgirl_ep01_cut001r_v4_picture.mp4`
-(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 6,036,147 B, sha256 `5df05aec65d0b31a165bbd553c9a314ba083a55adc397a23397bda6d835ecfff`)
+**Current version: v5 (2026-12-18) — every poster on the wall is different.** `dreamgirl_ep01_cut001r_v5_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 6,289,070 B, sha256 `5eead3efe4227ef028c08bb343b6a031d9ba208ff6a7561c1bc2419140939e3f`)
 = `comp_frames/` f1–f72 and f89–f96 + `blink_v4/` f73–f88.
+
+Why v5: the owner said the background had "too many repeated" posters. The old wall put 6 designs on 37
+slots. The room plate was re-rendered with 37 different posters from the wall registry
+(`production/backgrounds/textures/POSTER-WALLS.json`, gate `tools/posters/wall_gate.py`), `layers/bg_001r_1920.png`
+re-made from it, all 96 frames re-composited and the blink redrawn on the new frames (blink gate PASS,
+`evidence/blink-check-current.txt`). Animation is unchanged: still 7 drawings in 96 frames (1.75/s), 89
+short of 24/s, see `DOUGA-ORDER.md`. How every step was done: `docs/production/HOW-WE-MADE-IT.md`.
+
+v4 (2026-12-14, blink redrawn): `dreamgirl_ep01_cut001r_v4_picture.mp4`, 6,036,147 B, sha256
+`5df05aec65d0b31a165bbd553c9a314ba083a55adc397a23397bda6d835ecfff` (old poster wall).
 
 Why v4: the owner saw that in v3 the blink "didn't fully cover the eyes ... It didn't come from above her
 eyelashes". Measured: in every v3 blink frame the top lash line never moved (0–2% of the way down) and

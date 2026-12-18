@@ -1,0 +1,20 @@
+{
+ "locked": [
+  "2d-is-2d",
+  "blink",
+  "drawing-rate",
+  "finish-first",
+  "likeness",
+  "no-still-pans",
+  "poster-wall",
+  "ratchet",
+  "real-drawings",
+  "tweening-not-interpolation"
+ ],
+ "floors": {
+  "cut001r-drawings": 7,
+  "tammy-wall-unique": 37,
+  "poster-pool": 65,
+  "standards": 10
+ }
+}

@@ -1,0 +1,7 @@
+POSTER WALL GATE: PASS
+tammy_room: 37 posters for 37 slots, 37 different files -> PASS
+quezada_room: 5 posters for 5 slots, 5 different files -> PASS
+town_street: 5 posters for 5 slots, 5 different files -> PASS
+record_shop: 3 posters for 3 slots, 3 different files -> PASS
+tools/bg: every poster goes through poster_walls.Wall -> PASS
+self-test, old Tammy wall must FAIL: FAILS as it should (67 problems, e.g. tammy_room (old k%12 wall, self-test): poster_0.png is retired (old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)))

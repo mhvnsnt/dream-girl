@@ -1,0 +1,558 @@
+{
+ "rule": "POSTER WALL LAW (owner 2026-12-18): no poster repeats on a wall, no subject repeats on a wall, no two posters on a wall share a motif (two moons, two bunnies, two hearts), no poster is shared between two locations, retired stand-ins are never used. Every wall slot in tools/bg/sets.py takes its poster from this file through tools/bg/poster_walls.py. Gate: tools/posters/wall_gate.py.",
+ "retired": {
+  "poster_0.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_1.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_2.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_3.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_4.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_5.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_6.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_7.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_8.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_9.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_10.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)",
+  "poster_11.png": "old stand-in: only 6 templates, poster_0-5 repeat as poster_6-11 (the repeats the owner saw on Tammy's wall)"
+ },
+ "pool": {
+  "poster_u00.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "tower sunburst",
+   "motifs": [
+    "sunburst",
+    "tower"
+   ]
+  },
+  "poster_u01.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "idol lineup",
+   "motifs": [
+    "people"
+   ]
+  },
+  "poster_u02.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "manga page",
+   "motifs": [
+    "comic"
+   ]
+  },
+  "poster_u03.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "crescent night",
+   "motifs": [
+    "moon"
+   ]
+  },
+  "poster_u04.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "heart circle",
+   "motifs": [
+    "heart"
+   ]
+  },
+  "poster_u05.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "diagonal stripes",
+   "motifs": [
+    "stripes"
+   ]
+  },
+  "poster_u06.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "black frame star",
+   "motifs": [
+    "star"
+   ]
+  },
+  "poster_u07.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "black oval moon",
+   "motifs": [
+    "moon"
+   ]
+  },
+  "poster_u08.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "crescent ribbons",
+   "motifs": [
+    "moon"
+   ]
+  },
+  "poster_u09.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "energy burst",
+   "motifs": [
+    "sunburst"
+   ]
+  },
+  "poster_u10.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "leaf swirl",
+   "motifs": [
+    "spiral"
+   ]
+  },
+  "poster_u11.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "spirit flame",
+   "motifs": [
+    "flame"
+   ]
+  },
+  "poster_u12.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "spiral",
+   "motifs": [
+    "spiral"
+   ]
+  },
+  "poster_u13.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "bunny face",
+   "motifs": [
+    "bunny"
+   ]
+  },
+  "poster_u14.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "dream girl logo",
+   "motifs": [
+    "bunny",
+    "logo"
+   ]
+  },
+  "poster_u15.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "quezada point",
+   "motifs": [
+    "hand"
+   ]
+  },
+  "poster_u16.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "janae buckle",
+   "motifs": [
+    "face"
+   ]
+  },
+  "poster_u17.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "valerie cat",
+   "motifs": [
+    "cat"
+   ]
+  },
+  "poster_u18.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "diary",
+   "motifs": [
+    "diary"
+   ]
+  },
+  "poster_u19.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "skateboard",
+   "motifs": [
+    "skate"
+   ]
+  },
+  "poster_u20.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "boochie",
+   "motifs": [
+    "crown"
+   ]
+  },
+  "poster_u21.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "vinyl record",
+   "motifs": [
+    "record"
+   ]
+  },
+  "poster_u22.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "ozzie",
+   "motifs": [
+    "rainbow"
+   ]
+  },
+  "poster_u23.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "diary page",
+   "motifs": [
+    "diary"
+   ]
+  },
+  "poster_u24.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "galaxy",
+   "motifs": [
+    "space"
+   ]
+  },
+  "poster_u25.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "berry garland",
+   "motifs": [
+    "heart",
+    "fruit"
+   ]
+  },
+  "poster_u26.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "wigs",
+   "motifs": [
+    "wigs"
+   ]
+  },
+  "poster_u27.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "drawing tablet",
+   "motifs": [
+    "bunny",
+    "tablet"
+   ]
+  },
+  "poster_u28.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "flip phone",
+   "motifs": [
+    "phone"
+   ]
+  },
+  "poster_u29.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "choker",
+   "motifs": [
+    "choker"
+   ]
+  },
+  "poster_u30.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "boots",
+   "motifs": [
+    "boots"
+   ]
+  },
+  "poster_u31.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "record crates",
+   "motifs": [
+    "record"
+   ]
+  },
+  "poster_u32.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "skate bowl",
+   "motifs": [
+    "skate"
+   ]
+  },
+  "poster_u33.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "quickie mart",
+   "motifs": [
+    "store"
+   ]
+  },
+  "poster_u34.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "dusk town",
+   "motifs": [
+    "skyline"
+   ]
+  },
+  "poster_u35.png": {
+   "pack": "Pack One (V1 procedural)",
+   "subject": "title card",
+   "motifs": [
+    "logo"
+   ]
+  },
+  "poster_v4_00.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "kaiju",
+   "motifs": [
+    "monster"
+   ]
+  },
+  "poster_v4_01.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "mecha",
+   "motifs": [
+    "robot"
+   ]
+  },
+  "poster_v4_02.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "ramen",
+   "motifs": [
+    "food",
+    "sunburst-bg"
+   ]
+  },
+  "poster_v4_03.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "ghosts",
+   "motifs": [
+    "ghost"
+   ]
+  },
+  "poster_v4_04.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "neon signs",
+   "motifs": [
+    "neon"
+   ]
+  },
+  "poster_v4_05.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "cat eyes",
+   "motifs": [
+    "eyes"
+   ]
+  },
+  "poster_v4_06.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "versus",
+   "motifs": [
+    "fight"
+   ]
+  },
+  "poster_v4_07.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "magic wand",
+   "motifs": [
+    "wand"
+   ]
+  },
+  "poster_v4_08.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "black rose",
+   "motifs": [
+    "flower"
+   ]
+  },
+  "poster_v4_09.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "butterfly",
+   "motifs": [
+    "butterfly"
+   ]
+  },
+  "poster_v4_10.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "lightstick",
+   "motifs": [
+    "lightstick"
+   ]
+  },
+  "poster_v4_11.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "pixel heart",
+   "motifs": [
+    "heart",
+    "game"
+   ]
+  },
+  "poster_v4_12.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "checker deck",
+   "motifs": [
+    "skate"
+   ]
+  },
+  "poster_v4_13.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "ringed planet",
+   "motifs": [
+    "space"
+   ]
+  },
+  "poster_v4_14.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "wave",
+   "motifs": [
+    "wave"
+   ]
+  },
+  "poster_v4_15.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "cherries",
+   "motifs": [
+    "fruit"
+   ]
+  },
+  "poster_v4_16.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "dragon",
+   "motifs": [
+    "dragon"
+   ]
+  },
+  "poster_v4_17.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "katana",
+   "motifs": [
+    "sword"
+   ]
+  },
+  "poster_v4_18.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "candy",
+   "motifs": [
+    "candy",
+    "spiral"
+   ]
+  },
+  "poster_v4_19.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "tarot",
+   "motifs": [
+    "tarot"
+   ]
+  },
+  "poster_v4_20.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "bubble tea",
+   "motifs": [
+    "drink"
+   ]
+  },
+  "poster_v4_21.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "raincloud",
+   "motifs": [
+    "rainbow",
+    "weather"
+   ]
+  },
+  "poster_v4_22.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "love letter",
+   "motifs": [
+    "letter"
+   ]
+  },
+  "poster_v4_23.png": {
+   "pack": "Pack Four (procedural, 2026-12-18)",
+   "subject": "flames",
+   "motifs": [
+    "flame"
+   ]
+  },
+  "poster_v3_15.png": {
+   "pack": "Pack Three (V3 procedural)",
+   "subject": "boombox",
+   "motifs": [
+    "music player"
+   ]
+  },
+  "poster_v3_16.png": {
+   "pack": "Pack Three (V3 procedural)",
+   "subject": "cassette",
+   "motifs": [
+    "cassette"
+   ]
+  },
+  "poster_v3_17.png": {
+   "pack": "Pack Three (V3 procedural)",
+   "subject": "headphones",
+   "motifs": [
+    "headphones"
+   ]
+  },
+  "poster_v3_21.png": {
+   "pack": "Pack Three (V3 procedural)",
+   "subject": "dusk skyline",
+   "motifs": [
+    "skyline"
+   ]
+  },
+  "poster_v3_29.png": {
+   "pack": "Pack Three (V3 procedural)",
+   "subject": "quickie neon",
+   "motifs": [
+    "store"
+   ]
+  }
+ },
+ "walls": {
+  "tammy_room": {
+   "slots": 37,
+   "why": "INT. TAMMY'S ROOM poster wall, floor to ceiling (CUT 000D, 000E, 001R, 212, 307)",
+   "posters": [
+    "poster_v4_00.png",
+    "poster_v4_01.png",
+    "poster_u00.png",
+    "poster_v4_02.png",
+    "poster_v4_03.png",
+    "poster_u01.png",
+    "poster_v4_04.png",
+    "poster_v4_05.png",
+    "poster_u02.png",
+    "poster_v4_06.png",
+    "poster_v4_07.png",
+    "poster_u05.png",
+    "poster_v4_08.png",
+    "poster_v4_09.png",
+    "poster_u08.png",
+    "poster_v4_10.png",
+    "poster_v4_11.png",
+    "poster_u16.png",
+    "poster_v4_12.png",
+    "poster_v4_13.png",
+    "poster_u33.png",
+    "poster_v4_14.png",
+    "poster_v4_15.png",
+    "poster_u35.png",
+    "poster_v4_16.png",
+    "poster_v4_17.png",
+    "poster_u13.png",
+    "poster_v4_18.png",
+    "poster_v4_19.png",
+    "poster_u30.png",
+    "poster_v4_20.png",
+    "poster_v4_21.png",
+    "poster_u28.png",
+    "poster_v4_22.png",
+    "poster_v4_23.png",
+    "poster_u26.png",
+    "poster_u18.png"
+   ]
+  },
+  "quezada_room": {
+   "slots": 5,
+   "why": "INT. QUEZADA'S ROOM: typographic / occult, no faces",
+   "posters": [
+    "poster_u03.png",
+    "poster_u06.png",
+    "poster_u34.png",
+    "poster_u12.png",
+    "poster_u29.png"
+   ]
+  },
+  "town_street": {
+   "slots": 5,
+   "why": "Ozzie poster wall beside #BEAUWAY (street ads, no faces)",
+   "posters": [
+    "poster_v3_15.png",
+    "poster_v3_16.png",
+    "poster_u31.png",
+    "poster_v3_21.png",
+    "poster_v3_29.png"
+   ]
+  },
+  "record_shop": {
+   "slots": 3,
+   "why": "record shop left wall",
+   "posters": [
+    "poster_u21.png",
+    "poster_v3_17.png",
+    "poster_u15.png"
+   ]
+  }
+ }
+}

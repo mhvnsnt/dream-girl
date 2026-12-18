@@ -89,6 +89,20 @@ Owner's words (verbatim): "Aren't we supposed to be reaching 24 to 48 drawings p
 A puppet cut's drawing count comes from its own frame map (`drawings.json` "exposures": which drawing each piece shows on which frame). Pieces that move, turn or scale on a bone are not new drawings. The pixel counter in `tools/drawings/` is only an upper bound for puppet cuts (it sees a head piece turning on a body piece as a change) and is never reported as the count. Root cause of the miscount it fixes: CUT 001R was first reported at 10.75 real drawings a second from the pixel counter; its frame map shows 1.75.
 
 <!-- STANDING-RULES-2026-12-16 -->
+## POSTER WALL LAW (owner, Dec 18 2026)
+Owner, verbatim: "those posters in the background, you know, there's too many repeated ones. We made a whole bunch of posters in the repo and rules and stuff for the posters we have made and which ones get used and which don't. Make more various posters so there's no repeat posters on the wall. That's one of the biggest issues with that"
+- No poster, no subject, no motif (two moons, two bunnies, two big hearts) and no look-alike twice on a wall; no poster in two locations; retired stand-ins (`poster_0`–`poster_11`) never go up.
+- Posters go up only through `tools/bg/poster_walls.py` from `production/backgrounds/textures/POSTER-WALLS.json`. Never by formula (`poster_{k%12}` was the bug: 6 designs on 37 slots).
+- Need more slots? Make more posters (`tools/posters/make_posters_v4.py` is the pattern), add them to the pool, then to one wall.
+- Gate: `python3 tools/posters/wall_gate.py` (still-works + CI). See `docs/production/POSTER-PACKS.md`.
+
+## STANDARDS RATCHET LAW (owner, Dec 18 2026)
+Owner, verbatim: "Alright, what I need you to do is get all of how you've been making stuff so far into the repo in your process. Pretty much each time we up the standard, create a gate, create a standard, something that we cannot regress past, like underneath."
+- How each piece is made, with the commands: `docs/production/HOW-WE-MADE-IT.md`. Update it whenever a step changes.
+- Every standard lives in `docs/production/STANDARDS-LEDGER.json` with his words, its date and its gate. When a standard goes up: add or raise it there, put its gate command in `.mspawn/still_works.txt` and `.github/workflows/ci.yml`, then run `python3 tools/standards/ratchet.py --lock`.
+- `tools/standards/ratchet.py` fails if a locked standard is removed, a gate isn't in still-works or CI, or a number drops below its floor (floors in `docs/production/standards-floor.json` only go up).
+- `tools/standards/law_scan.py` holds "tweening, never interpolation": no script may call RIFE, FILM, DAIN, minterpolate, Flowframes, ToonCrafter, AnimeInbet or EISAI on a shot.
+
 ## Standing rules (owner, 2026-12-16 — correct by default, never make him repeat these)
 
 - 2D IS 2D, 3D IS 3D LAW (user, 2026-12-16): across all show/cartoon/anime repos, 2D and 3D versions stay separate unless he merges them. Some shows are 2D-only, some 3D-only, some (e.g. Cape Jones) have both. 2D means real 2D animation: drawings, Grease Pencil rigs, generated images/frames and video made the 2D way. 3D means real 3D models/rigs animated the 3D way. Never present 3D from a flat angle or 2.5D as the 2D version, and never present 2D/2.5D as the 3D version. Higgsfield/Kling 4.5/Wan/GPT-6.3 Astra (reel 2026-12-16) get researched, pulled in and wired into all show/cartoon/anime repos under this law: generated video is a 2D-route tool (panels/frames to shots, Grease Pencil cleanup/rigs) and, for 3D shows, previz/reference/inserts only; final 3D stays real 3D rigs in Godot/Blender.

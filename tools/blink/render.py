@@ -1,6 +1,6 @@
 """Redraw a cut's blink from its blink.json: every frame in "schedule" gets the lid drawn at
 that position (0 open .. 1 closed), lined up to that frame's camera move, and written to OUT_DIR.
-Usage: render.py BLINK_JSON OUT_DIR   (OUT_DIR relative to the blink.json's folder)"""
+Usage: render.py BLINK_JSON OUT_DIR   (OUT_DIR relative to the blink.json's folder, or a path inside it)"""
 import os, sys
 import cv2, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -9,7 +9,11 @@ from align import align
 from lid import skin_plate, draw, eye_box_mask
 
 def main():
-    s = load_spec(sys.argv[1]); out_dir = os.path.join(s['_dir'], sys.argv[2])
+    s = load_spec(sys.argv[1]); o = sys.argv[2]
+    # OUT_DIR may be given relative to the blink.json's folder ("blink_v4") or as a repo/abs path that
+    # already points inside that folder ("episodes/.../blink_v4"); never nest the cut folder in itself.
+    here = os.path.abspath(s['_dir'])
+    out_dir = os.path.abspath(o) if os.path.abspath(o).startswith(here + os.sep) else os.path.join(here, o)
     os.makedirs(out_dir, exist_ok=True)
     load = frame_loader(s, s['source_dirs']); eyes = s['eyes']; keep = s.get('keep', [])
     o = load(s['open_frame'])

@@ -6,3 +6,4 @@ jsonschema>=4.0.0
 # Blink tool (tools/blink)
 numpy
 opencv-python-headless
+pillow

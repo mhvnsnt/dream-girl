@@ -16,3 +16,5 @@ This repo builds itself the M Spawn way. Every agent working here follows these 
 12. **Drawings per second are counted, not claimed.** Scenes animate on ones (24 real drawings a second at 24 fps); 12 only where the study supports a hold. Every cut has a `drawings.json`; `python3 tools/drawings/gate.py` runs in the still-works list. A cut below its target stays in production and is reported with how many drawings it's missing. See AGENTS.md DRAWING-RATE LAW.
 
 Settings for this repo are in `.mspawn/mspawn.json`.
+13. **No poster twice on a wall.** Posters go up only through `tools/bg/poster_walls.py` from `production/backgrounds/textures/POSTER-WALLS.json`. `python3 tools/posters/wall_gate.py` fails any wall with a repeated poster, subject or look-alike.
+14. **Standards only go up.** Every standard lives in `docs/production/STANDARDS-LEDGER.json` with the owner's words and its gate; `python3 tools/standards/ratchet.py` fails if a gate is missing from this list or CI, a locked standard disappears, or a number drops below its floor. After raising a standard, run it with `--lock`. How each piece is made: `docs/production/HOW-WE-MADE-IT.md`.

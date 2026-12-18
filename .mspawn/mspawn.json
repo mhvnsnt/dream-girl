@@ -18,6 +18,24 @@
       "run": "python3 tools/drawings/gate.py",
       "target": "on ones: 24 real drawings/sec at 24 fps; 12 only where study supports it",
       "applies_to": "every cut: put a drawings.json next to its frames"
+    },
+    {
+      "name": "poster-wall",
+      "run": "python3 tools/posters/wall_gate.py",
+      "registry": "production/backgrounds/textures/POSTER-WALLS.json",
+      "applies_to": "every wall with posters: place them only through tools/bg/poster_walls.py"
+    },
+    {
+      "name": "law-scan",
+      "run": "python3 tools/standards/law_scan.py",
+      "applies_to": "every script: tweening, never AI frame interpolation"
+    },
+    {
+      "name": "ratchet",
+      "run": "python3 tools/standards/ratchet.py",
+      "ledger": "docs/production/STANDARDS-LEDGER.json",
+      "applies_to": "every standard: keeps its gate in still-works and CI; floors only go up"
     }
-  ]
+  ],
+  "process": "docs/production/HOW-WE-MADE-IT.md"
 }

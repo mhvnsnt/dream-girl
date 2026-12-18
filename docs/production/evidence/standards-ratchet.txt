@@ -1,0 +1,15 @@
+standard blink                        gate: python3 tools/blink/gate.py
+standard drawing-rate                 gate: python3 tools/drawings/gate.py
+standard no-still-pans                gate: python3 tools/drawings/gate.py
+standard tweening-not-interpolation   gate: python3 tools/standards/law_scan.py
+standard real-drawings                gate: python3 tools/drawings/gate.py
+standard poster-wall                  gate: python3 tools/posters/wall_gate.py
+standard ratchet                      gate: python3 tools/standards/ratchet.py
+standard likeness                     gate: review: Owner-eyes review against the canon sheets before anything i
+standard 2d-is-2d                     gate: review: Each cut's README names its route (2D rig / drawings); revie
+standard finish-first                 gate: review: Report format; not machine-checkable.
+floor cut001r-drawings     now 7 / floor 7 OK  (real drawings in EP01 CUT 001R (frame map count))
+floor tammy-wall-unique    now 37 / floor 37 OK  (different posters on Tammy's bedroom wall)
+floor poster-pool          now 65 / floor 65 OK  (posters in the wall pool (more variety only goes up))
+floor standards            now 10 / floor 10 OK  (standards in this ledger)
+STANDARDS RATCHET DONE problems=0

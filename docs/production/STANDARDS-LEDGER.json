@@ -1,0 +1,93 @@
+{
+  "law": "STANDARDS RATCHET (owner, 2026-12-18): every time a standard goes up it gets a written standard AND a gate here, and nothing may drop below it afterwards. Standards are only ever added or raised, never removed or lowered. tools/standards/ratchet.py enforces this file and runs in .mspawn/still_works.txt and CI.",
+  "owner_words": "Alright, what I need you to do is get all of how you've been making stuff so far into the repo in your process. Pretty much each time we up the standard, create a gate, create a standard, something that we cannot regress past, like underneath.",
+  "how_to_add": "1) Add an entry to 'standards' with the owner's words verbatim, the date, the doc that explains it and the gate that enforces it. 2) If the gate is a command, add the same command to .mspawn/still_works.txt and as a step in .github/workflows/ci.yml (ratchet.py checks both). 3) If the standard has a number that should only go up, add it to 'floors' with today's best value. 4) Add its id to 'locked' in docs/production/standards-floor.json (python3 tools/standards/ratchet.py --lock does it). The process for each piece is in docs/production/HOW-WE-MADE-IT.md.",
+  "standards": [
+    {
+      "id": "blink",
+      "since": "2026-12-14",
+      "owner_words": "It didn't come from above her eyelashes where the eyelashes are at the top. So you could still see her eyes open from the top of where the eyelids are supposed to be closing. And I don't want to have to give you the exact measurement. I want you to just do it better.",
+      "standard": "A blink's lid comes down from above the top lashes and covers the whole eye when closed. Measured, never eyeballed. The known-bad v3 blink must keep failing, so the check can't be loosened.",
+      "doc": "tools/blink/README.md",
+      "gate": {"kind": "command", "run": "python3 tools/blink/gate.py"}
+    },
+    {
+      "id": "drawing-rate",
+      "since": "2026-12-14",
+      "owner_words": "Aren't we supposed to be reaching 24 to 48 drawings per second, not just 12 on most scenes? Some scenes are okay at 12 FPS based on study, but for what we're aiming towards animation wise ... most of them would be hitting higher than that.",
+      "standard": "Most scenes animate on ones: 24 real drawings a second at 24 fps. 12 only where the study supports a hold, with the reason written in drawings.json. Counted from the frame map, never claimed. A cut below target stays 'in production'.",
+      "doc": "AGENTS.md (DRAWING-RATE LAW)",
+      "gate": {"kind": "command", "run": "python3 tools/drawings/gate.py"}
+    },
+    {
+      "id": "no-still-pans",
+      "since": "2026-11-10",
+      "owner_words": "(HANDOFF, Nov 2026) No still pans or zooms used as motion.",
+      "standard": "A camera move over a still is not animation. The drawing-rate gate removes camera moves and rigid slides before counting, so a still pan or zoom counts as 0-1 drawings and can never pass as a deliverable cut.",
+      "doc": "docs/production/REAL-DRAWINGS-AND-LIKENESS-LAW.md",
+      "gate": {"kind": "command", "run": "python3 tools/drawings/gate.py", "note": "same gate as drawing-rate"}
+    },
+    {
+      "id": "tweening-not-interpolation",
+      "since": "2026-11-10",
+      "owner_words": "(HANDOFF, Nov 2026) Tweening, never interpolation.",
+      "standard": "In-betweens are drawn (tweened). No AI frame interpolation (RIFE, FILM, DAIN, ffmpeg minterpolate, Flowframes, ToonCrafter) in any tool or cut script.",
+      "doc": "docs/production/REAL-DRAWINGS-AND-LIKENESS-LAW.md",
+      "gate": {"kind": "command", "run": "python3 tools/standards/law_scan.py"}
+    },
+    {
+      "id": "real-drawings",
+      "since": "2026-11-14",
+      "owner_words": "don't bullshit me like that bro",
+      "standard": "Crops, slides, zooms and rigid pieces moving on bones don't count as drawings. Only a real new drawing counts.",
+      "doc": "docs/production/REAL-DRAWINGS-AND-LIKENESS-LAW.md",
+      "gate": {"kind": "command", "run": "python3 tools/drawings/gate.py", "note": "the frame map counts drawing ids, not pixel motion"}
+    },
+    {
+      "id": "poster-wall",
+      "since": "2026-12-18",
+      "owner_words": "those posters in the background, you know, there's too many repeated ones. We made a whole bunch of posters in the repo and rules and stuff for the posters we have made and which ones get used and which don't. Make more various posters so there's no repeat posters on the wall.",
+      "standard": "No poster, no subject, no motif (two moons, two bunnies) and no look-alike repeats on any wall. Posters are placed only through tools/bg/poster_walls.py from production/backgrounds/textures/POSTER-WALLS.json. Retired stand-ins never go up. No poster appears in two locations.",
+      "doc": "docs/production/POSTER-PACKS.md",
+      "gate": {"kind": "command", "run": "python3 tools/posters/wall_gate.py"}
+    },
+    {
+      "id": "ratchet",
+      "since": "2026-12-18",
+      "owner_words": "each time we up the standard, create a gate, create a standard, something that we cannot regress past, like underneath.",
+      "standard": "Every standard here keeps its gate in the still-works list and CI, no standard is removed, and every floor number only goes up.",
+      "doc": "docs/production/HOW-WE-MADE-IT.md",
+      "gate": {"kind": "command", "run": "python3 tools/standards/ratchet.py"}
+    },
+    {
+      "id": "likeness",
+      "since": "2026-11-10",
+      "owner_words": "(HANDOFF, Nov 2026) Likeness locks. Tammy's face is never AI-generated. Never whitewash or slim Tammy or Janae. Valerie's eyes are never drawn.",
+      "standard": "Faces come from the locked likeness sources only. Skin tone and body shape follow the canon sheets.",
+      "doc": "docs/production/REAL-DRAWINGS-AND-LIKENESS-LAW.md",
+      "gate": {"kind": "review", "how": "Owner-eyes review against the canon sheets before anything is shown; docs/production/QC-CHECKLIST.md. No machine check yet: likeness can't be measured honestly by a script today."}
+    },
+    {
+      "id": "2d-is-2d",
+      "since": "2026-12-16",
+      "owner_words": "(AGENTS.md standing rules, 2026-12-16) 2D IS 2D, 3D IS 3D.",
+      "standard": "2D shots come only from 2D rigs and 2D drawings; 3D never stands in for 2D.",
+      "doc": "AGENTS.md (Standing rules)",
+      "gate": {"kind": "review", "how": "Each cut's README names its route (2D rig / drawings); reviewed before it is shown."}
+    },
+    {
+      "id": "finish-first",
+      "since": "2026-12-16",
+      "owner_words": "(AGENTS.md standing rules, 2026-12-16) FINISH FIRST.",
+      "standard": "Every report leads with the watchable thing or exactly what blocks it.",
+      "doc": "AGENTS.md (Standing rules)",
+      "gate": {"kind": "review", "how": "Report format; not machine-checkable."}
+    }
+  ],
+  "floors": [
+    {"id": "cut001r-drawings", "what": "real drawings in EP01 CUT 001R (frame map count)", "measure": "drawings:episodes/ep01/cut001r-proof/drawings.json", "best": 7},
+    {"id": "tammy-wall-unique", "what": "different posters on Tammy's bedroom wall", "measure": "wall_unique:tammy_room", "best": 37},
+    {"id": "poster-pool", "what": "posters in the wall pool (more variety only goes up)", "measure": "pool_size", "best": 65},
+    {"id": "standards", "what": "standards in this ledger", "measure": "ledger_size", "best": 10}
+  ]
+}

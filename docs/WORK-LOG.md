@@ -139,3 +139,20 @@ Owner (Marq, 2:10 PM CT, verbatim):
 Order recorded: animation first; then AI voice acting, voice casting and voice weights; then lip sync (mouths to the voices).
 
 Correction: opening `cut001r_v2_blinkfix.blend` (Blender 5.2.4 via the bpy package) shows the puppet is six fixed drawings (BODY, HAIR_BACK, HAIR_FRONT, HEAD_OPEN/HALF/CLOSED) keyed only by location/rotation on twos, with no mesh deform and no shape keys. So the only drawing changes in the cut are the blink: 7 changes in 96 frames = 1.75 real drawings a second, not the 10.75 the pixel counter gave (it counted the head piece turning on the body piece). Root cause + fix: the pixel counter can't tell a piece turning from a new drawing, so `tools/drawings/` now counts from the cut's frame map ("exposures" in drawings.json) and shows the pixel number only as an upper bound. A Blender puppet pass on ones would only move the same six drawings, which the REAL DRAWINGS law says don't count, so it was not run. 89 new drawings are needed for on ones, listed in `episodes/ep01/cut001r-proof/DOUGA-ORDER.md`.
+
+## 2026-12-18 — Process into the repo, a gate for every standard, and no repeated posters
+
+Owner (Marq, relayed Dec 18, verbatim):
+> Alright, what I need you to do is get all of how you've been making stuff so far into the repo in your process. Pretty much each time we up the standard, create a gate, create a standard, something that we cannot regress past, like underneath. Also, one of the things, those posters in the background, you know, there's too many repeated ones. We made a whole bunch of posters in the repo and rules and stuff for the posters we have made and which ones get used and which don't. Make more various posters so there's no repeat posters on the wall. That's one of the biggest issues with that, and then you can keep working going forward.
+
+Done:
+- Root cause of the repeats: `tools/bg/sets.py` filled Tammy's 37 wall slots with `poster_{k%12}.png`, and `poster_0`–`poster_11` are only 6 designs saved twice. The pack doc said "unique per slot", which the code never did.
+- Pack Four: 24 new original designs on 8 layouts (`tools/posters/make_posters_v4.py`, `PACK-V4.md`).
+- Wall registry `production/backgrounds/textures/POSTER-WALLS.json` (pool of 65, which wall gets which, retired list) and `tools/bg/poster_walls.py`; `sets.py` places posters only through it. Tammy's wall now has 37 different posters; Quezada's room, the town street and the record shop each have their own.
+- Gate `tools/posters/wall_gate.py`: fails on a repeated file, subject, motif (after the first re-render I saw two moon posters side by side in Quezada's room and two bunny faces on Tammy's wall, so every poster now carries its motifs and no wall may show one twice) or look-alike, a retired poster, a poster in two places, or a poster placed by formula; it also proves the old wall would fail.
+- Re-rendered the 12 plates that have posters (000D, 000E, 001R, 101, 103, 104, 105, 109, 110, 111, 112, SC05A-DOOR). CUT 001R re-composited, blink redrawn (gate PASS), `dreamgirl_ep01_cut001r_v5_picture.mp4`.
+- Process: `docs/production/HOW-WE-MADE-IT.md` (every piece, with the commands actually run). Standards: `docs/production/STANDARDS-LEDGER.json` (10 standards, his words, their gates). `tools/standards/ratchet.py` fails if a locked standard is removed, a gate is missing from still-works or CI, or a number drops below its floor; `tools/standards/law_scan.py` fails on any AI frame interpolation call. Both in still-works and CI.
+- Fixed a slip: `tools/blink/render.py` nested its output folder inside the cut folder when given a repo path; it now takes either form.
+Open:
+- CUT 001R is still 1.75 real drawings a second; the 89 drawings need someone to draw them (question on the task).
+- Likeness, 2D-is-2D and finish-first are review gates, not machine checks.

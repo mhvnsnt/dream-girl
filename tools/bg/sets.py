@@ -9,6 +9,7 @@ no ink), GLOW (emissive practicals). Anything placed in BOOK is rendered to its 
 import bpy, math, os, random, bmesh
 from mathutils import Vector
 import anime_lib as A
+import poster_walls
 from anime_lib import box, cyl, sphere, plane, torus, text, donor, toon, glow, image_mat, camera, TEX
 
 def T(name):  # texture path
@@ -177,15 +178,16 @@ def tammy_room(tod):
     cyl("RUG", 1.1, 0.02, (2.4, 2.0, 0.01), lilac, verts=40)
     cyl("RUG_IN", 0.8, 0.025, (2.4, 2.0, 0.012), toon("rug_in", (1.0,0.88,0.94)), verts=40)
     # ---- poster wall, floor to ceiling (STAND-IN generic posters - no licensed art)
-    rnd = random.Random(7); k = 0
+    rnd = random.Random(7); k = 0; PW = poster_walls.Wall("tammy_room")
     for row, z in enumerate((0.5, 1.12, 1.7, 2.22)):
         x = 0.25
         while x < W - 0.5:
             w = rnd.uniform(0.32, 0.5); h = w*1.4
             if 3.2 < x < 4.9 and z < 1.0:  # desk zone stays clear below
                 x += w + 0.05; continue
-            lit_plane(f"POSTER_{k}", f"poster_{k%12}.png", (w, h), (x+w/2, D-0.005, z+rnd.uniform(-0.05,0.05)), (90, rnd.uniform(-3,3), 0))
+            lit_plane(f"POSTER_{k}", PW.take(), (w, h), (x+w/2, D-0.005, z+rnd.uniform(-0.05,0.05)), (90, rnd.uniform(-3,3), 0))
             x += w + rnd.uniform(0.02, 0.10); k += 1
+    PW.done()
     # ---- window on left wall with curtains
     sky = A.TOD[tod]["sky_hor"]
     box("WIN_FRAME", (0.12, 1.5, 1.3), (0.02, 1.6, 1.55), white)
@@ -359,8 +361,10 @@ def quezada_room(tod):
     for i, (x, w) in enumerate(((MX-0.25, 0.03), (MX-0.17, 0.012), (MX+0.22, 0.018))):
         box(f"MIRROR_STREAK_{i}", (w, 0.01, 1.4), (x, D-0.12, 1.2), glow("streak", (0.70,0.74,0.84), 0.30), rot=(0,22,0), collection="GLOW")
     # posters (typographic / occult, no faces) + candle shelf - the deposit's wall arrangement
-    for k, (x, z, w, f) in enumerate(((0.85, 1.75, 0.55, 3), (1.5, 1.8, 0.48, 9), (2.1, 1.72, 0.42, 5), (1.05, 1.05, 0.5, 11), (1.75, 1.05, 0.5, 2))):
-        lit_plane(f"Q_POSTER_{k}", f"poster_{f}.png", (w, w*1.35), (x, D-0.005, z), (90, 0, 0))
+    PW = poster_walls.Wall("quezada_room")
+    for k, (x, z, w) in enumerate(((0.85, 1.75, 0.55), (1.5, 1.8, 0.48), (2.1, 1.72, 0.42), (1.05, 1.05, 0.5), (1.75, 1.05, 0.5))):
+        lit_plane(f"Q_POSTER_{k}", PW.take(), (w, w*1.35), (x, D-0.005, z), (90, 0, 0))
+    PW.done()
     box("Q_SHELF", (1.6, 0.16, 0.03), (1.45, D-0.08, 0.68), trim)
     wax = toon("wax", (0.92,0.86,0.76)); flame = glow("flame", (1.0,0.7,0.35), 4.0)
     for i, x in enumerate((0.8, 0.95, 1.9, 2.1)):
@@ -680,8 +684,10 @@ def town_street(tod):
     # poster wall (Ozzie wall; #BEAUWAY) on NB_3 ground floor
     box("POSTER_WALL", (6, 0.12, 2.6), (0.5, 8.42, 1.4), toon("pwall", (0.86,0.84,0.82)))
     lit_plane("POSTER_BEAUWAY", "poster_beauway.png", (1.0, 1.43), (0.0, 8.35, 1.5), (90, 0, 0), base=(1,1,1))
+    PW = poster_walls.Wall("town_street")
     for k, (x, z) in enumerate(((-1.6, 1.6), (-0.9, 1.1), (1.1, 1.7), (1.9, 1.2), (2.7, 1.6))):
-        lit_plane(f"STREET_POSTER_{k}", f"poster_{(k*5)%12}.png", (0.6, 0.84), (x, 8.355, z), (90, (k%3-1)*3, 0))
+        lit_plane(f"STREET_POSTER_{k}", PW.take(), (0.6, 0.84), (x, 8.355, z), (90, (k%3-1)*3, 0))
+    PW.done()
     # Boochie's corner: street lamp, hydrant stand-in, utility box, trash can
     donor("street_lamp_01", (8, 5.4, 0.16), height=4.4)
     donor("street_lamp_01", (-14, 5.4, 0.16), height=4.4)
@@ -759,8 +765,10 @@ def record_shop(tod):
         bulb = glow("bulb", (1.0,0.85,0.55), 5.0)
         catenary("STAGE_LIGHTS", (5.3, 5.8, 2.9), (7.9, 3.6, 2.9), 0.3, 20, toon("wire", (0.1,0.1,0.12)), bulbs=(bulb, 2, 0.03))
     # posters + storefront window (left wall)
+    PW = poster_walls.Wall("record_shop")
     for k, (y, z) in enumerate(((1.2, 2.2), (2.0, 2.3), (4.6, 2.2))):
-        lit_plane(f"RS_POSTER_{k}", f"poster_{(k*4+1)%12}.png", (0.5, 0.7), (0.005, y, z), (90, 0, -90))
+        lit_plane(f"RS_POSTER_{k}", PW.take(), (0.5, 0.7), (0.005, y, z), (90, 0, -90))
+    PW.done()
     box("SHOP_WINDOW", (0.12, 3.0, 1.8), (0.0, 2.6, 1.3), glow("rs_win", A.TOD["evening" if evening else "day"]["sky_hor"], 1.3 if not evening else 0.6))
     if evening:
         A.point("STAGE_SPOT", (6.6, 3.0, 3.0), 400, (1.0,0.75,0.55), 0.3)

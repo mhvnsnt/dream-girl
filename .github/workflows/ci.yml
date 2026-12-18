@@ -25,3 +25,11 @@ jobs:
           python3 tools/blink/gate.py
       - name: Drawing-rate gate (real drawings per second per cut)
         run: python3 tools/drawings/gate.py
+      - name: Poster wall gate (no repeated poster, subject or look-alike on any wall)
+        run: |
+          pip install pillow
+          python3 tools/posters/wall_gate.py
+      - name: Law scan (tweening, never AI frame interpolation)
+        run: python3 tools/standards/law_scan.py
+      - name: Standards ratchet (every standard keeps its gate; floors only go up)
+        run: python3 tools/standards/ratchet.py

@@ -108,3 +108,30 @@ The room's poster loop (`tools/bg/sets.py`) assigns one poster per wall slot,
 unique per slot, with a hard error on overflow. Swapping packs = pointing the
 loop at a different pack directory; the slot count stays the same, so any pack
 with ≥ the slot count works. V1 is the default; the AI pack swaps in the same way.
+
+**Correction (2026-12-18):** the paragraph above was not true of the code. `tools/bg/sets.py` filled the 37
+slots of Tammy's wall with `poster_{k%12}.png`, and `poster_0`–`poster_11` are only 6 designs saved twice, so
+the wall showed each design about six times. The owner saw it: "there's too many repeated ones ... Make more
+various posters so there's no repeat posters on the wall." Fixed by the wall registry below.
+
+## Pack Four — V1 flat procedural, round 2 (2026-12-18)
+
+`tools/posters/make_posters_v4.py` → `tools/posters/posters_v4/poster_v4_00–23.png` (600x850) + `contact-sheet-v4.jpg`.
+24 original designs on 8 layouts (top title, side title, big type, ticket, two bands, versus split, tarot,
+full bleed): KAIJU, MECHA, RAMEN, BOO!, NEON alley, WATCHING, VERSUS, MAGICAL, NOIR, FLUTTER, ENCORE,
+GAME OVER, SK8, ORBIT, TIDE, CHERRY, RYU, BLADE, SUGAR, THE STAR, BOBA, RAINY DAY, LOVE LETTER, HELLFIRE.
+All shapes and text are drawn by the script (no AI, no licensed characters). Seeded: a second run is
+byte-identical. Japanese text needs `fonts-noto-cjk`.
+
+## Wall registry — which posters go where (2026-12-18)
+
+`production/backgrounds/textures/POSTER-WALLS.json` is the one list of what hangs where:
+- `pool`: every poster allowed on a wall, with its pack, a subject and its motifs (what the eye sees: moon, bunny, heart, skyline…) (65 today).
+- `walls`: each location's posters in slot order. Tammy's room 37 (24 Pack Four + 13 Pack One),
+  Quezada's room 5, town street 5 (Pack Three), record shop 3.
+- `retired`: `poster_0`–`poster_11` with the reason. Kept on disk, never on a wall.
+
+`tools/bg/sets.py` asks `tools/bg/poster_walls.py` for each slot's poster; it stops the build if a wall runs
+out or its slot count changes. `python3 tools/posters/wall_gate.py` fails on any repeated file, repeated
+subject, shared motif, look-alike pair, retired poster, poster shared between locations, or poster placed by formula.
+To swap packs: edit the wall's list in the registry, run the gate, re-render the plates.
