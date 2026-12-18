@@ -54,7 +54,7 @@ class Redraw:
         lab1 = cv2.cvtColor(im1[..., :3], cv2.COLOR_BGR2Lab)[fill1].astype(np.float32)
         cv2.setRNGSeed(1)
         crit = (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 40, 0.3)
-        _, _, self.cent = cv2.kmeans(lab1, 8, None, crit, 4, cv2.KMEANS_PP_CENTERS)
+        _, _, self.cent = cv2.kmeans(lab1, LEVELS, None, crit, 4, cv2.KMEANS_PP_CENTERS)
         self.pal = cv2.cvtColor(self.cent[None].astype(np.uint8), cv2.COLOR_Lab2BGR)[0]
         self.line = np.median(im1[..., :3][(m1 > 0) & (hsv1[..., 2] < 75)], axis=0)
         Y1 = int(np.nonzero(m1)[0].max())
@@ -111,19 +111,32 @@ def over(top, bot):
     oc = (top[..., :3] * ta + bot[..., :3] * ba * (1 - ta)) / np.maximum(oa, 1e-6)
     return np.dstack([oc, oa * 255]).clip(0, 255).astype(np.uint8)
 
+LEVELS = 12
+
 def main():
     cfgp = sys.argv[1]; C = json.load(open(cfgp)); here = os.path.dirname(os.path.abspath(cfgp))
-    global SRC, OUT, Y0, Y1, XC, AMP, PERIOD
+    global SRC, OUT, Y0, Y1, XC, AMP, PERIOD, LEVELS
     SRC = os.path.join(here, C['source_dir']); OUT = os.path.join(here, C['out_dir']); os.makedirs(OUT, exist_ok=True)
     pat = C.get('pattern', 'char_character_%04d.png')
     def ld(f): return cv2.imread(os.path.join(SRC, pat % f), cv2.IMREAD_UNCHANGED)
     Y0, XC = C['shoulder_y'], C['face_center_x']; AMP = C.get('amp', [10.0, 8.0]); PERIOD = C.get('period', 38.0)
+    LEVELS = C.get('levels', 12); KEEP = C.get('keep_above_y'); FE = C.get('keep_feather', 24)
     R = Redraw(ld(C.get('palette_frame', 1)))
     frames = [int(x) for x in sys.argv[2].split(',')] if len(sys.argv) > 2 else range(C['first'], C['last'] + 1)
     for f in frames:
         im = ld(f); hair, m = R.render_hair(im, f - 1)
-        base = im.copy(); mm = cv2.dilate(m, np.ones((3, 3), np.uint8)); base[..., 3] = np.where(mm > 0, 0, base[..., 3])
-        cv2.imwrite(os.path.join(OUT, pat % f), over(base, hair)); print('drew', f, flush=True)
+        base = im.copy(); base[..., 3] = np.where(m > 0, 0, base[..., 3])
+        out = over(base, hair)
+        if KEEP is not None:
+            # Above the keep line the hair does not move (it is pinned at the head), so the locked painted art
+            # is kept exactly there: crown, bangs and the hair beside her face keep every painted strand.
+            # The fresh drawing takes over below, through a short soft seam (one frame, not frame to frame).
+            yy = np.arange(im.shape[0], dtype=np.float32)[:, None, None]
+            w = np.clip((yy - (KEEP - FE)) / (2.0 * FE), 0, 1)
+            a0 = im[..., 3:4] / 255.; a1 = out[..., 3:4] / 255.; aa = a0 * (1 - w) + a1 * w
+            cc = (im[..., :3] * a0 * (1 - w) + out[..., :3] * a1 * w) / np.maximum(aa, 1e-6)
+            out = np.dstack([cc, aa * 255]).clip(0, 255).astype(np.uint8)
+        cv2.imwrite(os.path.join(OUT, pat % f), out); print('drew', f, flush=True)
 
 if __name__ == '__main__':
     main()

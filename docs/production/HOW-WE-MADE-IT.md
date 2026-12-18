@@ -69,7 +69,9 @@ Runs every gate below. CI (`.github/workflows/ci.yml`) runs the same gates on ev
   in `drawings.json` ("exposures") is the authoritative count. The puppet alone was 7 drawings in 96 frames.
 - **Douga (Dec 18 2026)**: `python3 tools/douga/douga_redraw.py episodes/ep01/cut001r-proof/douga.json` traces
   her hair on every puppet frame and draws it fresh on the follow-through and breath curve into
-  `layers/character_douga/` (face and body untouched). The composite uses `--body-seq layers/character_douga`.
+  `layers/character_douga/` (face and body untouched; her painted head kept above `keep_above_y`). Then
+  `python3 tools/douga/gaze_redraw.py episodes/ep01/cut001r-proof/douga.json` draws her eyes at each gaze
+  position into `layers/character_gaze/`. The composite uses `--body-seq layers/character_gaze`.
   Count now 96 drawings in 96 frames (24/s). Gate: `python3 tools/douga/douga_gate.py
   episodes/ep01/cut001r-proof/drawings.json --sheet` (writes `DIFF-REPORT.md` and `contact-sheet-douga.jpg`).
   Method and what is still owed (gaze f49–61, body breath, mouth): `docs/production/DOUGA-METHOD.md`.

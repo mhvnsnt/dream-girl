@@ -25,7 +25,7 @@ proved: **trace the locked art into clean shapes and draw each frame fresh by co
 Per cut, a `douga.json` names the source layer, the output folder and the motion. Per frame:
 
 1. Trace: her hair is found on the locked puppet frame (its blue and pink strands, its light strands, its dark
-   line art) and traced into vector shapes: the silhouette, 8 fixed colour levels (k-means once on frame 1, in
+   line art) and traced into vector shapes: the silhouette, 12 fixed colour levels (k-means once on frame 1, in
    Lab, so the palette never drifts) and the line layer.
 2. Pose: every shape point is moved on a follow-through and breath tween curve. Sway grows toward the tips
    (`s^1.6`), lags the root by phase (0.9·s), has two periods (38 frames and 0.53 of that) so it never loops
@@ -33,7 +33,33 @@ Per cut, a `douga.json` names the source layer, the output folder and the motion
 3. Draw: the shapes are filled fresh at 4x and brought down (flat cel colour, the line on top), and placed
    behind her body. The old hair pixels are removed from the base first, so nothing of the old drawing is
    slid or stretched.
-4. The face, eyes, skin and body are never touched (LIKENESS LAW). The blink stays the blink v4 redraw.
+4. Her head stays her locked painted art. Above the shoulder line (`keep_above_y`, 330 px in 001R) the
+   painted crown and bangs are kept exactly, with a 24 px soft seam (`keep_feather`) into the redraw below.
+   The redraw only draws the hair that moves: the lengths over and past her shoulders.
+5. The face, eyes, skin and body are never re-filled (LIKENESS LAW). The blink stays the blink v4 redraw.
+
+Owned mistake, Dec 18 2026: v6 re-filled ALL of her hair, crown and bangs included, with 8 flat colours, which
+lost the painted strands and left a pale edge where her face meets her hair. Cause: I checked the moving tips
+zoomed in and never her whole head at full size. Fix: the head is kept (step 4) and the gate's HEAD GUARD fails
+any frame where a visible pixel above the seam differs from her locked head (it reads about 60,000 such pixels
+on v6, 0 on v7).
+
+## The gaze redraw (`tools/douga/gaze_redraw.py`)
+
+Her eyes look toward the tablet (screen right) until f48, travel to camera from f49 to f61 on a smoothstep ease,
+and land on her approved drawing at f61. All numbers are read off f1's pixels (the `gaze` block of `douga.json`):
+the eye boxes, the iris circles. Per frame:
+
+1. Each eye is found by matching f1's eye patch at several sizes (0.85 to 1.30) near where it was; a match
+   under 0.6 stops the run.
+2. Row by row through the iris circle, the iris run is bounded by her own whites (bright, unsaturated, outside
+   the catchlight), the gap it leaves is filled with that row's white, and the iris row is re-drawn the gaze
+   distance along with a 1 px soft edge. Nothing is written past the old iris or over her lids and lashes.
+3. A 0.6 px soften on the changed pixels only.
+
+It is her own painted iris re-placed row by row, not a generated eye (LIKENESS LAW). The gate checks that
+every frame before f48 has her eyes drawn at the side gaze, every frame from f61 is her approved drawing
+exactly, and no pixel changed outside her face box.
 
 Every frame is a different drawing of the hair, drawn on ones: 96 drawings, 95 new beyond frame 1.
 
@@ -43,6 +69,7 @@ For every frame a cut claims as a new drawing, the drawn layer is lined up to th
 fit (which takes out any slide, turn or zoom of the whole piece). The share still different must be at least
 0.4% of the region at >30/255, or the frame FAILS as a moved or held picture. Claimed frames must match the
 "exposures" frame map that the drawing-rate count reads. The tool file is scanned for banned interpolators.
+HEAD GUARD: above the seam her head must equal the locked art in every frame. GAZE: see above.
 Self-test: pointed at the old puppet layers (`--against layers/character`) it must FAIL. It writes
 `DIFF-REPORT.md` and `contact-sheet-douga.jpg` beside the cut.
 
@@ -52,8 +79,8 @@ Self-test: pointed at the old puppet layers (`--against layers/character`) it mu
   with a smallest frame-to-frame change of about 0.5%; the self-test fails as it should.
 - Testable, needs the owner's eye: whether this hair redraw reads as drawn animation at full speed. It is a
   re-inked re-pose of her traced hair, not a strand-by-strand hand pose. If it reads as a bend, it goes back.
-- Still owed in 001R: the gaze travel f49 to f61 (the iris is about 30 px, so a redraw risks likeness), the body
-  and shoulder breath redraw, and the mouth.
+- Testable, needs the owner's eye: whether the gaze travel reads as her looking up from the tablet.
+- Still owed in 001R: the body and shoulder breath redraw, and the mouth.
 
 ## To use it on another cut
 

@@ -10,6 +10,59 @@
  "palette_frame": 1,
  "shoulder_y": 330,
  "face_center_x": 905,
- "amp": [10.0, 8.0],
- "period": 38.0
+ "amp": [
+  10.0,
+  8.0
+ ],
+ "period": 38.0,
+ "levels": 12,
+ "keep_above_y": 330,
+ "keep_feather": 24,
+ "gaze": {
+  "what": "her eyes look toward the tablet (screen right), then travel to camera f49-f61 and land on her approved drawing",
+  "source_dir": "layers/character_douga",
+  "out_dir": "layers/character_gaze",
+  "reference_frame": 1,
+  "track_box": [
+   800,
+   60,
+   1060,
+   260
+  ],
+  "from_offset": [
+   5.0,
+   0.0
+  ],
+  "travel_start": 48,
+  "travel_end": 61,
+  "eyes": {
+   "L": {
+    "box": [
+     835,
+     105,
+     905,
+     160
+    ],
+    "iris": [
+     868,
+     134,
+     15
+    ]
+   },
+   "R": {
+    "box": [
+     935,
+     128,
+     1000,
+     172
+    ],
+    "iris": [
+     958.5,
+     154.5,
+     13.5
+    ]
+   }
+  },
+  "measured_by": "iris circles and eye boxes read off f1's pixels (sclera/iris/lash trace, Dec 18 2026); no hand measurement"
+ }
 }

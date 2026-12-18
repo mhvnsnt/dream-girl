@@ -178,3 +178,18 @@ Done:
 Open:
 - Gaze travel f49–61 (iris about 30 px; a redraw risks likeness), body and shoulder breath redraw, mouth.
 - Whether the hair redraw reads as drawn animation at full speed is the owner's eye; if it reads as a bend, it comes back.
+
+## 2026-12-18 — CUT 001R v7: her head kept, her eyes drawn travelling, bigger shelf figures
+
+Relayed from Marq's chat (17:46 UTC), the coordinator's words: "Carry on through what's left (eyes frames 49 to 61, body and shoulder breathing, mouth, the two small figures), merging each round to main with proof and % per area."
+
+Owned mistake: v6 re-filled all of her hair, crown and bangs included, with 8 flat colours, which lost the painted strands and left a pale edge where her face meets her hair. Cause: I checked the moving tips zoomed in and never her whole head at full size. Fix: the redraw keeps her locked painted head above the shoulder line (`keep_above_y` 330, 24 px seam), 12 colour levels, no mask growth; and the douga gate's new HEAD GUARD fails any frame whose visible head pixels differ from her locked art (it reads about 60,000 such pixels on v6's frames, 0 on v7's).
+
+Done:
+- `tools/douga/gaze_redraw.py`: her eyes found per frame by matching f1's eye patch at several sizes; her own iris re-placed row by row inside her whites, toward the tablet until f48, travelling to camera f49–f61 on an ease, her approved drawing from f61. Measured off f1's pixels (`douga.json` "gaze"). Gate: frames before f48 drawn, frames from f61 exact, nothing changed outside her face box.
+- The three small figures on her shelf scaled up (`TI.SCALE` in `tools/bg/tammy_items.py`); plates 000D, 000E, 001R re-rendered.
+- Composite on `layers/character_gaze`, blink redrawn, every gate in still-works passes. `dreamgirl_ep01_cut001r_v7_picture.mp4`.
+Open:
+- Body and shoulder breath redraw; mouth.
+- The gaze shift is small (5 px of a 30 px iris) so her likeness holds; whether it reads at full speed is the owner's eye.
+- The redrawn hair below her shoulders is flatter (cel colours) than her painted head.

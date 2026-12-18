@@ -156,4 +156,7 @@ def crochet_butterfly(P, x, y, z, s=1.0, coll="SET"):
         torus(f"{P}_wingU{e}", 0.05*s, 0.012*s, (x+e*0.06*s, y, z+0.13*s), pk, rot=(90,0,e*20), collection=coll, segs=20)
         torus(f"{P}_wingL{e}", 0.035*s, 0.01*s, (x+e*0.045*s, y, z+0.06*s), pk, rot=(90,0,-e*25), collection=coll, segs=16)
 
+# Shelf size per item, so small figures read at plate distance (Dec 18 2026: the figures came out too small)
+SCALE = {"figure_standing": 1.35, "figure_sitting": 1.45, "figure_white_hair": 1.35}
+
 BUILD = {n: f for n, f in globals().items() if callable(f) and not n.startswith("_") and n not in ("box","cyl","sphere","torus","toon")}

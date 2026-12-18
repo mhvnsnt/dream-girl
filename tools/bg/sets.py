@@ -215,7 +215,7 @@ def tammy_room(tod):
     RI = room_items.Room("tammy_room")
     for i in range(12):
         z = (1.0, 1.45, 1.9)[i//4] + 0.02; x = 0.3 + (i%4)*0.32
-        it = RI.take("shelf"); TI.BUILD[it](f"ITEM_{it.upper()}", x, D-0.18, z, 1.0)
+        it = RI.take("shelf"); TI.BUILD[it](f"ITEM_{it.upper()}", x, D-0.18, z, TI.SCALE.get(it, 1.0))
     for (bx, by, bs) in ((0.62, 1.3, 0.9), (0.98, 0.55, 1.0)):
         it = RI.take("bed"); TI.BUILD[it](f"ITEM_{it.upper()}", bx, by, 0.58, bs)
     # ---- desk + tablet + flip phone + pink diary + pens (back-right)

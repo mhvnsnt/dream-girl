@@ -473,6 +473,17 @@
     "change": "hair redrawn: strands re-posed on the follow-through and breath curve"
    }
   },
-  "self_test_against": "layers/character"
+  "self_test_against": "layers/character",
+  "gaze": {
+   "tool": "tools/douga/gaze_redraw.py",
+   "layer_dir": "layers/character_gaze",
+   "face_box": [
+    800,
+    60,
+    1060,
+    260
+   ],
+   "change": "eyes look toward the tablet f1-48, travel to camera f49-61, land on her approved drawing"
+  }
  }
 }

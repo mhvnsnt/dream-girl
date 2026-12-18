@@ -41,7 +41,7 @@ def main():
         im = cv2.imread(os.path.join(ddir, pat % f), cv2.IMREAD_UNCHANGED)
         a = im[..., 3:4] / 255.; g = cv2.cvtColor(im[..., :3], cv2.COLOR_BGR2GRAY)[..., None] / 255.
         return (g * a + 0.5 * (1 - a))[..., 0].astype(np.float32)   # flat grey behind, so the silhouette counts
-    errs = []; rows = []; claimed = set()
+    errs = []; rows = []; claimed = set(); gaze_line = None
     for layer, L in D['layers'].items():
         x0, y0, x1, y1 = L['region']; fr = frames_of(L['frames']); claimed |= set(fr)
         for f in fr:
@@ -54,6 +54,37 @@ def main():
     missing = sorted(claimed - exp)
     if missing: errs.append(f'frames claimed by the douga but absent from the exposures frame map: {missing[:10]}')
     tool = os.path.join(ROOT, D.get('tool', 'tools/douga/douga_redraw.py'))
+    if '--against' not in sys.argv:   # HEAD GUARD (Dec 18 2026): her head is the locked painted art, never re-filled
+        cfg = json.load(open(os.path.join(here, D['config'])))
+        ky = cfg.get('keep_above_y'); fe = cfg.get('keep_feather', 0)
+        if ky is None: errs.append('douga config has no keep_above_y: the redraw may re-fill her head')
+        else:
+            src = os.path.join(here, cfg['source_dir']); top = int(ky - fe)
+            for f in range(cfg['first'], cfg['last'] + 1):
+                a = cv2.imread(os.path.join(src, pat % f), cv2.IMREAD_UNCHANGED)[:top]
+                b = cv2.imread(os.path.join(ddir, pat % f), cv2.IMREAD_UNCHANGED)[:top]
+                vis = lambda im: im[..., :3].astype(int) * im[..., 3:4].astype(int) // 255   # what shows (colour under clear pixels doesn't)
+                n = int(((np.abs(vis(a) - vis(b)).max(-1) > 2) | (np.abs(a[..., 3].astype(int) - b[..., 3].astype(int)) > 2)).sum())
+                if n: errs.append(f'head guard f{f}: {n} px above y={top} differ from her locked painted head')
+    if 'gaze' in D and '--against' not in sys.argv:   # GAZE: her eyes drawn at each gaze, nothing else touched
+        cfg = json.load(open(os.path.join(here, D['config']))); G = cfg['gaze']
+        gsrc = os.path.join(here, G['source_dir']); gout = os.path.join(here, G['out_dir'])
+        rd = lambda d, f: cv2.imread(os.path.join(d, pat % f), cv2.IMREAD_UNCHANGED)
+        drawn = 0
+        for f in range(cfg['first'], cfg['last'] + 1):
+            a, b = rd(gsrc, f), rd(gout, f); diff = np.any(a != b, -1)
+            ys, xs = np.nonzero(diff)
+            if f >= G['travel_end'] and diff.any(): errs.append(f'gaze f{f}: should be her approved drawing exactly, but {diff.sum()} px differ')
+            if f < G['travel_start'] and not diff.any(): errs.append(f'gaze f{f}: eyes were not drawn at the side gaze')
+            if diff.any():
+                drawn += 1
+                x0, y0, x1, y1 = D['gaze']['face_box']
+                if xs.min() < x0 or xs.max() > x1 or ys.min() < y0 or ys.max() > y1:
+                    errs.append(f'gaze f{f}: pixels changed outside her eyes ({xs.min()},{ys.min()})-({xs.max()},{ys.max()})')
+        gaze_line = (f"Gaze: {drawn} frames have her eyes drawn at a gaze position (toward the tablet until f{G['travel_start']}, "
+                     f"travelling to camera until f{G['travel_end']}); from f{G['travel_end']} her approved drawing exactly; "
+                     f"no pixel changed outside her eyes.")
+        ddir = gout   # the layer the composite uses
     sys.path.insert(0, os.path.join(ROOT, 'tools/standards')); import law_scan   # one banned list, kept in law_scan
     if law_scan.scan([tool]):
         errs.append('the douga tool mentions a banned interpolator')
@@ -64,6 +95,7 @@ def main():
            '| pair | layer | still different after lining up | named change | verdict |', '|---|---|---|---|---|']
     rep += [f'| f{a}→f{b} | {l} | {100*r:.2f}% | {c} | {"PASS" if ok else "FAIL"} |' for a, b, l, r, c, ok in rows]
     rep += ['', f"Result: {'PASS' if not errs else 'FAIL'} — {sum(r[5] for r in rows)}/{len(rows)} claimed drawings proven."]
+    if gaze_line: rep += ['', gaze_line]
     rep += [f'- {e}' for e in errs]
     if '--against' not in sys.argv:
         open(os.path.join(here, 'DIFF-REPORT.md'), 'w').write('\n'.join(rep) + '\n')

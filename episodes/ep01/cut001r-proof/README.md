@@ -1,6 +1,17 @@
 # CUT 001R — Tammy in her room (EP01)
 
-**Current version: v6 (2026-12-18) — her hair is drawn fresh on every frame, and her shelf carries her real items.** `dreamgirl_ep01_cut001r_v6_picture.mp4`
+**Current version: v7 (2026-12-18) — her painted head kept, her eyes travel from the tablet to camera, bigger shelf figures.** `dreamgirl_ep01_cut001r_v7_picture.mp4`
+(no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,311,859 B, sha256 `f758c37b8358a53917dea3b337033ea3932356c04b0ecb2f78d3a2876220ae13`)
+
+Why v7: v6 re-filled all of her hair, crown and bangs included, with flat colours (my mistake: I checked only
+the moving tips). v7 keeps her locked painted head above the shoulder line and redraws only the lengths that
+move; the douga gate's HEAD GUARD now fails any frame whose head differs from her locked art. Her eyes are
+drawn at each gaze position (`tools/douga/gaze_redraw.py`, `layers/character_gaze/`): toward the tablet until
+f48, travelling to camera f49–f61, landing on her approved drawing. The three small figures on her shelf were
+scaled up (`tools/bg/tammy_items.py` SCALE) and plates 000D, 000E, 001R re-rendered. The composite uses
+`--body-seq layers/character_gaze`; blink redrawn into `blink_v5/`; every gate passes.
+
+v6 (kept for the record): `dreamgirl_ep01_cut001r_v6_picture.mp4`
 (no audio, 96f, 4.000 s, 24 fps, 1920x1080, 7,548,788 B, sha256 `3a75ac22d1cfd741f1ee181893e62f3326acef87d01bf40df769060689f0fdd6`)
 
 Why v6: the owner ordered the 89 missing drawings made with the repo's own tools (no animator, no hand
