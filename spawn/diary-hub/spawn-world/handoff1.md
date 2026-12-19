@@ -1,9 +1,7 @@
 # Dream Girl • diary hub / round 1
-
 Unpublished. The owner can choose Archive from the rail’s game menu for builders-only access. The diary is per viewer; there’s no progress, score or automatic opening.
 
 ## World files created or changed
-
 - world.yml — diary and sound tools, replacing starter meadow.
 - you.yml — reader per player.
 - keys.js — Space, Enter and arrows to open; left/right to turn, Home to contents then close.
@@ -16,20 +14,16 @@ Unpublished. The owner can choose Archive from the rail’s game menu for builde
 Starter walking, sky, land, camera and scatter files retired. No change to world.config.yaml.
 
 ## Art
-
 Source: creator's `cdn/source-upload-9e94cdfa6c58de19-2ldmkx39.zip`, folder dream_girl_diary_art. Preserve every figure and original palette. No redrawing, slimming or skin lightening. Only transparent padding trimmed, fit proportionally into 800×1000 lossless layers. Monochrome figures resolve to their actual supplied colors, with color blooming on surrounding paper too. No Valerie portrait. Lettering baked using Caveat, Dancing Script, Patrick Hand and Permanent Marker. Diary quotes are draft copy.
 
 Bedroom illustration (desk, pink bedroom, window, plush rabbit, stationery) plus paper WebP layers by index: 00–01 pink cover with logo_pink.png; 02 inside cover with logo_black.png; 03 contents; 04–19 pairs of illustrated backing and diary text for Tammy, Janae, Quezada, Ozzie, Montray, Boochie, Terico and locked Valerie respectively. 20–26 are the supplied tammy.png, janae.png, quezada.png, ozzie.png, montray.png, boochie.png, terico.png in that order. 27 is the numbered tab sheet.
 
 ## Clean captures
-
 - [cover](/cdn/value.45d9f43170e6cb7252b1924800f2fb7e19149dcce05279467284cca215838711.png)
 - [contents](/cdn/value.0d5a566446b0ff3b95516d883fb73f2f6a3f2ad53769e7844cd2a60da4d8a112.jpg)
 - [tammy](/cdn/value.5ced17dae95a409c1c165411d17db044478f0f919ad7f2f65ae3e56349b03c7b.jpg)
 - [janae](/cdn/value.b9878dff3752c3f637ccb30cdf30332865a2aeb56fac114ac16550703179943d.jpg)
-
 ## Asset manifest
-
 - Bedroom — cdn/value.fb85b7759a7f064c567e0525bad85fda1fb31d551417a9e48dc84c6e9ab1c9d6.jpg
 - 00.webp — cdn/value.f8cb2370e078ae883f36e2cf26723558eee0de6a782fcc03346b9d7a97406c8d.webp
 - 01.webp — cdn/value.f8cb2370e078ae883f36e2cf26723558eee0de6a782fcc03346b9d7a97406c8d.webp

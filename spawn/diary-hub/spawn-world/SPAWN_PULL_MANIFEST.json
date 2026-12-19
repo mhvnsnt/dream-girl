@@ -1,0 +1,73 @@
+{
+  "game": "game-4",
+  "name": "Dream Girl diary hub (game-4)",
+  "spawn_head": "029301f87c1e99c96cf43fea7ef0b72b753a80e5",
+  "copied_utc": "2026-12-19T02:38:59.106877+00:00",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 1020,
+      "sha256": "875bcc65e660e2a0407789ed2ef8418fb11b31da7c31b87a3cbdc4053e742881"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 11,
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+    },
+    {
+      "path": "architecture.txt",
+      "bytes": 4275,
+      "sha256": "8b539cc564498e408473f09dbe1744f10228e94f95551e2c04f4332b87c6eaaa"
+    },
+    {
+      "path": "book.js",
+      "bytes": 5381,
+      "sha256": "10ab0f735f1e66196e9191e80bfa69c5de1f202ad7bc97fe1635f5067945a541"
+    },
+    {
+      "path": "design.md",
+      "bytes": 1046,
+      "sha256": "30037fe0af7e86767d3e438138273aa3410f0e344db956b52d82d29cb78f7d39"
+    },
+    {
+      "path": "diary.js",
+      "bytes": 1440,
+      "sha256": "ac0d821cc16089e730045a7086acf3dd2fe824e21ade1ba464ecb12b742ed0b6"
+    },
+    {
+      "path": "handoff1.md",
+      "bytes": 5097,
+      "sha256": "4471fa8fe9fc2c21d2e3eefe91efe77dfaa86a044e8a6dc3b40f8df0708f771b"
+    },
+    {
+      "path": "handoff2.md",
+      "bytes": 1167,
+      "sha256": "62ee087a0aab7ab96553b1e074e39552133decc5059707b1627c0caaff9ccd32"
+    },
+    {
+      "path": "keys.js",
+      "bytes": 269,
+      "sha256": "c63d84f48d0ac6bb563e16aef71904e59d0f38565844ab9140192138ed2cb5b4"
+    },
+    {
+      "path": "view.js",
+      "bytes": 51,
+      "sha256": "1156c89beac3aa8a0ef8de489b8a7e5a86beba9ac101817c4e1b3577fdd714eb"
+    },
+    {
+      "path": "world.config.yaml",
+      "bytes": 43,
+      "sha256": "a5f515a245b59a4fed377f14817ed5a65eb76591fdf60fa983df4343d56c264e"
+    },
+    {
+      "path": "world.yml",
+      "bytes": 25,
+      "sha256": "4c476ad7452b3f717e6c776b95ffdd8e2f30c8b946391bcabd6825145769466a"
+    },
+    {
+      "path": "you.yml",
+      "bytes": 33,
+      "sha256": "4df8eb00f1a11425cb41f340f9dad4683584557d47536d13f0a9aa40cc3d2b88"
+    }
+  ]
+}

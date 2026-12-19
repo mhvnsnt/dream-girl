@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "basedOnSpecVersion": 12,
+  "updatedAt": "2026-12-14T20:21:35.753Z",
+  "summary": "Dream Girl is a per-viewer illustrated diary: diary.js creates a local camera marker and book, then drives page selection, turns and a soft paper sound from keyboard, touch and pointer input. book.js draws the bedroom and layered diary art; each viewer's navigation keys live on their own reader thing.",
+  "scriptPaths": [],
+  "places": [
+    "space 1 - the diary display: diary.js spawns the local view marker at [1,0,0,8] and the book at [1,0,0,0]; book.js renders the bedroom backdrop and cover, contents, character spreads, tabs and curling page."
+  ],
+  "roots": [
+    "world.yml - tools run in order: diary, then lib/sound.",
+    "diary.js - main tool; creates the book and view marker, handles per-viewer navigation and writes page state.",
+    "diary.js - spawns the local view thing with view:true, camera:0 and perspective-adjusted size; this is the camera anchor in space 1.",
+    "diary.js - spawns the local book thing with book:{}; book.js supplies its rendered geometry and textures."
+  ],
+  "shared": [
+    "lib/sound - imported by diary.js for page-turn sound; world.yml also lists it as a tool."
+  ],
+  "notableExports": [
+    "book.js - exports schema, local, textures, vertexCount, instances, bounds, shader.",
+    "diary.js - exports step(dt).",
+    "keys.js - exports schema and starts for next, back, open, home and other buttons.",
+    "view.js - exports a bool schema and local=true."
+  ],
+  "ownership": [
+    "diary.js - writes book.a, book.b, book.f, book.age, book.cx, book.cy, book.scale and book.open each step; owns current/target page and turn interpolation in tool-local variables.",
+    "book.js - declares book fields a, b, f, age, cx, cy, scale and open, and draws the book/bedroom and page art from those values.",
+    "keys.js - defines keys fields next, back, open, home and other as buttons, including their default key/pad starts.",
+    "view.js - defines the view bool property used to mark the local camera thing."
+  ],
+  "flows": [
+    "you.yml reader (per player) → keys.js keys property → diary.js reads the local player's pressed back/next/open/home/other buttons to select a page.",
+    "pointer.down and pointer.x/y → diary.js → opens the cover, detects swipes, contents rows/tabs and page-side taps, then changes page state.",
+    "diary.js current page n, destination to, transition t and age → book.a, book.b, book.f and book.age → book.js selects page art, reveal/bloom and curl geometry.",
+    "canvas.width, canvas.height and canvas.safeArea → diary.js → writes book.cx, book.cy and book.scale to fit and position the book on screen.",
+    "diary.js flip(a) → lib/sound sound('cdn/sfx-soft-paper-page-turn-flutter.mp3', null, ...) → plays a non-spatial soft paper turn on a page change."
+  ],
+  "behaviorFamilies": [
+    "book.js / book property - one local rendered diary varies by a and b page indices, f turn progress, age, cx/cy/scale placement and open amount; the shader uses five instances for the bedroom, book surfaces and animated curl."
+  ],
+  "probableOrphans": [],
+  "migrationNotes": [
+    "Keep world.yml tool order: diary runs before lib/sound, and diary.js imports sound from lib/sound.",
+    "The reader and its keys are per player; navigation is scoped to the local player's keys, while the book and view things are local=true.",
+    "book.js geometry expects vertexCount=6*96*12 and five instances; its shader interprets instance indices 0–4 as the backdrop, covers/spreads, tabs and curling sheet.",
+    "The book is placed in space 1 and its position/scale are screen-layout values written from canvas dimensions and safe area, not world navigation state.",
+    "book.js paper layers 17 and 18 now use replacement art: Terico's canon motto is ‘silver has no worth until it's refined’; Valerie remains a locked silhouette and lock inside the lavender circle, with no protruding rectangle.",
+    "design.md marks unchanged lines for Tammy, Janae, Quezada, Ozzie, Montray and Boochie as draft placeholders, not canon; preserve the supplied figures and source palette."
+  ],
+  "basedOnManifest": "3fcdf480d628cbf1ed49a690680cbc7b6ee4938e49c443bcda5894b9539f67bd"
+}
