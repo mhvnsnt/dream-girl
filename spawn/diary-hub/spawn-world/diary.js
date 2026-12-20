@@ -9,7 +9,7 @@ const page=spawn({at:[1,0,0,0],size:[30,30,6],book:{}})
 // bend instead of playing once at the tap. Same constants are simulated in
 // spawn/diary-hub/wave2/page_physics_proof.py for proof.
 const K=38,C=11,CRACKLE=[.18,.5,.82]
-let n=0,to=0,t=1,v=0,age=0,down=false,x=0,y=0,crackle=0
+let n=0,to=0,t=1,v=0,age=0,down=false,x=0,y=0,crackle=0,px=0,py=0
 function flip(a,boost=0){if(t<1||a===n||a<0||a>9)return;to=a;t=0;v=boost;crackle=0}
 export function step(dt){
  const w=canvas.width,h=canvas.height,r=w/h
@@ -25,7 +25,11 @@ export function step(dt){
  while(crackle<CRACKLE.length&&f>=CRACKLE[crackle]&&n!==to){
   sound('cdn/sfx-soft-paper-page-turn-flutter.mp3',null,{gain:Math.min(.6,.16+.11*Math.abs(v))});crackle++}
  const area=Math.min(canvas.safeArea[2],w-(w<650?54:0));let scale=Math.min(7.22,(area/h*10)/(.93+.9*open)),cx=(canvas.safeArea[0]+area/2-w/2)*10/h-scale*(.4-.34*open),cy=-.65
- Object.assign(page.book,{a:n,b:to,f,age,cx,cy,scale,open})
+ // Wave 3 cast presence: smoothed pointer parallax -1..1; book.js moves
+ // bedroom least, page not at all, supplied figure most (near layer).
+ const tx=Math.max(-1,Math.min(1,((pointer.x||w/2)/w-.5)*2)),ty=Math.max(-1,Math.min(1,((pointer.y||h/2)/h-.5)*2)),ease=Math.min(1,dt*5)
+ px+=(tx-px)*ease;py+=(ty-py)*ease
+ Object.assign(page.book,{a:n,b:to,f,age,cx,cy,scale,open,px,py})
  for(const o of having('keys','player'))if(o.player===me){let k=o.keys;if(k.back.pressed)flip(n?n-1:1);if(k.next.pressed||k.open.pressed||(!n&&k.other.pressed))flip(n+1);if(k.home.pressed)flip(n===1?0:1)}
  const pick=(px,py)=>{let u=((px-w/2)*10/h-cx)/scale,vv=((py-h/2)*10/h+cy)/scale+.5+.025*u;u/=1+.075*(vv-.5);return[u,vv]}
  // Tab interaction: pressing a coloured edge tab starts the turn on the

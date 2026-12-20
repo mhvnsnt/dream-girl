@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-20",
+ "wave": 3,
+ "cast_alpha_audit": [
+  {
+   "cast": "tammy",
+   "source": "designs/cutout-tammy-v4b.png",
+   "size": [
+    742,
+    1073
+   ],
+   "bytes": 768072,
+   "sha256": "8e32b94b25ba25407bb6430fa7a03a2804d3caeaed7c195b10998dff80da265b",
+   "alpha_transparent_frac": 0.422,
+   "alpha_semi_frac": 0.451,
+   "alpha_bbox": [
+    0,
+    18,
+    727,
+    1073
+   ]
+  },
+  {
+   "cast": "janae",
+   "source": "designs/cutout-janae-v2.png",
+   "size": [
+    600,
+    635
+   ],
+   "bytes": 375155,
+   "sha256": "3c93dac04893671fd7bc7c88dfafa33d4b7a54fe27a984f09addcec1d00e8478",
+   "alpha_transparent_frac": 0.397,
+   "alpha_semi_frac": 0.498,
+   "alpha_bbox": [
+    20,
+    20,
+    580,
+    615
+   ]
+  },
+  {
+   "cast": "quezada",
+   "source": "designs/cutout-quezada-v2.png",
+   "size": [
+    570,
+    1300
+   ],
+   "bytes": 826174,
+   "sha256": "fe8d2ff473435fae7c624812ea1d7da2ec8a62e4fa130720a4d4dd7caf2eff01",
+   "alpha_transparent_frac": 0.474,
+   "alpha_semi_frac": 0.522,
+   "alpha_bbox": [
+    20,
+    20,
+    550,
+    1280
+   ]
+  },
+  {
+   "cast": "ozzie",
+   "source": "designs/cutout-ozzie-v2.png",
+   "size": [
+    700,
+    610
+   ],
+   "bytes": 317379,
+   "sha256": "fb45dc33dc99017c7141c78ab5afcd8b493f220f1681fadde44023afb3be21d8",
+   "alpha_transparent_frac": 0.543,
+   "alpha_semi_frac": 0.425,
+   "alpha_bbox": [
+    20,
+    46,
+    610,
+    590
+   ]
+  },
+  {
+   "cast": "montray",
+   "source": "designs/cutout-montray-v2.png",
+   "size": [
+    960,
+    910
+   ],
+   "bytes": 783777,
+   "sha256": "ade447e4a5653f881cec102faed9e0027171c16d36000a9338a65c43db2a56f0",
+   "alpha_transparent_frac": 0.719,
+   "alpha_semi_frac": 0.279,
+   "alpha_bbox": [
+    20,
+    25,
+    886,
+    890
+   ]
+  },
+  {
+   "cast": "boochie",
+   "source": "designs/cutout-boochie-v2.png",
+   "size": [
+    690,
+    740
+   ],
+   "bytes": 571784,
+   "sha256": "8bed9edc27e86e45ebbaa224c291550a1173625ccfd2f23b6ad7403df83cfac9",
+   "alpha_transparent_frac": 0.494,
+   "alpha_semi_frac": 0.5,
+   "alpha_bbox": [
+    20,
+    20,
+    670,
+    720
+   ]
+  },
+  {
+   "cast": "terico",
+   "source": "designs/cutout-terico.png",
+   "size": [
+    772,
+    1899
+   ],
+   "bytes": 2245064,
+   "sha256": "e63395eb38b8621b18ff4ceab51ba1390f7554093f33f5122958e9027c1c1537",
+   "alpha_transparent_frac": 0.382,
+   "alpha_semi_frac": 0.186,
+   "alpha_bbox": [
+    0,
+    0,
+    772,
+    1899
+   ]
+  }
+ ],
+ "valerie": "no likeness art used; locked silhouette only (ART_MANIFEST permission hold)"
+}

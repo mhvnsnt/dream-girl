@@ -1,4 +1,4 @@
-export const schema={a:'f32',b:'f32',f:'f32',age:'f32',cx:'f32',cy:'f32',scale:'f32',open:'f32'}
+export const schema={a:'f32',b:'f32',f:'f32',age:'f32',cx:'f32',cy:'f32',scale:'f32',open:'f32',px:'f32',py:'f32'}/* wave3: px/py = smoothed pointer parallax -1..1 (diary.js) */
 export const local=true
 export const textures={bedroom:{source:'cdn/value.49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e.jpg'}/* wave1b 2026-12-20: real 3D bedroom plate (spawn/diary-hub/wave1b/bedroom_plate_wave1b_20261220.jpg, sha256 = the value hash above). Upload that exact file to Spawn (Savi round) BEFORE syncing this book.js to Spawn; until then Spawn still serves the old bedroom cdn/value.fb85b7759a7f064c567e0525bad85fda1fb31d551417a9e48dc84c6e9ab1c9d6.jpg (rollback = restore it). */,paper:{source:[
 'cdn/value.f8cb2370e078ae883f36e2cf26723558eee0de6a782fcc03346b9d7a97406c8d.webp',
@@ -58,7 +58,7 @@ fn vertex(v:VertexInput,k:Thing,i:u32)->VertexOutput{
 fn fragment(c:VertexOutput)->vec4f{
  let k=c.thing;var uv=c.uv;var id=i32(round(c.face));if(id>=0&&c.instanceIndex==4u&&c.bend>1.570796){id=i32(2.*max(book_a(k),book_b(k)));uv.x=1.-uv.x;}let op=book_open(k);
  if(id== -2 || (id==0 && c.instanceIndex==1u)){discard;}
- if(id<0){let bg=bedroom(vec2f(.5)+c.at.xy*vec2f(.05625,-.1)).rgb;
+ if(id<0){let bg=bedroom(vec2f(.5)+c.at.xy*vec2f(.05625,-.1)+vec2f(book_px(k)*.006,book_py(k)*.004)).rgb;/* wave3: bedroom is the far layer, moves least */
  let q=vec2f(uv.x/(1.+.075*uv.y),uv.y+.025*uv.x);let dist=max(abs(q.y-.018)-.514,abs(q.x-.4*(1.-op))-.4*(1.+op)-.014);
  var col=bg*(1.-.52*exp(-max(0.,dist)*28.));if(dist<0.){col=vec3f(.59,.075,.22);}if(dist< -.009){col=vec3f(.98,.66,.68)*(.82+.18*sin(q.y*1350.));}return vec4f(col,1.);}
  var col=paper(uv,id);if(col.a<.4){discard;}
@@ -67,9 +67,10 @@ fn fragment(c:VertexOutput)->vec4f{
  if(id==1 && length(max(abs(uv-.5)-.462,vec2f(0)))>.038){discard;}
  let turn=book_a(k)!=book_b(k);let target=i32(book_b(k))*2;
  let age=select(book_age(k),select(3.,0.,id==target||id==target+1),turn);
- if(id>=4&&id<18&&id%2==0){let p=uv+vec2f(.011*sin(camera.time*1.9)*(1.-uv.y),0.);let art=paper(p,20+(id-4)/2);let bloom=smoothstep(.0,.42,age*1.12-length(uv-vec2f(.46,.34))*.91);
+ if(id>=4&&id<18&&id%2==0){let p=uv+vec2f(.011*sin(camera.time*1.9)*(1.-uv.y)+book_px(k)*.02,book_py(k)*.012*(1.-uv.y));let art=paper(p,20+(id-4)/2);let artshadow=paper(p+vec2f(.012,-.014),20+(id-4)/2);rgb=rgb*(1.-.35*artshadow.a*(1.-art.a));/* wave3 cast presence: supplied figure is the near layer (parallax + soft alpha shadow on the page), art itself unchanged */let bloom=smoothstep(.0,.42,age*1.12-length(uv-vec2f(.46,.34))*.91);
  let gray=dot(art.rgb,vec3f(.21,.72,.07));let dots=.78+.22*sin(uv.x*380.)*sin(uv.y*480.);
  rgb=mix(mix(vec3f(dot(rgb,vec3f(.33)))*vec3f(1.,.87,.9),rgb,bloom),mix(vec3f(gray*dots),art.rgb,bloom),art.a);}
+ if(id==18||id==19){let d=uv.x+uv.y*.35-fract(camera.time*.14)*1.6+.3;rgb+=vec3f(.10,.07,.14)*exp(-d*d*36.);}/* wave3: locked Valerie page gets a slow lavender light sweep only - silhouette/lock/no likeness art unchanged */
  let gutter=select(uv.x,1.-uv.x,id%2==0);let shade=select(1.-.47*exp(-gutter*34.),1.,id==1);
  let bendshade=1.-.5*abs(sin(c.bend));let sheen=.14*exp(-abs(c.bend-1.570796)*2.4);return vec4f(rgb*shade*bendshade+vec3f(sheen),1.);/* wave2: light sheen at peak bend */
 }`
