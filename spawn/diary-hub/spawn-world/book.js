@@ -46,7 +46,7 @@ fn vertex(v:VertexInput,k:Thing,i:u32)->VertexOutput{
  if(i==2u){c.face=2.*b+1.;}
  if(i==3u){c.face=27.;x+=.14;z=0.;if(book_open(k)<.05){c.face=-2.;}}
  if(i==4u){
- let h=sin(f*3.14159265);let radius=h*select(2.6,.45,a==0.);
+ let h=sin(f*3.14159265);let radius=h*select(2.6,.45,a==0.)*mix(1.35,.78,h);/* wave2 paper stiffness: flatter/stiffer at lift+settle, tighter curl mid-bend */
  let ang=3.14159265*f-radius*.5+h*(uv.y-.5)*.35;
  let theta=ang+radius*uv.x;
  var lift=0.;if(radius>.001){x=.8*(sin(theta)-sin(ang))/radius;lift=.8*(cos(ang)-cos(theta))/radius;}else{x=select(x,-x,f>.5);}
@@ -71,5 +71,5 @@ fn fragment(c:VertexOutput)->vec4f{
  let gray=dot(art.rgb,vec3f(.21,.72,.07));let dots=.78+.22*sin(uv.x*380.)*sin(uv.y*480.);
  rgb=mix(mix(vec3f(dot(rgb,vec3f(.33)))*vec3f(1.,.87,.9),rgb,bloom),mix(vec3f(gray*dots),art.rgb,bloom),art.a);}
  let gutter=select(uv.x,1.-uv.x,id%2==0);let shade=select(1.-.47*exp(-gutter*34.),1.,id==1);
- return vec4f(rgb*shade*(1.-.5*abs(sin(c.bend))),1.);
+ let bendshade=1.-.5*abs(sin(c.bend));let sheen=.14*exp(-abs(c.bend-1.570796)*2.4);return vec4f(rgb*shade*bendshade+vec3f(sheen),1.);/* wave2: light sheen at peak bend */
 }`
