@@ -163,3 +163,17 @@ filenames, manifests, logs, commit messages - never attached on top of
 the file being shown. Clean frame only. Mars caught a black info strip
 burned into a proof still 2026-12-20; he was right. Eye-check the
 bottom-left / edges of every shown still and video frame before showing.
+
+
+## APPROVED VERSION - wave2 v7 (Mars, 2026-12-20 17:05 CST)
+
+Mars verbatim: "Okay yeah that's approved. All the other ones are not
+approved. This one is approved"
+
+Approved: `spawn/diary-hub/wave2/proof/wave2_page_physics_v7_together_back_cast_drawing_clean_20261220.mp4`
+(contents front, flip lands/stays, back-page Tammy+Terico cast drawing,
+"I gave you the good smile this time.", Tammy page "I drew us together
+again.", no burn-in, sticky notes/lists/Polaroid/stickers/stamps).
+All other versions (wave2 v3/v4/v5/v6, wave3 v8 video/still) are NOT
+approved - superseded/do-not-use as approved; checkpoints kept, never
+deleted. Full record: `docs/production/mars-wave2-v7-approved-20261220.md`.
