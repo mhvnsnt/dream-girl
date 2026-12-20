@@ -1,6 +1,6 @@
 export const schema={a:'f32',b:'f32',f:'f32',age:'f32',cx:'f32',cy:'f32',scale:'f32',open:'f32'}
 export const local=true
-export const textures={bedroom:{source:'cdn/value.fb85b7759a7f064c567e0525bad85fda1fb31d551417a9e48dc84c6e9ab1c9d6.jpg'},paper:{source:[
+export const textures={bedroom:{source:'cdn/value.49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e.jpg'}/* wave1b 2026-12-20: real 3D bedroom plate (spawn/diary-hub/wave1b/bedroom_plate_wave1b_20261220.jpg, sha256 = the value hash above). Upload that exact file to Spawn (Savi round) BEFORE syncing this book.js to Spawn; until then Spawn still serves the old bedroom cdn/value.fb85b7759a7f064c567e0525bad85fda1fb31d551417a9e48dc84c6e9ab1c9d6.jpg (rollback = restore it). */,paper:{source:[
 'cdn/value.f8cb2370e078ae883f36e2cf26723558eee0de6a782fcc03346b9d7a97406c8d.webp',
 'cdn/value.f8cb2370e078ae883f36e2cf26723558eee0de6a782fcc03346b9d7a97406c8d.webp',
 'cdn/value.2bab4ed30b2c2fd72c93d28478f9ec579978c01bb8e92a3d13539420b5a5f0c0.webp',
