@@ -1,0 +1,163 @@
+{
+ "wave": "dream-girl quality wave 1",
+ "date": "2026-12-20",
+ "license": "CC0 1.0 (Poly Haven)",
+ "pulled": {
+  "painted_wooden_table": {
+   "author": "Kirill Sannikov",
+   "use": "desk",
+   "page": "https://polyhaven.com/a/painted_wooden_table",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_table/painted_wooden_table_1k.gltf",
+   "files": [
+    {
+     "path": "assets/painted_wooden_table/painted_wooden_table.bin",
+     "bytes": 25552,
+     "sha256": "aac5e2e7411a319b8fdf6915cdb452a3b490179c354c75785a22f560e8413059"
+    },
+    {
+     "path": "assets/painted_wooden_table/painted_wooden_table_1k.gltf",
+     "bytes": 2830,
+     "sha256": "7e1ba86ae2c570e3464c42556e4e6cc09186a99127b86eaf54e7dbecb2fbafc3"
+    },
+    {
+     "path": "assets/painted_wooden_table/textures/painted_wooden_table_diff_1k.jpg",
+     "bytes": 497417,
+     "sha256": "826738d2efab2c5786e498c39dd58edd6479e08c0503619727a2b9b6b2e796dc"
+    }
+   ]
+  },
+  "binder_notebook": {
+   "author": "DaDrood",
+   "use": "diary body",
+   "page": "https://polyhaven.com/a/binder_notebook",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binder_notebook/binder_notebook_1k.gltf",
+   "files": [
+    {
+     "path": "assets/binder_notebook/binder_notebook.bin",
+     "bytes": 525488,
+     "sha256": "68e28e6fac708a6e172230c42debd990e48819566fa07f222415467b1034b9c0"
+    },
+    {
+     "path": "assets/binder_notebook/binder_notebook_1k.gltf",
+     "bytes": 4309,
+     "sha256": "714596552fad383ae3ca76d42038b03a20b6864d6ef5bc6d12620ac21fef1b1e"
+    },
+    {
+     "path": "assets/binder_notebook/textures/binder_notebook_diff_1k.jpg",
+     "bytes": 533256,
+     "sha256": "8591cce815138bd737c252dc12a4d9bf41bceb499ace7dbfef0725e64dadda2d"
+    }
+   ]
+  },
+  "vintage_day_bed": {
+   "author": "Aron \u0141yczek",
+   "use": "bed",
+   "page": "https://polyhaven.com/a/vintage_day_bed",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_day_bed/vintage_day_bed_1k.gltf",
+   "files": [
+    {
+     "path": "assets/vintage_day_bed/vintage_day_bed.bin",
+     "bytes": 80292,
+     "sha256": "08172858c3f9d4225780013e4e9afd01bb9db42e17001fc6c790a183227ecf07"
+    },
+    {
+     "path": "assets/vintage_day_bed/vintage_day_bed_1k.gltf",
+     "bytes": 2791,
+     "sha256": "fb255992b6e651de9709b17c083a14b405e99cbc26774b31bf252e38cf9287fb"
+    },
+    {
+     "path": "assets/vintage_day_bed/textures/vintage_day_bed_diff_1k.jpg",
+     "bytes": 807128,
+     "sha256": "78b7036a3254c780052b87ac962ac6ba212501821af03c56faa2d7a9ccb955ce"
+    }
+   ]
+  },
+  "painted_wooden_chair_01": {
+   "author": "Kuutti Siitonen",
+   "use": "chair",
+   "page": "https://polyhaven.com/a/painted_wooden_chair_01",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+   "files": [
+    {
+     "path": "assets/painted_wooden_chair_01/painted_wooden_chair_01.bin",
+     "bytes": 37112,
+     "sha256": "eaf952048db1e770c45898049b8abe28deb83d3dbbaad81d5e7e43e22a322295"
+    },
+    {
+     "path": "assets/painted_wooden_chair_01/painted_wooden_chair_01_1k.gltf",
+     "bytes": 2785,
+     "sha256": "34f55ebe1851b89c045dc62d4461c848de3b93c0668e752a2b5f6cbed2d91a5e"
+    },
+    {
+     "path": "assets/painted_wooden_chair_01/textures/painted_wooden_chair_01_diff_1k.jpg",
+     "bytes": 168040,
+     "sha256": "de67d1f8a0318616a7ee769cbe5c513301c2b25056542d011bb4359498f9e25d"
+    }
+   ]
+  },
+  "ClassicNightstand_01": {
+   "author": "Kirill Sannikov",
+   "use": "nightstand",
+   "page": "https://polyhaven.com/a/ClassicNightstand_01",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ClassicNightstand_01/ClassicNightstand_01_1k.gltf",
+   "files": [
+    {
+     "path": "assets/ClassicNightstand_01/ClassicNightstand_01.bin",
+     "bytes": 68684,
+     "sha256": "1ac0f3065df040e5a85c3807fa07947de7185ad40ed064f3399fa9fc93387a7f"
+    },
+    {
+     "path": "assets/ClassicNightstand_01/ClassicNightstand_01_1k.gltf",
+     "bytes": 2754,
+     "sha256": "e8218ceead6c07d2641a0bd54974a67b13dd7ebc110e07e9738e17c206c7b892"
+    },
+    {
+     "path": "assets/ClassicNightstand_01/textures/ClassicNightstand_01_diff_1k.jpg",
+     "bytes": 107526,
+     "sha256": "aa841a5dcea9154bb1a26eb1be37d6b69fc8b2777f3dfcc3f7c7880c7048a5c6"
+    }
+   ]
+  },
+  "wooden_bookshelf_worn": {
+   "author": "Ulan Cabanilla",
+   "use": "bookshelf",
+   "page": "https://polyhaven.com/a/wooden_bookshelf_worn",
+   "source_gltf": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+   "files": [
+    {
+     "path": "assets/wooden_bookshelf_worn/wooden_bookshelf_worn.bin",
+     "bytes": 267964,
+     "sha256": "170758113b50132380ab46943f6eab18f2714460dead065aae37241a94abf0f9"
+    },
+    {
+     "path": "assets/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+     "bytes": 2849,
+     "sha256": "a1c5b3f1e71ae0b5eb73047e8097bceaa5f17e5d2d0d7ae1b8053d5ec0878fc6"
+    },
+    {
+     "path": "assets/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg",
+     "bytes": 799126,
+     "sha256": "970f60178decadd0d8fb1e5872f718350a49b027fd69469210c41ead350cba56"
+    }
+   ]
+  }
+ },
+ "held_repo": [
+  "production/backgrounds/donors/desk_lamp_arm_01.glb",
+  "production/backgrounds/donors/throw_pillows_01.glb",
+  "production/backgrounds/donors/wall_clock.glb",
+  "production/backgrounds/donors/ornate_mirror_01.glb",
+  "production/backgrounds/library/textures/wood_floor_diff_1k.jpg",
+  "production/backgrounds/library/textures/painted_plaster_wall_diff_1k.jpg",
+  "production/backgrounds/textures/diary_paper_0.jpg",
+  "production/backgrounds/textures/cloud_day_0.png",
+  "designs/logo/logo-lockup-v1-pink.png"
+ ],
+ "authored_labelled": [
+  "room shell planes",
+  "window frame bars",
+  "diary cover slab",
+  "loose paper sheets"
+ ],
+ "missing_piece_named": "no held desk/bed GLB in-repo; pulled CC0 Poly Haven instead of procedural substitute"
+}
