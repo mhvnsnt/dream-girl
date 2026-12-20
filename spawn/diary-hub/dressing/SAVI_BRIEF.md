@@ -15,3 +15,9 @@ Supersedes the wave1b plate instruction. One round, in this order:
 
 Rollback if needed: bedroom texture cdn/value.49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e.jpg
 (wave1b plate), then the original fb85b775... bedroom.
+
+5. Tammy page line (Mars, 2026-12-20 13:27 CST): the live page texture
+   must read "I drew us together again." - replace "I drew us in the
+   margin again." (disapproved). Only that line changes; all other
+   text/art/layout stays. Proof: spawn/diary-hub/wave3/proof/
+   wave3_tammy_together_v6_20261220.jpg. Writing rule: docs/WRITING-RESEARCH.md.
