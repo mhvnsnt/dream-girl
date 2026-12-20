@@ -1,0 +1,46 @@
+{
+ "wave": "dream-girl quality wave 1b",
+ "date": "2026-12-20",
+ "plate_sha256": "49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e",
+ "spawn_cdn_source": "cdn/value.49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e.jpg",
+ "old_bedroom_cdn_source": "cdn/value.fb85b7759a7f064c567e0525bad85fda1fb31d551417a9e48dc84c6e9ab1c9d6.jpg",
+ "live_step_owed": "upload plate to Spawn (Savi round) before syncing book.js; in-game proof pictures",
+ "files": {
+  "README.md": {
+   "bytes": 3346,
+   "sha256": "f18b732579ffc6d2f61d00f79b9234d92d226d959e504355ca846d77897da77e"
+  },
+  "bedroom_plate_wave1b_20261220.jpg": {
+   "bytes": 274828,
+   "sha256": "49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e"
+  },
+  "wave1b_plate.py": {
+   "bytes": 23296,
+   "sha256": "f22ac44849ac584b39c9588c3c9803ff806c2ef1a4e04c5d8aa7f8a6635ea9f2"
+  },
+  "composite_proof.py": {
+   "bytes": 1916,
+   "sha256": "095fb8ba869df1bb5f7720f897fba0fde578ecd27a1161108ad517a8b2e7d416"
+  },
+  "proof/wave1b_bedroom_plate_v1.jpg": {
+   "bytes": 274828,
+   "sha256": "49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e"
+  },
+  "proof/wave1b_hub_cover_v2.jpg": {
+   "bytes": 249808,
+   "sha256": "8b30377e7073e2cf55fce91eeb44ec784f226d76fdb858e9d73d5e98e9ae3775"
+  },
+  "proof/wave1b_hub_contents_v2.jpg": {
+   "bytes": 242169,
+   "sha256": "33f0e3d7f8ed0108d874014a7a98e2c8d8bf58b6c09ba6a919e00a178ebb3154"
+  },
+  "proof/wave1b_hub_tammy_v2.jpg": {
+   "bytes": 282209,
+   "sha256": "2c1b8d7efc603969dec8fb6a86bfae746704426430859c479bdb7601d5ddcd39"
+  },
+  "book.js": {
+   "bytes": 5751,
+   "sha256": "31180134b225d8405fa6b3f64f9fd856f8aa08558990e015131d9c1377c33c00"
+  }
+ }
+}
