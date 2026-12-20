@@ -151,3 +151,15 @@ together again." Only that line changed; everything else in the proof was
 good. Full principles and check list: docs/WRITING-RESEARCH.md.
 This rule is said/applied every turn, in AGENTS.md, HANDOFF.md, LAWS.md,
 memory, and handoff documents.
+
+
+---
+
+## NO BURN-IN LABELS RULE (Mars, 2026-12-20 13:52 CST, standing, every turn)
+
+No burn-in labels, filenames, debug text, info strips, or caption bars on
+any shown picture or video, ever. That information lives backend only -
+filenames, manifests, logs, commit messages - never attached on top of
+the file being shown. Clean frame only. Mars caught a black info strip
+burned into a proof still 2026-12-20; he was right. Eye-check the
+bottom-left / edges of every shown still and video frame before showing.
