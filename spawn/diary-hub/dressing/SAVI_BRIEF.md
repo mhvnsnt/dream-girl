@@ -21,3 +21,17 @@ Rollback if needed: bedroom texture cdn/value.49b8c7030c573ab8fd3ef45faa9a98bd9c
    margin again." (disapproved). Only that line changes; all other
    text/art/layout stays. Proof: spawn/diary-hub/wave3/proof/
    wave3_tammy_together_v6_20261220.jpg. Writing rule: docs/WRITING-RESEARCH.md.
+
+
+## Update - approved v7 (Mars, 2026-12-20 17:05 CST) + pause
+
+6. Page lands and stays: turned contents page lands on the left and stays
+   for the full hold - no disappearing, no pop.
+7. Back of turned page: Tammy's drawing of herself and Terico (our cast,
+   our art style, correct skin tones), note "I gave you the good smile
+   this time.", readable right way round; never contents repeated, never
+   stick figures / default-white figures.
+8. No burn-in labels on any shown picture/video; backend only.
+9. Approved proof of record: wave2 v7 (PR #112). All other versions NOT
+   approved. Work PAUSED 2026-12-20 17:15 CST per Mars; this sync round
+   remains the 1 owed live step (0/1 = 0%) on resume.

@@ -177,3 +177,26 @@ again.", no burn-in, sticky notes/lists/Polaroid/stickers/stamps).
 All other versions (wave2 v3/v4/v5/v6, wave3 v8 video/still) are NOT
 approved - superseded/do-not-use as approved; checkpoints kept, never
 deleted. Full record: `docs/production/mars-wave2-v7-approved-20261220.md`.
+
+
+## PAUSED - Mars order 2026-12-20 17:15 CST (good stopping point)
+
+Mars: get all local work into the repo, clear verified local copies, then
+pause work on this show/repo. State at pause:
+
+- APPROVED: wave2 v7 page-flip video (PR #112, approval logged PR #113).
+  All other versions NOT approved, checkpoints kept.
+- Tammy line locked: "I drew us together again." Back-page note:
+  "I gave you the good smile this time."
+- Standing rules in AGENTS.md/HANDOFF.md/LAWS.md: WRITING RULE (human,
+  soulful, romantic/poetic, real-writing research, never AI-slop) and
+  NO BURN-IN LABELS (backend only, clean saveable frames).
+- Score: shipped hub 18/100; 27/100 supported once synced + in-game proof.
+- Still owed 1 live step, 0/1 = 0%: Savi/Spawn sync round (dressed plate,
+  book.js/diary.js, Tammy line, Valerie rectangle fix, page lands/stays,
+  back-page cast drawing, in-game proof). No Spawn route in these runs.
+- Held PRs, Mars decision pending: #89 (show-production reference, draft,
+  DO NOT MERGE as-is), #9 (Tammy rig review, don't merge as-is).
+- Local archive: unmatched local checkpoints/scratch landed under
+  `spawn/diary-hub/local-archive-20261220/` in the pause PR; verified
+  local duplicates cleaned after merge. Resume only when Mars says so.
