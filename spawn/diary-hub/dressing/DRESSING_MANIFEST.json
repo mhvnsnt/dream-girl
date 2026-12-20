@@ -1,0 +1,44 @@
+{
+  "segment": "bedroom dressing pass 2026-12-20",
+  "defects_addressed": [
+    "empty bookshelf",
+    "flat clock",
+    "flat mirror",
+    "thin lamp",
+    "weak diary/desk contact"
+  ],
+  "plate": {
+    "file": "bedroom_plate_dressing_v2_20261220.jpg",
+    "sha256": "2f0b580544566a0cec05e91288222c1e60f1fee690b14b498a5ad88147d58df9",
+    "bytes": 283660,
+    "supersedes": "bedroom_plate_wave1b_20261220.jpg sha256 49b8c7030c573ab8fd3ef45faa9a98bd9c8d303f57cc7f8ebe95a12bf012f84e"
+  },
+  "proof": {
+    "file": "proof/dressing_bedroom_v4_20261220.jpg",
+    "sha256": "3675a457d88907e712ff8ac0f1ae468d92f2305a777cc45169862b0ba380c8ed",
+    "bytes": 285087,
+    "eye_checked": true
+  },
+  "material": {
+    "real_held": [
+      "wall_clock.glb",
+      "ornate_mirror_01.glb",
+      "desk_lamp_arm_01.glb",
+      "cloud_day_0",
+      "diary_paper_0",
+      "wave1 CC0 furniture"
+    ],
+    "authored_labelled": [
+      "book boxes (60)",
+      "clock face texture",
+      "mirror reflection plate",
+      "lamp base slab",
+      "contact shadow decal"
+    ]
+  },
+  "score": {
+    "shipped": 18,
+    "supported_once_live": 27
+  },
+  "savi_round": "owed 0/1"
+}
