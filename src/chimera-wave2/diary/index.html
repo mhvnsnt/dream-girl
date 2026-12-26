@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DREAM GIRL — diary</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="app" class="dg-diary-page"></main>
+<script type="module">
+import { DiaryApp } from './diaryApp.js';
+import { mountDiaryUI } from './ui.js';
+// Real save slot: browser localStorage, key dream-girl:diary-calendar-dressup:slot1.
+// Serve from repo root so wardrobe artPath values resolve sharp/contain.
+const app = new DiaryApp({ storage: window.localStorage });
+mountDiaryUI(document.getElementById('app'), app);
+</script>
+</body>
+</html>
