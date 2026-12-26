@@ -1,0 +1,14 @@
+{
+ "audit": "AUDIT-OTHER-SPAWN-DEC26.md",
+ "audit_sha256": "8996c84d5294c4106da651b1a3ab37a617f9c7078541f2e88104fa9b2a96d4e9",
+ "audit_bytes": 7654,
+ "repo": "mhvnsnt/dream-girl",
+ "game_path": "spawn/diary-hub/audit-dec26",
+ "spawn_head": "cbe65534cb1b568c172bd00ff3de3be2cdaff937",
+ "spawn_files": 13,
+ "spawn_bytes": 24029,
+ "accounted_pct": "hub 80 / game 25",
+ "commercial_needed": "none as designed; see audit table",
+ "signed": "Muse Fringe",
+ "date": "2026-12-26"
+}
