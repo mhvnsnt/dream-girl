@@ -1,14 +1,9 @@
-# Dream Girl diary hub (game-4) — Savi's Spawn code, copied into this repo
+# Dream Girl diary hub — Spawn code copy
 
-- Spawn game: https://www.spawn.co/@mhvnsnt/game-4
-- Spawn git: https://git.spawn.co/@mhvnsnt/game-4.git
-- Spawn head copied: 029301f87c1e99c96cf43fea7ef0b72b753a80e5
-- Copied: 2026-12-19T02:38:59.106842+00:00
-- Files: 13, bytes: 19858
-- Route: Muse Spawn agent @@muse_for_mhvnsnt (editor) cloned the game
-  and copied the full tree here, Marq's order Dec 18, 2026, so Spawn
-  does not hold the work hostage. Repeat after every Savi round:
-  clone, copy over this folder, commit to main, verify.
-- Manifest with sha256 per file: SPAWN_PULL_MANIFEST.json in this folder.
-- Spawn rules: this copy is Marq's record and his agents' study/working
-  material; the game itself stays on Spawn, unpublished until he says.
+Byte-exact copy of Savi's Spawn game tree, pulled at spawn head `cbe65534cb1b568c172bd00ff3de3be2cdaff937` from https://www.spawn.co/@mhvnsnt/game-4 (git.spawn.co/@mhvnsnt/game-4.git) on 2026-12-26T14:26:16.833885+00:00.
+
+Files: 13, bytes: 24029. Per-file sha256: SPAWN_PULL_MANIFEST.json in this folder.
+
+Convergence loop (owner Dec 26, 2026): repo material into Savi, Savi work pulled back into repos, wired, landed main, then back into Savi; branches mix and converge without deleting anything. Repeat pull after every Savi round. Method: mhvnsnt/m-spawn docs/SPAWN_PULL_METHOD.md.
+
+Divergence kept Dec 26: repo-side edits not yet in Spawn preserved in place (book.js, diary.js); manifest hashes are Spawn tree, these files differ until pushed back to Savi.
