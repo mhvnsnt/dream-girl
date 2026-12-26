@@ -1,0 +1,14 @@
+import assert from 'node:assert';
+import {DiaryCalendarDressup,demoDefs} from '../diaryCalendarDressup.js';
+const s=new DiaryCalendarDressup(demoDefs);
+assert.equal(s.eventsToday()[0].title,'Demo market day');
+s.writeDiary('Demo entry: first day.','happy');
+for(const id of ['demo-hair-bow','demo-top','demo-skirt','demo-shoes']) assert.equal(s.equip(id).ok,true);
+s.saveOutfit('demo-look'); s.unequip('top'); assert.equal(s.equipped.top,null);
+assert.equal(s.loadOutfit('demo-look').ok,true); assert.equal(s.equipped.top,'demo-top');
+let r; for(let i=0;i<4;i++) r=s.advancePhase();
+assert.deepEqual([r.day,r.phase,r.newDay],[2,'morning',true]);
+assert.equal(s.eventsToday()[0].title,'Demo recital');
+const restored=DiaryCalendarDressup.load(s.save(),demoDefs);
+assert.equal(restored.diary.length,1); assert.equal(restored.day,2);
+console.log('DREAM GIRL GATE PASS diary/calendar/outfit-slots/equip/save-load');
