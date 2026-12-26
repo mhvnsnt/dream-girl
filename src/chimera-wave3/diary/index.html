@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DREAM GIRL — diary</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="app" class="dg-diary-page"></main>
+<script type="module">
+import { TuningApp } from './tuningApp.js';
+import { mountTuningUI } from './ui3.js';
+// Serve from repo root so wardrobe artPath values resolve sharp/contain.
+// Controller: dpad/stick navigate, A confirm/cutscene-next, B skip/back,
+// Y advance phase, LB/RB save slot, Start save, Back load.
+const app = new TuningApp({ storage: window.localStorage });
+const ui = mountTuningUI(document.getElementById('app'), app);
+ui.poller.start();
+</script>
+</body>
+</html>
